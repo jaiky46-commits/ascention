@@ -1,0 +1,875 @@
+{
+  "slug": "chidambaram",
+  "title": "தில்லை முதல் சிதம்பரம் வரை – ஆடும் இறைவனின் ரகசியங்கள்",
+  "description": "",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Chidambaram Nataraja temple: Thillai (Excoecaria agallocha, sthala vriksham; Pichavaram mangroves); name explanations Chit+Ambaram and Chitrambalam (Tevaram 'Thiruchitrambalam'); Koyil Puranam legend (Darukavanam, Vyaghrapada, Patanjali); Thillai Kali tradition; Parantaka I's gold roof; 108 karanas on the gopurams; Govindaraja (Thillai Thiruchitrakoodam Divya Desam); magnetic equator near Thumba (TERLS); Nataraja statue at CERN (2004).",
+  "tags": [
+    "சிதம்பரம்",
+    "தில்லை நடராஜர்",
+    "சிதம்பர ரகசியம்",
+    "Chidambaram",
+    "Nataraja"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/chidambaram-rahasyam-short/flow/cd_curtain.jpg",
+    "text": "திரைக்குப் பின்னால் என்ன?",
+    "kicker": "சிதம்பரம்",
+    "bias_x": 0.5,
+    "bias_y": 0.4
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "ஒரு கோயிலின் மிகப் புனிதமான இடம்… ஒரு திரை விலகுகிறது… பின்னால்… எதுவுமே இல்லை!",
+      "en": "The holiest spot in a temple… a curtain is drawn aside… and behind it… there is nothing at all!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_curtain.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "ஒரு கூரை… அதற்குள் ஒரு மனித உடலின் கணக்கு மறைந்திருக்கிறது, என்கிறது மரபு.",
+      "en": "A roof… and hidden inside it, tradition says, are the numbers of the human body.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "இன்று இந்த ஊரின் பெயர் சிதம்பரம். ஆனால் அதற்கு முன்… இதற்கு வேறொரு பெயர் இருந்தது. தில்லை!",
+      "en": "Today this town is called Chidambaram. But before that… it had another name. Thillai!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/thillai_forest.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c1",
+      "text": "அங்கம் ஒன்று. தில்லை – காடாக இருந்த கோயில் நகரம்.",
+      "chapter": "தில்லை – காடாக இருந்த கோயில் நகரம்",
+      "quote": {
+        "text": "தில்லை – காடாக இருந்த கோயில் நகரம்"
+      },
+      "en": "Chapter 1: Thillai – the temple town that was once a forest",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/chidambaram/flow/thillai_forest.jpg",
+        "motion": "still",
+        "label": "அங்கம் 1"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l03",
+      "text": "பல நூற்றாண்டுகளுக்கு முன்பு, இந்த இடம் ஒரு நகரம் அல்ல… ஒரு காடு.",
+      "en": "Many centuries ago, this place was not a town… it was a forest.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/thillai_forest.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l04",
+      "text": "அந்தக் காடு முழுவதும் நிறைந்திருந்த மரம்… தில்லை மரம்.",
+      "en": "And the tree that filled that whole forest… was the thillai tree.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/thillai_tree.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l05",
+      "text": "கடலும் ஆறும் சந்திக்கும் உப்பங்கழிகளில் வளரும், ஒரு வகை அலையாத்தி மரம் இது.",
+      "en": "It is a kind of mangrove that grows in the backwaters where the sea meets the river.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/pichavaram.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l06",
+      "text": "அதன் கிளையை உடைத்தால்… பால் போன்ற சாறு வடியும்.",
+      "en": "Break one of its twigs… and a milky sap flows out.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/thillai_tree.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "இன்றும், சிதம்பரத்திலிருந்து சில கிலோமீட்டர் தொலைவில் உள்ள பிச்சாவரம் அலையாத்திக் காடுகளில், தில்லை மரங்களைக் காணலாம்.",
+      "en": "Even today, you can see thillai trees in the Pichavaram mangroves, just a few kilometres from Chidambaram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/pichavaram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l08",
+      "text": "அந்தத் தில்லைக் காட்டின் நடுவில்தான்… இறைவன் ஆடினார் என்கிறது மரபு.",
+      "en": "Tradition says it was in the middle of that thillai forest… that the Lord danced.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/thillai_forest.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l09",
+      "text": "அதனால்தான் அவர் பெயர்… தில்லை நடராஜர். அவர் ஆடும் மன்றம்… தில்லை அம்பலம்.",
+      "en": "That is why he is called… Thillai Nataraja. And the hall where he dances… Thillai Ambalam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_nataraja.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "இங்கே பூஜை செய்யும் தீட்சிதர்களுக்கும் ஒரு பழைய பெயர் உண்டு… தில்லை மூவாயிரவர்.",
+      "en": "Even the Dikshitars who perform the worship here carry an old name… the Thillai Moovayiravar, the Three Thousand of Thillai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/dikshitars.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l11",
+      "text": "இன்றும் இந்தக் கோயிலின் தல விருட்சம்… அதே தில்லை மரம்தான்.",
+      "en": "And to this day, the temple's sacred tree… is that same thillai tree.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/thillai_tree.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l12",
+      "text": "ஒரு காட்டின் பெயர்… ஒரு கோயிலின் பெயரானது. ஆனால்… தில்லை எப்படி சிதம்பரம் ஆனது?",
+      "en": "The name of a forest… became the name of a temple. But how did Thillai become Chidambaram?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c2",
+      "text": "அங்கம் இரண்டு. சிதம்பரம் – பெயருக்குள் ஒரு தத்துவம்.",
+      "chapter": "சிதம்பரம் – பெயருக்குள் ஒரு தத்துவம்",
+      "quote": {
+        "text": "சிதம்பரம் – பெயருக்குள் ஒரு தத்துவம்"
+      },
+      "en": "Chapter 2: Chidambaram – a philosophy inside a name",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_akasha.jpg",
+        "motion": "still",
+        "label": "அங்கம் 2"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l13",
+      "text": "சிதம்பரம் என்ற பெயருக்கு, இரண்டு விளக்கங்கள் சொல்லப்படுகின்றன.",
+      "en": "Two explanations are given for the name Chidambaram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_akasha.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l14",
+      "text": "முதல் விளக்கம் வடமொழியில். சித் என்றால் அறிவு, உணர்வு. அம்பரம் என்றால் ஆகாயம், வெளி.",
+      "en": "The first comes from Sanskrit. Chit means consciousness, awareness. Ambaram means sky, space.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_akasha.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l15",
+      "text": "சித்… அம்பரம்… சிதம்பரம். அறிவு என்னும் ஆகாயம்!",
+      "en": "Chit… ambaram… Chidambaram. The sky of consciousness!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_empty_space.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l16",
+      "text": "இரண்டாவது விளக்கம் தூய தமிழில். சிற்று… அம்பலம்… சிற்றம்பலம். அதாவது, சிறிய மன்றம்.",
+      "en": "The second comes from pure Tamil. Chitru… ambalam… Chitrambalam. That is, the small hall.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/tevaram_singers.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l17",
+      "text": "இன்றும் தேவாரம் ஓதி முடிக்கும்போது, ஓதுவார்கள் சொல்லும் சொல்… திருச்சிற்றம்பலம்!",
+      "en": "Even today, when the Tevaram hymns are sung, the singers end with one word… Thiruchitrambalam!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/tevaram_singers.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l18",
+      "text": "அந்தச் சிறிய மன்றத்தின் கூரை தங்கத்தால் வேயப்பட்டபோது, அது பொன்னம்பலம் என்றும் அழைக்கப்பட்டது.",
+      "en": "When the roof of that small hall was covered in gold, it also came to be called Ponnambalam, the golden hall.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l19",
+      "text": "ஒரு விளக்கம் சொல்வது… அறிவின் ஆகாயம். மற்றொன்று சொல்வது… சிறிய மன்றம்.",
+      "en": "One explanation says… the sky of consciousness. The other says… the small hall.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_akasha.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "இரண்டும் சேர்ந்து ஒரே உண்மையைச் சொல்கின்றன. எல்லையே இல்லாத இறைவன்… ஒரு சிறிய மன்றத்தில் ஆடுகிறார்!",
+      "en": "Together, they tell one truth. The God who has no limits… dances in a small hall!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_empty_space.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "ஆனால் அவர் ஏன் இந்தத் தில்லைக் காட்டுக்கு வந்து ஆடினார்? அதற்குப் பின்னால் ஒரு கதை இருக்கிறது… அகங்காரத்தின் கதை.",
+      "en": "But why did he come to this thillai forest to dance? Behind it is a story… a story of pride.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/darukavanam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c3",
+      "text": "அங்கம் மூன்று. தில்லையில் ஆடிய ஆனந்தத் தாண்டவம்.",
+      "chapter": "தில்லையில் ஆடிய ஆனந்தத் தாண்டவம்",
+      "quote": {
+        "text": "தில்லையில் ஆடிய ஆனந்தத் தாண்டவம்"
+      },
+      "en": "Chapter 3: The dance of bliss at Thillai",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/chidambaram/flow/darukavanam.jpg",
+        "motion": "still",
+        "label": "அங்கம் 3"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l22",
+      "text": "தாருகாவனம் என்ற காட்டில், சில முனிவர்கள் வாழ்ந்தனர். தங்கள் யாகங்களே எல்லாம் என்று நம்பியவர்கள்.",
+      "en": "In a forest called Darukavanam lived some sages, who believed their sacrifices were everything.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/darukavanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "புராணம்"
+    },
+    {
+      "id": "l23",
+      "text": "அவர்களின் அகங்காரத்தை அடக்க, சிவபெருமான் ஒரு பிச்சாடனராக அங்கே வந்தார், என்கிறது புராணம்.",
+      "en": "To humble their pride, the legend says, Lord Shiva came there as Bhikshatana, a wandering mendicant.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/bhikshatana.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "கோபமடைந்த முனிவர்கள், யாகத் தீயிலிருந்து ஒரு புலியை ஏவினர். இறைவன் அதன் தோலையே ஆடையாக அணிந்தார்.",
+      "en": "Angry, the sages sent a tiger out of their sacrificial fire. The Lord wore its skin as his garment.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/tiger_attack.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l25",
+      "text": "ஒரு பாம்பை ஏவினர். அதையே அணிகலனாக அணிந்தார்.",
+      "en": "They sent a snake. He wore it as an ornament.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/tiger_attack.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l26",
+      "text": "இறுதியில், முயலகன் என்ற அரக்கனை ஏவினர். இறைவன் அவன் மேல் கால் ஊன்றி… ஆடத் தொடங்கினார்!",
+      "en": "At last, they sent the demon Muyalakan. The Lord placed his foot on him… and began to dance!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/muyalakan.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l27",
+      "text": "அந்த நடனத்தின் முன்… முனிவர்களின் அகங்காரம் உடைந்தது.",
+      "en": "Before that dance… the sages' pride was shattered.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_nataraja.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l28",
+      "text": "அந்த நடனத்தைத் தாங்களும் காண வேண்டும் என்று, இருவர் தவம் இருந்தனர். ஒருவர்… வியாக்ரபாதர்.",
+      "en": "Two devotees did penance, longing to see that dance for themselves. One was… Vyaghrapada.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/vyaghrapada.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "தேனீக்கள் தொடும் முன்பே பூக்களைப் பறித்து இறைவனுக்குச் சூட்ட, மரம் ஏறும் புலிக் கால்களையே வரமாகக் கேட்டவர்!",
+      "en": "He asked for the feet of a tiger, so he could climb trees and pick flowers for the Lord before the bees touched them!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/vyaghrapada.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "மற்றொருவர்… பதஞ்சலி. ஆதிசேஷனின் அவதாரமாகப் போற்றப்படுபவர்.",
+      "en": "The other was… Patanjali, revered as an incarnation of Adisesha.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/patanjali.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l31",
+      "text": "அவர்கள் இருவருக்காகவும், தில்லையில் இறைவன் ஆனந்தத் தாண்டவம் ஆடினார் என்கிறது தல புராணம்.",
+      "en": "For the two of them, the temple's legend says, the Lord danced the Ananda Tandava, the dance of bliss, at Thillai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_nataraja.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l32",
+      "text": "இன்னொரு மரபுக் கதையும் சொல்லப்படுகிறது. தில்லையில், சிவனுக்கும் காளிக்கும் இடையே ஒரு நடனப் போட்டி!",
+      "en": "Another story is also told. At Thillai, a dance contest between Shiva and Kali!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/kali_contest.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l33",
+      "text": "இறுதியில், இறைவன் தன் திருவடியை வானை நோக்கி உயர்த்தி ஆடினார். அந்த ஊர்த்துவ தாண்டவத்தோடு போட்டி முடிந்தது, என்கிறது மரபு.",
+      "en": "In the end, the Lord raised his foot toward the sky as he danced. With that Urdhva Tandava, the contest ended, says tradition.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/kali_contest.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l34",
+      "text": "இன்றும் சிதம்பரத்தின் எல்லையில், தில்லைக் காளியம்மன் கோயில் இருக்கிறது. இதே போன்ற கதை, திருவாலங்காட்டிலும் சொல்லப்படுகிறது.",
+      "en": "Even today, at the edge of Chidambaram, stands the Thillai Kali temple. A similar story is also told at Thiruvalangadu.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/thillai_kali.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l35",
+      "text": "ஆனால் அந்த நடனம் நடக்கும் மன்றம்… வெறும் மண்டபம் அல்ல. அதற்குள் ஒரு மனித உடலே ஒளிந்திருக்கிறது!",
+      "en": "But the hall where that dance takes place… is not just a hall. A human body is hidden inside it!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c4",
+      "text": "அங்கம் நான்கு. பொன்னம்பலமும் 108 கரணங்களும்.",
+      "chapter": "பொன்னம்பலமும் 108 கரணங்களும்",
+      "quote": {
+        "text": "பொன்னம்பலமும் 108 கரணங்களும்"
+      },
+      "en": "Chapter 4: The golden hall and the 108 karanas",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "motion": "still",
+        "label": "அங்கம் 4"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l36",
+      "text": "நடராஜர் ஆடும் சித்சபையின் கூரை… தங்க ஓடுகளால் வேயப்பட்டது.",
+      "en": "The roof of the Chit Sabha, where Nataraja dances, is covered with golden tiles.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l37",
+      "text": "சோழ மன்னன் முதலாம் பராந்தகன், இந்தக் கூரைக்குப் பொன் வேய்ந்தான் என்று வரலாற்றுக் குறிப்புகள் சொல்கின்றன.",
+      "en": "Historical records say the Chola king Parantaka the First covered this roof with gold.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/chola_king.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l38",
+      "text": "கோயில் மரபுப்படி, அந்தக் கூரையில்… இருபத்தோராயிரத்து அறுநூறு தங்க ஓடுகள்.",
+      "en": "By temple tradition, that roof holds… twenty-one thousand six hundred golden tiles.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_tiles_closeup.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l39",
+      "text": "ஒரு மனிதன் ஒரு நாளில் விடும் மூச்சுகளின் எண்ணிக்கை அது, என்கிறது ஐதீகம்.",
+      "en": "Tradition says that is the number of breaths a person takes in one day.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_breath.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l40",
+      "text": "அவற்றைப் பிடித்திருக்கும் எழுபத்திரண்டாயிரம் ஆணிகள்… நம் உடலின் நாடிகளின் எண்ணிக்கை.",
+      "en": "And the seventy-two thousand nails holding them… the number of nadis in our body.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_nadis.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l41",
+      "text": "கூரையின் மேல் ஒன்பது கலசங்கள்… ஒன்பது சக்திகளைக் குறிக்கின்றன என்கிறது மரபு.",
+      "en": "On top of the roof stand nine kalasams… said to stand for nine shaktis.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l42",
+      "text": "நடராஜர் ஆடும் ஐந்து சபைகள் உண்டு. மதுரையில் வெள்ளி சபை. திருவாலங்காட்டில் ரத்தின சபை. திருநெல்வேலியில் தாமிர சபை. குற்றாலத்தில் சித்திர சபை.",
+      "en": "Nataraja has five dance halls. The silver hall in Madurai. The jewelled hall in Thiruvalangadu. The copper hall in Tirunelveli. The painted hall in Kutralam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/pancha_sabhai.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l43",
+      "text": "அவற்றுள் முதன்மையானது… சிதம்பரத்தின் கனக சபை. பொன் சபை!",
+      "en": "And first among them… Chidambaram's Kanaka Sabha. The golden hall!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l44",
+      "text": "கோயிலின் கோபுரங்களை உற்றுப் பாருங்கள். நாட்டிய சாஸ்திரம் சொல்லும் நூற்றெட்டு கரணங்கள், அதாவது நடன அசைவுகள், கல்லில் செதுக்கப்பட்டிருக்கின்றன!",
+      "en": "Look closely at the temple's gopurams. The 108 karanas, the dance movements described in the Natya Shastra, are carved in stone!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/gopuram_karanas.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l45",
+      "text": "ஆடும் இறைவனின் கோயில்… ஒரு நடனப் பாடநூலாகவும் நிற்கிறது.",
+      "en": "The temple of the dancing Lord… also stands as a textbook of dance.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/gopuram_karanas.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l46",
+      "text": "இன்னொரு ஆச்சரியம். இதே கோயில் வளாகத்துக்குள்… பள்ளிகொண்ட பெருமாள், கோவிந்தராஜர் சன்னதி!",
+      "en": "Another surprise. Inside this same temple complex… the shrine of the reclining Lord Govindaraja!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/govindaraja.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l47",
+      "text": "நூற்றெட்டு திவ்ய தேசங்களில் ஒன்றான, தில்லைத் திருச்சித்திரக்கூடம் இதுதான். ஒரே இடத்தில் நின்று, ஆடும் சிவனையும் பள்ளிகொண்ட பெருமாளையும் தரிசிக்கலாம் என்கிறார்கள் பக்தர்கள்.",
+      "en": "This is Thillai Thiruchitrakoodam, one of the 108 Divya Desams. Devotees say that from one spot you can see both the dancing Shiva and the reclining Vishnu.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/govindaraja.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l48",
+      "text": "இவ்வளவு தங்கம்… இவ்வளவு கலை… ஆனால் இந்தக் கோயிலின் மிகப் பெரிய ரகசியம்… எதுவுமே இல்லாத ஒரு இடம்!",
+      "en": "So much gold… so much art… yet this temple's greatest secret… is a place where there is nothing at all!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_curtain.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c5",
+      "text": "அங்கம் ஐந்து. சிதம்பர ரகசியம் – வெறுமையின் வழிபாடு.",
+      "chapter": "சிதம்பர ரகசியம் – வெறுமையின் வழிபாடு",
+      "quote": {
+        "text": "சிதம்பர ரகசியம் – வெறுமையின் வழிபாடு"
+      },
+      "en": "Chapter 5: The Chidambara Rahasyam – worshipping emptiness",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_priest_lamp.jpg",
+        "motion": "still",
+        "label": "அங்கம் 5"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l49",
+      "text": "நடராஜர் சன்னதியின் அருகே… ஒரு சிறிய திரை.",
+      "en": "Beside Nataraja's shrine… a small curtain.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_priest_lamp.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l50",
+      "text": "தீட்சிதர்கள் தீபம் காட்டி, அந்தத் திரையை விலக்குகிறார்கள்.",
+      "en": "The Dikshitars raise a lamp, and draw that curtain aside.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_priest_lamp.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l51",
+      "text": "தங்க வில்வ மாலைகள் தொங்குகின்றன. ஆனால் நடுவில்… உருவம் எதுவும் இல்லை.",
+      "en": "Golden vilva garlands hang there. But in the middle… there is no form at all.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_vilva_gold.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l52",
+      "text": "இதுதான் சிதம்பர ரகசியம். உருவமற்ற இறைவன். பஞ்ச பூதங்களில்… ஆகாயம்.",
+      "en": "This is the Chidambara Rahasyam. The formless Lord. Of the five elements… space.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_empty_space.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l53",
+      "text": "இந்தக் கோயிலில் இறைவன் மூன்று நிலைகளில் வழிபடப்படுகிறார். உருவமாக நடராஜர். அருவுருவமாக ஸ்படிக லிங்கம். அருவமாக… இந்த வெறுமை.",
+      "en": "In this temple the Lord is worshipped in three states. With form, as Nataraja. Both form and formless, as the crystal lingam. Formless… as this emptiness.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_akasha.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l54",
+      "text": "அந்தத் திரைக்கும் ஒரு பொருள் சொல்லப்படுகிறது. வெளியே கருப்பு… அறியாமை. உள்ளே சிவப்பு… ஞானம். திரை விலகும்போது… அறியாமை விலகுகிறது!",
+      "en": "Even the curtain has a meaning. Black outside… ignorance. Red inside… wisdom. When the curtain is drawn… ignorance falls away!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_curtain.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l55",
+      "text": "இப்போது ஒரு உண்மைச் சோதனை. நடராஜரின் கால் விரல், உலகின் காந்த பூமத்திய ரேகையின் மையத்தில் இருக்கிறது… என்று ஒரு செய்தி சமூக வலைதளங்களில் பரவுகிறது.",
+      "en": "Now, a myth-check. A message on social media says Nataraja's toe sits at the centre of the world's magnetic equator.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/compass_myth.jpg",
+        "darken": 0.0
+      },
+      "tag": "உண்மைச் சோதனை"
+    },
+    {
+      "id": "l56",
+      "text": "உண்மை என்ன? இந்தியாவில் காந்த பூமத்திய ரேகை, தெற்கே திருவனந்தபுரம் அருகே செல்கிறது. அதனால்தான், அங்கே தும்பாவில், இந்தியாவின் முதல் ராக்கெட் ஏவுதளம் அமைக்கப்பட்டது.",
+      "en": "What is the truth? In India, the magnetic equator runs in the far south, near Thiruvananthapuram. That is why India's first rocket launch station was built there, at Thumba.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/compass_myth.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l57",
+      "text": "சிதம்பரம், அதிலிருந்து முன்னூறு கிலோமீட்டருக்கும் மேல் வடக்கே இருக்கிறது. அதனால்… அந்தச் செய்தி உண்மையல்ல.",
+      "en": "Chidambaram is more than three hundred kilometres north of it. So… that message is not true.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/compass_myth.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l58",
+      "text": "ஆனால் இதோ ஒரு உண்மையான ஆச்சரியம். சுவிட்சர்லாந்தில் உள்ள உலகப் புகழ்பெற்ற இயற்பியல் ஆய்வகம் செர்ன்… அங்கே ஒரு நடராஜர் சிலை நிற்கிறது!",
+      "en": "But here is a real surprise. At CERN, the world-famous physics laboratory in Switzerland… stands a statue of Nataraja!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/cern_nataraja.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l59",
+      "text": "இரண்டாயிரத்து நான்கில் இந்தியா அளித்த அந்தச் சிலை, அணுக்களின் ஓயாத இயக்கத்தை… ஒரு பிரபஞ்ச நடனமாக நினைவூட்டுகிறது.",
+      "en": "Gifted by India in 2004, the statue is a reminder of the endless motion of atoms… as a cosmic dance.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/cern_nataraja.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l60",
+      "text": "உடுக்கை… படைத்தல். அபய கரம்… காத்தல். அக்னி… அழித்தல். ஊன்றிய திருவடி… மறைத்தல். தூக்கிய திருவடி… அருளல். ஐந்து தொழில்கள்… ஒரே நடனத்தில்!",
+      "en": "The drum… creation. The raised palm… protection. The fire… destruction. The planted foot… concealment. The lifted foot… grace. Five cosmic acts… in a single dance!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_nataraja.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c6",
+      "text": "அங்கம் ஆறு. நிறைவு.",
+      "chapter": "நிறைவு",
+      "quote": {
+        "text": "நிறைவு"
+      },
+      "en": "Chapter 6: Closing",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/chidambaram/flow/thillai_forest.jpg",
+        "motion": "still",
+        "label": "அங்கம் 6"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l61",
+      "text": "ஒரு காலத்தில்… இது தில்லை மரங்கள் நிறைந்த ஒரு காடு.",
+      "en": "Once upon a time… this was a forest full of thillai trees.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram/flow/thillai_forest.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l62",
+      "text": "இன்று… உலகம் முழுவதிலிருந்தும் பக்தர்கள் தேடி வரும் சிதம்பரம்.",
+      "en": "Today… it is Chidambaram, where devotees come from all over the world.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l63",
+      "text": "பெயர் மாறியது. ஆனால் அந்தக் காட்டில் தொடங்கிய நடனம்… இன்னும் நிற்கவில்லை.",
+      "en": "The name changed. But the dance that began in that forest… has never stopped.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_empty_space.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l64",
+      "text": "நீங்கள் சிதம்பரம் சென்றிருக்கிறீர்களா? அந்தத் திரை விலகியபோது, உங்களுக்கு என்ன தோன்றியது? கமெண்ட்டில் சொல்லுங்கள்.",
+      "en": "Have you been to Chidambaram? When the curtain was drawn, what did you feel? Tell us in the comments.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_devotees.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l65",
+      "text": "திருச்சிற்றம்பலம்!",
+      "en": "Thiruchitrambalam!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_nataraja.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l66",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "pause_after": 2.5,
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      }
+    }
+  ]
+}

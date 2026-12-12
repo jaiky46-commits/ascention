@@ -1,0 +1,143 @@
+{
+  "slug": "kumbeswarar-darshan-walk-short",
+  "title": "60 விநாடியில் கும்பேஸ்வரர் தரிசனம் 🙏 கோயிலுக்குள் ஒரு நடை | கும்பகோணம் #Shorts",
+  "description": "ராஜகோபுரம் முதல் கருவறை வரை – 60 விநாடியில் கும்பகோணம் ஆதி கும்பேஸ்வரர் கோயிலுக்குள் ஒரு மெய்நிகர் தரிசன நடை.",
+  "source": "Adi Kumbeswarar Temple, Kumbakonam -- real photographs of the temple (Wikimedia Commons); the amrita-linga is narrated as legend (புராணம்). Visiting hours: verify locally.",
+  "format": "short",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "கும்பேஸ்வரர் தரிசனம்",
+    "கும்பகோணம் கோயில்",
+    "ஆதி கும்பேஸ்வரர்",
+    "ராஜகோபுரம்",
+    "கோயில் நடை",
+    "Kumbakonam temple tour",
+    "Adi Kumbeswarar darshan",
+    "virtual darshan",
+    "Tamil Nadu temples",
+    "temple walk",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_03.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_09.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(120).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(144).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(116).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(109).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(48).jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:9_Indian_rivers_sangam,_Mahamaham_tank,_Kumbh_tirtha_site_Kumbhakonam_Tamil_Nadu_3.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(151).jpg",
+    "Sky / nature / lamp scenes are AI-generated illustrative art (FLUX.1-dev), not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/wm_corridor_ceiling.jpg",
+    "text": "60 விநாடி தரிசனம்",
+    "kicker": "ஆதி கும்பேஸ்வரர்",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "b00",
+      "text": "வாருங்கள். அறுபது விநாடிகளில், கும்பேஸ்வரர் கோயிலுக்குள், ஒரு நடை போவோம்.",
+      "quote": {
+        "text": "60 விநாடியில் கும்பேஸ்வரர் தரிசனம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_gopuram_courtyard.jpg"
+      }
+    },
+    {
+      "id": "b01",
+      "text": "முதலில், பதினொரு நிலை ராஜகோபுரம். தலை நிமிர்ந்து பாருங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "darken": 0.05,
+        "bias_y": 0.05,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "b02",
+      "text": "கோபுர வாசலைக் கடந்து, உள்ளே நுழைகிறோம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_courtyard_gate.jpg",
+        "darken": 0.1,
+        "bias_x": 0.75
+      }
+    },
+    {
+      "id": "b03",
+      "text": "நீண்ட தூண் மண்டபம். மேலே, வண்ண ஓவியங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_corridor_ceiling.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "b04",
+      "text": "ஒவ்வொரு தூணிலும், நுட்பமான சிற்பங்கள். யாளிகள், தெய்வ உருவங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_carved_pillar.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3
+      }
+    },
+    {
+      "id": "b05",
+      "text": "பக்தர்களின் மந்திர ஒலி, மண்டபம் முழுவதும் எதிரொலிக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_hall_people.jpg",
+        "darken": 0.1,
+        "bias_y": 0.45,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "b06",
+      "text": "இறுதியில், கருவறை. புராணம் சொல்லும் அமுத லிங்கம், ஆதி கும்பேஸ்வரர். ஓம் நமசிவாய.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_corridor_people.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "b07",
+      "text": "போகும் முன் ஒரு குறிப்பு. அதிகாலை தரிசனம் சிறந்தது. நேரங்களை முன்பே உறுதி செய்யுங்கள்.",
+      "quote": {
+        "text": "அதிகாலை தரிசனம் சிறந்தது"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_tank_steps.jpg"
+      }
+    },
+    {
+      "id": "b08",
+      "text": "கோயிலின் முழு வரலாறும், புராணமும், பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. சப்ஸ்கிரைப் செய்யுங்கள்.",
+      "quote": {
+        "text": "முழு வரலாறு: 15 நிமிட வீடியோ, லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_pillared_hall.jpg"
+      }
+    }
+  ]
+}

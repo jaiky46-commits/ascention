@@ -1,0 +1,176 @@
+{
+  "slug": "kumbeswarar-quiz-short",
+  "title": "3 கேள்விகள் – எத்தனைக்கு பதில் தெரியும்? 🔱 கும்பேஸ்வரர் கோயில் Quiz | #Shorts",
+  "description": "கும்பகோணம் ஆதி கும்பேஸ்வரர் கோயில் பற்றி 3 கேள்விகள் – உங்கள் மதிப்பெண்ணை கமெண்டில் சொல்லுங்கள்!",
+  "source": "Adi Kumbeswarar Temple / Mahamaham, Kumbakonam -- details as commonly documented (e.g. Wikipedia 'Adi Kumbeswarar Temple', 'Mahamaham'). Next Mahamaham expected 2028 (12-year cycle after 2016).",
+  "format": "short",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "கும்பேஸ்வரர் கோயில்",
+    "கும்பகோணம்",
+    "தமிழ் quiz",
+    "ஆன்மீக quiz",
+    "குடமூக்கு",
+    "மகாமகம் 2028",
+    "ராஜகோபுரம்",
+    "Kumbakonam",
+    "Adi Kumbeswarar Temple",
+    "Tamil quiz",
+    "temple quiz",
+    "Shiva",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ ; 1909 photo: public domain",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_03.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_02.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(144).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_09.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(149).jpg",
+    "Wiele & Klein -- Public domain -- https://commons.wikimedia.org/wiki/File:Mahamaham_Festival_in_Kumbakonam.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:9_Indian_rivers_sangam,_Mahamaham_tank,_Kumbh_tirtha_site_Kumbhakonam_Tamil_Nadu_3.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_07.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(151).jpg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/wm_gopuram_courtyard.jpg",
+    "text": "உங்களுக்கு தெரியுமா?",
+    "kicker": "3 கேள்விகள்",
+    "bias_x": 0.52,
+    "bias_y": 0.2
+  },
+  "cues": [
+    {
+      "id": "q00",
+      "text": "கும்பேஸ்வரர் கோயிலைப் பற்றி, மூன்று கேள்விகள். மூன்றுக்கும் பதில் தெரிந்தால், நீங்கள் உண்மையான சிவ பக்தர்!",
+      "quote": {
+        "text": "3 கேள்விகள்... உங்களுக்கு தெரியுமா?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_gopuram_courtyard.jpg"
+      }
+    },
+    {
+      "id": "q01",
+      "text": "முதல் கேள்வி. தேவாரத்தில், கும்பகோணத்தின் பழம்பெயர் என்ன?",
+      "quote": {
+        "text": "கேள்வி 1: தேவாரத்தில் கும்பகோணத்தின் பெயர் என்ன?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_tank_view2.jpg"
+      }
+    },
+    {
+      "id": "q02a",
+      "text": "மூன்று, இரண்டு, ஒன்று.",
+      "quote": {
+        "text": "3...  2...  1..."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_corridor_ceiling.jpg"
+      }
+    },
+    {
+      "id": "q02b",
+      "text": "விடை, குடமூக்கு!",
+      "quote": {
+        "text": "விடை: குடமூக்கு!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_corridor_ceiling.jpg"
+      }
+    },
+    {
+      "id": "q03",
+      "text": "இரண்டாவது கேள்வி. கிழக்கு ராஜகோபுரத்துக்கு, எத்தனை நிலைகள்?",
+      "quote": {
+        "text": "கேள்வி 2: ராஜகோபுரத்துக்கு எத்தனை நிலைகள்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_gopuram_tank.jpg"
+      }
+    },
+    {
+      "id": "q04a",
+      "text": "மூன்று, இரண்டு, ஒன்று.",
+      "quote": {
+        "text": "3...  2...  1..."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg"
+      }
+    },
+    {
+      "id": "q04b",
+      "text": "விடை, பதினொன்று! சுமார் நூற்று இருபத்தெட்டு அடி உயரம்.",
+      "quote": {
+        "text": "விடை: 11 நிலைகள்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg"
+      }
+    },
+    {
+      "id": "q05",
+      "text": "மூன்றாவது கேள்வி. இது கொஞ்சம் கடினம். அடுத்த மகாமகம், எந்த ஆண்டு?",
+      "quote": {
+        "text": "கேள்வி 3: அடுத்த மகாமகம் எந்த ஆண்டு?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_1909_b.jpg"
+      }
+    },
+    {
+      "id": "q06a",
+      "text": "மூன்று, இரண்டு, ஒன்று.",
+      "quote": {
+        "text": "3...  2...  1..."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_tank_steps.jpg"
+      }
+    },
+    {
+      "id": "q06b",
+      "text": "விடை, இரண்டாயிரத்து இருபத்தெட்டு!",
+      "quote": {
+        "text": "விடை: 2028!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_tank_steps.jpg"
+      }
+    },
+    {
+      "id": "q07",
+      "text": "எத்தனைக்குச் சரியாகச் சொன்னீர்கள்? உங்கள் மதிப்பெண்ணை, கமெண்டில் சொல்லுங்கள்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_elephant_gopuram.jpg",
+        "bias_x": 0.45,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "q08",
+      "text": "ஒவ்வொரு விடைக்கும் பின்னால் உள்ள முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. இதுபோன்ற ஆன்மீகப் பயணங்களுக்கு, சப்ஸ்கிரைப் செய்யுங்கள்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_kumbeswarar_pillared_hall.jpg"
+      }
+    }
+  ]
+}

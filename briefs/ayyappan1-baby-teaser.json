@@ -1,0 +1,120 @@
+{
+  "slug": "ayyappan1-baby-teaser",
+  "title": "அடர்ந்த காட்டில் அழுத குழந்தை யார்?! 🔔 ஒரு வாக்கியம் எல்லாவற்றையும் மாற்றியது | Sabarimala #Shorts",
+  "description": "மனிதர்கள் யாரும் வராத அடர்ந்த காடு. அங்கே ஒரு குழந்தையின் அழுகை. கழுத்தில் ஒரு சிறிய மணி. அங்கே தோன்றிய ஒருவர் சொன்ன ஒரு வாக்கியம் எல்லாவற்றையும் மாற்றியது. அந்தக் குழந்தை யார்? விடை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nA baby crying in a forest where no one ever came, a small bell at its neck, and one sentence that changed everything. Who was that child? The answer is in the linked video (tap the link above the title).",
+  "format": "short",
+  "music": "music/ayyappan1-baby-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Ayyappa traditions of Kerala and Tamil Nadu, told in the linked long video.",
+  "tags": [
+    "ஐயப்பன்",
+    "ஐயப்பன் கதை",
+    "சபரிமலை",
+    "பந்தளம்",
+    "சாமியே சரணம் ஐயப்பா",
+    "ayyappa",
+    "ayyappan story tamil",
+    "sabarimala",
+    "lord ayyappa",
+    "pandalam",
+    "ayyappa devotional",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/ayyappan-01/flow/a10_baby_bell.jpg",
+    "text": "காட்டில் கிடைத்த குழந்தை யார்?!",
+    "kicker": "ஐயப்பன் கதை 1",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "அடர்ந்த காடு. மனிதர்கள் யாரும் வராத இடம். அங்கே… ஒரு குழந்தையின் அழுகை.",
+      "en": "A dense forest where no one ever came. And there… a baby crying.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-01/flow/a10_baby_bell.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "காட்டில் கிடைத்த குழந்தை யார்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "கழுத்தில், ஒரு சிறிய மணி. முகத்தில், ஒரு ஒளி.",
+      "en": "A small bell at its neck. A glow on its face.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a10_baby_bell.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அந்தக் குழந்தையைக் கையில் எடுத்தவர், ஒரு மன்னர். அப்போது அங்கே தோன்றிய ஒருவர் சொன்ன ஒரு வாக்கியம், எல்லாவற்றையும் மாற்றியது.",
+      "en": "The one who lifted the baby was a king. Then someone appeared there, and one sentence he spoke changed everything.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a19_pandalam_palace.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "அந்த வாக்கியம் என்ன? அந்தக் குழந்தை யார்?",
+      "en": "What was that sentence? Who was that child?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a08_western_ghats.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "முழுக் கதையைச் சொல்லும் வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The video with the whole story: we have linked it just below this video. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a18_sabarimala_hill.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-01/flow/a01_pilgrims_dawn.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

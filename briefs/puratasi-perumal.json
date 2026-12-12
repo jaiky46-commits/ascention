@@ -1,0 +1,1401 @@
+{
+  "slug": "puratasi-perumal",
+  "title": "புரட்டாசி மாதம் ஏன் பெருமாளுக்கு மிகவும் சிறப்பு? | ஆன்மீக காரணங்கள், அறிவியல், மந்திரங்கள், நைவேத்தியம்",
+  "description": "புரட்டாசி மாதத்தில் லட்சக்கணக்கான பக்தர்கள் ஏன் விரதம் இருக்கிறார்கள், அசைவம் தவிர்க்கிறார்கள், பெருமாளை வழிபடுகிறார்கள்?",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "User's Puratasi script (2026-10-01). Beliefs and legends (Venkatesa's Puratasi Thiruvonam avatar, Kanni/Budha, Saturday & Shani, Mahalaya Paksha, Thondaiman and the potter Bhima, Kubera's loan) are worded as belief.",
+  "tags": [
+    "புரட்டாசி",
+    "புரட்டாசி சனிக்கிழமை",
+    "பெருமாள்",
+    "வெங்கடேசர்",
+    "திருப்பதி",
+    "கோவிந்தா",
+    "மாவிளக்கு",
+    "தளிகை",
+    "புரட்டாசி விரதம்",
+    "Purattasi",
+    "Puratasi",
+    "Purattasi Saturday",
+    "Perumal",
+    "Venkateswara",
+    "Tirupati"
+  ],
+  "photo_credits": [
+    "All illustrations drawn for this channel (original artwork, no external images)."
+  ],
+  "thumbnail": {
+    "image": "output/Puratasi illustrations/flow/maavilakku.jpg",
+    "text": "புரட்டாசி ரகசியங்கள்",
+    "kicker": "பெருமாளின் புனித மாதம்",
+    "bias_x": 0.5,
+    "bias_y": 0.4
+  },
+  "cues": [
+    {
+      "id": "h00",
+      "text": "புரட்டாசியில் அசைவம் ஏன் சாப்பிடக்கூடாது?",
+      "quote": {
+        "text": "புரட்டாசியில் அசைவம் ஏன் கூடாது?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/thaligai.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "pause_after": 0.25
+    },
+    {
+      "id": "h01",
+      "text": "திருப்பதி உண்டியலில் நாம் ஏன் காசு போடுகிறோம்?",
+      "quote": {
+        "text": "திருப்பதி உண்டியலின் ரகசியம்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/hundi.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "pause_after": 0.25
+    },
+    {
+      "id": "h02",
+      "text": "ஒரு அரசனின் தங்கத்தையே வென்ற, ஒரு குயவனின் களிமண் பூ!",
+      "quote": {
+        "text": "தங்கத்தை வென்ற களிமண் பூ!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/gold_vs_clay.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "pause_after": 0.25
+    },
+    {
+      "id": "h03",
+      "text": "இந்த வீடியோ முடிவதற்குள், எல்லாக் கேள்விகளுக்கும் பதில்.",
+      "quote": {
+        "text": "கடைசி வரை பாருங்கள்…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/diyas.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "pause_after": 0.25
+    },
+    {
+      "id": "c00",
+      "text": "புரட்டாசி ஏன் பெருமாளின் மாதம்?",
+      "chapter": "இந்த மாதம் ஏன் தமிழ்நாடே மாறுகிறது",
+      "quote": {
+        "text": "புரட்டாசி ஏன் பெருமாளின் மாதம்?"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/diyas.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p00005",
+      "text": "ஒவ்வொரு ஆண்டும், ஒரு மாதம் மட்டும், தமிழ்நாட்டின் லட்சக்கணக்கான வீடுகளில் ஒரு மாற்றம் நடக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/diyas.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p00006",
+      "text": "சமையலறையில் இருந்து அசைவம் மறைகிறது. சனிக்கிழமைகள் திருவிழாவாக மாறுகின்றன. பெருமாள் முன் மாவிளக்குகள் ஒளிர்கின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/thaligai.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p00007",
+      "text": "தெருக்களெல்லாம் கோவிந்தா, கோவிந்தா என்ற நாமம் ஒலிக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/procession.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p00008",
+      "text": "அந்த மாதம்தான் புரட்டாசி.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/maavilakku.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p00009",
+      "text": "இந்த வீடியோவில், புரட்டாசி ஏன் பெருமாளுக்கு இவ்வளவு சிறப்பு, அதன் பழங்கால காரணங்கள், இரண்டு அழகான கதைகள், இந்த வழக்கங்களுக்குப் பின்னால் உள்ள நடைமுறைக் காரணங்கள், சொல்ல வேண்டிய மந்திரங்கள், பெருமாளுக்கு என்ன படைக்க வேண்டும், வீட்டிலேயே புரட்டாசி சனிக்கிழமை பூஜை செய்வது எப்படி என்று அனைத்தையும் பார்க்கப் போகிறோம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/namam.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p00010",
+      "text": "கடைசி வரை பாருங்கள், ஏனென்றால் நிறைவில் நாம் அனைவரும் சேர்ந்து ஒரு சிறிய பிரார்த்தனை சொல்லப் போகிறோம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/month_wheel.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.8
+    },
+    {
+      "id": "c01",
+      "text": "புரட்டாசி என்றால் என்ன?.",
+      "chapter": "புரட்டாசி என்றால் என்ன?",
+      "quote": {
+        "text": "புரட்டாசி = செப்டம்பர் நடு முதல் அக்டோபர் நடு வரை"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/month_wheel.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p01012",
+      "text": "புரட்டாசி தமிழ் வருடத்தின் ஆறாவது மாதம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/month_wheel.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p01013",
+      "text": "சூரியன் கன்னி ராசியில் பிரவேசிக்கும் போது, செப்டம்பர் மாத நடுவில் தொடங்கி, அக்டோபர் மாத நடு வரை இருக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/kanni_stars.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p01014",
+      "text": "வைணவ பக்தர்களுக்கு இது சாதாரண மாதம் அல்ல. இது பெருமாளின் சொந்த மாதம் என்று அழைக்கப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/namam.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p01015",
+      "text": "வெங்கடேசர், சீனிவாச பெருமாள், ரங்கநாதர் என அனைத்து பெருமாள் கோயில்களிலும், குறிப்பாக சனிக்கிழமைகளில், அலைமோதும் கூட்டம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hills_sunrise.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p01016",
+      "text": "குடும்பங்கள் நேர்த்திக்கடன் செலுத்துகிறார்கள், விரதம் இருக்கிறார்கள், கோயிலுக்கு நடந்து செல்கிறார்கள், பலர் மாதம் முழுவதும் சைவமாக இருக்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/procession.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p01017",
+      "text": "புரட்டாசியில் இன்னும் சிறப்புகள் உண்டு.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/sharing.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p01018",
+      "text": "முன்னோர்களை நினைவுகூரும் மகாளய பட்சமும், பெரும்பாலும் அம்பிகையின் நவராத்திரியும் இந்த மாதத்திலேயே வருகின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/thaligai.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p01019",
+      "text": "தொடக்கம் முதல் இறுதி வரை இது பக்தியின் மாதம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/crow_offering.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "k01",
+      "text": "ஆனால் ஏன் பெருமாளுக்கு இந்த மாதம்? அதற்குப் பின்னால் நான்கு ரகசியங்கள் இருக்கின்றன.",
+      "quote": {
+        "text": "ஏன் இந்த மாதம்? 4 ரகசியங்கள்…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/kanni_stars.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "pause_after": 1.0
+    },
+    {
+      "id": "c02",
+      "text": "பழங்கால காரணங்கள்.",
+      "chapter": "பழங்கால காரணங்கள்",
+      "quote": {
+        "text": "4 பழங்கால காரணங்கள்"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/hills_sunrise.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p02022",
+      "text": "ஏன் பெருமாள், ஏன் இந்த மாதம்? நம் முன்னோர்கள் நான்கு காரணங்களைச் சொல்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hills_sunrise.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02023",
+      "text": "முதல் காரணம்: வெங்கடேச பெருமாள் புரட்டாசி மாதம், திருவோண நட்சத்திரத்தில் பூமியில் அவதரித்ததாக நம்பப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hills_night.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02024",
+      "text": "அதனால்தான் திருமலையில் பிரம்மோற்சவம் இந்தக் காலத்தில் கொண்டாடப்படுகிறது. ஐந்தாம் நாள் கருட சேவை.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/procession.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02025",
+      "text": "பெருமாள் கருட வாகனத்தில் எழுந்தருள, அவரை ஒரு கணம் தரிசிக்க லட்சக்கணக்கான பக்தர்கள் கூடுகிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/garuda_wings.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02026",
+      "text": "இரண்டாவது காரணம் நட்சத்திரங்களில் இருக்கிறது. புரட்டாசியில் சூரியன் கன்னி ராசிக்குச் செல்கிறார். கன்னி ராசியின் அதிபதி புதன்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/procession.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02027",
+      "text": "புதனின் அதிதேவதை மகாவிஷ்ணுவே.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/kanni_stars.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02028",
+      "text": "எனவே இந்த மாதம் முழுவதும் பெருமாளின் அருள் நிறைந்திருப்பதாகவும், இம்மாதம் அவரை வழிபடுவது சிறப்பான பலன் தரும் என்றும் நம்பப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/month_wheel.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02029",
+      "text": "மூன்றாவது காரணம் சனிக்கிழமை. சனிக்கிழமை சனி பகவானுக்கு உரிய நாள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/namam.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02030",
+      "text": "புரட்டாசி சனிக்கிழமைகளில் பெருமாளை வழிபட்டால் சனியின் தொல்லைகள் குறையும் என்பது நம் நம்பிக்கை.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/shani_lamp.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02031",
+      "text": "அதனால்தான் புரட்டாசி சனிக்கிழமைகள் அனைத்து நாட்களிலும் மிகவும் சக்தி வாய்ந்தவை.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/shani_lamp.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02032",
+      "text": "நான்காவது காரணம் மகாளய பட்சம். இந்தப் பதினைந்து நாட்களில் நம் முன்னோர்கள் நம் அருகில் வருவதாக நம்பப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/diyas.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02033",
+      "text": "குடும்பங்கள் அவர்கள் நினைவாக தர்ப்பணமும் அன்னதானமும் செய்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/crow_offering.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p02034",
+      "text": "இக்காலத்தில் வீட்டைத் தூய்மையாகவும் சைவமாகவும் வைத்திருப்பது அவர்களுக்குச் செய்யும் மரியாதை.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/sharing.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "k02",
+      "text": "இப்போது, ஒரு அரசனின் தங்கத்தையே தோற்கடித்த, ஒரு ஏழைக் குயவனின் கதை.",
+      "quote": {
+        "text": "ஒரு குயவனின் கதை…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/potter.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "pause_after": 1.0
+    },
+    {
+      "id": "c03",
+      "text": "கதை: களிமண் பூக்களை ஏற்ற பெருமாள்.",
+      "chapter": "கதை: களிமண் பூக்களை ஏற்ற பெருமாள்",
+      "quote": {
+        "text": "குயவனும் அரசனும்"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/hills_night.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p03037",
+      "text": "ஏழுமலையானைப் பற்றி ஒரு அழகான கதை சொல்லப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hills_night.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03038",
+      "text": "முன்னொரு காலத்தில், தொண்டைமான் என்ற அரசன் வெங்கடேச பெருமாளின் பெரும் பக்தராக இருந்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/gold_flowers.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03039",
+      "text": "தினமும் தூய தங்கத்தால் செய்த பூக்களை பெருமாளுக்குச் சாற்றுவார். ஒரு நாள் அவர் ஒரு விசித்திரத்தைக் கண்டார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/gold_flowers.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03040",
+      "text": "அவருடைய தங்கப் பூக்களுக்கு அருகில், பெருமாள் மீது களிமண்ணால் செய்த பூக்கள் இருந்தன.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/gold_vs_clay.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03041",
+      "text": "அரசன் குழம்பினார். தன் கோயிலில் களிமண் பூக்களை வைத்தது யார்?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/dream.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03042",
+      "text": "அன்றிரவு பெருமாள் அவர் கனவில் தோன்றி சொன்னார்: ஒரு சிறிய கிராமத்தில் பீமன் என்ற ஏழைக் குயவன் வாழ்கிறான்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/dream.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03043",
+      "text": "அவனால் என்னைக் காண வர முடியாது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/potter.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03044",
+      "text": "எனவே தினமும், பானை செய்து மீதமான களிமண்ணில் பூக்கள் செய்து, முழு மனதோடு எனக்குச் சமர்ப்பிக்கிறான்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/potter.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03045",
+      "text": "உன் தங்கத்தை ஏற்கும் அதே மகிழ்ச்சியோடு அவன் பூக்களையும் நான் ஏற்கிறேன்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/gold_vs_clay.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03046",
+      "text": "அரசன் அந்தக் கிராமத்திற்குச் சென்று பீமனைக் கண்டார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/potter.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03047",
+      "text": "பெருமாள் தன்னைக் கவனித்ததே தெரியாத ஒரு எளிய மனிதர் அவர். அரசன் அவரை வணங்கினார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/maavilakku.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03048",
+      "text": "இதன் செய்தி எளிமையானது. பெருமாள் நம் காணிக்கையின் விலையை அளப்பதில்லை. அதிலுள்ள அன்பை அளக்கிறார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/diyas.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p03049",
+      "text": "அதனால்தான் புரட்டாசியில், மிக ஏழையான பக்தர் கூட ஒரு எளிய மாவிளக்கை ஏற்றலாம், அது பெருமாளைச் சென்றடையும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hills_night.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "k03",
+      "text": "ஆனால் திருப்பதி உண்டியலில் நாம் ஏன் காசு போடுகிறோம் தெரியுமா? அதற்குப் பின்னால் ஒரு கடன் கதை இருக்கிறது!",
+      "quote": {
+        "text": "உண்டியலின் ரகசியம்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/hundi.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "pause_after": 1.0
+    },
+    {
+      "id": "c04",
+      "text": "கதை: சீனிவாசர், பத்மாவதி, குபேரன் கடன்.",
+      "chapter": "கதை: சீனிவாசர், பத்மாவதி, குபேரன் கடன்",
+      "quote": {
+        "text": "திருப்பதி உண்டியலில் ஏன் காணிக்கை போடுகிறோம்?"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/wedding_mandapam.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p04052",
+      "text": "இரண்டாவது கதை, ஒவ்வொரு திருப்பதி பக்தரும் செய்யும் ஒரு செயலை விளக்குகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/wedding_mandapam.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p04053",
+      "text": "ஆகாச ராஜனின் மகளான பத்மாவதியை மணக்க சீனிவாசர் விரும்பியபோது, பிரம்மாண்டமான திருமணத்திற்கு அவருக்குப் பெரும் செல்வம் தேவைப்பட்டது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/wedding_mandapam.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p04054",
+      "text": "எனவே தேவர்களின் பொருளாளரான குபேரனிடம் கடன் வாங்கி, அதைத் திருப்பித் தருவதாக வாக்களித்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/kubera_treasure.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p04055",
+      "text": "இந்த யுகம் முடியும் வரை பெருமாள் அந்தக் கடனைத் திருப்பிச் செலுத்திக் கொண்டிருப்பதாக நம்பப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/kubera_treasure.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p04056",
+      "text": "பக்தர்கள் திருமலை உண்டியலில் காணிக்கை செலுத்தும்போது, பெருமாள் கடனைத் தீர்க்க உதவுகிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hundi.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p04057",
+      "text": "அதற்குப் பதிலாக அவர் அவர்களின் தேவைகளைக் கவனித்துக் கொள்கிறார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hundi.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p04058",
+      "text": "புரட்டாசியில் திருமலையில் கூட்டம் உச்சத்தை எட்டுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/procession.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p04059",
+      "text": "பயணம் செய்ய முடியாத பல குடும்பங்கள் வீட்டிலேயே ஒரு சிறிய உண்டியல் வைத்து, மாதம் முழுவதும் காசுகள் சேர்த்து, பின்னர் பெருமாளுக்குச் செலுத்துகிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hundi.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "k04",
+      "text": "சரி, இவை நம்பிக்கைகள். ஆனால் அறிவியல் என்ன சொல்கிறது? புரட்டாசியில் அசைவம் தவிர்ப்பதற்கு நடைமுறைக் காரணமும் இருக்கிறது.",
+      "quote": {
+        "text": "அறிவியல் என்ன சொல்கிறது?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/rain.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "pause_after": 1.0
+    },
+    {
+      "id": "c05",
+      "text": "அறிவியல் மற்றும் நடைமுறைக் காரணங்கள்.",
+      "chapter": "அறிவியல் மற்றும் நடைமுறைக் காரணங்கள்",
+      "quote": {
+        "text": "புரட்டாசியின் நடைமுறைப் பக்கம்"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/rain.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p05062",
+      "text": "நம் முன்னோர்கள் இந்த வழக்கங்களில் நடைமுறை அறிவையும் சேர்த்து வைத்தார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/rain.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05063",
+      "text": "பொதுவாகச் சொல்லப்படும் காரணங்கள் இவை, அவற்றில் சில இன்று நாம் அறிந்தவற்றோடு ஒத்துப்போகின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/rain.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05064",
+      "text": "முதலாவது, பருவநிலை. புரட்டாசி ஒரு பருவ மாற்றக் காலம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/rain.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05065",
+      "text": "கோடை வெயில் குறைந்து, மேகமூட்டமும் வரவிருக்கும் வடகிழக்குப் பருவமழையும் தொடங்குகின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/thaligai.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05066",
+      "text": "இத்தகைய மாற்றங்களின் போது செரிமானம் பலவீனமாகும், நோய்த்தொற்றுகள் எளிதில் பரவும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/fish_river.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05067",
+      "text": "எளிய, புதிய சைவ உணவு வயிற்றுக்கு இலகுவானது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/fish_river.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05068",
+      "text": "எனவே கனமான அசைவ உணவில்லாத ஒரு மாதம் உடல்நலத்துக்கு ஏற்றதாக இருந்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/lotus.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05069",
+      "text": "இரண்டாவது, இயற்கைக்கு ஓய்வு.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/lotus.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05070",
+      "text": "இந்தக் காலத்தில் மீன்களும் பிற உயிரினங்களும் இனப்பெருக்கம் செய்வதாகவும், அசைவம் தவிர்ப்பது அவை வளர நேரம் தருகிறது என்றும் பலர் சொல்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/pooja_shelf.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05071",
+      "text": "இதுதான் உண்மையான காரணமோ இல்லையோ, நம் பாரம்பரியம் முழுவதும் ஓடும் இயற்கை மீதான மரியாதையை இது காட்டுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/japa_mala.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05072",
+      "text": "மூன்றாவது, விரதம். பல பக்தர்கள் சனிக்கிழமைகளில் விரதம் இருக்கிறார்கள் அல்லது ஒருவேளை மட்டும் உண்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/tulasi.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05073",
+      "text": "உடலுக்கு முறையாக ஓய்வு தருவது பற்றி நவீன ஆய்வுகள் கவனமாக ஆராய்ந்து வருகின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/tulasi.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05074",
+      "text": "பலர் இது கட்டுப்பாட்டையும் மன ஒருமைப்பாட்டையும் வளர்ப்பதாக உணர்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/maavilakku.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05075",
+      "text": "உங்களுக்கு ஏதேனும் உடல்நலப் பிரச்சினை இருந்தால், விரதம் இருப்பதற்கு முன் மருத்துவரிடம் ஆலோசனை பெறுங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/diyas.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05076",
+      "text": "நான்காவது, துளசி. துளசி பெருமாளுக்கு மிகவும் பிரியமானது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/rain.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05077",
+      "text": "பாரம்பரிய மருத்துவத்திலும் இது மதிப்புமிக்க மூலிகை, இந்தப் பருவத்தில் அதிகம் வரும் இருமல், சளிக்கு பயன்படுத்தப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/rain.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05078",
+      "text": "இறுதியாக, தீபம். நெய் விளக்கின் முன் அமைதியாக அமர்ந்து பெருமாளின் நாமத்தைச் சொல்வது மனதை அமைதிப்படுத்துகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/rain.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p05079",
+      "text": "நம் நம்பிக்கை எதுவாக இருந்தாலும், தினமும் சில நிமிட அமைதி மனதுக்கும் உடலுக்கும் நல்லது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/thaligai.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "k05",
+      "text": "இப்போது மிக முக்கியமான பகுதி. இந்தப் புரட்டாசியில் சொல்ல வேண்டிய மந்திரங்கள். இந்த வீடியோவைச் சேவ் செய்து வைத்துக்கொள்ளுங்கள்!",
+      "quote": {
+        "text": "சேவ் செய்யுங்கள்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/japa_mala.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "pause_after": 1.0
+    },
+    {
+      "id": "c06",
+      "text": "புரட்டாசியில் சொல்ல வேண்டிய மந்திரங்கள்.",
+      "chapter": "புரட்டாசியில் சொல்ல வேண்டிய மந்திரங்கள்",
+      "quote": {
+        "text": "சேர்ந்து சொல்லுங்கள்"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/japa_mala.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p06082",
+      "text": "இப்போது புரட்டாசியில் என்ன சொல்ல வேண்டும் என்று பார்ப்போம். நீண்ட ஸ்லோகங்கள் தெரிய வேண்டியதில்லை.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/japa_mala.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p06083",
+      "text": "பெருமாளின் நாமமே போதும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/namam.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p06084",
+      "text": "மிக எளிமையானதும் அனைவருக்கும் பிரியமானதும்: கோவிந்தா, கோவிந்தா.",
+      "quote": {
+        "text": "கோவிந்தா, கோவிந்தா"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/hills_night.jpg",
+        "motion": "still",
+        "label": "GOVINDA GOVINDA",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p06085",
+      "text": "திருமலையில் பக்தர்கள் ஏடுகொண்டலவாடா வெங்கடரமணா கோவிந்தா கோவிந்தா! என்று முழங்குவதைக் கேட்கலாம். அதன் பொருள்: ஏழுமலைகளின் தலைவனே, வெங்கடரமணா, கோவிந்தா, கோவிந்தா!",
+      "quote": {
+        "text": "ஏடுகொண்டலவாடா வெங்கடரமணா கோவிந்தா கோவிந்தா!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/japa_mala.jpg",
+        "motion": "still",
+        "label": "YEDUKONDALAVADA VENKATARAMANA GOVINDA GOVINDA",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p06086",
+      "text": "இரண்டாவது மந்திரம்: ஓம் நமோ வேங்கடேசாய. புரட்டாசி சனிக்கிழமைகளில் இதை நூற்றெட்டு முறை சொல்லுங்கள்.",
+      "quote": {
+        "text": "ஓம் நமோ வேங்கடேசாய"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/namam.jpg",
+        "motion": "still",
+        "label": "OM NAMO VENKATESAYA · 108 TIMES",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p06087",
+      "text": "மூன்றாவது: ஓம் நமோ நாராயணாய. இது அஷ்டாக்ஷர மந்திரம், எட்டெழுத்து மந்திரம், அனைத்து வைணவ பக்தர்களுக்கும் புனிதமானது.",
+      "quote": {
+        "text": "ஓம் நமோ நாராயணாய"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/aarti.jpg",
+        "motion": "still",
+        "label": "OM NAMO NARAYANAYA · ASHTAKSHARA",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p06088",
+      "text": "நான்காவது: ஸ்ரீனிவாசா கோவிந்தா, ஸ்ரீ வெங்கடேசா கோவிந்தா. தமிழ்நாட்டில் ஒவ்வொரு குழந்தைக்கும் தெரிந்த பஜனை.",
+      "quote": {
+        "text": "ஸ்ரீனிவாசா கோவிந்தா, ஸ்ரீ வெங்கடேசா கோவிந்தா"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/hills_sunrise.jpg",
+        "motion": "still",
+        "label": "SRINIVASA GOVINDA · SRI VENKATESA GOVINDA",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p06089",
+      "text": "இன்னும் நேரம் இருந்தால், விஷ்ணுவின் ஆயிரம் நாமங்களான விஷ்ணு சகஸ்ரநாமத்தைப் பாராயணம் செய்யுங்கள், அல்லது காலையில் கேளுங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/diyas.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p06090",
+      "text": "புரட்டாசி சனிக்கிழமைகளில் இதைச் சொல்வது மிகவும் சிறப்பானதாகக் கருதப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/japa_mala.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p06091",
+      "text": "விதி எளிமையானது: அன்போடு சொல்லுங்கள், கவனத்தோடு சொல்லுங்கள், தொடர்ந்து சொல்லுங்கள்.",
+      "quote": {
+        "text": "அன்போடு, கவனத்தோடு, தொடர்ந்து"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/namam.jpg",
+        "motion": "still",
+        "label": "SAY IT WITH LOVE",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "k06",
+      "text": "மந்திரம் சொன்னோம். இப்போது, பெருமாளுக்கு எதைப் படைத்தால் அவருக்கு மிகவும் பிடிக்கும்?",
+      "quote": {
+        "text": "பெருமாளுக்கு எது பிடிக்கும்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/laddu.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "pause_after": 1.0
+    },
+    {
+      "id": "c07",
+      "text": "பெருமாளுக்கு படைக்க வேண்டியவை.",
+      "chapter": "பெருமாளுக்கு படைக்க வேண்டியவை",
+      "quote": {
+        "text": "பெருமாளுக்கு என்ன படைக்கலாம்?"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/thaligai.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p07094",
+      "text": "புரட்டாசியில் பெருமாளுக்கு என்ன படைக்கலாம்? பாரம்பரியமான நைவேத்தியங்கள் இதோ.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/thaligai.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p07095",
+      "text": "துளசி. ஒரு துளசி இலை அல்லது துளசி மாலை, விஷ்ணுவுக்கு மிக உயர்ந்த காணிக்கை. துளசி இல்லாமல் பெருமாள் வழிபாடு முழுமையடையாது என்பார்கள்.",
+      "quote": {
+        "text": "துளசி"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/tulasi.jpg",
+        "motion": "still",
+        "label": "TULASI",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p07096",
+      "text": "மாவிளக்கு. அரிசி மாவு, வெல்லம், ஏலக்காய் கலந்து செய்த விளக்கு, நடுவில் நெய் திரி. இது புரட்டாசி சனிக்கிழமைகளின் சிறப்புக் காணிக்கை.",
+      "quote": {
+        "text": "மாவிளக்கு"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/maavilakku.jpg",
+        "motion": "still",
+        "label": "MAAVILAKKU",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p07097",
+      "text": "தளிகை. பெருமாளுக்குப் படைக்கும் முழு விருந்து. பொதுவாக சர்க்கரைப் பொங்கல், புளியோதரை, தயிர் சாதம், வடை, பாயசம், சுண்டல் இருக்கும். பூஜைக்குப் பிறகு குடும்பத்துடன் பிரசாதமாகப் பகிர்ந்து கொள்ளப்படுகிறது.",
+      "quote": {
+        "text": "தளிகை"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/pongal.jpg",
+        "motion": "still",
+        "label": "THALIGAI",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p07098",
+      "text": "பூக்கள். மஞ்சள் மற்றும் வெள்ளைப் பூக்கள், மல்லிகை, தாமரை பொதுவாகச் சாற்றப்படுகின்றன.",
+      "quote": {
+        "text": "பூக்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/garland.jpg",
+        "motion": "still",
+        "label": "FLOWERS",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p07099",
+      "text": "இனிப்பும் பழங்களும். புகழ்பெற்ற திருப்பதி லட்டுவை நினைவூட்டும் லட்டு, அதோடு வாழைப்பழம், தேங்காய், பருவகாலப் பழங்கள்.",
+      "quote": {
+        "text": "இனிப்பும் பழங்களும்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/laddu.jpg",
+        "motion": "still",
+        "label": "SWEETS & FRUITS",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p07100",
+      "text": "எல்லாவற்றிலும் முக்கியமான காணிக்கை, குயவன் பீமன் நமக்குக் கற்றுத் தந்தது: தூய்மையான மனம். ஒரு இலை, ஒரு பூ, சிறிது தண்ணீர் கூட, அன்போடு படைத்தால், பெருமாள் ஏற்றுக் கொள்கிறார்.",
+      "quote": {
+        "text": "தூய்மையான மனம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/gold_vs_clay.jpg",
+        "motion": "still",
+        "label": "A PURE HEART",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "k07",
+      "text": "கோயிலுக்குப் போக முடியவில்லையா? கவலை வேண்டாம். ஆறே படிகளில், வீட்டிலேயே புரட்டாசி சனிக்கிழமை பூஜை.",
+      "quote": {
+        "text": "6 படிகளில் வீட்டுப் பூஜை"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/pooja_shelf.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "pause_after": 1.0
+    },
+    {
+      "id": "c08",
+      "text": "வீட்டில் புரட்டாசி சனிக்கிழமை பூஜை.",
+      "chapter": "வீட்டில் புரட்டாசி சனிக்கிழமை பூஜை",
+      "quote": {
+        "text": "வீட்டில் புரட்டாசி சனிக்கிழமை பூஜை"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/pooja_shelf.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p08103",
+      "text": "கோயிலுக்குச் செல்ல முடியாவிட்டால், வீட்டிலேயே எளிய புரட்டாசி சனிக்கிழமை பூஜை செய்வது எப்படி என்று பார்ப்போம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/pooja_shelf.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p08104",
+      "text": "படி ஒன்று: அதிகாலையில் எழுந்து, நீராடி, பூஜை அறையைச் சுத்தம் செய்யுங்கள்.",
+      "quote": {
+        "text": "படி 1"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/kolam_2.jpg",
+        "motion": "still",
+        "label": "STEP 1 · BATHE & CLEAN",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p08105",
+      "text": "படி இரண்டு: பெருமாள் அல்லது வெங்கடேசர் படத்தை துளசி மாலையாலும் பூக்களாலும் அலங்கரியுங்கள். உங்கள் குடும்ப வழக்கம் என்றால் நாமம் இடுங்கள்.",
+      "quote": {
+        "text": "படி 2"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/garland.jpg",
+        "motion": "still",
+        "label": "STEP 2 · DECORATE",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p08106",
+      "text": "படி மூன்று: மாவிளக்கு தயார் செய்யுங்கள். அரிசி மாவுடன் வெல்லமும் சிறிது ஏலக்காயும் கலந்து, சிறிய கிண்ணம் போல வடிவமைத்து, நடுவில் நெய் திரி வைத்து, பெருமாள் முன் ஏற்றுங்கள்.",
+      "quote": {
+        "text": "படி 3"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/maavilakku.jpg",
+        "motion": "still",
+        "label": "STEP 3 · MAAVILAKKU",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p08107",
+      "text": "படி நான்கு: தளிகை அல்லது எளிய நைவேத்தியத்தைப் பழங்கள் மற்றும் வெற்றிலைப் பாக்குடன் படையுங்கள்.",
+      "quote": {
+        "text": "படி 4"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/fruits_h.png",
+        "motion": "still",
+        "label": "STEP 4 · NAIVEDYAM",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p08108",
+      "text": "படி ஐந்து: ஓம் நமோ வேங்கடேசாய அல்லது கோவிந்தா, கோவிந்தா என்று சொல்லி, கற்பூர ஆரத்தி காட்டுங்கள்.",
+      "quote": {
+        "text": "படி 5"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/aarti.jpg",
+        "motion": "still",
+        "label": "STEP 5 · CHANT & AARTI",
+        "scale": 1.6
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p08109",
+      "text": "படி ஆறு: பூஜைக்குப் பிறகு மாவிளக்கையும் பிரசாதத்தையும் குடும்பத்தினருடனும் அக்கம்பக்கத்தினருடனும் பகிருங்கள். பல குடும்பங்கள் புரட்டாசி சனிக்கிழமைகளில் ஏழைகளுக்கு அன்னதானமும் செய்கிறார்கள், இது பெருமாளுக்கு மிகவும் உகந்ததாக நம்பப்படுகிறது.",
+      "quote": {
+        "text": "படி 6"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/sharing.jpg",
+        "motion": "still",
+        "label": "STEP 6 · SHARE",
+        "scale": 1.6
+      },
+      "pause_after": 0.8999999999999999
+    },
+    {
+      "id": "c09",
+      "text": "நிறைவு பிரார்த்தனை.",
+      "chapter": "நிறைவு பிரார்த்தனை",
+      "quote": {
+        "text": "கோவிந்தா கோவிந்தா"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/hills_sunrise.jpg",
+        "motion": "still",
+        "label": "புரட்டாசி"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "p09111",
+      "text": "ஏழுமலையான் எப்போதும் நமக்காகக் காத்திருக்கிறார் என்பதை புரட்டாசி நமக்கு நினைவூட்டுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hills_sunrise.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p09112",
+      "text": "அரசனின் தங்கமும் குயவனின் களிமண்ணும், அன்போடு படைக்கப்படும் போது, அவரை ஒரே மாதிரி சென்றடைகின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/gold_vs_clay.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p09113",
+      "text": "இந்தப் புரட்டாசியில், ஒரு விளக்கேற்றுங்கள், அவர் நாமத்தைச் சொல்லுங்கள், தேவைப்படும் ஒருவருடன் உணவைப் பகிருங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/diyas.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p09114",
+      "text": "நாம் சேர்ந்து நிறைவு செய்வோம். என்னுடன் சொல்லுங்கள்: கோவிந்தா, கோவிந்தா. ஸ்ரீனிவாசா கோவிந்தா, ஸ்ரீ வெங்கடேசா கோவிந்தா. ஓம் நமோ வேங்கடேசாய.",
+      "quote": {
+        "text": "கோவிந்தா, கோவிந்தா"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/namam.jpg",
+        "motion": "still",
+        "label": "SRINIVASA GOVINDA · OM NAMO VENKATESAYA",
+        "scale": 1.15
+      },
+      "pause_after": 0.3
+    },
+    {
+      "id": "p09115",
+      "text": "இந்த வீடியோ உங்களுக்கு மன அமைதி தந்திருந்தால், உங்கள் குடும்பத்துடன் பகிருங்கள். கோவிந்தா, கோவிந்தா.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/hills_night.jpg",
+        "darken": 0.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "p09z",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/flow/hills_sunrise.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      },
+      "pause_after": 3.1
+    }
+  ]
+}

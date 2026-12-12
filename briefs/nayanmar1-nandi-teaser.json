@@ -1,0 +1,119 @@
+{
+  "slug": "nayanmar1-nandi-teaser",
+  "title": "கல் நந்தி விலகியதா?! 😮 திருப்புன்கூர் ரகசியம் | 63 Nayanmars Story #Shorts",
+  "description": "கோயிலுக்குள் நுழைய முடியாத ஒரு பக்தர். வெளியில் நின்று சிவனைப் பார்க்க ஏங்கினார். நடுவில் ஒரு பெரிய கல் நந்தி. அப்போது நடந்தது என்ன? விடை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nA devotee who could not enter the temple longed to see Shiva from outside, but a huge stone Nandi stood in the way. What happened next? The answer is in the linked video.",
+  "format": "short",
+  "music": "music/nayanmar1-nandi-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sekkizhar's Periya Puranam (Thirunalaippovar / Nandanar) and Thirupunkur temple tradition, told in the linked long video.",
+  "tags": [
+    "63 நாயன்மார்கள்",
+    "நாயன்மார்கள் கதை",
+    "நந்தனார்",
+    "திருப்புன்கூர்",
+    "நந்தி",
+    "63 nayanmars",
+    "nayanmars story tamil",
+    "nandanar",
+    "thirupunkur temple",
+    "nandi",
+    "lord shiva stories tamil",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/nayanmar-01/flow/n22_nandi_blocks.jpg",
+    "text": "கல் நந்தி விலகியதா?!",
+    "kicker": "திருப்புன்கூர்",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "கோயிலுக்குள் நுழைய, அனுமதி இல்லாத ஒரு பக்தர்.",
+      "en": "A devotee who was not allowed to enter the temple.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nayanmar-01/flow/n22_nandi_blocks.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "கல் நந்தி விலகியதா?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "வெளியில் நின்று, சிவனைப் பார்க்க ஏங்கினார். ஆனால் நடுவில், ஒரு பெரிய கல் நந்தி.",
+      "en": "Standing outside, he longed to see Shiva. But in between sat a huge stone Nandi.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nayanmar-01/flow/n03_outside_temple.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அவர் கண்ணீரோடு நின்றார். அப்போது, அங்கே ஒன்று நடந்தது என்கிறது திருப்புன்கூர் கோயில் மரபு.",
+      "en": "He stood there in tears. Then, says Thirupunkur temple tradition, something happened there.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nayanmar-01/flow/n21_road_gopuram.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "ஒரு கல் சிலை, எப்படி நகரும்? அந்தப் பக்தர் யார்? பிறகு அவருக்கு என்ன ஆனது?",
+      "en": "How can a stone statue move? Who was that devotee? And what happened to him after?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nayanmar-01/flow/n20_village_drum.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "விடை தெரிய வேண்டுமா? கீழே உள்ள லிங்கைத் தொட்டு, முழு வீடியோவைப் பாருங்கள்.",
+      "en": "Want the answer? Tap the link below and watch the full video.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nayanmar-01/flow/n24_walls_night.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nayanmar-01/flow/n04_bronze_saints.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

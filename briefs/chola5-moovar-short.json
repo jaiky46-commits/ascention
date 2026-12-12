@@ -1,0 +1,156 @@
+{
+  "slug": "chola5-moovar-short",
+  "title": "மூன்று கோயில் கட்டினான்… இரண்டுதான் மிஞ்சியது! 🛕 மூவர் கோயில் கொடும்பாளூர் | Moovar Koil #Shorts",
+  "description": "கொடும்பாளூர் மூவர் கோயில்: ஒரு மன்னர், இரண்டு அரசிகள், மூன்று கருவறைகள். இன்று நிற்பது இரண்டு மட்டுமே.\nKodumbalur Moovar Koil: a king, two queens, three shrines, and only two still standing.\nFull story: the five forgotten Chola temples video.",
+  "format": "short",
+  "music": "music/chola5-moovar-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Kodumbalur Moovar Koil inscription (Bhuti Vikramakesari, three shrines); ASI-protected monument; the 108 temples is tradition.",
+  "tags": [
+    "மூவர் கோயில்",
+    "கொடும்பாளூர்",
+    "பூதி விக்ரமகேசரி",
+    "moovar koil",
+    "kodumbalur",
+    "chola dynasty",
+    "lord shiva",
+    "tamil history",
+    "pudukkottai temples",
+    "ancient tamil temple",
+    "tamil temple",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/chola-5-temples/flow/c5_f13_moovar.jpg",
+    "text": "3… 2?",
+    "kicker": "மூவர் கோயில்",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "மூன்று கோயில் கட்டினான்…",
+      "center": "3… 2?",
+      "bottom": "மூன்றாவது எங்கே போனது?"
+    }
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "மூவர் கோயில் என்றால், மூன்று கோயில்கள். ஆனால் இங்கே நிற்பது, இரண்டு மட்டுமே!",
+      "en": "Moovar Koil means three temples. But only two stand here!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f13_moovar.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "மூன்று கோயில்… இரண்டு மட்டுமே?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "கொடும்பாளூரை ஆண்ட பூதி விக்ரமகேசரி என்ற மன்னர், தனக்கும் தன் இரண்டு மனைவிகளுக்கும், ஒரே அளவில் மூன்று கருவறைகளைக் கட்டினார்.",
+      "en": "Bhuti Vikramakesari, who ruled Kodumbalur, built three equal shrines, for himself and his two wives.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f14_consecration.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "வரலாறு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "காலம் ஒன்றை எடுத்துக்கொண்டது. இன்று அதன் அடித்தளம் மட்டுமே மிஞ்சியிருக்கிறது.",
+      "en": "Time took one of them. Today only its base remains.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f15_plinth.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "மூன்றில் எந்தக் கருவறை யாருக்கானது என்று, இன்று யாராலும் உறுதியாகச் சொல்ல முடியாது.",
+      "en": "No one can say for certain today which shrine was for whom.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f13b_moovar.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "எது யாருடையது?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "இன்று இது வழிபாட்டில் உள்ள கோயில் அல்ல. பாதுகாக்கப்படும் நினைவுச்சின்னம். கல்லில் நிற்கும் ஒரு மன்னரின் குடும்பம் மட்டுமே.",
+      "en": "Today it is not a working temple but a protected monument: only a king's family, standing in stone.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f13b_moovar.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "ஒருகாலத்தில், இந்த ஊரில் நூற்றெட்டுக் கோயில்கள் இருந்திருக்கலாம் என்று சொல்லப்படுகிறது!",
+      "en": "It is said this town may once have had 108 temples!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f16_sculpture.jpg",
+        "motion": "still",
+        "scale": 1.2,
+        "label": "கோயில் மரபு"
+      },
+      "quote": {
+        "text": "108 கோயில்கள்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "முழுக் கதையும், இன்னும் நான்கு மறக்கப்பட்ட சிவன் கோயில்களும், நம் சேனலின் முழு வீடியோவில்.",
+      "en": "The full story, and four more forgotten Shiva temples, are in the full video on our channel.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f16_sculpture.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f26_delta_sunset.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

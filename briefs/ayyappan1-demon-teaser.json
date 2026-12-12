@@ -1,0 +1,132 @@
+{
+  "slug": "ayyappan1-demon-teaser",
+  "title": "யாராலும் கொல்ல முடியாத அரக்கி?! 😱 அந்த வரத்தின் ஓட்டை என்ன? | Ayyappa Story #Shorts",
+  "description": "ஒரு அரக்கி. அவளை யாராலும் கொல்ல முடியாது. அவள் கேட்ட வரத்தில் ஒரே ஒரு ஓட்டை, அதுவும் சாத்தியமே இல்லாத ஒன்று. அந்த ஓட்டை என்ன? தெய்வங்கள் கண்டுபிடித்த வழி என்ன? விடை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nA demoness no one could kill, and a boon with just one impossible loophole. What was it, and what way did the gods find? The answer is in the linked video (tap the link above the title).",
+  "format": "short",
+  "music": "music/ayyappan1-demon-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Ayyappa traditions of Kerala and Tamil Nadu, told in the linked long video.",
+  "tags": [
+    "ஐயப்பன்",
+    "ஐயப்பன் கதை",
+    "சபரிமலை",
+    "மகிஷி",
+    "சாமியே சரணம் ஐயப்பா",
+    "ayyappa",
+    "ayyappan story tamil",
+    "sabarimala",
+    "lord ayyappa",
+    "mahishi",
+    "ayyappa devotional",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/ayyappan-01/flow/a03_mahishi.jpg",
+    "text": "யாராலும் கொல்ல முடியாத அரக்கி?!",
+    "kicker": "ஐயப்பன் கதை 1",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு அரக்கி. அவளை, யாராலும் கொல்ல முடியாது.",
+      "en": "A demoness. No one could kill her.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-01/flow/a03_mahishi.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "யாராலும் கொல்ல முடியாத அரக்கி?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "அவள் கேட்ட வரம் அப்படி. மூன்று உலகங்களும், அவள் பெயரைக் கேட்டாலே நடுங்கின.",
+      "en": "Such was the boon she won. The three worlds trembled at her very name.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a05b_heaven_attack.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "புராணம்",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அந்த வரத்தில், ஒரே ஒரு ஓட்டை. ஆனால் அது, சாத்தியமே இல்லாத ஒன்று.",
+      "en": "That boon had just one loophole. But it was something impossible.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a04_mahishi_tapas.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "அதனால்தான் அவள் நிம்மதியாக இருந்தாள். ஆனால் தெய்வங்கள், யாருமே எதிர்பார்க்காத ஒரு வழியைக் கண்டுபிடித்தார்கள்.",
+      "en": "That is why she felt safe. But the gods found a way no one expected.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a06_churning.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "அந்த ஓட்டை என்ன? அந்த வழி என்ன?",
+      "en": "What was that loophole? What was that way?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a03_mahishi.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "முழுக் கதையைச் சொல்லும் வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The video with the whole story: we have linked it just below this video. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-01/flow/a18_sabarimala_hill.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-01/flow/a01_pilgrims_dawn.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

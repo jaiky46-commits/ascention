@@ -1,0 +1,137 @@
+{
+  "slug": "broken-pot-motivation-short",
+  "title": "வாழ்க்கை உங்களை உடைத்துவிட்டதா? 💔 இந்த 1 நிமிடம் உங்களுக்காக 🙏 #Shorts",
+  "description": "உடைவது முடிவல்ல – கும்பகோணம் அமுதக் குடத்தின் புராணக் கதை சொல்லும் வாழ்க்கைப் பாடம்.",
+  "source": "Sthala purana of Adi Kumbeswarar Temple, Kumbakonam (Brahma's pot of amrita, broken by Shiva's arrow after the pralaya) as commonly retold -- narrated explicitly as a legend (புராணக் கதை); the life lesson is the channel's own reflection.",
+  "format": "short",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-15%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "தமிழ் motivation",
+    "வாழ்க்கை பாடம்",
+    "உடைவது முடிவல்ல",
+    "tamil motivational video",
+    "life lesson tamil",
+    "tamil whatsapp status",
+    "கும்பகோணம்",
+    "ஆதி கும்பேஸ்வரர்",
+    "ஓம் நமசிவாய",
+    "Shiva",
+    "spiritual motivation",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Gopuram / hall photos via Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/):",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_09.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(151).jpg",
+    "Legend and nature scenes are AI-generated illustrative art (FLUX.1-dev), not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/gen_lotus_pond_dawn.png",
+    "text": "உடைவது முடிவல்ல!",
+    "kicker": "1 நிமிடம் கேளுங்கள்",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "v00",
+      "text": "வாழ்க்கை உங்களை உடைத்துவிட்டதா? இந்த ஒரு நிமிடம், உங்களுக்காக.",
+      "quote": {
+        "text": "வாழ்க்கை உங்களை உடைத்துவிட்டதா?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_dewdrop_macro.png"
+      }
+    },
+    {
+      "id": "v01",
+      "text": "ஒரு புராணக் கதை. உலகமே பிரளய வெள்ளத்தில் மூழ்கியிருந்த காலம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_wave_pause.png",
+        "bias_x": 0.5,
+        "darken": 0.15
+      }
+    },
+    {
+      "id": "v02",
+      "text": "படைப்பின் விதைகளைச் சுமந்த ஒரு அமுதக் குடம், வெள்ளத்தில் மிதந்து, கும்பகோணத்தில் வந்து நின்றது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_two_pots_pond.png",
+        "bias_x": 0.3,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "v03",
+      "text": "சிவபெருமான் ஒரு அம்பை எய்தார். அந்தக் குடம், உடைந்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_shiva_devi_dialogue.png",
+        "bias_x": 0.65,
+        "darken": 0.15
+      }
+    },
+    {
+      "id": "v04",
+      "text": "ஆனால், உடைந்த இடத்திலிருந்துதான், அமுதம் வெளியே வந்தது.",
+      "quote": {
+        "text": "உடைந்த இடத்தில் இருந்துதான் அமுதம் வெளியே வந்தது."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_water_ripple.png"
+      }
+    },
+    {
+      "id": "v05",
+      "text": "அந்த அமுதம் பரவிய இடங்களில், கோயில்கள் எழுந்தன. ஒரு நகரமே பிறந்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "bias_y": 0.1,
+        "darken": 0.05,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "v06",
+      "text": "உங்கள் வாழ்க்கையிலும் அப்படித்தான். இழப்பு, தோல்வி, வலி. அவை உங்களை உடைக்கலாம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_lotus_pond_dawn.png",
+        "bias_x": 0.5,
+        "darken": 0.15
+      }
+    },
+    {
+      "id": "v07",
+      "text": "ஆனால், உடைவது முடிவல்ல. அது, ஒரு புதிய படைப்பின் தொடக்கம்.",
+      "quote": {
+        "text": "உடைவது முடிவல்ல. அது ஒரு புதிய தொடக்கம்."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png"
+      }
+    },
+    {
+      "id": "v08",
+      "text": "இதைக் கேட்க வேண்டிய ஒருவருக்கு, இந்த வீடியோவை அனுப்புங்கள். முழுக் கதை, பதினைந்து நிமிட வீடியோவில். சப்ஸ்கிரைப் செய்யுங்கள்.",
+      "quote": {
+        "text": "தேவைப்படும் ஒருவருக்கு இதை அனுப்புங்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_pillared_hall.jpg"
+      }
+    }
+  ]
+}

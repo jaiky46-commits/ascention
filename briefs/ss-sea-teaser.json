@@ -1,0 +1,134 @@
+{
+  "slug": "ss-sea-teaser",
+  "title": "கடலில் மூழ்கிய திருச்செந்தூர் முருகன்?! 🌊 பலருக்குத் தெரியாத வரலாறு | Thiruchendur #Shorts",
+  "description": "ஒரு கப்பல். அதில் திருச்செந்தூர் சண்முகர் திருமேனி. கடலின் நடுவே ஒரு பெரும் புயல். எடுத்துச் சென்றது யார்? கடலில் தொலைந்த இறைவன் மீண்டும் கரைக்கு வந்தது எப்படி? முழுக் கதை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nA ship carrying Thiruchendur's Shanmugar image, and a great storm at sea. Who took it, and how did the Lord lost to the sea come back to the shore? The full story is in the linked video (tap the link above the title).",
+  "format": "short",
+  "music": "music/ss-sea-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Thiruchendur temple history: the Shanmugar image taken by sea in the 17th century, the storm, and its recovery (temple tradition), told in the long video.",
+  "tags": [
+    "திருச்செந்தூர்",
+    "திருச்செந்தூர் முருகன்",
+    "சண்முகர்",
+    "கந்த சஷ்டி",
+    "முருகன்",
+    "thiruchendur",
+    "thiruchendur murugan",
+    "thiruchendur history",
+    "skanda sashti",
+    "lord murugan",
+    "tamil temple history",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/skanda-sashti/flow/ss_f40_dutch_ship.jpg",
+    "text": "கடலில் மூழ்கிய முருகன்?!",
+    "kicker": "17ஆம் நூற்றாண்டு",
+    "bias_x": 0.36,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு கப்பல். அதில், திருச்செந்தூர் கோயிலின் சண்முகர் திருமேனி.",
+      "en": "A ship. On it, the Shanmugar image of the Thiruchendur temple.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f40_dutch_ship.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "கடலில் மூழ்கிய முருகன்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "கடலின் நடுவே, திடீரென்று ஒரு பெரும் புயல்.",
+      "en": "In the middle of the sea, suddenly, a great storm.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f40_dutch_ship.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "இது புராணக் கதை அல்ல. பதினேழாம் நூற்றாண்டில் நடந்ததாகக் கோயில் வரலாறு சொல்லும் நிகழ்வு.",
+      "en": "This is not a Purana story. It is an event the temple history places in the seventeenth century.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f25_temple_sunset.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "வரலாறு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "கோயிலிலிருந்து அந்தத் திருமேனியை எடுத்துச் சென்றது யார்? புயலுக்குப் பிறகு அது என்ன ஆனது?",
+      "en": "Who carried that image away from the temple? What happened to it after the storm?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f12_army_shore.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "கடலில் தொலைந்த இறைவன், மீண்டும் கரைக்கு வந்தது எப்படி? ஒரு கனவு. ஒரு தேடல்.",
+      "en": "How did the Lord lost to the sea return to the shore? A dream. A search.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f18_inner_light.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "முழுக் கதையைச் சொல்லும் வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The video with the whole story: We have linked it just below this video. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f01_shore_crowd.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f25_temple_sunset.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

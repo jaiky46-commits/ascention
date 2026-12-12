@@ -1,0 +1,260 @@
+{
+  "slug": "chidambaram-rahasyam-short",
+  "title": "திரைக்குப் பின்னால் கடவுள் இல்லை?! 😮 சிதம்பர ரகசியம் | Chidambaram Secret #Shorts",
+  "description": "சிதம்பரம் நடராஜர் கோயிலில், திரைக்குப் பின்னால் இருப்பது என்ன? சிதம்பர ரகசியம், மற்றும் பொன்னம்பலக் கூரையின் 21,600 தங்க ஓடுகள், 72,000 ஆணிகள் பற்றிய ஐதீகம்.\nWhat lies behind the curtain at the Chidambaram Nataraja temple? The Chidambara Rahasyam, and the tradition of the golden roof's 21,600 tiles and 72,000 nails.\nPancha Bhoota 1/5 (Space) · Every Monday: Shiva temple secrets.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Chidambaram Nataraja temple: Chidambara Rahasyam; Ponnambalam roof tradition (21,600 tiles, 72,000 nails). Traditions labelled on screen.",
+  "tags": [
+    "சிதம்பரம்",
+    "சிதம்பர ரகசியம்",
+    "நடராஜர்",
+    "பொன்னம்பலம்",
+    "பஞ்ச பூத ஸ்தலம்",
+    "Chidambaram",
+    "Chidambara Rahasyam",
+    "Nataraja temple",
+    "Pancha Bhoota",
+    "Shiva temple",
+    "Tamil temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/chidambaram-rahasyam-short/flow/cd_curtain.jpg",
+    "text": "திரைக்குப் பின்னால்?",
+    "kicker": "சிதம்பரம்",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "திரைக்குப் பின்னால்… கடவுள் இல்லை?!",
+      "en": "Behind the curtain… no God?!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_curtain.jpg",
+        "motion": "still",
+        "scale": 1.0
+      },
+      "quote": {
+        "text": "திரைக்குப் பின்னால் ஒன்றுமில்லை?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "சிதம்பரம். நடராஜர் அருகே, ஒரு சிறிய திரை.",
+      "en": "Chidambaram. Beside Nataraja, a small curtain.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_nataraja.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "தீட்சிதர்கள் தீபம் காட்டி, திரையை விலக்குகிறார்கள்.",
+      "en": "The priests raise the lamp and draw the curtain aside.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_priest_lamp.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "தங்க வில்வ மாலைகள். ஆனால் நடுவில்…",
+      "en": "Golden vilva garlands. But in the middle…",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_vilva_gold.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "எதுவுமே இல்லை!",
+      "en": "…there is nothing!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_empty_space.jpg",
+        "motion": "still",
+        "scale": 1.9
+      },
+      "quote": {
+        "text": "எதுவுமே இல்லை!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இதுதான் சிதம்பர ரகசியம்.",
+      "en": "This is the Chidambara Rahasyam.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_empty_space.jpg",
+        "motion": "still",
+        "scale": 1.8
+      },
+      "quote": {
+        "text": "சிதம்பர ரகசியம்"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "உருவமற்ற சிவன். பஞ்ச பூதங்களில் ஆகாயம், என்கிறது மரபு.",
+      "en": "Shiva without form. Space, among the five elements, says tradition.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_akasha.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "பஞ்ச பூதம் 1/5, ஆகாயம்"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "ஆனால் இதைவிட ஆச்சரியம், தலைக்கு மேலே!",
+      "en": "But something stranger is right above your head!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "கூரையில், இருபத்தோராயிரத்து அறுநூறு தங்க ஓடுகள்.",
+      "en": "On the roof, 21,600 gold tiles.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_tiles_closeup.jpg",
+        "motion": "still",
+        "scale": 3.2
+      },
+      "quote": {
+        "text": "21,600"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "ஒரு நாளில் நாம் விடும் மூச்சுகளின் எண்ணிக்கை, என்கிறது ஐதீகம்.",
+      "en": "The number of breaths we take in a day, says tradition.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_breath.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "ஐதீகம்",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "அவற்றைப் பிடிக்கும் ஆணிகள், எழுபத்திரண்டாயிரம்.",
+      "en": "The nails holding them, 72,000.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_tiles_closeup.jpg",
+        "motion": "still",
+        "scale": 3.2
+      },
+      "quote": {
+        "text": "72,000"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s11",
+      "text": "நம் உடலின் நாடிகளின் எண்ணிக்கை!",
+      "en": "The number of nadis in our body!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chidambaram-rahasyam-short/flow/cd_nadis.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s12",
+      "text": "ஒரு கூரையில், ஒரு மனித உடல்!",
+      "en": "A whole human body, in one roof!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_golden_roof.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "கூரையில் ஒரு மனித உடல்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s13",
+      "text": "வெறுமையை வணங்குவது, பக்தியா? தத்துவமா?",
+      "en": "Worshipping emptiness: devotion, or philosophy?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_devotees.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "பக்தியா? தத்துவமா?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s14",
+      "text": "அந்தத் திரைக்குப் பின்னால், என்ன இருக்கிறது?",
+      "en": "So what is behind that curtain?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_curtain.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "திரைக்குப் பின்னால்…?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s15",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chidambaram-rahasyam-short/flow/cd_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

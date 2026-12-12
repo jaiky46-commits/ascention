@@ -1,0 +1,201 @@
+{
+  "slug": "kanchi-umbrella-short",
+  "title": "பெருமாள் ஏன் குடைகளுக்குப் பின் மறைகிறார்?! 😱 காஞ்சி கருட சேவை | Kanchipuram #Shorts",
+  "description": "வைகாசி மாதம், காஞ்சிபுரம் கருட சேவை. ஊர்வலத்தில் வரும் பெருமாள், மேற்கு வாசலில் சிறிது நேரம் குடைகளுக்குப் பின்னால் மறைக்கப்படுகிறார். ஏன்? அதன் பின்னால் இருக்கும் கதையின் விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nIn Kanchipuram's Vaikasi Garuda Sevai, the Lord is hidden behind umbrellas at the western gate for a while. Why? The story is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "music": "music/kanchi-umbrella-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Kanchipuram Varadaraja Perumal temple: Vaikasi Brahmotsavam Garuda Sevai and the Doddacharyar umbrella tradition, narrated as temple tradition. What happened at the gate is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "Kanchipuram Varadaraja Perumal",
+    "Varadharaja Perumal temple",
+    "Kanchipuram temples",
+    "Kanchi temple",
+    "108 divya desam",
+    "Divya Desam",
+    "lord vishnu temple tamil",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "temple documentary tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "Perumal temple",
+    "காஞ்சிபுரம் வரதராஜ பெருமாள்",
+    "திவ்ய தேசம்",
+    "garuda sevai",
+    "kanchipuram garuda sevai",
+    "vaikasi brahmotsavam",
+    "temple festival tamil",
+    "garuda",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "BalakrishnanVaradarajan -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AGaruda_Sevai.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-24-Varadaraja-Perumal-Vahana-Mandapam-4-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-23-Varadaraja-Perumal-Vahana-Mandapam-3-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-22-Varadaraja-Perumal-Vahana-Mandapam-2-3D.jpg",
+    "tshrinivasan -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram_mini_hall.jpeg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AEkambareswarar_Temple%2C_Kanchipuram_inside_2K22TNKAN_%2818%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2843%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2831%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2824%29.jpg"
+  ],
+  "thumbnail": {
+    "image": "output/perumal-02/flow/k_fest0.jpg",
+    "text": "குடைக்குப் பின் ஏன்?!",
+    "kicker": "காஞ்சி கருட சேவை",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "வைகாசி மாதம், காஞ்சிபுரம். பெருமாள் ஊர்வலமாக வருகிறார்… ஆனால், குடைகளுக்குப் பின்னால் மறைக்கப்படுகிறார்?!",
+      "en": "Vaikasi month, Kanchipuram. The Lord comes in procession… but is hidden behind umbrellas?!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_fest0.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "குடைக்குப் பின் ஏன்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "இது கருட சேவை, காஞ்சியின் மிகப்பெரிய விழா.",
+      "en": "This is the Garuda Sevai, Kanchi's greatest festival.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_fest1.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "பக்தர்கள் கூடியிருக்கிறார்கள். எல்லோரும் தரிசனத்துக்காகக் காத்திருக்கிறார்கள்.",
+      "en": "Devotees have gathered. Everyone is waiting for darshan.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_fest2.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "ஆனால், மேற்கு வாசலில், சிறிது நேரம் பெருமாள் குடைகளுக்குப் பின்னால்…",
+      "en": "But at the western gate, for a little while the Lord is behind umbrellas…",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_fest3.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "அந்த நேரம், ஒருவருக்காக ஒதுக்கப்பட்டது!",
+      "en": "That moment is reserved for one person!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_fest4.jpg",
+        "motion": "still",
+        "scale": 1.1
+      },
+      "quote": {
+        "text": "ஒருவருக்காக!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "அவர் வசித்தது, ஐம்பது அறுபது கிலோமீட்டர் தொலைவில்.",
+      "en": "He lived fifty or sixty kilometres away.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_town0.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "அவருடைய கண்ணீருக்கும், இந்தக் குடைகளுக்கும் என்ன தொடர்பு?",
+      "en": "What do his tears have to do with these umbrellas?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_fest5.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "கண்ணீரும் குடையும்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "உங்களுக்கு என்ன தோன்றுகிறது? கமெண்ட்டில் சொல்லுங்கள்!",
+      "en": "What comes to your mind? Tell us in the comments!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_fest6.jpg",
+        "motion": "still",
+        "scale": 1.8
+      },
+      "quote": {
+        "text": "உங்கள் யூகம்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_ext3.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_fest0.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

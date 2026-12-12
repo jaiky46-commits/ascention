@@ -1,0 +1,188 @@
+{
+  "slug": "chakrapani-short-1",
+  "title": "சூரியனையே மங்கச் செய்த ஆயுதம்?! கும்பகோணம் தலபுராணம் | Chakrapani Temple Kumbakonam #Shorts",
+  "description": "சூரியனின் ஒளியையே மங்கச் செய்தது யார்? கும்பகோணம் சக்கரபாணிக் கோயிலின் தலபுராணம் ஒரு கேள்வியுடன் தொடங்குகிறது. விடை, இணைக்கப்பட்ட முழு வீடியோவில்.\nWho dimmed the Sun's light? A Kumbakonam Chakrapani temple legend. The answer is in the linked full video.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Wikipedia 'Chakrapani Temple'; TN Temples Project. Temple legend told as tradition; the answer is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "chakrapani temple",
+    "chakrapani temple kumbakonam",
+    "chakrapani perumal",
+    "sudarshana chakra",
+    "kumbakonam",
+    "kumbakonam temples",
+    "lord vishnu",
+    "lord vishnu temple tamil",
+    "perumal temple",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "temple stories tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "tamil shorts",
+    "சக்கரபாணி",
+    "கும்பகோணம்",
+    "kaveri river",
+    "sun god surya",
+    "divine discus",
+    "brahma",
+    "shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Ascention/chakrapani-kumbakonam/flow/ck_01.jpg",
+    "text": "சூரியன் ஒளி எப்படி மங்கியது?!",
+    "kicker": "",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "உலகுக்கே ஒளி தருபவர் சூரியன்.",
+      "en": "The Sun gives light to the whole world.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_01.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Legend illustration - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "அவரது ஒளியையே மங்கச் செய்ய யாரால் முடியும்?",
+      "en": "Who could dim even his light?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/flow/ck_01.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "சூரியனை மங்கச் செய்தது யார்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "கும்பகோணத்தின் தலபுராணம் ஒன்று சொல்கிறது.",
+      "en": "A Kumbakonam temple legend tells of it.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_03.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Legend illustration - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "பாதாள உலகத்துக்குள் சென்ற ஒரு தெய்வீகச் சக்கரம்.",
+      "en": "A divine discus that went into the netherworld.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_02.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Legend illustration - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "ஓர் அசுரனை அழித்ததாகக் கூறப்படுகிறது.",
+      "en": "It is said to have destroyed a demon.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_02.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Legend illustration - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "பிறகு, காவிரி வழியாக வெளிப்பட்டது.",
+      "en": "Then it emerged through the Kaveri.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_03.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Legend illustration - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "அந்த ஒளியைக் கண்டு, பிரம்மாவே வியந்தார் என்கிறது மரபு.",
+      "en": "Temple tradition says even Brahma marvelled at that radiance.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_04.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Legend illustration - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "அப்போது, சூரியனுக்கு என்ன நடந்தது?",
+      "en": "What happened to the Sun then?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/flow/ck_01.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "அப்போது சூரியனுக்கு?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/flow/ck_03.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/flow/ck_01.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

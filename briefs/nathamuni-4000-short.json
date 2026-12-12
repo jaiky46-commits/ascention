@@ -1,0 +1,180 @@
+{
+  "slug": "nathamuni-4000-short",
+  "title": "ஆயிரத்தில் பத்து! 4000 பாசுரங்கள் தொலைந்திருந்தால்? 😮 நாதமுனிகள் | 4000 Pasurams Secret #Shorts",
+  "description": "இன்று 4000 பாசுரங்கள் நம்மிடம் இருக்கின்றன… ஆனால் ஒருகாலத்தில் அவை கிடைக்காமல் போயிருந்தால்? கும்பகோணத்தில் தொடங்கி ஆழ்வார்திருநகரியில் முடிந்த நாதமுனிகளின் தேடல், வைணவ மரபுப்படி.\nHow were the 4000 pasurams recovered? Nathamuni's search from Kumbakonam to Alwarthirunagari, as told in Sri Vaishnava tradition.\nFull story: the Nathamuni video.",
+  "format": "short",
+  "music": "music/nathamuni-4000-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sri Vaishnava tradition: Nathamuni, the Aravamudhe decad at Sarangapani, Kanninun Siruthambu recited 12,000 times at Alwarthirunagari.",
+  "tags": [
+    "நாதமுனிகள்",
+    "நாலாயிர திவ்யப் பிரபந்தம்",
+    "4000 பாசுரங்கள்",
+    "ஆழ்வார்திருநகரி",
+    "சாரங்கபாணி",
+    "Nathamuni",
+    "Divya Prabandham",
+    "4000 pasurams",
+    "Alwarthirunagari",
+    "Kanninun Siruthambu",
+    "Tamil temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/nathamuni/flow/nm_crumbling_leaves.jpg",
+    "text": "4000?",
+    "kicker": "நாதமுனிகள்",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "ஆயிரம் பாடல்களில் இது பத்து!",
+      "center": "4000?",
+      "bottom": "தொலைந்த பாசுரங்களின் ரகசியம்"
+    }
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "இன்று 4000 பாசுரங்கள் நம்மிடம் இருக்கின்றன… ஆனால் ஒருகாலத்தில், அவற்றில் ஒன்று கூட கிடைக்காமல் இருந்திருந்தால்?",
+      "en": "Today we have 4000 hymns… but what if, once, not even one of them could be found?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_crumbling_leaves.jpg",
+        "motion": "still",
+        "scale": 3.0
+      },
+      "quote": {
+        "text": "4000?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "கும்பகோணம் சாரங்கபாணி கோயிலில், நாதமுனிகள் ஒரு பாடலைக் கேட்டார்.",
+      "en": "At the Sarangapani temple in Kumbakonam, Nathamuni heard a song.",
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_nathamuni_listening_anim.mp4",
+        "bias_x": 0.62
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அதன் கடைசி வரியில் என்ன இருந்தது தெரியுமா? \"ஆயிரம் பாடல்களில் இது பத்து\"!",
+      "en": "Do you know what its last line said? \"These ten, out of a thousand songs\"!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_few_lines.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "ஓராயிரத்துள் இப்பத்தும்"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "அப்படியென்றால் மீதிப் பாடல்கள் எங்கே? யாரிடமும் சுவடியே இல்லை!",
+      "en": "Then where were the rest? No one had a single manuscript!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_empty_shelf.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "நாதமுனிகள் தமிழ்நாடு முழுவதும் தேடத் தொடங்கினார்.",
+      "en": "Nathamuni began searching all over Tamil Nadu.",
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_nathamuni_departs_anim.mp4",
+        "bias_x": 0.55
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இறுதியில் ஆழ்வார்திருநகரியில், உறங்காப்புளி மரத்தடியில், ஒரு வழி கிடைத்ததாக வைணவ மரபு சொல்கிறது.",
+      "en": "At last, at Alwarthirunagari, under the Uranga Puli tree, Vaishnava tradition says he found a way.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_uranga_puli.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "கண்ணிநுண் சிறுத்தாம்பு… பன்னிரண்டாயிரம் முறை!",
+      "en": "Kanninun Siruthambu… twelve thousand times!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_tamarind_night.jpg",
+        "motion": "still",
+        "scale": 3.0
+      },
+      "quote": {
+        "text": "12,000"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "அதற்குப் பிறகு என்ன நடந்தது தெரியுமா? அந்தக் கதவு எப்படித் திறந்தது?",
+      "en": "Do you know what happened next? How did that door open?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_golden_revelation.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "அந்தக் கதவு எப்படித் திறந்தது?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "முழுக் கதை நம் சேனலில். நீங்கள் சாரங்கபாணி கோயிலுக்குச் சென்றிருக்கிறீர்களா? கமெண்டில் சொல்லுங்கள்.",
+      "en": "The full story is on our channel. Have you been to the Sarangapani temple? Tell us in the comments.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_devotees_singing.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

@@ -1,0 +1,122 @@
+{
+  "slug": "nageswaraswamy-stone-chariot-short",
+  "title": "பெரும்பாலானோர் கடந்து செல்லும் ஒரு விவரம் 👀 கல் சக்கரம், கல் குதிரை | நாகேஸ்வரசுவாமி கோயில் #Shorts",
+  "description": "நாகேஸ்வரசுவாமி கோயிலின் நடராஜர் சன்னதி – குதிரைகள் இழுக்கும் கல் தேர்.",
+  "source": "Sri Nageswaraswamy Temple (Kudanthai Keezhkottam), Kumbakonam. Documented: built in the 9th century under Aditya Chola I (c. 886 CE commonly cited); inscriptions record Chola, Thanjavur Nayak and Maratha contributions and provisions for teachers and students (Purva Mimamsa); J.C. Harle counts it among the four early extant Chola temples; Nayak-period gopurams; Paadal Petra Sthalam; one of 12 Mahamaham-linked Shiva temples; administered by Tamil Nadu HR&CE. Legends (Adisesha at Kuvivanam, Takshaka/Karkotaka, King Nala) and the sunlight-on-the-deity belief (sources differ: Chithirai vs Panguni) are presented as tradition. Refs: Wikipedia 'Nageswaraswamy Temple' and its sources (Harle 1958; Rajarajan 2008; HR&CE lists).",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாகேஸ்வரசுவாமி கோயில்",
+    "கும்பகோணம்",
+    "சோழர் கோயில்",
+    "Nageswaraswamy Temple",
+    "Kumbakonam",
+    "Chola temples",
+    "Shorts",
+    "கல் தேர்",
+    "நடராஜர் சன்னதி",
+    "temple architecture"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo.",
+    "Richard Mortel from Riyadh, Saudi Arabia -- CC BY 2.0 -- https://commons.wikimedia.org/wiki/File:9th_century_Nageswaraswami_Temple,_Shiva,_Chola_heritage,_Kumbakonam_Tamil_Nadu_India_(8).jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03081.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03094.jpg",
+    "Jarram4 -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:TEMPLES_OF_KUMBAKONAM.jpg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/ng_chariot_wheel_horse.jpg",
+    "text": "இதைக் கவனித்தீர்களா?",
+    "kicker": "கல் தேர்",
+    "bias_x": 0.55,
+    "bias_y": 0.4
+  },
+  "cues": [
+    {
+      "id": "s5a",
+      "text": "இந்தக் கோயிலுக்குச் செல்லும் பெரும்பாலானோர், இந்த விவரத்தைக் கவனிக்காமல் கடந்து செல்கிறார்கள்!",
+      "en": "Most people who visit this temple walk right past this detail!",
+      "quote": {
+        "text": "இதைக் கவனித்தீர்களா?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_chariot_side.jpg"
+      }
+    },
+    {
+      "id": "s5b",
+      "text": "ஒரு பெரிய கல் சக்கரம்.",
+      "en": "A great stone wheel.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_chariot_wheel_horse.jpg",
+        "darken": 0.1,
+        "bias_x": 0.75
+      }
+    },
+    {
+      "id": "s5c",
+      "text": "அருகில், பாய்ந்து செல்லும் ஒரு கல் குதிரை.",
+      "en": "Beside it, a leaping horse of stone.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_chariot_wheel_horse.jpg",
+        "darken": 0.1,
+        "bias_x": 0.2,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s5d",
+      "text": "கும்பகோணம் நாகேஸ்வரசுவாமி கோயிலின் நடராஜர் சன்னதி, குதிரைகள் இழுக்கும் ஒரு தேரின் வடிவில் அமைக்கப்பட்டிருக்கிறது.",
+      "en": "The Nataraja shrine of Kumbakonam's Nageswaraswamy Temple is shaped like a chariot drawn by horses.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_chariot_side.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s5e",
+      "text": "தாராசுரத்திலும், சாரங்கபாணி கோயிலிலும், இதே கருத்தைக் காணலாம். கோயிலே, ஒரு தெய்வீகத் தேர்.",
+      "en": "The same idea appears at Darasuram and at Sarangapani Temple: the temple itself as a divine chariot.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s5f",
+      "text": "அடுத்த முறை செல்லும்போது, இதைத் தேடிப் பாருங்கள்!",
+      "en": "Next time you visit, look for it!",
+      "quote": {
+        "text": "அடுத்த முறை தேடிப் பாருங்கள்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_chariot_wheel_horse.jpg"
+      }
+    },
+    {
+      "id": "s5g",
+      "text": "முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. இதுபோன்ற பயணங்களுக்கு, அசென்ஷன் சேனலைப் பின்தொடருங்கள்.",
+      "en": "The full story is in the fifteen-minute video, link below. Follow Ascension for more journeys like this.",
+      "quote": {
+        "text": "முழு வீடியோ: லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_gopuram_night.jpg"
+      }
+    }
+  ],
+  "format": "short"
+}

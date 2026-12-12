@@ -1,0 +1,185 @@
+{
+  "slug": "uppiliappan-short-2",
+  "title": "வாசலில் வந்த அந்த முதியவர் யார்? 😱 கண் திறந்ததும் அதிர்ச்சி! | உப்பிலியப்பன் #Shorts",
+  "description": "ஒரு முனிவரின் வாசலில் வந்த அந்த வயதான மனிதர்… உண்மையில் யார்? 😱",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Uppiliappan / Oppiliappan Temple (Thiruvinnagar) tradition: Markandeya, Bhumi Devi, the old man, salt-free naivedyam; narrated as temple tradition.",
+  "tags": [
+    "உப்பிலியப்பன் கோவில்",
+    "ஒப்பிலியப்பன்",
+    "திருவிண்ணகர்",
+    "உப்பு இல்லாத நைவேத்யம்",
+    "பெருமாள்",
+    "கும்பகோணம்",
+    "Uppiliappan Temple",
+    "Oppiliappan",
+    "Kumbakonam temples",
+    "Perumal",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons; dawn / ashram / bell / flame scenes are AI-generated art; non-temple images labelled."
+  ],
+  "thumbnail": {
+    "image": "assets/images/gen_open_sky_dawn.png",
+    "text": "அந்த முதியவர் யார்?",
+    "kicker": "உப்பிலியப்பன் கதை",
+    "bias_x": 0.5,
+    "bias_y": 0.25
+  },
+  "cues": [
+    {
+      "id": "u00",
+      "text": "ஒரு வயதான மனிதர்… ஒரு முனிவரின் வாசலில்.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png",
+        "motion": "still",
+        "scale": 2.4
+      },
+      "quote": {
+        "text": "அவர் யார்?"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u01",
+      "text": "கையில் தண்டம். மெதுவான நடை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_ashram_courtyard.png",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u02",
+      "text": "முனிவரே… உங்கள் மகளை நான் மணக்க விரும்புகிறேன்.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png",
+        "motion": "still",
+        "scale": 1.15,
+        "label": "THE OLD MAN"
+      },
+      "quote": {
+        "text": "உங்கள் மகளை மணக்க விரும்புகிறேன்"
+      },
+      "voice": "ta-IN-ValluvarNeural",
+      "rate": "-18%",
+      "pitch": "-14Hz",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u03",
+      "text": "மார்க்கண்டேயர் அதிர்ந்தார். என் மகளையா?",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_ashram_courtyard.png",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "என் மகளையா?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u04",
+      "text": "முதியவர் போகவில்லை. முனிவர் கண்களை மூடினார்… நாராயணா…",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_temple_bell.png",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u05",
+      "text": "கண் திறந்தார்… முதியவர் இல்லை!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_candle_flame.png",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முதியவர் இல்லை!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u06",
+      "text": "அங்கே… சங்கு! சக்கரம்! ஸ்ரீமன் நாராயணன்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_alagar_vishnu.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_y": 0.3
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u07",
+      "text": "தேடிய மருமகன்… தானே வாசலுக்கு வந்திருந்தார்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_lakshmi_narayan.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_y": 0.3
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u08",
+      "text": "அந்தக் கதை நடந்த இடம்… கும்பகோணம் அருகே, உப்பிலியப்பன் கோயில்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_y": 0.2
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u09",
+      "text": "நீங்கள் யூகித்தீர்களா அவர் யார் என்று? கமெண்ட்டில் சொல்லுங்கள்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_004_Uppiliappan_koil3.jpg",
+        "motion": "still",
+        "scale": 1.15
+      },
+      "quote": {
+        "text": "யூகித்தீர்களா?"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u10",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

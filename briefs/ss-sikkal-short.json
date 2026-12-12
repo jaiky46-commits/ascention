@@ -1,0 +1,141 @@
+{
+  "slug": "ss-sikkal-short",
+  "title": "முருகனுக்கு வியர்க்குமா?! 😮 சிக்கல் சிங்காரவேலர் | Kanda Sashti #Shorts",
+  "description": "சிக்கல் சிங்காரவேலர் கோயிலில், வேல் வாங்கும் நிகழ்வின்போது முருகனின் திருமேனியில் வியர்வை துளிர்ப்பதாகப் பக்தர்கள் நம்புகிறார்கள்.\nAt Sikkal Singaravelar temple, devotees believe sweat appears on Murugan's image when he receives the Vel.\nFull story: the Skanda Sashti video.",
+  "format": "short",
+  "music": "music/ss-sikkal-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sikkal Singaravelar temple tradition (Murugan receives the Vel); the sweat is the devotees' belief, labelled on screen.",
+  "tags": [
+    "சிக்கல் சிங்காரவேலர்",
+    "கந்த சஷ்டி",
+    "வேல் வாங்குதல்",
+    "முருகன்",
+    "sikkal singaravelar",
+    "kanda sashti",
+    "lord murugan",
+    "nagapattinam temple",
+    "murugan temple",
+    "tamil temple",
+    "tamil devotional",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/skanda-sashti/flow/ss_f09_sikkal_vel.jpg",
+    "text": "முருகனுக்கு வியர்க்குமா?!",
+    "kicker": "சிக்கல்",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "கந்த சஷ்டி அதிசயம்",
+      "center": "முருகனுக்கு வியர்க்குமா?!",
+      "bottom": "சிக்கல் சிங்காரவேலர்"
+    }
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "முருகனுக்கு… வியர்க்குமா?!",
+      "en": "Does Murugan… sweat?!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f09_sikkal_vel.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "முருகனுக்கு வியர்க்குமா?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "நாகப்பட்டினம் அருகே, சிக்கல் சிங்காரவேலர் கோயில்.",
+      "en": "Near Nagapattinam, the Sikkal Singaravelar temple.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f09_sikkal_vel.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "இங்கேதான் முருகப்பெருமான், அன்னை பார்வதியிடமிருந்து சக்திவேல் வாங்கினார் என்கிறது கோயில் மரபு.",
+      "en": "Temple tradition says this is where Lord Murugan received the Sakthi Vel from Mother Parvati.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f08_vel_sakti.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "ஒவ்வொரு கந்த சஷ்டியின்போதும், அந்த வேல் வாங்கும் நிகழ்வு இங்கே நடக்கிறது.",
+      "en": "Every Kanda Sashti, the receiving of the Vel is held here.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f08_vel_sakti.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "வேல் வாங்கும் திருவிழா"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "அப்போது, முருகனின் திருமேனியில் வியர்வை துளிர்ப்பதாகப் பக்தர்கள் நம்புகிறார்கள்.",
+      "en": "At that moment, devotees believe drops of sweat appear on Murugan's sacred image.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f09_sikkal_vel.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "பக்தர்களின் நம்பிக்கை",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "மறுநாள், திருச்செந்தூரில் சூரசம்ஹாரம். முழுக் கதை நம் சேனலில்.",
+      "en": "The next day, the Soorasamharam at Thiruchendur. The full story is on our channel.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f19_soorasamharam.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f25_temple_sunset.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

@@ -1,0 +1,158 @@
+{
+  "slug": "nachiyar-koil-flying-stone-short",
+  "title": "பறக்க முயன்ற கல் கருடன்! 🦅 உளி வீசிய சிற்பியின் கதை | நாச்சியார் கோயில் #Shorts",
+  "description": "ஒரு கல் சிலை… வானத்தை நோக்கிப் பறக்க முயன்றதாம்! 🦅",
+  "format": "short",
+  "source": "Nachiyar Koil (Thirunaraiyur Nambi Temple) near Kumbakonam; legends and devotees' beliefs presented as tradition (labelled on screen). Same sources as the 15-min Kal Garudan video.",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாச்சியார் கோயில்",
+    "கல் கருடன்",
+    "புரட்டாசி",
+    "புரட்டாசி மாதம்",
+    "பெருமாள்",
+    "கருடன்",
+    "Nachiyar Koil",
+    "Kal Garudan",
+    "Puratasi",
+    "Purattasi Saturday",
+    "Perumal temple",
+    "Kumbakonam temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Temple photos: taken at Nachiyar Koil, supplied by the channel. Other photos via Wikimedia Commons; non-temple images are labelled on screen.",
+    "Unknown artistUnknown artist -- Public domain -- https://commons.wikimedia.org/wiki/File:Delhi-National_Museum-Garuda-20131006.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(13).jpg",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nachiyarkovil-4.jpg",
+    "Artly2001 -- CC BY 3.0 -- https://commons.wikimedia.org/wiki/File:Garuda_Sculpture_Patteeshwarar_temple_4CE-6CE.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:12th-century_Belur_Vaishnavism_Hindu_temples_complex,_Garuda_before_the_gopuram_entrance.jpg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/nk_g_patteeswaram.jpg",
+    "text": "பறக்க முயன்ற கல்!",
+    "kicker": "கல் கருடன் மரபுக் கதை",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "c01",
+      "text": "ஒரு கல் சிலை… வானத்தை நோக்கிப் பறக்க முயன்றதாம்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_g_patteeswaram.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "இந்தக் கல் பறக்க முயன்றதாம்!"
+      }
+    },
+    {
+      "id": "c02",
+      "text": "நாச்சியார் கோயிலில், ஒரு சிற்பி கருடனைக் கல்லில் வடிக்கத் தொடங்கினார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/kg_u_21.jpg",
+        "darken": 0.05
+      },
+      "tag": "TEMPLE LEGEND"
+    },
+    {
+      "id": "c03",
+      "text": "இரவும் பகலும் உளி ஓசை. ஒவ்வொரு இறகும் உயிரோட்டமாக.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/kg_u_16.jpg",
+        "darken": 0.05
+      },
+      "tag": "TEMPLE LEGEND"
+    },
+    {
+      "id": "c04",
+      "text": "கடைசியாக, சிலையின் கண்களைச் செதுக்கினார்…",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_patteeswaram.jpg",
+        "darken": 0.05,
+        "bias_y": 0.2
+      },
+      "tag": "LEGEND · IMAGE ILLUSTRATIVE"
+    },
+    {
+      "id": "c05",
+      "text": "அந்த நொடியில்… சிறகுகள் அசைந்தன!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_g_belur.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "சிறகுகள் அசைந்தன!"
+      }
+    },
+    {
+      "id": "c06",
+      "text": "பதறிப்போன சிற்பி, உளியை வீசினார். கருடன் மீண்டும் கல்லானான்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_garuda_delhi.jpg",
+        "darken": 0.05,
+        "bias_y": 0.3
+      },
+      "tag": "LEGEND · IMAGE ILLUSTRATIVE"
+    },
+    {
+      "id": "c07",
+      "text": "ஊர் மக்கள் சொல்கிறார்கள் – அவன் உயிர் இன்னும் அந்தக் கல்லுக்குள்தான்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_g_patteeswaram.jpg",
+        "motion": "still",
+        "scale": 1.2,
+        "label": "LOCALS SAY"
+      },
+      "quote": {
+        "text": "அவன் உயிர் இன்னும் கல்லுக்குள்!"
+      }
+    },
+    {
+      "id": "c08",
+      "text": "அதனால்தான் திருவிழாவில், அவனைத் தூக்க அறுபத்து நான்கு பேர் தேவைப்படுகிறார்கள் என்கிறார்கள்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_nk4.jpg",
+        "darken": 0.05,
+        "bias_x": 0.5
+      },
+      "tag": "FESTIVAL AT NACHIYAR KOIL"
+    },
+    {
+      "id": "c09",
+      "text": "இதை நம்புகிறீர்களா? கமெண்ட்டில் சொல்லுங்கள். முழுக் கதைக்கு லிங்க் இங்கேயே!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_nk13.jpg",
+        "darken": 0.05,
+        "bias_y": 0.15,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c10",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_nk13.jpg",
+        "motion": "still",
+        "scale": 1.4,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "ஒவ்வொரு கோயிலும் ஒரு கதை."
+      }
+    }
+  ]
+}

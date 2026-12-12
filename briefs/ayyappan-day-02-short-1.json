@@ -1,0 +1,125 @@
+{
+  "slug": "ayyappan-day-02-short-1",
+  "format": "short",
+  "title": "யாரும் கொல்ல முடியாது?! | Ayyappan Day 2 #Shorts",
+  "description": "",
+  "music": "music/ayyappan-01_bed.wav",
+  "music_duck": true,
+  "tags": [
+    "ஐயப்பன்",
+    "மகிஷியின் வரம் — ஐயப்பன் பிறக்கக் காரணம்",
+    "Sabarimala",
+    "Lord Ayyappa",
+    "Swamiye Saranam Ayyappa"
+  ],
+  "photo_credits": [
+    "AI-generated Thanjavur-style paintings (Google Flow)."
+  ],
+  "source": "Ayyappa traditions of Kerala and Tamil Nadu; versions differ and are labelled on screen.",
+  "thumbnail": {
+    "image": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_golden_light_crack_9d01a484.jpg",
+    "text": "யாரும் கொல்ல முடியாது?!",
+    "kicker": "ஐயப்பன் 2"
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "\"என்னை யாராலும் கொல்ல முடியாது!\"",
+      "en": "\"No one can ever kill me!\"",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Demoness_laughing_in_dark_forest_71888db9.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s01",
+      "text": "ஒரு அரக்கி இப்படிச் சொன்னாள்.",
+      "en": "A demoness said this.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Demoness_standing_on_mountain_top_53f77cb5.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s02",
+      "text": "கடுந்தவம். ஆண்டுக்கணக்கில்.",
+      "en": "Fierce penance. For years.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Four-faced_Brahma_appearing_abov…_ee895264.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s03",
+      "text": "அவள் கேட்ட வரம் ஒரு புதிர்.",
+      "en": "The boon she asked was a riddle.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Shiva_and_Vishnu_thought-cloud_4c5ff763.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s04",
+      "text": "\"சிவனுக்கும் விஷ்ணுவுக்கும் பிறந்த மகனால் மட்டுமே என் மரணம்!\"",
+      "en": "\"My death only from a son born to Shiva and Vishnu!\"",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_speaking_before_Brahma_afbce71c.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s05",
+      "text": "அவளுக்கு அது அழியாத வரம்.",
+      "en": "To her, an immortal boon.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_leaping_in_joy_painting_1033b3b7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s06",
+      "text": "ஆனால் அந்த வரத்துக்குள்ளேயே ஒரு ஓட்டை இருந்தது.",
+      "en": "But there was a loophole inside that very boon.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Gods_and_sages_kneeling_in_64fee03d.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s07",
+      "text": "அது என்ன?",
+      "en": "What was it?",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Milk_ocean_with_glowing_light_7d4f9e17.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s08",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this Short. Tap the link and watch it now.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Ayyappa_in_Thanjavur_painting_style_23f454cf.jpg",
+        "darken": 0.0
+      }
+    }
+  ]
+}

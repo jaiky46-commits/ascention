@@ -1,0 +1,176 @@
+{
+  "slug": "pinnani-aircel-signal-teaser",
+  "title": "ஒன்னரை கோடி பேர் சிம் வேலை செய்யல… ஏன்?! 😱 | Aircel #Shorts",
+  "description": "2018 பிப்ரவரி. தமிழ்நாட்டில் மட்டும் கிட்டத்தட்ட ஒன்னரை கோடி பேர் கையில் இருந்த சிம் கார்டுகள் வேலை செய்ய நிறுத்தின. இந்தியா முழுக்க 8.5 கோடிக்கும் மேல் வாடிக்கையாளர்கள். சென்னையிலும் தமிழ்நாட்டிலும் நம்பர் ஒன். வாடிக்கையாளர்கள் விட்டுப் போகவில்லை. அப்படியானால் என்ன நடந்தது? விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nFebruary 2018: the SIM cards in nearly 15 million hands in Tamil Nadu alone stopped working. More than 85 million customers across India, number one in Chennai and Tamil Nadu, and the customers never left. So what happened? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "aircel",
+    "aircel tamil",
+    "aircel shutdown",
+    "aircel case study tamil",
+    "aircel story tamil",
+    "tamil nadu telecom",
+    "indian telecom history",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "ஏர்செல்",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep03-aircel/flow/T1.jpg",
+    "text": "ஏன்?!",
+    "bias_x": 0.35,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "இரண்டாயிரத்து பதினெட்டு, பிப்ரவரி. தமிழ்நாட்டுல ஒன்னரை கோடி பேர் கையில இருந்த சிம், வேலை செய்ய நிறுத்துச்சு.",
+      "en": "February 2018. In Tamil Nadu, the SIM cards in one and a half crore hands stopped working.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep03-aircel/flow/T1.jpg",
+        "motion": "still",
+        "scale": 0.85,
+        "bias_x": 0.35
+      },
+      "quote": {
+        "text": "ஒன்னரை கோடி பேர்… சிக்னல் இல்லை?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "அது ஒரு சின்ன நெட்வொர்க் இல்லை.",
+      "en": "That was not a small network.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C10.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "இந்தியா முழுக்க எட்டரை கோடிக்கும் மேல வாடிக்கையாளர்கள்.",
+      "en": "More than eighty-five million customers across India.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C11.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "சென்னையிலும் தமிழ்நாட்டுலயும் அது நம்பர் ஒன். கடைசி நாள் வரைக்கும் நம்பர் ஒன்.",
+      "en": "In Chennai and Tamil Nadu it was number one. Number one until the very last day.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C16.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "ஒரு காலத்துல சென்னை அணியோட ஜெர்சியில இருந்த பெயர் அது.",
+      "en": "Once, it was the name on the Chennai team's jersey.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C15.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "ஆனா ஒரு மாசத்துல, எல்லாம் முடிஞ்சுது.",
+      "en": "But within one month, it was all over.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C23.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "இங்க ஒரு விசித்திரம் இருக்கு. வாடிக்கையாளர்கள் அந்த நெட்வொர்க்கை விட்டு போகல.",
+      "en": "And here is the strange part. The customers never left that network.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C02.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.45
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "மக்கள் அவ்வளவு விரும்பின ஒரு நெட்வொர்க், அப்போ ஏன் நின்னுடுச்சு?",
+      "en": "So why did a network people loved that much come to a stop?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C24.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C03.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s09",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep03-aircel/flow/C24.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

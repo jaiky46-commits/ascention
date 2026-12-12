@@ -1,0 +1,124 @@
+{
+  "slug": "nageswaraswamy-sculptures-short",
+  "title": "இந்தச் சோழர் சிற்பங்களை உற்றுப் பாருங்கள் 👀 1100 ஆண்டு கல் முகங்கள் | நாகேஸ்வரசுவாமி கோயில் #Shorts",
+  "description": "நாகேஸ்வரசுவாமி கோயிலின் மனித உயரச் சோழர் சிற்பங்கள் – இவர்கள் யார்?",
+  "source": "Sri Nageswaraswamy Temple (Kudanthai Keezhkottam), Kumbakonam. Documented: built in the 9th century under Aditya Chola I (c. 886 CE commonly cited); inscriptions record Chola, Thanjavur Nayak and Maratha contributions and provisions for teachers and students (Purva Mimamsa); J.C. Harle counts it among the four early extant Chola temples; Nayak-period gopurams; Paadal Petra Sthalam; one of 12 Mahamaham-linked Shiva temples; administered by Tamil Nadu HR&CE. Legends (Adisesha at Kuvivanam, Takshaka/Karkotaka, King Nala) and the sunlight-on-the-deity belief (sources differ: Chithirai vs Panguni) are presented as tradition. Refs: Wikipedia 'Nageswaraswamy Temple' and its sources (Harle 1958; Rajarajan 2008; HR&CE lists).",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாகேஸ்வரசுவாமி கோயில்",
+    "கும்பகோணம்",
+    "சோழர் கோயில்",
+    "Nageswaraswamy Temple",
+    "Kumbakonam",
+    "Chola temples",
+    "Shorts",
+    "சோழர் சிற்பங்கள்",
+    "Chola sculpture"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo.",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03093.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03096.jpg",
+    "Adam Jones Adam63 -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Sculpture_at_Nagheshwara_Temple_-_Kumbakonam_-_India_01.JPG",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03097.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03092.jpg",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nageswaran_temple_Kumbakonam9.JPG",
+    "Jarram4 -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:TEMPLES_OF_KUMBAKONAM.jpg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/ng_figure_a.jpg",
+    "text": "இவர்கள் யார்?",
+    "kicker": "சோழர் சிற்பங்கள்",
+    "bias_x": 0.5,
+    "bias_y": 0.25
+  },
+  "cues": [
+    {
+      "id": "s2a",
+      "text": "இந்த முகங்களை உற்றுப் பாருங்கள். இவை, ஆயிரம் ஆண்டுகளுக்கு முன் செதுக்கப்பட்டவை!",
+      "en": "Look closely at these faces. They were carved over a thousand years ago!",
+      "quote": {
+        "text": "இந்த முகங்களை உற்றுப் பாருங்கள்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_figure_a.jpg"
+      }
+    },
+    {
+      "id": "s2b",
+      "text": "கும்பகோணம் நாகேஸ்வரசுவாமி கோயிலின் சுவர்களில், கிட்டத்தட்ட மனித உயர உருவங்கள்.",
+      "en": "On the walls of Kumbakonam's Nageswaraswamy Temple stand almost life-size figures.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_b.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s2c",
+      "text": "மெல்லிய உடல் வளைவு. அமைதியான முகம். ஆடையின் மடிப்புகள் கூட, கல்லில் தெரிகின்றன.",
+      "en": "A gentle curve of the body. A calm face. Even the folds of cloth show in the stone.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_d.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s2d",
+      "text": "இவர்கள் யார்? கொடையாளர்களா? அக்கால இளவரசிகளா? ஆய்வாளர்கள் அப்படிக் கருதுகிறார்கள். ஆனால், உறுதியாகத் தெரியாது.",
+      "en": "Who are they? Donors? Princesses of that age? Scholars suggest so, but no one knows for sure.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_c.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s2e",
+      "text": "அருகிலுள்ள மாடங்களில், அர்த்தநாரீஸ்வரர், பிரம்மா, தட்சிணாமூர்த்தி.",
+      "en": "In the niches nearby: Ardhanarishvara, Brahma, Dakshinamurthy.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_wall.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s2f",
+      "text": "நீங்கள் என்ன நினைக்கிறீர்கள்? இவர்கள் யார்? கமெண்டில் சொல்லுங்கள்!",
+      "en": "What do you think: who are they? Tell us in the comments!",
+      "quote": {
+        "text": "இவர்கள் யார்? கமெண்டில் சொல்லுங்கள்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_figures_pair.jpg"
+      }
+    },
+    {
+      "id": "s2g",
+      "text": "முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. இதுபோன்ற பயணங்களுக்கு, அசென்ஷன் சேனலைப் பின்தொடருங்கள்.",
+      "en": "The full story is in the fifteen-minute video, link below. Follow Ascension for more journeys like this.",
+      "quote": {
+        "text": "முழு வீடியோ: லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_gopuram_night.jpg"
+      }
+    }
+  ],
+  "format": "short"
+}

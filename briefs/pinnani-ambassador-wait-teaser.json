@@ -1,0 +1,176 @@
+{
+  "slug": "pinnani-ambassador-wait-teaser",
+  "title": "8 வருஷம் காத்திருந்து வாங்கிய கார்… இப்போ எங்கே?! 😱 | Ambassador #Shorts",
+  "description": "ஒரு காலத்துல இந்த காரை வாங்க, பணம் கட்டிட்டு வருஷக்கணக்கா காத்திருந்தாங்க. கல்யாணம், ரயில் நிலையம், அரசு அலுவலகம்… எங்க பார்த்தாலும் அதே வெள்ளை கார். போட்டியே இல்லாத ராஜா. அப்புறம் என்ன ஆச்சு? விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nPeople once paid for this car and waited years to get it. Weddings, railway stations, government offices: the same white car everywhere. A king with no rival. So what happened? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "ambassador car",
+    "ambassador car story",
+    "hindustan ambassador",
+    "ambassador car tamil",
+    "king of indian roads",
+    "old car nostalgia tamil",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "அம்பாசிடர்",
+    "அம்பாசிடர் கார்",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A01.jpg",
+    "text": "இப்போ எங்கே?!",
+    "bias_x": 0.08,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு காருக்காக, எட்டு வருஷம் காத்திருப்பீங்களா?",
+      "en": "Would you wait eight years for a car?",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A04.jpg",
+        "motion": "still",
+        "scale": 1.2,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "8 வருஷம் காத்திருப்பு?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "ஒரு காலத்துல, இந்தியாவுல மக்கள் அப்படி தான் இருந்தாங்க. பணம் கட்டிட்டு, வருஷக்கணக்கா காத்திருந்தாங்க.",
+      "en": "Once, in India, that is exactly what people did. They paid, and then waited for years.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A04.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.45
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "சில நேரம், எட்டு வருஷம் வரைக்கும்னு சொல்லப்படுது.",
+      "en": "It is said the wait sometimes stretched to eight years.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A11.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.55
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "கல்யாண மண்டபம். ரயில் நிலையம்.",
+      "en": "Wedding halls. Railway stations.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A02.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.4
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "அரசு அலுவலகம். எங்க பார்த்தாலும், அதே வெள்ளை கார்.",
+      "en": "Government offices. Everywhere you looked, the same white car.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A03.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "அம்பாசிடர். இந்திய ரோடுகளின் ராஜா. போட்டியே இல்லை.",
+      "en": "Ambassador. The King of Indian Roads. No rival at all.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A10.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "ஆனா ஒரு நாள், இதே காருக்காக காத்திருக்க, ஒருத்தர் கூட இல்லை.",
+      "en": "But one day, there was not a single person left waiting for it.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A20.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.55
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "எட்டு வருஷம் காத்திருந்த மக்கள், எங்கே போனாங்க? அந்த ராஜாவுக்கு, என்ன ஆச்சு?",
+      "en": "Where did the people who waited eight years go? What happened to that king?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A01.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.08
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A25.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s09",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A17.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

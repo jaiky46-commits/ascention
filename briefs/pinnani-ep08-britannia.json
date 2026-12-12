@@ -1,0 +1,1946 @@
+{
+ "slug": "pinnani-ep08-britannia",
+ "ep_dir": "D:\\Claude Project\\Pinnani\\ep08-britannia",
+ "title": "ep08-britannia",
+ "description": "",
+ "source": "see sources.md",
+ "tags": [],
+ "cues": [
+  {
+   "id": "c001",
+   "text": "உங்க கையில இப்போ அஞ்சு ரூபாய் இருக்கு. பக்கத்துல இருக்கிற கடைக்கு போறீங்க. ஒரு பாக்கெட் வாங்குறீங்க. அது Parle-G. பள்ளிக்கூட காலத்துல இருந்து, டீயில முக்கி சாப்பிட்ட அதே பிஸ்கட். இந்தியாவுல இதை கையில பிடிக்காதவங்க ரொம்ப கம்மி.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c001.wav",
+   "sentences": [
+    {
+     "text": "உங்க கையில இப்போ அஞ்சு ரூபாய் இருக்கு.",
+     "offset_s": 0.0,
+     "duration_s": 2.439
+    },
+    {
+     "text": "பக்கத்துல இருக்கிற கடைக்கு போறீங்க.",
+     "offset_s": 2.739,
+     "duration_s": 2.057
+    },
+    {
+     "text": "ஒரு பாக்கெட் வாங்குறீங்க.",
+     "offset_s": 5.096,
+     "duration_s": 1.453
+    },
+    {
+     "text": "அது Parle-G.",
+     "offset_s": 6.849,
+     "duration_s": 0.904
+    },
+    {
+     "text": "பள்ளிக்கூட காலத்துல இருந்து, டீயில முக்கி சாப்பிட்ட அதே பிஸ்கட்.",
+     "offset_s": 8.453,
+     "duration_s": 4.343
+    },
+    {
+     "text": "இந்தியாவுல இதை கையில பிடிக்காதவங்க ரொம்ப கம்மி.",
+     "offset_s": 13.096,
+     "duration_s": 3.399
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B01.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c002",
+   "text": "ஆனா இங்க ஒரு புதிர் இருக்கு. ரூபாய் கணக்குல, இந்தியாவோட பெரிய பிஸ்கட் கம்பெனி Parle இல்லை. அது Britannia.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c002.wav",
+   "sentences": [
+    {
+     "text": "ஆனா இங்க ஒரு புதிர் இருக்கு.",
+     "offset_s": 0.0,
+     "duration_s": 2.052
+    },
+    {
+     "text": "ரூபாய் கணக்குல, இந்தியாவோட பெரிய பிஸ்கட் கம்பெனி Parle இல்லை.",
+     "offset_s": 2.952,
+     "duration_s": 4.861
+    },
+    {
+     "text": "அது Britannia.",
+     "offset_s": 8.713,
+     "duration_s": 1.023
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B02.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c003",
+   "text": "இரண்டாயிரத்து இருபத்தைந்தாம் நிதியாண்டுல, Britannia வருமானம் கிட்டத்தட்ட பதினேழாயிரத்து தொள்ளாயிரம் கோடி ரூபாய். Parle வருமானம் கிட்டத்தட்ட பதினைந்தாயிரத்து ஐநூறு கோடி ரூபாய். இது ரெண்டு கம்பெனியும் தங்க கணக்குல சொன்ன தொகை.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c003.wav",
+   "sentences": [
+    {
+     "text": "இரண்டாயிரத்து இருபத்தைந்தாம் நிதியாண்டுல, Britannia வருமானம் கிட்டத்தட்ட பதினேழாயிரத்து தொள்ளாயிரம் கோடி ரூபாய்.",
+     "offset_s": 0.0,
+     "duration_s": 7.368
+    },
+    {
+     "text": "Parle வருமானம் கிட்டத்தட்ட பதினைந்தாயிரத்து ஐநூறு கோடி ரூபாய்.",
+     "offset_s": 7.668,
+     "duration_s": 4.077
+    },
+    {
+     "text": "இது ரெண்டு கம்பெனியும் தங்க கணக்குல சொன்ன தொகை.",
+     "offset_s": 12.045,
+     "duration_s": 3.189
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\rev25.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B03.jpg"
+   },
+   "hf": "rev25"
+  },
+  {
+   "id": "c004",
+   "text": "வித்தியாசம் கிட்டத்தட்ட இரண்டாயிரத்து நானூறு கோடி. ஒரே மாதிரி பொருளை வித்து. எல்லாரும் கையில வச்சிருக்கிற பிராண்டை விட, இன்னொரு கம்பெனி எப்படி அதிகமா சம்பாதிக்குது?",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c004.wav",
+   "sentences": [
+    {
+     "text": "வித்தியாசம் கிட்டத்தட்ட இரண்டாயிரத்து நானூறு கோடி.",
+     "offset_s": 0.0,
+     "duration_s": 3.261
+    },
+    {
+     "text": "ஒரே மாதிரி பொருளை வித்து.",
+     "offset_s": 3.561,
+     "duration_s": 1.562
+    },
+    {
+     "text": "எல்லாரும் கையில வச்சிருக்கிற பிராண்டை விட, இன்னொரு கம்பெனி எப்படி அதிகமா சம்பாதிக்குது?",
+     "offset_s": 5.423,
+     "duration_s": 5.969
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\gap2400.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B03.jpg"
+   },
+   "hf": "gap2400"
+  },
+  {
+   "id": "c005",
+   "text": "இந்த வீடியோவுல ஒரு பாக்கெட்டை திறந்து, அந்த கூடுதல் ரூபாய் எங்க இருந்து வருதுன்னு பார்ப்போம். Parle ஏன் இன்னும் தன்னை முதலிடம்னு சொல்லுதுன்னும் பார்ப்போம். நாங்க யார் பக்கமும் இல்லை.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c005.wav",
+   "sentences": [
+    {
+     "text": "இந்த வீடியோவுல ஒரு பாக்கெட்டை திறந்து, அந்த கூடுதல் ரூபாய் எங்க இருந்து வருதுன்னு பார்ப்போம்.",
+     "offset_s": 0.0,
+     "duration_s": 6.171
+    },
+    {
+     "text": "Parle ஏன் இன்னும் தன்னை முதலிடம்னு சொல்லுதுன்னும் பார்ப்போம்.",
+     "offset_s": 6.471,
+     "duration_s": 3.663
+    },
+    {
+     "text": "நாங்க யார் பக்கமும் இல்லை.",
+     "offset_s": 10.434,
+     "duration_s": 1.856
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B04.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c006",
+   "text": "ஒரு உதாரணத்துக்கு, தமிழ்நாட்டுல ஒரு சின்ன ஊர். காலை ஆறு மணி. ஒரு கடைக்காரர் கடையை திறக்கிறார். அவர் பாக்கெட்டுகளை பிராண்ட் வாரியா அடுக்கல. விலை வாரியா அடுக்குறார்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c006.wav",
+   "sentences": [
+    {
+     "text": "ஒரு உதாரணத்துக்கு, தமிழ்நாட்டுல ஒரு சின்ன ஊர்.",
+     "offset_s": 0.0,
+     "duration_s": 3.213
+    },
+    {
+     "text": "காலை ஆறு மணி.",
+     "offset_s": 3.513,
+     "duration_s": 1.227
+    },
+    {
+     "text": "ஒரு கடைக்காரர் கடையை திறக்கிறார்.",
+     "offset_s": 5.04,
+     "duration_s": 1.995
+    },
+    {
+     "text": "அவர் பாக்கெட்டுகளை பிராண்ட் வாரியா அடுக்கல.",
+     "offset_s": 7.735,
+     "duration_s": 2.749
+    },
+    {
+     "text": "விலை வாரியா அடுக்குறார்.",
+     "offset_s": 10.784,
+     "duration_s": 1.488
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B05.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c007",
+   "text": "கீழ் வரிசையில அஞ்சு ரூபாய் பாக்கெட்டுகள். பள்ளிக்கூட பசங்களும் கூலி வேலைக்கு போறவங்களும் எட்டுற உயரத்துல. அதுக்கு மேல பத்து ரூபாய். அதுக்கு மேல இருபது, முப்பது, நாற்பது ரூபாய் கிரீம் பிஸ்கட், குக்கீஸ், பெரிய பேக்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c007.wav",
+   "sentences": [
+    {
+     "text": "கீழ் வரிசையில அஞ்சு ரூபாய் பாக்கெட்டுகள்.",
+     "offset_s": 0.0,
+     "duration_s": 2.475
+    },
+    {
+     "text": "பள்ளிக்கூட பசங்களும் கூலி வேலைக்கு போறவங்களும் எட்டுற உயரத்துல.",
+     "offset_s": 2.775,
+     "duration_s": 4.154
+    },
+    {
+     "text": "அதுக்கு மேல பத்து ரூபாய்.",
+     "offset_s": 7.229,
+     "duration_s": 1.562
+    },
+    {
+     "text": "அதுக்கு மேல இருபது, முப்பது, நாற்பது ரூபாய் கிரீம் பிஸ்கட், குக்கீஸ், பெரிய பேக்.",
+     "offset_s": 9.091,
+     "duration_s": 5.92
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\ladder_rungs.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B06.jpg"
+   },
+   "hf": "ladder_rungs"
+  },
+  {
+   "id": "c008",
+   "text": "இதுதான் கடைக்காரரோட ஏணி. ஒவ்வொரு படியிலயும் அவருக்கு கிடைக்கிற லாபம் வேற வேற.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c008.wav",
+   "sentences": [
+    {
+     "text": "இதுதான் கடைக்காரரோட ஏணி.",
+     "offset_s": 0.0,
+     "duration_s": 2.001
+    },
+    {
+     "text": "ஒவ்வொரு படியிலயும் அவருக்கு கிடைக்கிற லாபம் வேற வேற.",
+     "offset_s": 2.901,
+     "duration_s": 3.765
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B07.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c009",
+   "text": "அஞ்சு ரூபாய் பாக்கெட் காலையில மட்டும் பல தடவை கை மாறும். மேல் படி பாக்கெட் ஒரு நாளைக்கு சில தடவைதான் போகும். ஆனா அது ஒரு தடவையில, கடைக்கு அதிக பணத்தை கொண்டு வரும். இதுக்கு நாங்க எந்த பிராண்டோட விலையையும் சொல்லல. இது வெறும் ஒரு உதாரணம். ஒரு கடை சின்னதா இருந்தாலும், இந்த ரெண்டு வகை பாக்கெட்டும் வேணும். ஒண்ணு கூட்டத்தை கொண்டு வரும். இன்னொண்ணு கல்லாவை நிரப்பும்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c009.wav",
+   "sentences": [
+    {
+     "text": "அஞ்சு ரூபாய் பாக்கெட் காலையில மட்டும் பல தடவை கை மாறும்.",
+     "offset_s": 0.0,
+     "duration_s": 3.721
+    },
+    {
+     "text": "மேல் படி பாக்கெட் ஒரு நாளைக்கு சில தடவைதான் போகும்.",
+     "offset_s": 4.021,
+     "duration_s": 3.444
+    },
+    {
+     "text": "ஆனா அது ஒரு தடவையில, கடைக்கு அதிக பணத்தை கொண்டு வரும்.",
+     "offset_s": 7.765,
+     "duration_s": 4.133
+    },
+    {
+     "text": "இதுக்கு நாங்க எந்த பிராண்டோட விலையையும் சொல்லல.",
+     "offset_s": 12.198,
+     "duration_s": 3.281
+    },
+    {
+     "text": "இது வெறும் ஒரு உதாரணம்.",
+     "offset_s": 15.779,
+     "duration_s": 1.734
+    },
+    {
+     "text": "ஒரு கடை சின்னதா இருந்தாலும், இந்த ரெண்டு வகை பாக்கெட்டும் வேணும்.",
+     "offset_s": 18.213,
+     "duration_s": 4.105
+    },
+    {
+     "text": "ஒண்ணு கூட்டத்தை கொண்டு வரும்.",
+     "offset_s": 22.618,
+     "duration_s": 1.564
+    },
+    {
+     "text": "இன்னொண்ணு கல்லாவை நிரப்பும்.",
+     "offset_s": 24.482,
+     "duration_s": 1.74
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B08.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c010",
+   "text": "இப்போ கேள்வியை மாத்தி யோசிங்க. இது யார் பிஸ்கட் நல்லா இருக்குங்கிற போட்டி இல்லை. இந்த ஏணியில எந்த படியை எந்த கம்பெனி சொந்தமாக்குச்சுங்கிற போட்டி.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c010.wav",
+   "sentences": [
+    {
+     "text": "இப்போ கேள்வியை மாத்தி யோசிங்க.",
+     "offset_s": 0.0,
+     "duration_s": 2.082
+    },
+    {
+     "text": "இது யார் பிஸ்கட் நல்லா இருக்குங்கிற போட்டி இல்லை.",
+     "offset_s": 2.382,
+     "duration_s": 3.191
+    },
+    {
+     "text": "இந்த ஏணியில எந்த படியை எந்த கம்பெனி சொந்தமாக்குச்சுங்கிற போட்டி.",
+     "offset_s": 5.873,
+     "duration_s": 4.595
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B09.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c011",
+   "text": "இந்த கதையில ரெண்டு வார்த்தை திரும்ப வரும். வால்யூம், வேல்யூ. வால்யூம்னா எத்தனை பாக்கெட், எத்தனை டன் பிஸ்கட் வித்துச்சு. வேல்யூன்னா அதுல எத்தனை ரூபாய் வந்துச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c011.wav",
+   "sentences": [
+    {
+     "text": "இந்த கதையில ரெண்டு வார்த்தை திரும்ப வரும்.",
+     "offset_s": 0.0,
+     "duration_s": 2.409
+    },
+    {
+     "text": "வால்யூம், வேல்யூ.",
+     "offset_s": 2.709,
+     "duration_s": 1.263
+    },
+    {
+     "text": "வால்யூம்னா எத்தனை பாக்கெட், எத்தனை டன் பிஸ்கட் வித்துச்சு.",
+     "offset_s": 4.672,
+     "duration_s": 3.832
+    },
+    {
+     "text": "வேல்யூன்னா அதுல எத்தனை ரூபாய் வந்துச்சு.",
+     "offset_s": 8.804,
+     "duration_s": 2.714
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B10.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c012",
+   "text": "அஞ்சு ரூபாய் பாக்கெட் நிறைய விக்கும். ஆனா ஒவ்வொண்ணும் சின்ன தொகை. நாற்பது ரூபாய் பாக்கெட் கம்மியா விக்கும். ஆனா ஒவ்வொண்ணும் எட்டு மடங்கு மதிப்பு. ஒரே கோதுமை, ஒரே சர்க்கரை, ஆனா கணக்கு வேற.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c012.wav",
+   "sentences": [
+    {
+     "text": "அஞ்சு ரூபாய் பாக்கெட் நிறைய விக்கும்.",
+     "offset_s": 0.0,
+     "duration_s": 2.151
+    },
+    {
+     "text": "ஆனா ஒவ்வொண்ணும் சின்ன தொகை.",
+     "offset_s": 2.451,
+     "duration_s": 1.851
+    },
+    {
+     "text": "நாற்பது ரூபாய் பாக்கெட் கம்மியா விக்கும்.",
+     "offset_s": 4.602,
+     "duration_s": 2.499
+    },
+    {
+     "text": "ஆனா ஒவ்வொண்ணும் எட்டு மடங்கு மதிப்பு.",
+     "offset_s": 7.401,
+     "duration_s": 2.416
+    },
+    {
+     "text": "ஒரே கோதுமை, ஒரே சர்க்கரை, ஆனா கணக்கு வேற.",
+     "offset_s": 10.117,
+     "duration_s": 3.468
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\five_vs_forty.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B10.jpg"
+   },
+   "hf": "five_vs_forty"
+  },
+  {
+   "id": "c013",
+   "text": "ஒரு கம்பெனி வால்யூமை நம்பலாம். கோடிக்கணக்கான சின்ன பாக்கெட்டுகள். இன்னொரு கம்பெனி வேல்யூவை நம்பலாம். ஒவ்வொரு வாடிக்கையாளர்கிட்டயும் அதிகமா சம்பாதிக்கிறது. ரெண்டும் வெற்றி பாதைதான். ஆனா ரெண்டு பாதையில ரெண்டு அபாயம்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c013.wav",
+   "sentences": [
+    {
+     "text": "ஒரு கம்பெனி வால்யூமை நம்பலாம்.",
+     "offset_s": 0.0,
+     "duration_s": 2.152
+    },
+    {
+     "text": "கோடிக்கணக்கான சின்ன பாக்கெட்டுகள்.",
+     "offset_s": 2.452,
+     "duration_s": 2.114
+    },
+    {
+     "text": "இன்னொரு கம்பெனி வேல்யூவை நம்பலாம்.",
+     "offset_s": 4.866,
+     "duration_s": 2.232
+    },
+    {
+     "text": "ஒவ்வொரு வாடிக்கையாளர்கிட்டயும் அதிகமா சம்பாதிக்கிறது.",
+     "offset_s": 7.398,
+     "duration_s": 3.466
+    },
+    {
+     "text": "ரெண்டும் வெற்றி பாதைதான்.",
+     "offset_s": 11.164,
+     "duration_s": 1.524
+    },
+    {
+     "text": "ஆனா ரெண்டு பாதையில ரெண்டு அபாயம்.",
+     "offset_s": 12.988,
+     "duration_s": 2.567
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B11.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c014",
+   "text": "இங்கதான் புதிர். Parle ஒரு விலையை பிடிச்சுகிட்டு, கடைசி வரை விடாம போராடுச்சு. Britannia அதுக்கு நேர் எதிரா போச்சு. இதுல எது புத்திசாலித்தனம்? அதுக்கு முன்னாடி இந்த சேனலை சப்ஸ்கிரைப் பண்ணிடுங்க. கடையில நாம தினமும் பாக்குற பொருளோட பின்னணி கணக்கை, ஒவ்வொரு வாரமும் கொண்டு வர்றோம்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c014.wav",
+   "sentences": [
+    {
+     "text": "இங்கதான் புதிர்.",
+     "offset_s": 0.0,
+     "duration_s": 0.955
+    },
+    {
+     "text": "Parle ஒரு விலையை பிடிச்சுகிட்டு, கடைசி வரை விடாம போராடுச்சு.",
+     "offset_s": 1.855,
+     "duration_s": 4.546
+    },
+    {
+     "text": "Britannia அதுக்கு நேர் எதிரா போச்சு.",
+     "offset_s": 7.301,
+     "duration_s": 2.701
+    },
+    {
+     "text": "இதுல எது புத்திசாலித்தனம்?",
+     "offset_s": 10.902,
+     "duration_s": 2.046
+    },
+    {
+     "text": "அதுக்கு முன்னாடி இந்த சேனலை சப்ஸ்கிரைப் பண்ணிடுங்க.",
+     "offset_s": 13.848,
+     "duration_s": 3.083
+    },
+    {
+     "text": "கடையில நாம தினமும் பாக்குற பொருளோட பின்னணி கணக்கை, ஒவ்வொரு வாரமும் கொண்டு வர்றோம்.",
+     "offset_s": 17.231,
+     "duration_s": 5.887
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B12.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c015",
+   "text": "முதல்ல Britannia. கதை ஆயிரத்து எண்ணூற்று தொண்ணூற்று இரண்டுல, கல்கத்தாவுல தொடங்குது. ஒரு வீட்டுல ஒரு சின்ன பிஸ்கட் தொழில். அப்போ போட்ட முதலீடு இருநூற்று தொண்ணூற்று ஐந்து ரூபாய்னு விக்கிபீடியா சொல்லுது. இது பதிவான தகவல், உறுதியா சொல்ல முடியாது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c015.wav",
+   "sentences": [
+    {
+     "text": "முதல்ல Britannia.",
+     "offset_s": 0.0,
+     "duration_s": 1.123
+    },
+    {
+     "text": "கதை ஆயிரத்து எண்ணூற்று தொண்ணூற்று இரண்டுல, கல்கத்தாவுல தொடங்குது.",
+     "offset_s": 1.423,
+     "duration_s": 4.529
+    },
+    {
+     "text": "ஒரு வீட்டுல ஒரு சின்ன பிஸ்கட் தொழில்.",
+     "offset_s": 6.252,
+     "duration_s": 2.257
+    },
+    {
+     "text": "அப்போ போட்ட முதலீடு இருநூற்று தொண்ணூற்று ஐந்து ரூபாய்னு விக்கிபீடியா சொல்லுது.",
+     "offset_s": 8.809,
+     "duration_s": 4.949
+    },
+    {
+     "text": "இது பதிவான தகவல், உறுதியா சொல்ல முடியாது.",
+     "offset_s": 14.058,
+     "duration_s": 3.298
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\y1892.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B13.jpg"
+   },
+   "hf": "y1892"
+  },
+  {
+   "id": "c016",
+   "text": "ஆயிரத்து தொள்ளாயிரத்து பதினெட்டுல அது ஒரு கம்பெனியா பதிவானது. இருபத்தினாலுல மும்பையில தொழிற்சாலை வந்துச்சு. எழுபத்தொன்பதுல பெயர் Britannia Industries ஆச்சு. தொண்ணூற்று மூணுல நஸ்லி வாடியா கம்பெனியோட கட்டுப்பாட்டை எடுத்தார். இரண்டாயிரத்து ஒன்பதுல முழு கட்டுப்பாட்டுக்கு வந்தார். இது முழு வரலாறு இல்லை. நமக்கு முக்கியம், ஒரே குழுமம் பல வருஷம் கட்டுப்பாட்டுல இருந்துச்சுங்கிறது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c016.wav",
+   "sentences": [
+    {
+     "text": "ஆயிரத்து தொள்ளாயிரத்து பதினெட்டுல அது ஒரு கம்பெனியா பதிவானது.",
+     "offset_s": 0.0,
+     "duration_s": 4.501
+    },
+    {
+     "text": "இருபத்தினாலுல மும்பையில தொழிற்சாலை வந்துச்சு.",
+     "offset_s": 4.801,
+     "duration_s": 3.038
+    },
+    {
+     "text": "எழுபத்தொன்பதுல பெயர் Britannia Industries ஆச்சு.",
+     "offset_s": 8.139,
+     "duration_s": 3.126
+    },
+    {
+     "text": "தொண்ணூற்று மூணுல நஸ்லி வாடியா கம்பெனியோட கட்டுப்பாட்டை எடுத்தார்.",
+     "offset_s": 11.965,
+     "duration_s": 4.111
+    },
+    {
+     "text": "இரண்டாயிரத்து ஒன்பதுல முழு கட்டுப்பாட்டுக்கு வந்தார்.",
+     "offset_s": 16.376,
+     "duration_s": 3.033
+    },
+    {
+     "text": "இது முழு வரலாறு இல்லை.",
+     "offset_s": 19.709,
+     "duration_s": 1.696
+    },
+    {
+     "text": "நமக்கு முக்கியம், ஒரே குழுமம் பல வருஷம் கட்டுப்பாட்டுல இருந்துச்சுங்கிறது.",
+     "offset_s": 21.705,
+     "duration_s": 4.835
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B14.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c017",
+   "text": "அப்போ ஒரு பலவீனம் இருந்துச்சு. பத்திரிகை தகவல்படி, இரண்டாயிரத்து மூணுல Britannia சந்தை பங்கு நாற்பத்தாறு சதவீதம். இரண்டாயிரத்து ஒன்பதுல கிட்டத்தட்ட முப்பத்தைந்து. இந்த இடைவெளியை அடுத்து எப்படி சரி பண்ணாங்கன்னு பார்ப்போம்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c017.wav",
+   "sentences": [
+    {
+     "text": "அப்போ ஒரு பலவீனம் இருந்துச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 2.197
+    },
+    {
+     "text": "பத்திரிகை தகவல்படி, இரண்டாயிரத்து மூணுல Britannia சந்தை பங்கு நாற்பத்தாறு சதவீதம்.",
+     "offset_s": 3.097,
+     "duration_s": 6.691
+    },
+    {
+     "text": "இரண்டாயிரத்து ஒன்பதுல கிட்டத்தட்ட முப்பத்தைந்து.",
+     "offset_s": 10.688,
+     "duration_s": 3.171
+    },
+    {
+     "text": "இந்த இடைவெளியை அடுத்து எப்படி சரி பண்ணாங்கன்னு பார்ப்போம்.",
+     "offset_s": 14.759,
+     "duration_s": 4.096
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\share46_35.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B15.jpg"
+   },
+   "hf": "share46_35"
+  },
+  {
+   "id": "c018",
+   "text": "இங்க ஒரு பாடம் இருக்கு. பெரிய இடத்துல இருக்கிறது, அங்கயே இருக்க உத்தரவாதம் இல்ல. முன்னணி இடத்தை இழக்கிறது கூட, ஒரு கம்பெனி தன்னை மாத்திக்க தூண்டும் சக்தி தான்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c018.wav",
+   "sentences": [
+    {
+     "text": "இங்க ஒரு பாடம் இருக்கு.",
+     "offset_s": 0.0,
+     "duration_s": 1.382
+    },
+    {
+     "text": "பெரிய இடத்துல இருக்கிறது, அங்கயே இருக்க உத்தரவாதம் இல்ல.",
+     "offset_s": 1.682,
+     "duration_s": 3.838
+    },
+    {
+     "text": "முன்னணி இடத்தை இழக்கிறது கூட, ஒரு கம்பெனி தன்னை மாத்திக்க தூண்டும் சக்தி தான்.",
+     "offset_s": 5.82,
+     "duration_s": 5.147
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B16.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c019",
+   "text": "இப்போ Parle. ஆயிரத்து தொள்ளாயிரத்து இருபத்தொன்பதுல, மும்பை வில்லே பார்லே பகுதியில, ஒரு மிட்டாய் தயாரிப்பாளரா தொடங்குச்சு. பெயர் அந்த ஊர்ல இருந்துதான்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c019.wav",
+   "sentences": [
+    {
+     "text": "இப்போ Parle.",
+     "offset_s": 0.0,
+     "duration_s": 0.848
+    },
+    {
+     "text": "ஆயிரத்து தொள்ளாயிரத்து இருபத்தொன்பதுல, மும்பை வில்லே பார்லே பகுதியில, ஒரு மிட்டாய் தயாரிப்பாளரா தொடங்குச்சு.",
+     "offset_s": 1.148,
+     "duration_s": 7.736
+    },
+    {
+     "text": "பெயர் அந்த ஊர்ல இருந்துதான்.",
+     "offset_s": 9.184,
+     "duration_s": 1.692
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\y1929.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B17.jpg"
+   },
+   "hf": "y1929"
+  },
+  {
+   "id": "c020",
+   "text": "பிஸ்கட் முப்பத்தொன்பதுல தொடங்குச்சுன்னு விக்கிபீடியா சொல்லுது. சில இடங்கள்ல முப்பத்தெட்டு. அதனால தேதியை உறுதியா சொல்லல.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c020.wav",
+   "sentences": [
+    {
+     "text": "பிஸ்கட் முப்பத்தொன்பதுல தொடங்குச்சுன்னு விக்கிபீடியா சொல்லுது.",
+     "offset_s": 0.0,
+     "duration_s": 3.497
+    },
+    {
+     "text": "சில இடங்கள்ல முப்பத்தெட்டு.",
+     "offset_s": 3.797,
+     "duration_s": 1.738
+    },
+    {
+     "text": "அதனால தேதியை உறுதியா சொல்லல.",
+     "offset_s": 5.835,
+     "duration_s": 2.275
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\y1939.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B17.jpg"
+   },
+   "hf": "y1939"
+  },
+  {
+   "id": "c021",
+   "text": "அந்த காலத்துல கடையில இருந்த பிஸ்கட் பெரும்பாலும் இங்கிலாந்து பிராண்டுகள், பணக்காரங்க வாங்குறது. சாமானிய மனுஷன் வாங்குற விலையில ஒரு பிஸ்கட் வேணும்னு குடும்பம் நினைச்சதா சொல்லப்படுது. இது கம்பெனி கதையா சொல்லப்படுறது, ஆவணம் இல்லை. எண்பதுகள் வரை Parle Gluco. அப்புறம் Parle-G. ஜி-ன்னா முதல்ல குளுக்கோஸ். பிறகு விளம்பரத்துல, ஜி ஃபார் ஜீனியஸ்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c021.wav",
+   "sentences": [
+    {
+     "text": "அந்த காலத்துல கடையில இருந்த பிஸ்கட் பெரும்பாலும் இங்கிலாந்து பிராண்டுகள், பணக்காரங்க வாங்குறது.",
+     "offset_s": 0.0,
+     "duration_s": 6.235
+    },
+    {
+     "text": "சாமானிய மனுஷன் வாங்குற விலையில ஒரு பிஸ்கட் வேணும்னு குடும்பம் நினைச்சதா சொல்லப்படுது.",
+     "offset_s": 6.535,
+     "duration_s": 5.643
+    },
+    {
+     "text": "இது கம்பெனி கதையா சொல்லப்படுறது, ஆவணம் இல்லை.",
+     "offset_s": 12.478,
+     "duration_s": 3.526
+    },
+    {
+     "text": "எண்பதுகள் வரை Parle Gluco.",
+     "offset_s": 16.704,
+     "duration_s": 1.885
+    },
+    {
+     "text": "அப்புறம் Parle-G.",
+     "offset_s": 18.889,
+     "duration_s": 1.111
+    },
+    {
+     "text": "ஜி-ன்னா முதல்ல குளுக்கோஸ்.",
+     "offset_s": 20.3,
+     "duration_s": 1.579
+    },
+    {
+     "text": "பிறகு விளம்பரத்துல, ஜி ஃபார் ஜீனியஸ்.",
+     "offset_s": 22.179,
+     "duration_s": 2.67
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B19.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c022",
+   "text": "விக்கிபீடியா நீல்சன் ஆய்வை காட்டி சொல்லுது: இரண்டாயிரத்து பதினொன்றுல, Parle-G உலகத்துல அதிகம் விக்கிற பிஸ்கட் பிராண்ட். இரண்டாயிரத்து பதிமூணுல ஐயாயிரம் கோடி ரூபாய் சில்லறை விற்பனையை தாண்டின முதல் இந்திய பிராண்ட். அசல் அறிக்கையை நாங்க பார்க்கல.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c022.wav",
+   "sentences": [
+    {
+     "text": "விக்கிபீடியா நீல்சன் ஆய்வை காட்டி சொல்லுது: இரண்டாயிரத்து பதினொன்றுல, Parle-G உலகத்துல அதிகம் விக்கிற பிஸ்கட் பிராண்ட்.",
+     "offset_s": 0.0,
+     "duration_s": 8.993
+    },
+    {
+     "text": "இரண்டாயிரத்து பதிமூணுல ஐயாயிரம் கோடி ரூபாய் சில்லறை விற்பனையை தாண்டின முதல் இந்திய பிராண்ட்.",
+     "offset_s": 9.893,
+     "duration_s": 6.28
+    },
+    {
+     "text": "அசல் அறிக்கையை நாங்க பார்க்கல.",
+     "offset_s": 17.073,
+     "duration_s": 2.224
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\retail5000.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B20.jpg"
+   },
+   "hf": "retail5000"
+  },
+  {
+   "id": "c023",
+   "text": "Britannia எப்படி பதில் சொன்னாங்க? அதே மாதிரி ஒரு குளுக்கோஸ் பிஸ்கட் போடல. பல பிராண்டுகளை வரிசையா வச்சாங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c023.wav",
+   "sentences": [
+    {
+     "text": "Britannia எப்படி பதில் சொன்னாங்க?",
+     "offset_s": 0.0,
+     "duration_s": 2.123
+    },
+    {
+     "text": "அதே மாதிரி ஒரு குளுக்கோஸ் பிஸ்கட் போடல.",
+     "offset_s": 2.423,
+     "duration_s": 2.7
+    },
+    {
+     "text": "பல பிராண்டுகளை வரிசையா வச்சாங்க.",
+     "offset_s": 5.423,
+     "duration_s": 2.27
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B21.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c024",
+   "text": "Marie Gold, டீ நேரத்து பிஸ்கட். இதோட தொடக்க வருஷத்தை உறுதிப்படுத்த முடியலை, அதனால சொல்லல. கம்பெனி கால அட்டவணைப்படி, எண்பத்தாறுல Good Day, ஒரு குக்கீ. தொண்ணூற்று மூணுல ஃபிஃப்டி ஃபிஃப்டி, உப்பு இனிப்பு கலந்தது. தொண்ணூற்று ஏழுல Tiger, மக்கள் சந்தைக்கு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c024.wav",
+   "sentences": [
+    {
+     "text": "Marie Gold, டீ நேரத்து பிஸ்கட்.",
+     "offset_s": 0.0,
+     "duration_s": 1.863
+    },
+    {
+     "text": "இதோட தொடக்க வருஷத்தை உறுதிப்படுத்த முடியலை, அதனால சொல்லல.",
+     "offset_s": 2.163,
+     "duration_s": 4.234
+    },
+    {
+     "text": "கம்பெனி கால அட்டவணைப்படி, எண்பத்தாறுல Good Day, ஒரு குக்கீ.",
+     "offset_s": 6.697,
+     "duration_s": 4.289
+    },
+    {
+     "text": "தொண்ணூற்று மூணுல ஃபிஃப்டி ஃபிஃப்டி, உப்பு இனிப்பு கலந்தது.",
+     "offset_s": 11.286,
+     "duration_s": 3.618
+    },
+    {
+     "text": "தொண்ணூற்று ஏழுல Tiger, மக்கள் சந்தைக்கு.",
+     "offset_s": 15.204,
+     "duration_s": 2.757
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\brand_years.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B22.jpg"
+   },
+   "hf": "brand_years"
+  },
+  {
+   "id": "c025",
+   "text": "இது குளுக்கோசுக்கு போட்டி இல்லை. வேற நேரத்துக்கான பிஸ்கட். மழை பெய்யும் மாலையில டீயோட கொறிக்கிறது. ஒவ்வொரு பிராண்டும் நாளுல ஒரு தருணத்தை பிடிக்குது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c025.wav",
+   "sentences": [
+    {
+     "text": "இது குளுக்கோசுக்கு போட்டி இல்லை.",
+     "offset_s": 0.0,
+     "duration_s": 1.991
+    },
+    {
+     "text": "வேற நேரத்துக்கான பிஸ்கட்.",
+     "offset_s": 2.291,
+     "duration_s": 1.567
+    },
+    {
+     "text": "மழை பெய்யும் மாலையில டீயோட கொறிக்கிறது.",
+     "offset_s": 4.158,
+     "duration_s": 2.695
+    },
+    {
+     "text": "ஒவ்வொரு பிராண்டும் நாளுல ஒரு தருணத்தை பிடிக்குது.",
+     "offset_s": 7.153,
+     "duration_s": 3.055
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B22.jpg",
+    "darken": 0.05,
+    "bias_x": 0.3,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c026",
+   "text": "இரண்டாயிரத்து ஒன்பது பிசினஸ் டுடே கட்டுரைப்படி, அஞ்சு ரூபாய்க்கு கடைக்கு வெளியில வித்த Good Day சின்ன பாக்கெட்டுகள் ஒரு பெரிய வெற்றி. பார்த்ததும் வாங்குற வாங்குதலுக்கு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c026.wav",
+   "sentences": [
+    {
+     "text": "இரண்டாயிரத்து ஒன்பது பிசினஸ் டுடே கட்டுரைப்படி, அஞ்சு ரூபாய்க்கு கடைக்கு வெளியில வித்த Good Day சின்ன பாக்கெட்டுகள் ஒரு பெரிய வெற்றி.",
+     "offset_s": 0.0,
+     "duration_s": 8.141
+    },
+    {
+     "text": "பார்த்ததும் வாங்குற வாங்குதலுக்கு.",
+     "offset_s": 8.441,
+     "duration_s": 2.015
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B23.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c027",
+   "text": "அதாவது மாணவன் அஞ்சு ரூபாய்க்கு வாங்குறான். அதே வீட்டுல விருந்தாளி வந்தா, பெரிய பாக்கெட் வாங்குறாங்க. ஒரே குடும்பம், ஒரே கம்பெனியோட மூணு படிகள். இது எங்க கருத்து. Britannia ஒரே கோதுமையையும் ஒரே சர்க்கரையையும் பல விலை புள்ளிகள்ல விக்குது. அஞ்சு ரூபாயில சின்னதா, நாற்பதில கிரீம் வச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c027.wav",
+   "sentences": [
+    {
+     "text": "அதாவது மாணவன் அஞ்சு ரூபாய்க்கு வாங்குறான்.",
+     "offset_s": 0.0,
+     "duration_s": 2.72
+    },
+    {
+     "text": "அதே வீட்டுல விருந்தாளி வந்தா, பெரிய பாக்கெட் வாங்குறாங்க.",
+     "offset_s": 3.02,
+     "duration_s": 3.695
+    },
+    {
+     "text": "ஒரே குடும்பம், ஒரே கம்பெனியோட மூணு படிகள்.",
+     "offset_s": 7.015,
+     "duration_s": 3.093
+    },
+    {
+     "text": "இது எங்க கருத்து.",
+     "offset_s": 10.808,
+     "duration_s": 1.378
+    },
+    {
+     "text": "Britannia ஒரே கோதுமையையும் ஒரே சர்க்கரையையும் பல விலை புள்ளிகள்ல விக்குது.",
+     "offset_s": 13.086,
+     "duration_s": 5.402
+    },
+    {
+     "text": "அஞ்சு ரூபாயில சின்னதா, நாற்பதில கிரீம் வச்சு.",
+     "offset_s": 19.388,
+     "duration_s": 3.672
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B24.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c028",
+   "text": "உங்ககிட்ட ஒரு கேள்வி. நீங்க எந்த படியில வாங்குறீங்க? அஞ்சு, பத்து, இல்ல அதுக்கு மேலயா? அது மாறியிருக்கா? கமெண்ட்ல சொல்லுங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c028.wav",
+   "sentences": [
+    {
+     "text": "உங்ககிட்ட ஒரு கேள்வி.",
+     "offset_s": 0.0,
+     "duration_s": 1.397
+    },
+    {
+     "text": "நீங்க எந்த படியில வாங்குறீங்க?",
+     "offset_s": 1.697,
+     "duration_s": 2.067
+    },
+    {
+     "text": "அஞ்சு, பத்து, இல்ல அதுக்கு மேலயா?",
+     "offset_s": 4.064,
+     "duration_s": 2.978
+    },
+    {
+     "text": "அது மாறியிருக்கா?",
+     "offset_s": 7.342,
+     "duration_s": 1.02
+    },
+    {
+     "text": "கமெண்ட்ல சொல்லுங்க.",
+     "offset_s": 8.662,
+     "duration_s": 1.027
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B25.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c029",
+   "text": "யார் எப்போ முந்தினாங்க? மூலங்கள் ஒத்துப்போகல. எடல்வைஸ் ஆய்வு, பிசினஸ் டுடே வழியா, இரண்டாயிரத்து பதிமூணு நிதியாண்டு வாக்குல Britannia முந்துச்சுன்னு சொல்லுது. இன்னொரு பத்திரிகை, இரண்டாயிரத்து பதினைந்து ஏப்ரல்ல, மதிப்புல Britannia இருபத்தெட்டு சதவீதம், Parle இருபத்தேழரைன்னு சொல்லுது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c029.wav",
+   "sentences": [
+    {
+     "text": "யார் எப்போ முந்தினாங்க?",
+     "offset_s": 0.0,
+     "duration_s": 1.591
+    },
+    {
+     "text": "மூலங்கள் ஒத்துப்போகல.",
+     "offset_s": 1.891,
+     "duration_s": 1.503
+    },
+    {
+     "text": "எடல்வைஸ் ஆய்வு, பிசினஸ் டுடே வழியா, இரண்டாயிரத்து பதிமூணு நிதியாண்டு வாக்குல Britannia முந்துச்சுன்னு சொல்லுது.",
+     "offset_s": 3.694,
+     "duration_s": 7.847
+    },
+    {
+     "text": "இன்னொரு பத்திரிகை, இரண்டாயிரத்து பதினைந்து ஏப்ரல்ல, மதிப்புல Britannia இருபத்தெட்டு சதவீதம், Parle இருபத்தேழரைன்னு சொல்லுது.",
+     "offset_s": 11.841,
+     "duration_s": 8.781
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\apr2015.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B26.jpg"
+   },
+   "hf": "apr2015"
+  },
+  {
+   "id": "c030",
+   "text": "அதனால நாங்க இப்படி சொல்றோம்: யார் கணக்கு போடுறாங்கங்கிறதை பொறுத்து, இரண்டாயிரத்து பதிமூணுக்கும் பதினாறுக்கும் இடையில.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c030.wav",
+   "sentences": [
+    {
+     "text": "அதனால நாங்க இப்படி சொல்றோம்: யார் கணக்கு போடுறாங்கங்கிறதை பொறுத்து, இரண்டாயிரத்து பதிமூணுக்கும் பதினாறுக்கும் இடையில.",
+     "offset_s": 0.0,
+     "duration_s": 8.122
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\cross13_16.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B27.jpg"
+   },
+   "hf": "cross13_16"
+  },
+  {
+   "id": "c031",
+   "text": "பிறகு இரண்டாயிரத்து பதினெட்டு நிதியாண்டுல, Britannia முப்பது புள்ளி எட்டு, Parle இருபத்தொன்பது புள்ளி ஒன்று. இது சந்தை பங்கா பதிவான எண். அடிப்படை தெளிவா இல்ல.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c031.wav",
+   "sentences": [
+    {
+     "text": "பிறகு இரண்டாயிரத்து பதினெட்டு நிதியாண்டுல, Britannia முப்பது புள்ளி எட்டு, Parle இருபத்தொன்பது புள்ளி ஒன்று.",
+     "offset_s": 0.0,
+     "duration_s": 7.467
+    },
+    {
+     "text": "இது சந்தை பங்கா பதிவான எண்.",
+     "offset_s": 7.767,
+     "duration_s": 2.218
+    },
+    {
+     "text": "அடிப்படை தெளிவா இல்ல.",
+     "offset_s": 10.285,
+     "duration_s": 1.554
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\fy18share.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B27.jpg"
+   },
+   "hf": "fy18share"
+  },
+  {
+   "id": "c032",
+   "text": "அப்புறம் திருப்பம். இரண்டாயிரத்து இருபத்தொன்றுல Parle சின்ன பிராண்டுகள்கிட்ட இருந்து பங்கை பிடிச்சுது. வடக்குல Parle வலை பலம், ஊரடங்குல திரும்பின புலம்பெயர் தொழிலாளர்கள் ஒரு காரணம்னு பத்திரிகை பார்வை. ஆனா இது நிரந்தர மாற்றம்னு யாரும் உறுதிப்படுத்தல.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c032.wav",
+   "sentences": [
+    {
+     "text": "அப்புறம் திருப்பம்.",
+     "offset_s": 0.0,
+     "duration_s": 1.068
+    },
+    {
+     "text": "இரண்டாயிரத்து இருபத்தொன்றுல Parle சின்ன பிராண்டுகள்கிட்ட இருந்து பங்கை பிடிச்சுது.",
+     "offset_s": 1.968,
+     "duration_s": 5.117
+    },
+    {
+     "text": "வடக்குல Parle வலை பலம், ஊரடங்குல திரும்பின புலம்பெயர் தொழிலாளர்கள் ஒரு காரணம்னு பத்திரிகை பார்வை.",
+     "offset_s": 7.985,
+     "duration_s": 7.199
+    },
+    {
+     "text": "ஆனா இது நிரந்தர மாற்றம்னு யாரும் உறுதிப்படுத்தல.",
+     "offset_s": 16.084,
+     "duration_s": 3.844
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\y2021.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B28.jpg"
+   },
+   "hf": "y2021"
+  },
+  {
+   "id": "c033",
+   "text": "அதனால இந்த போட்டியில ஒரு தெளிவான வெற்றியாளர் இல்ல. இது ஒரு நீண்ட ஓட்டம். இங்க முந்துறதும் பிந்துறதும் மாறிகிட்டே இருக்கும்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c033.wav",
+   "sentences": [
+    {
+     "text": "அதனால இந்த போட்டியில ஒரு தெளிவான வெற்றியாளர் இல்ல.",
+     "offset_s": 0.0,
+     "duration_s": 3.737
+    },
+    {
+     "text": "இது ஒரு நீண்ட ஓட்டம்.",
+     "offset_s": 4.037,
+     "duration_s": 1.452
+    },
+    {
+     "text": "இங்க முந்துறதும் பிந்துறதும் மாறிகிட்டே இருக்கும்.",
+     "offset_s": 5.789,
+     "duration_s": 2.885
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B28.jpg",
+    "darken": 0.05,
+    "bias_x": 0.3,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c034",
+   "text": "இப்போ கதையோட மையம். அஞ்சு ரூபாய். வாடிக்கையாளர் நினைவுல நிக்கிறது கிராம் இல்லை. விலை. அஞ்சு ரூபாய்னு மனசுல பதிஞ்சுடுச்சுன்னா, அது ஒரு பழக்கம். விலையை மாத்தினா பழக்கம் உடையும். எடையை குறைச்சா, யாரும் அவ்வளவு கவனிக்க மாட்டாங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c034.wav",
+   "sentences": [
+    {
+     "text": "இப்போ கதையோட மையம்.",
+     "offset_s": 0.0,
+     "duration_s": 1.527
+    },
+    {
+     "text": "அஞ்சு ரூபாய்.",
+     "offset_s": 1.827,
+     "duration_s": 0.701
+    },
+    {
+     "text": "வாடிக்கையாளர் நினைவுல நிக்கிறது கிராம் இல்லை.",
+     "offset_s": 3.228,
+     "duration_s": 2.998
+    },
+    {
+     "text": "விலை.",
+     "offset_s": 6.526,
+     "duration_s": 0.381
+    },
+    {
+     "text": "அஞ்சு ரூபாய்னு மனசுல பதிஞ்சுடுச்சுன்னா, அது ஒரு பழக்கம்.",
+     "offset_s": 7.207,
+     "duration_s": 4.139
+    },
+    {
+     "text": "விலையை மாத்தினா பழக்கம் உடையும்.",
+     "offset_s": 11.646,
+     "duration_s": 2.141
+    },
+    {
+     "text": "எடையை குறைச்சா, யாரும் அவ்வளவு கவனிக்க மாட்டாங்க.",
+     "offset_s": 14.087,
+     "duration_s": 3.798
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B29.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c035",
+   "text": "இது பதிவான தகவல், ஆதாரங்கள் ஒத்துப்போகல. ஒரு மூலம் சொல்றது: ஆயிரத்து தொள்ளாயிரத்து தொண்ணூற்று நாலுல நான்கு ரூபாய் பாக்கெட் வந்துச்சு, இரண்டாயிரத்து இருபத்தொன்றுல அஞ்சு ரூபாய் ஆச்சு. மத்த மூலங்கள் வேற சொல்லுது. இந்த தேதிகளை நாங்க மதிப்பீடா தான் சொல்றோம்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c035.wav",
+   "sentences": [
+    {
+     "text": "இது பதிவான தகவல், ஆதாரங்கள் ஒத்துப்போகல.",
+     "offset_s": 0.0,
+     "duration_s": 3.393
+    },
+    {
+     "text": "ஒரு மூலம் சொல்றது: ஆயிரத்து தொள்ளாயிரத்து தொண்ணூற்று நாலுல நான்கு ரூபாய் பாக்கெட் வந்துச்சு, இரண்டாயிரத்து இருபத்தொன்றுல அஞ்சு ரூபாய் ஆச்சு.",
+     "offset_s": 3.693,
+     "duration_s": 9.679
+    },
+    {
+     "text": "மத்த மூலங்கள் வேற சொல்லுது.",
+     "offset_s": 13.672,
+     "duration_s": 1.906
+    },
+    {
+     "text": "இந்த தேதிகளை நாங்க மதிப்பீடா தான் சொல்றோம்.",
+     "offset_s": 15.878,
+     "duration_s": 3.036
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\price_4_5.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B30.jpg"
+   },
+   "hf": "price_4_5"
+  },
+  {
+   "id": "c036",
+   "text": "நீங்களே யோசிச்சு பாருங்க. நாளைக்கு கடையில உங்க பழைய அஞ்சு ரூபாய் பாக்கெட் ஆறு ரூபாய்னு பார்த்தா, மனசு ஒரு தடவை நிக்கும். ஆனா பாக்கெட் கொஞ்சம் மெலிஞ்சதை, பெரும்பாலானவங்க கவனிக்கவே மாட்டாங்க. கம்பெனிக்கு இது தெரியும்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c036.wav",
+   "sentences": [
+    {
+     "text": "நீங்களே யோசிச்சு பாருங்க.",
+     "offset_s": 0.0,
+     "duration_s": 1.697
+    },
+    {
+     "text": "நாளைக்கு கடையில உங்க பழைய அஞ்சு ரூபாய் பாக்கெட் ஆறு ரூபாய்னு பார்த்தா, மனசு ஒரு தடவை நிக்கும்.",
+     "offset_s": 1.997,
+     "duration_s": 6.541
+    },
+    {
+     "text": "ஆனா பாக்கெட் கொஞ்சம் மெலிஞ்சதை, பெரும்பாலானவங்க கவனிக்கவே மாட்டாங்க.",
+     "offset_s": 8.838,
+     "duration_s": 4.989
+    },
+    {
+     "text": "கம்பெனிக்கு இது தெரியும்.",
+     "offset_s": 14.127,
+     "duration_s": 1.476
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B31.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c037",
+   "text": "ஆனா அதுக்கு நடுவுல கோதுமை, சர்க்கரை, எண்ணெய், பேக்கிங் விலை ஏறுச்சு. அந்த செலவு எங்கயாவது போயாகணும்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c037.wav",
+   "sentences": [
+    {
+     "text": "ஆனா அதுக்கு நடுவுல கோதுமை, சர்க்கரை, எண்ணெய், பேக்கிங் விலை ஏறுச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 5.565
+    },
+    {
+     "text": "அந்த செலவு எங்கயாவது போயாகணும்.",
+     "offset_s": 5.865,
+     "duration_s": 2.335
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B32.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c038",
+   "text": "ஒரு வலைப்பதிவு மதிப்பீடு: அஞ்சு ரூபாய் பாக்கெட் கிட்டத்தட்ட நூறு கிராம்ல தொடங்கி, இப்போ கிட்டத்தட்ட ஐம்பத்தைந்து கிராமுக்கு வந்திருக்கலாம். இது கம்பெனி வெளியிட்ட எண் இல்லை. இரண்டாம் நிலை மதிப்பீடு மட்டும்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c038.wav",
+   "sentences": [
+    {
+     "text": "ஒரு வலைப்பதிவு மதிப்பீடு: அஞ்சு ரூபாய் பாக்கெட் கிட்டத்தட்ட நூறு கிராம்ல தொடங்கி, இப்போ கிட்டத்தட்ட ஐம்பத்தைந்து கிராமுக்கு வந்திருக்கலாம்.",
+     "offset_s": 0.0,
+     "duration_s": 9.239
+    },
+    {
+     "text": "இது கம்பெனி வெளியிட்ட எண் இல்லை.",
+     "offset_s": 9.539,
+     "duration_s": 2.242
+    },
+    {
+     "text": "இரண்டாம் நிலை மதிப்பீடு மட்டும்.",
+     "offset_s": 12.081,
+     "duration_s": 1.981
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\grams100_55.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B33.jpg"
+   },
+   "hf": "grams100_55"
+  },
+  {
+   "id": "c039",
+   "text": "ஆனா ஆவணத்துல ஒண்ணு இருக்கு. இரண்டாயிரத்து பதினெட்டுல Parle-ஓட மூத்த அதிகாரி பத்திரிகையில சொன்னார்: பத்து ரூபாய்க்கு கீழான பாக்கெட்டுகள்ல விலையை ஏத்தாம, பிஸ்கட் எண்ணிக்கையை குறைக்கிறோம், பெரும்பாலும் ஒண்ணு. ரெண்டு ரூபாய் பாக்கெட்ல ஒரு பிஸ்கட்டை குறைச்சா, விற்பனை முப்பது முதல் ஐம்பது சதவீதம் வரை பாதிக்கலாம்னும் சொன்னார்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c039.wav",
+   "sentences": [
+    {
+     "text": "ஆனா ஆவணத்துல ஒண்ணு இருக்கு.",
+     "offset_s": 0.0,
+     "duration_s": 2.186
+    },
+    {
+     "text": "இரண்டாயிரத்து பதினெட்டுல Parle-ஓட மூத்த அதிகாரி பத்திரிகையில சொன்னார்: பத்து ரூபாய்க்கு கீழான பாக்கெட்டுகள்ல விலையை ஏத்தாம, பிஸ்கட் எண்ணிக்கையை குறைக்கிறோம், பெரும்பாலும் ஒண்ணு.",
+     "offset_s": 3.086,
+     "duration_s": 12.659
+    },
+    {
+     "text": "ரெண்டு ரூபாய் பாக்கெட்ல ஒரு பிஸ்கட்டை குறைச்சா, விற்பனை முப்பது முதல் ஐம்பது சதவீதம் வரை பாதிக்கலாம்னும் சொன்னார்.",
+     "offset_s": 16.645,
+     "duration_s": 7.936
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\sales_hit50.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B34.jpg"
+   },
+   "hf": "sales_hit50"
+  },
+  {
+   "id": "c040",
+   "text": "நியாயமா பார்த்தா, செலவு ஏறும்போது விலை புள்ளியை காப்பாத்த ஒரு மக்கள் பிராண்டுக்கு இதுதான் வழி. ஆனா இது மறைமுக விலை உயர்வும் கூட. இரண்டாயிரத்து இருபத்திரண்டு ஒரு பத்திரிகை அறிக்கை, பத்து ரூபாய்க்கு கீழான பாக்கெட்டுகள்ல இது ஏழு, எட்டு சதவீத உயர்வுக்கு சமம்னு சொல்லுது. அது ஒரே அறிக்கை.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c040.wav",
+   "sentences": [
+    {
+     "text": "நியாயமா பார்த்தா, செலவு ஏறும்போது விலை புள்ளியை காப்பாத்த ஒரு மக்கள் பிராண்டுக்கு இதுதான் வழி.",
+     "offset_s": 0.0,
+     "duration_s": 6.66
+    },
+    {
+     "text": "ஆனா இது மறைமுக விலை உயர்வும் கூட.",
+     "offset_s": 6.96,
+     "duration_s": 2.825
+    },
+    {
+     "text": "இரண்டாயிரத்து இருபத்திரண்டு ஒரு பத்திரிகை அறிக்கை, பத்து ரூபாய்க்கு கீழான பாக்கெட்டுகள்ல இது ஏழு, எட்டு சதவீத உயர்வுக்கு சமம்னு சொல்லுது.",
+     "offset_s": 10.085,
+     "duration_s": 9.621
+    },
+    {
+     "text": "அது ஒரே அறிக்கை.",
+     "offset_s": 20.006,
+     "duration_s": 1.238
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\indirect8.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B36.jpg"
+   },
+   "hf": "indirect8"
+  },
+  {
+   "id": "c041",
+   "text": "இதை ஷ்ரிங்க்ஃப்ளேஷன்னு சொல்லலாம். அதே விலை, குறைவான பிஸ்கட். இது Parle மட்டும் இல்லை. அஞ்சு ரூபாய் பாக்கெட் வித்த Britannia உட்பட எல்லாரும் இதே கருவிகளை பயன்படுத்துவாங்க. பல துறைகள்ல இருக்கிற பழக்கம்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c041.wav",
+   "sentences": [
+    {
+     "text": "இதை ஷ்ரிங்க்ஃப்ளேஷன்னு சொல்லலாம்.",
+     "offset_s": 0.0,
+     "duration_s": 1.822
+    },
+    {
+     "text": "அதே விலை, குறைவான பிஸ்கட்.",
+     "offset_s": 2.122,
+     "duration_s": 1.874
+    },
+    {
+     "text": "இது Parle மட்டும் இல்லை.",
+     "offset_s": 4.296,
+     "duration_s": 1.434
+    },
+    {
+     "text": "அஞ்சு ரூபாய் பாக்கெட் வித்த Britannia உட்பட எல்லாரும் இதே கருவிகளை பயன்படுத்துவாங்க.",
+     "offset_s": 6.03,
+     "duration_s": 5.401
+    },
+    {
+     "text": "பல துறைகள்ல இருக்கிற பழக்கம்.",
+     "offset_s": 11.731,
+     "duration_s": 1.994
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B37.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c042",
+   "text": "உங்க பாக்கெட் கடைக்கு போகலைன்னா, எந்த விலையும் பயன்படாது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c042.wav",
+   "sentences": [
+    {
+     "text": "உங்க பாக்கெட் கடைக்கு போகலைன்னா, எந்த விலையும் பயன்படாது.",
+     "offset_s": 0.0,
+     "duration_s": 4.062
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B38.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c043",
+   "text": "Britannia நிர்வாகம் அழைப்புல சொன்னது: இரண்டாயிரத்து இருபத்தைந்து மார்ச்சில நேரடியா அடையுற கடைகள் கிட்டத்தட்ட இருபத்தெட்டு லட்சத்து எழுபதாயிரம். முந்தின வருஷம் இருபத்தேழு லட்சத்து தொண்ணூறாயிரம்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c043.wav",
+   "sentences": [
+    {
+     "text": "Britannia நிர்வாகம் அழைப்புல சொன்னது: இரண்டாயிரத்து இருபத்தைந்து மார்ச்சில நேரடியா அடையுற கடைகள் கிட்டத்தட்ட இருபத்தெட்டு லட்சத்து எழுபதாயிரம்.",
+     "offset_s": 0.0,
+     "duration_s": 9.61
+    },
+    {
+     "text": "முந்தின வருஷம் இருபத்தேழு லட்சத்து தொண்ணூறாயிரம்.",
+     "offset_s": 9.91,
+     "duration_s": 3.036
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\outlets_b.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B38.jpg"
+   },
+   "hf": "outlets_b"
+  },
+  {
+   "id": "c044",
+   "text": "Parle பத்தி, இரண்டாயிரத்து இருபத்தொன்று தரகு நிறுவன குறிப்பு: நேரடியா அடையுறது முப்பத்தைந்து லட்சம் கடைகள், அதுல பாதி கிராமப்புறம். ஆனா இது வேற வருஷம், வேற மூலம். தெளிவான இன்றைய ஒப்பீடு இல்லை.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c044.wav",
+   "sentences": [
+    {
+     "text": "Parle பத்தி, இரண்டாயிரத்து இருபத்தொன்று தரகு நிறுவன குறிப்பு: நேரடியா அடையுறது முப்பத்தைந்து லட்சம் கடைகள், அதுல பாதி கிராமப்புறம்.",
+     "offset_s": 0.0,
+     "duration_s": 9.579
+    },
+    {
+     "text": "ஆனா இது வேற வருஷம், வேற மூலம்.",
+     "offset_s": 9.879,
+     "duration_s": 2.588
+    },
+    {
+     "text": "தெளிவான இன்றைய ஒப்பீடு இல்லை.",
+     "offset_s": 12.767,
+     "duration_s": 1.974
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\outlets_p.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B39.jpg"
+   },
+   "hf": "outlets_p"
+  },
+  {
+   "id": "c045",
+   "text": "ஏணியில மேல இருந்த Britannia, கிராமங்களை தேடி வருது. அடுத்த மூணு நாலு வருஷத்துல கிராமப்புற விற்பனையை ஐம்பது சதவீதத்துக்கு கொண்டு போற இலக்கை சொல்லியிருக்காங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c045.wav",
+   "sentences": [
+    {
+     "text": "ஏணியில மேல இருந்த Britannia, கிராமங்களை தேடி வருது.",
+     "offset_s": 0.0,
+     "duration_s": 4.251
+    },
+    {
+     "text": "அடுத்த மூணு நாலு வருஷத்துல கிராமப்புற விற்பனையை ஐம்பது சதவீதத்துக்கு கொண்டு போற இலக்கை சொல்லியிருக்காங்க.",
+     "offset_s": 5.151,
+     "duration_s": 8.041
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\rural50.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B40.jpg"
+   },
+   "hf": "rural50"
+  },
+  {
+   "id": "c046",
+   "text": "நம்ம ஊர். உறுதியா தெரிஞ்ச மூணு விஷயம் மட்டும். ஒண்ணு. இரண்டாயிரத்து இருபது அக்டோபர்ல Britannia நிர்வாக இயக்குனர், தமிழ்நாடு தங்களோட மிகப்பெரிய, முக்கியமான சந்தைகள்ல ஒண்ணுன்னு சொன்னார்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c046.wav",
+   "sentences": [
+    {
+     "text": "நம்ம ஊர்.",
+     "offset_s": 0.0,
+     "duration_s": 0.737
+    },
+    {
+     "text": "உறுதியா தெரிஞ்ச மூணு விஷயம் மட்டும்.",
+     "offset_s": 1.037,
+     "duration_s": 2.18
+    },
+    {
+     "text": "ஒண்ணு.",
+     "offset_s": 3.917,
+     "duration_s": 0.381
+    },
+    {
+     "text": "இரண்டாயிரத்து இருபது அக்டோபர்ல Britannia நிர்வாக இயக்குனர், தமிழ்நாடு தங்களோட மிகப்பெரிய, முக்கியமான சந்தைகள்ல ஒண்ணுன்னு சொன்னார்.",
+     "offset_s": 4.598,
+     "duration_s": 9.025
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B41.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c047",
+   "text": "ரெண்டு. அதே மாசம் தமிழ்நாடு அரசோட ஒப்பந்தம். ஏழு வருஷத்துல ஐநூற்று ஐம்பது கோடி ரூபாய் முதலீடு, எண்பத்தைந்து ஏக்கர்ல தின்பண்டங்கள் ஆலை, ஆயிரத்துக்கு மேல வேலைகள். ஆலை எங்கன்னு அந்த செய்தியில இல்ல, அதனால நாங்களும் சொல்லல.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c047.wav",
+   "sentences": [
+    {
+     "text": "ரெண்டு.",
+     "offset_s": 0.0,
+     "duration_s": 0.422
+    },
+    {
+     "text": "அதே மாசம் தமிழ்நாடு அரசோட ஒப்பந்தம்.",
+     "offset_s": 0.722,
+     "duration_s": 2.905
+    },
+    {
+     "text": "ஏழு வருஷத்துல ஐநூற்று ஐம்பது கோடி ரூபாய் முதலீடு, எண்பத்தைந்து ஏக்கர்ல தின்பண்டங்கள் ஆலை, ஆயிரத்துக்கு மேல வேலைகள்.",
+     "offset_s": 3.927,
+     "duration_s": 8.426
+    },
+    {
+     "text": "ஆலை எங்கன்னு அந்த செய்தியில இல்ல, அதனால நாங்களும் சொல்லல.",
+     "offset_s": 12.653,
+     "duration_s": 4.478
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\tn550.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B42.jpg"
+   },
+   "hf": "tn550"
+  },
+  {
+   "id": "c048",
+   "text": "மூணு. ஆயிரத்து தொள்ளாயிரத்து எழுபத்தாறுல ரொட்டி கல்கத்தாவுலயும் சென்னையிலயும் அறிமுகமானதா கம்பெனி கால அட்டவணை சொல்லுது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c048.wav",
+   "sentences": [
+    {
+     "text": "மூணு.",
+     "offset_s": 0.0,
+     "duration_s": 0.462
+    },
+    {
+     "text": "ஆயிரத்து தொள்ளாயிரத்து எழுபத்தாறுல ரொட்டி கல்கத்தாவுலயும் சென்னையிலயும் அறிமுகமானதா கம்பெனி கால அட்டவணை சொல்லுது.",
+     "offset_s": 0.762,
+     "duration_s": 8.082
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B43.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c049",
+   "text": "இப்போ புதிரை உடைக்கலாம். இங்க இரண்டு ஸ்கோர்போர்டு. வேல்யூ, ரூபாய் கணக்குல, Britannia முன்னாடி. இரண்டாயிரத்து இருபத்தைந்தாம் நிதியாண்டுல வித்தியாசம் கிட்டத்தட்ட இரண்டாயிரத்து நானூறு கோடி ரூபாய்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c049.wav",
+   "sentences": [
+    {
+     "text": "இப்போ புதிரை உடைக்கலாம்.",
+     "offset_s": 0.0,
+     "duration_s": 1.607
+    },
+    {
+     "text": "இங்க இரண்டு ஸ்கோர்போர்டு.",
+     "offset_s": 1.907,
+     "duration_s": 1.481
+    },
+    {
+     "text": "வேல்யூ, ரூபாய் கணக்குல, Britannia முன்னாடி.",
+     "offset_s": 4.088,
+     "duration_s": 3.57
+    },
+    {
+     "text": "இரண்டாயிரத்து இருபத்தைந்தாம் நிதியாண்டுல வித்தியாசம் கிட்டத்தட்ட இரண்டாயிரத்து நானூறு கோடி ரூபாய்.",
+     "offset_s": 7.958,
+     "duration_s": 5.938
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B44.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c050",
+   "text": "வால்யூம், பாக்கெட் கணக்குல, Parle தன்னை முன்னாடின்னு சொல்லுது. ஆனா அது பழைய மதிப்பீடுகள் மேல நிக்கிற கூற்று. ஒரு பழைய பத்திரிகை தகவல்படி வருஷத்துக்கு கிட்டத்தட்ட பன்னிரண்டு லட்சம் டன். இன்னைக்கு வெளியே இருந்து யாரும் சரிபார்க்க முடியாது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c050.wav",
+   "sentences": [
+    {
+     "text": "வால்யூம், பாக்கெட் கணக்குல, Parle தன்னை முன்னாடின்னு சொல்லுது.",
+     "offset_s": 0.0,
+     "duration_s": 4.466
+    },
+    {
+     "text": "ஆனா அது பழைய மதிப்பீடுகள் மேல நிக்கிற கூற்று.",
+     "offset_s": 4.766,
+     "duration_s": 3.357
+    },
+    {
+     "text": "ஒரு பழைய பத்திரிகை தகவல்படி வருஷத்துக்கு கிட்டத்தட்ட பன்னிரண்டு லட்சம் டன்.",
+     "offset_s": 8.423,
+     "duration_s": 4.805
+    },
+    {
+     "text": "இன்னைக்கு வெளியே இருந்து யாரும் சரிபார்க்க முடியாது.",
+     "offset_s": 13.528,
+     "duration_s": 3.293
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\vol12.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B44.jpg"
+   },
+   "hf": "vol12"
+  },
+  {
+   "id": "c051",
+   "text": "இது எங்க கருத்து: ரகசியம் இதுதான். Parle ஒரு விலையை காப்பாத்துச்சு. Britannia ஒரு ஏணியை கட்டுச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c051.wav",
+   "sentences": [
+    {
+     "text": "இது எங்க கருத்து: ரகசியம் இதுதான்.",
+     "offset_s": 0.0,
+     "duration_s": 2.729
+    },
+    {
+     "text": "Parle ஒரு விலையை காப்பாத்துச்சு.",
+     "offset_s": 3.629,
+     "duration_s": 2.175
+    },
+    {
+     "text": "Britannia ஒரு ஏணியை கட்டுச்சு.",
+     "offset_s": 6.704,
+     "duration_s": 2.28
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B45.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c052",
+   "text": "அதை ஒரு பாக்கெட்டுல பாருங்க. அஞ்சு ரூபாய் படியில நிக்கிற கம்பெனிக்கு, ஒவ்வொரு பாக்கெட்டும் சின்ன தொகை. செலவு ஏறினா, அந்த சின்ன தொகையில இருந்துதான் அது மறையணும். ஏணி கட்டினவங்களுக்கு, மேல் படி பாக்கெட்டுகள் அந்த அழுத்தத்தை தாங்கும்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c052.wav",
+   "sentences": [
+    {
+     "text": "அதை ஒரு பாக்கெட்டுல பாருங்க.",
+     "offset_s": 0.0,
+     "duration_s": 1.869
+    },
+    {
+     "text": "அஞ்சு ரூபாய் படியில நிக்கிற கம்பெனிக்கு, ஒவ்வொரு பாக்கெட்டும் சின்ன தொகை.",
+     "offset_s": 2.169,
+     "duration_s": 4.578
+    },
+    {
+     "text": "செலவு ஏறினா, அந்த சின்ன தொகையில இருந்துதான் அது மறையணும்.",
+     "offset_s": 7.047,
+     "duration_s": 4.096
+    },
+    {
+     "text": "ஏணி கட்டினவங்களுக்கு, மேல் படி பாக்கெட்டுகள் அந்த அழுத்தத்தை தாங்கும்.",
+     "offset_s": 11.443,
+     "duration_s": 4.475
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B46.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c053",
+   "text": "ஒரு விலையை காப்பாத்துறது பெரிய பலம். ஆனா செலவு ஏறும்போது அழுத்தம் கூடும். இரண்டாயிரத்து இருபத்தைந்துல Parle வருமானம் எட்டரை சதவீதம் ஏறுச்சு. ஆனா கம்பெனி தாக்கல் படி லாபம் முப்பத்தொன்பது சதவீதம் குறைஞ்சு, கிட்டத்தட்ட தொள்ளாயிரத்து எண்பது கோடி. Britannia லாபம் கிட்டத்தட்ட இரண்டாயிரத்து நூற்று எண்பது கோடி.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c053.wav",
+   "sentences": [
+    {
+     "text": "ஒரு விலையை காப்பாத்துறது பெரிய பலம்.",
+     "offset_s": 0.0,
+     "duration_s": 2.359
+    },
+    {
+     "text": "ஆனா செலவு ஏறும்போது அழுத்தம் கூடும்.",
+     "offset_s": 2.659,
+     "duration_s": 2.549
+    },
+    {
+     "text": "இரண்டாயிரத்து இருபத்தைந்துல Parle வருமானம் எட்டரை சதவீதம் ஏறுச்சு.",
+     "offset_s": 5.508,
+     "duration_s": 4.375
+    },
+    {
+     "text": "ஆனா கம்பெனி தாக்கல் படி லாபம் முப்பத்தொன்பது சதவீதம் குறைஞ்சு, கிட்டத்தட்ட தொள்ளாயிரத்து எண்பது கோடி.",
+     "offset_s": 10.183,
+     "duration_s": 7.016
+    },
+    {
+     "text": "Britannia லாபம் கிட்டத்தட்ட இரண்டாயிரத்து நூற்று எண்பது கோடி.",
+     "offset_s": 17.499,
+     "duration_s": 4.031
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\render\\hf\\profit25.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B46.jpg"
+   },
+   "hf": "profit25"
+  },
+  {
+   "id": "c054",
+   "text": "இதுல வரம்பும் இருக்கு. நாங்க ஒருங்கிணைந்த கணக்கும் துணை நிறுவன கணக்கும் ஒப்பிடுறோம். அதனால எங்க முடிவு: ரெண்டு பேருமே தாங்க வடிவமைச்ச ஸ்கோர்போர்டுல முன்னாடி இருக்காங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c054.wav",
+   "sentences": [
+    {
+     "text": "இதுல வரம்பும் இருக்கு.",
+     "offset_s": 0.0,
+     "duration_s": 1.282
+    },
+    {
+     "text": "நாங்க ஒருங்கிணைந்த கணக்கும் துணை நிறுவன கணக்கும் ஒப்பிடுறோம்.",
+     "offset_s": 1.582,
+     "duration_s": 3.942
+    },
+    {
+     "text": "அதனால எங்க முடிவு: ரெண்டு பேருமே தாங்க வடிவமைச்ச ஸ்கோர்போர்டுல முன்னாடி இருக்காங்க.",
+     "offset_s": 5.824,
+     "duration_s": 5.896
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B47.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c055",
+   "text": "மூணு பாடங்கள். ஒண்ணு, விலை புள்ளி ஒரு நினைவு. வாடிக்கையாளர் கிராமை மறப்பான், அஞ்சு ரூபாயை மறக்க மாட்டான். ரெண்டு, ஒரு படியை விட ஒரு ஏணி அதிக ரூபாய் தரும், ஆனா கவனம் சிதறும். மூணு, கிராம்தான் மறைஞ்ச விலை. அடுத்த தடவை பாக்கெட்டோட எடையை பாருங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c055.wav",
+   "sentences": [
+    {
+     "text": "மூணு பாடங்கள்.",
+     "offset_s": 0.0,
+     "duration_s": 0.952
+    },
+    {
+     "text": "ஒண்ணு, விலை புள்ளி ஒரு நினைவு.",
+     "offset_s": 1.252,
+     "duration_s": 2.327
+    },
+    {
+     "text": "வாடிக்கையாளர் கிராமை மறப்பான், அஞ்சு ரூபாயை மறக்க மாட்டான்.",
+     "offset_s": 3.879,
+     "duration_s": 4.185
+    },
+    {
+     "text": "ரெண்டு, ஒரு படியை விட ஒரு ஏணி அதிக ரூபாய் தரும், ஆனா கவனம் சிதறும்.",
+     "offset_s": 8.364,
+     "duration_s": 5.306
+    },
+    {
+     "text": "மூணு, கிராம்தான் மறைஞ்ச விலை.",
+     "offset_s": 13.97,
+     "duration_s": 2.142
+    },
+    {
+     "text": "அடுத்த தடவை பாக்கெட்டோட எடையை பாருங்க.",
+     "offset_s": 16.412,
+     "duration_s": 2.815
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B48.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c056",
+   "text": "ஒரு பிஸ்கட் பாக்கெட்டுக்குள்ள, விலை, எடை, கடை, கிராமம், எல்லாமே ஒரு கணக்கு. நீங்க வாங்குற அஞ்சு ரூபாய்க்குள்ள, ஒரு முழு தொழில் உத்தி ஒளிஞ்சிருக்கு. அடுத்த தடவை கடையில நிக்கும்போது, எந்த படி உங்களோடதுன்னு யோசிங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c056.wav",
+   "sentences": [
+    {
+     "text": "ஒரு பிஸ்கட் பாக்கெட்டுக்குள்ள, விலை, எடை, கடை, கிராமம், எல்லாமே ஒரு கணக்கு.",
+     "offset_s": 0.0,
+     "duration_s": 6.538
+    },
+    {
+     "text": "நீங்க வாங்குற அஞ்சு ரூபாய்க்குள்ள, ஒரு முழு தொழில் உத்தி ஒளிஞ்சிருக்கு.",
+     "offset_s": 6.838,
+     "duration_s": 4.73
+    },
+    {
+     "text": "அடுத்த தடவை கடையில நிக்கும்போது, எந்த படி உங்களோடதுன்னு யோசிங்க.",
+     "offset_s": 11.868,
+     "duration_s": 4.754
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B49.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c057",
+   "text": "ரூபாய் அஞ்சு பாக்கெட்டில் இன்னும் என்ன வாங்குறீங்க? கமெண்ட்ல சொல்லுங்க. பார்த்ததுக்கு நன்றி.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep08-britannia\\audio\\cues\\c057.wav",
+   "sentences": [
+    {
+     "text": "ரூபாய் அஞ்சு பாக்கெட்டில் இன்னும் என்ன வாங்குறீங்க?",
+     "offset_s": 0.0,
+     "duration_s": 3.192
+    },
+    {
+     "text": "கமெண்ட்ல சொல்லுங்க.",
+     "offset_s": 4.092,
+     "duration_s": 1.107
+    },
+    {
+     "text": "பார்த்ததுக்கு நன்றி.",
+     "offset_s": 6.099,
+     "duration_s": 1.312
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep08-britannia\\flow\\B50.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  }
+ ]
+}

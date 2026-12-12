@@ -1,0 +1,33 @@
+{
+  "slug": "vbt-ch05-short",
+  "title": "இமைக்காமல் பார் | விக்யான பைரவ தந்திரம் Shorts",
+  "description": "கண் இமைக்காமல் திறந்த வானை நோக்கும் திருஷ்டி தியான வழிமுறை -- 60 வினாடிகளில். முழு வீடியோ: பாகம் 5.",
+  "source": "Osho's 'Vigyan Bhairav Tantra / The Book of the Secrets' discourse -- condensed from this channel's own vbt-ch05 narration (itself a paraphrase/adaptation, not a translation).",
+  "format": "short",
+  "tags": ["ஓஷோ", "விக்யான பைரவ தந்திரம்", "Shorts", "திருஷ்டி தியானம்", "gazing meditation", "மன விழிப்பு"],
+  "music": "music/spiritual_pad.mp3",
+  "music_credit": "Original ambient pad, generated for this channel -- no external source.",
+  "photo_credits": [
+    "Osho Rajneesh 2 & 3 (1972 discourse) -- Jayendra Lashkari, via Wikimedia Commons, CC BY-SA 3.0",
+    "All non-Osho background/atmosphere scenes -- AI-generated (FLUX.1-dev, run locally), no real identifiable people depicted"
+  ],
+  "thumbnail": {
+    "image": "assets/images/osho_discourse_1972_b.jpg",
+    "text": "இமைக்காமல் பார்!",
+    "kicker": "மன விழிப்புணர்வு"
+  },
+  "cues": [
+    {"id": "c00", "text": "கண் இமைக்காமல் வானை பார். பார்வை தீருகிறபோது, பார்ப்பவன் தெரிகிறான்.",
+     "visual": {"kind": "chapter", "bg": "assets/images/gen_open_sky_dawn.png"}},
+    {"id": "c01", "text": "மேகங்கள் இல்லாத ஒரு வானத்தை பார். கண் இமைக்காமல், அசையாமல், வெறும் பார்.",
+     "visual": {"kind": "portrait", "src": "assets/images/osho_discourse_1972_b.jpg"}},
+    {"id": "c02", "text": "பார்வை நிலைக்கும்போது, மனமும் நிலைக்கிறது.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_starfield_ridge.png"}},
+    {"id": "c03", "text": "அமைதியாக உட்காரு, முதுகு நேராக. முன்னால் ஒரு தொலைவான புள்ளியை தேர்ந்தெடு.",
+     "visual": {"kind": "bg", "src": "assets/images/gen_temple_ridge_distant.png"}},
+    {"id": "c04", "text": "ஒரு மெழுகுவர்த்தி சுடரை பார்ப்பதும் இதே பயிற்சிதான், பழைய காலத்தில் பலர் பயன்படுத்திய வழி.",
+     "visual": {"kind": "bg", "src": "assets/images/gen_candle_flame.png"}},
+    {"id": "c05", "text": "முழு வீடியோ கீழே -- இப்போது பாருங்கள்.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_open_sky_dawn.png"}}
+  ]
+}

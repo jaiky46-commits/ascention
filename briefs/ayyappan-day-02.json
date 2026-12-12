@@ -1,0 +1,476 @@
+{
+  "slug": "ayyappan-day-02",
+  "config": "config_doc.json",
+  "title": "மகிஷியின் வரம் — ஐயப்பன் பிறக்கக் காரணம் | Ayyappan Story Day 2 | Sabarimala",
+  "description": "",
+  "music": "music/ayyappan-01_bed.wav",
+  "music_duck": true,
+  "source": "Ayyappa traditions of Kerala and Tamil Nadu; versions differ and are labelled on screen.",
+  "tags": [
+    "ஐயப்பன்",
+    "மகிஷியின் வரம் — ஐயப்பன் பிறக்கக் காரணம்",
+    "Sabarimala",
+    "Lord Ayyappa",
+    "Swamiye Saranam Ayyappa"
+  ],
+  "photo_credits": [
+    "AI-generated Thanjavur-style paintings (Google Flow)."
+  ],
+  "start_bumper": false,
+  "mid_intro": {
+    "after_cue": "l15",
+    "src": "assets/brand/ascension_bumper.mp4"
+  },
+  "thumbnail": {
+    "image": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_golden_light_crack_9d01a484.jpg",
+    "text": "யாரும் கொல்ல முடியாது?!"
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "\"என்னை யாராலும் கொல்ல முடியாது!\" அந்தக் குரல் காடு முழுவதும் எதிரொலித்தது.",
+      "en": "\"No one can ever kill me!\" That voice echoed through the whole forest.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Demoness_laughing_in_dark_forest_71888db9.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "ஒரு அரக்கி இப்படிச் சொன்னாள். அவள் பெயர் மகிஷி. அவளுக்கு அன்று உலகமே சிறியதாகத் தெரிந்தது.",
+      "en": "A demoness said this. Her name was Mahishi. That day the whole world looked small to her.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Demoness_standing_on_mountain_top_53f77cb5.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "மகிஷம் என்றால் எருமை. அதனால் அவள் எருமைத் தலையுடன் சித்தரிக்கப்படுகிறாள். அவள் உடலும் முகமும் அச்சம் தரும் வடிவம்.",
+      "en": "Mahisham means buffalo, which is why she is painted with a buffalo's head. Her body and face were a fearful sight.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_standing_before_ruined_t…_581a5698.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l03",
+      "text": "துர்க்கை, மகிஷாசுரனை வதம் செய்த கதை உங்களுக்குத் தெரிந்திருக்கும். அந்தக் கதையை இன்றும் நவராத்திரியில் நினைக்கிறோம்.",
+      "en": "You may know the tale of Durga slaying Mahishasura. We still remember that tale every Navaratri.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Goddess_Durga_defeating_buffalo_…_f2c8fc92.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l04",
+      "text": "புராணக் கதைகள், மகிஷி அவனுடைய சகோதரி என்கின்றன. தன் கண் முன்னே தன் சகோதரன் வீழ்வதைக் கண்டாள்.",
+      "en": "The Puranic tales say Mahishi was his sister. [Purana] She saw her brother fall before her very eyes.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_watching_brother_fall_543e140f.jpg",
+        "darken": 0.0
+      },
+      "tag": "புராணம்"
+    },
+    {
+      "id": "l05",
+      "text": "சகோதரனின் மரணம் அவள் மனதில் பழிவெறியை எரியவிட்டது. அந்தக் கோபத்துக்கு ஒரே மருந்து, பழி.",
+      "en": "Her brother's death set a fire of revenge in her heart. For that rage, there was only one medicine: revenge.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_clenching_fists_over_crown_f8feaa32.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "பழிவாங்க வேண்டுமானால், அவளுக்கு வலிமை வேண்டும். ஆனால் அவளிடம் ஆயுதம் இருந்தது, வெல்லும் சக்தி இல்லை.",
+      "en": "To take revenge, she needed power. She had weapons, but not the power to win.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_walking_into_forest_4d4a082e.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "அதனால் அவள் கடுந்தவம் தொடங்கினாள். அவள் மனதில் பக்தி இல்லை, ஆனால் உறுதி இருந்தது.",
+      "en": "So she began a fierce penance. There was no devotion in her heart, but there was resolve.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_meditating_in_ring_of_d75196ba.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l08",
+      "text": "ஆண்டுகள் கடந்தன. உணவு இல்லை. உறக்கம் இல்லை. மழை பெய்தது. வெயில் எரித்தது. அவள் அசையவில்லை.",
+      "en": "Years passed. No food, no sleep. Rain fell. The sun scorched. She did not move.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_meditating_through_passi…_ae554a62.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l09",
+      "text": "பிரம்மா தோன்றினார். \"என்ன வரம் வேண்டும்?\" அவள் தவத்தின் வெப்பம் வானம் வரை எட்டியது.",
+      "en": "Brahma appeared. \"What boon do you want?\" The heat of her penance reached the sky.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Four-faced_Brahma_appearing_abov…_ee895264.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "அவள் மிகக் கவனமாகக் கேட்டாள். ஒவ்வொரு சொல்லையும் அவள் முன்பே திட்டமிட்டிருந்தாள்.",
+      "en": "She asked, very carefully. She had planned every word beforehand.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_bowing_with_scroll_condi…_e70fa862.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l11",
+      "text": "\"என்னை யாரும் கொல்லக் கூடாது.\" அவர் சொன்னது, உலகின் மாறாத விதி.",
+      "en": "\"No one may kill me.\" What he said is the unchanging law of the world.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Brahma_granting_boon_to_Mahishi_0639b64e.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l12",
+      "text": "பிரம்மா மறுத்தார். \"பிறந்தவர் இறக்க வேண்டும்.\" அவள் மனம் சற்றும் தளரவில்லை.",
+      "en": "Brahma refused. \"Whoever is born must die.\" Her mind did not waver for a moment.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_hesitating_and_narrowing…_061c1aab.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l13",
+      "text": "அவள் யோசித்தாள். சிவன் ஒரு ஆண். விஷ்ணுவும் ஆண். அந்தக் கணக்கு அவளுக்கு மிகவும் பிடித்தது.",
+      "en": "She thought: Shiva is male. Vishnu is male too. She loved that calculation.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_thinking_about_Shiva_Vishnu_ad561203.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l14",
+      "text": "இருவருக்கும் எப்படிக் குழந்தை பிறக்கும்? நடக்கவே நடக்காது! அந்த ஒரு வாக்கியத்தில், அவளுடைய அகங்காரம் முழுவதும் தெரிந்தது.",
+      "en": "How could two of them ever have a child? It could never happen! In that one sentence her whole arrogance showed.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Shiva_and_Vishnu_thought-cloud_4c5ff763.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l15",
+      "text": "\"எனக்கு மரணம், சிவனுக்கும் விஷ்ணுவுக்கும் பிறந்த மகனால் மட்டுமே வர வேண்டும்!\" அவள் நினைத்தாள்: இது உலகின் மிகப் பாதுகாப்பான வரம்.",
+      "en": "\"Let my death come only from a son born to Shiva and Vishnu!\" She thought: this is the safest boon in the world.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_speaking_before_Brahma_afbce71c.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l16",
+      "text": "\"அப்படியே ஆகட்டும்,\" என்றார் பிரம்மா. அந்த ஒரு சொல்லில் அவள் விதி எழுதப்பட்டது.",
+      "en": "\"So be it,\" said Brahma. In that one word, her fate was written.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Brahma_blessing_Mahishi_0db53b15.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l17",
+      "text": "அவளுக்கு அது அழியாத வரம்! பிரம்மா வரம் தந்தார், ஆனால் அதன் முடிவும் அவருக்குத் தெரிந்திருக்கும்.",
+      "en": "To her, it was an immortal boon! Brahma gave the boon, yet he surely knew its end.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_leaping_in_joy_painting_1033b3b7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l18",
+      "text": "வரம் பெற்ற மறுநாளே, அவளுடைய அட்டகாசம் தொடங்கியது. அன்றிலிருந்து அவளுக்கு அச்சம் என்பதே இல்லை.",
+      "en": "The day after the boon, her terror began. From that day, she knew no fear.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_army_marching_through_vi…_09e08c16.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l19",
+      "text": "கோயில்கள் எரிந்தன. முனிவர்கள் யாகம் செய்ய முடியவில்லை. ஊர்கள் அழிந்தன. மக்கள் அழுதார்கள்.",
+      "en": "Temples burned. Sages could not perform their rites. Towns fell. People wept.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Sages_escaping_burning_temple_b524f175.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "பூமியோடு நிற்கவில்லை. அவள் விண்ணுலகையும் தாக்கினாள். பயந்த மக்கள் வீடுகளை விட்டு ஓடினார்கள்.",
+      "en": "She did not stop at earth. She attacked the heavens too. Frightened people fled their homes.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_army_climbing_toward_hea…_15d4afe7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "இந்திரனும் தேவர்களும் பின்வாங்கினார்கள். வானத்தில் அவளுடைய கோஷம் எதிரொலித்தது.",
+      "en": "Indra and the devas retreated. Her war cry echoed in the sky.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Indra_retreating_from_dark_army_30c49725.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l22",
+      "text": "தேவலோகமே நடுங்கியது. அவர்கள் எங்கே போவார்கள்? யாரிடம் போவார்கள்?",
+      "en": "The world of the gods trembled. Where would they go? To whom?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Devas_running_through_golden_gate_76f5b80e.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l23",
+      "text": "\"இவளை யாராலும் அழிக்க முடியாதா?\" என்று அழுதார்கள். தேவர்கள் தங்கள் வீட்டையே இழந்தார்கள்.",
+      "en": "\"Can no one destroy her?\" they cried. The gods lost even their own home.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Gods_and_sages_kneeling_in_64fee03d.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "ஒரு முனிவர் மெதுவாகச் சொன்னார்: \"வரத்தில் ஒரு வழி இருக்கிறது.\" அவர்கள் மௌனமாகக் காத்திருந்தார்கள்.",
+      "en": "One sage said softly: \"There is a way inside the boon itself.\" They waited in silence.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Sage_raising_finger_in_circle_86fe1cd5.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l25",
+      "text": "\"சிவனுக்கும் விஷ்ணுவுக்கும் ஒரு மகன் பிறந்தால்...\" அவர்களுக்கு நம்பிக்கை எல்லாம் முடிந்துவிட்டது போலத் தோன்றியது.",
+      "en": "\"If a son is born to Shiva and Vishnu...\" It seemed all their hope had ended.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Sage_tracing_glowing_gold_figures_90fb87e0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l26",
+      "text": "\"அது எப்படி சாத்தியம்?\" அந்த ஒரு நம்பிக்கையில் அவர்கள் முகம் மெல்ல மலர்ந்தது.",
+      "en": "\"How could that be possible?\" In that one hope, their faces slowly brightened.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Devas_looking_astonished_in_pain…_aabfb581.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l27",
+      "text": "\"அதற்கும் ஒரு வழி இருக்கிறது,\" என்றார் விஷ்ணு. அந்த வார்த்தை இருளில் ஒரு விளக்கு போல இருந்தது.",
+      "en": "\"There is a way for that too,\" said Vishnu. [Purana] Those words were like a lamp in the dark.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Vishnu_on_Adisesha_with_Lakshmi_7699961d.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l28",
+      "text": "தேவர்கள் இருவரையும் வணங்கி, உதவி கேட்டார்கள். அங்கே ஒரு புதிய திட்டம் உருவாகிக் கொண்டிருந்தது.",
+      "en": "The gods bowed to both and asked for help. There, a new plan was taking shape.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Gods_bowing_on_Mount_Kailasa_38cda528.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "சிவன் புன்னகைத்தார்.",
+      "en": "Shiva smiled.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Shiva_smiling_with_Ganga_flowing_6b9cea5e.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "மகிஷி தன் வெற்றியைக் கொண்டாடிக் கொண்டிருந்தாள்.",
+      "en": "Mahishi was celebrating her victory.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_on_throne_drinking_victory_1cafc3e8.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l31",
+      "text": "அவளுக்குத் தெரியாது... வானத்தில் ஒரு புதிய ஒளி உதிக்கிறது.",
+      "en": "She did not know a new light was rising in the sky.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Golden_star_rising_over_mountains_e3a43571.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l32",
+      "text": "கவனியுங்கள்: கடுந்தவம் செய்தாள். ஆனால் நோக்கம் பக்தி அல்ல, பழி.",
+      "en": "Notice: she did fierce penance, but her aim was not devotion, only revenge.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Scale_balancing_crown_and_lamp_f038cd11.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l33",
+      "text": "தவறான நோக்கத்தில் செய்த தவம், தவறான முடிவையே தரும். அவளுக்கு வெற்றி, தேவர்களுக்கோ அச்சம்.",
+      "en": "Penance with a wrong purpose can only give a wrong end. Victory for her, fear for the gods.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Broken_sword_beside_a_lamp_ef1c313c.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l34",
+      "text": "அந்த \"முடியாத\" கணக்கு, எப்படி முடிந்தது? ஆனால் காலம் ஒரு புதிய கதையை எழுதிக்கொண்டிருந்தது.",
+      "en": "How did that \"impossible\" riddle come true? But time was writing a new story.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Milk_ocean_with_glowing_light_7d4f9e17.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l35",
+      "text": "அதற்கான பதில், பாற்கடலில் இருக்கிறது.",
+      "en": "The answer lies in the ocean of milk.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Churning_of_the_milk_ocean_513bb90c.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l36",
+      "text": "நாளை: மோகினி, சிவன், ஒரு குழந்தை.",
+      "en": "Tomorrow: Mohini, Shiva, and a child.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mohini_dancing_against_golden_moon_e95731a1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l37",
+      "text": "மகிஷியின் \"அழியாத\" வரத்துக்குள்ளேயே அவளுடைய முடிவு ஒளிந்திருந்தது.",
+      "en": "Inside her \"immortal\" boon, her end was already hiding.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Mahishi_golden_light_crack_9d01a484.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l38",
+      "text": "அந்த முடிவின் பெயர்தான் ஐயப்பன்.",
+      "en": "The name of that end was Ayyappa.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-02/Ayyappa_in_Thanjavur_painting_style_23f454cf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l39",
+      "text": "சாமியே சரணம் ஐயப்பா!",
+      "en": "Swamiye Saranam Ayyappa!",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Ayyappan/ayyappan-02/Baby_silhouette_with_bell_and_42f2d1a3.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      }
+    }
+  ]
+}

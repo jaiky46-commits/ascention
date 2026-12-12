@@ -1,0 +1,1677 @@
+{
+ "slug": "pinnani-ep01-ambassador",
+ "ep_dir": "D:\\Claude Project\\Pinnani\\ep01-ambassador",
+ "title": "ep01-ambassador",
+ "description": "",
+ "source": "see sources.md",
+ "tags": [],
+ "cues": [
+  {
+   "id": "c001",
+   "text": "கல்யாண மண்டபத்து வாசல்ல பூ அலங்காரத்தோட நிக்கிற ஒரு வெள்ளை கார். Railway station வெளியே வரிசையா நிக்கிற taxi-கள். மேல சிவப்பு விளக்கோட ஊருக்குள்ள வேகமா போற அதிகாரிகளோட கார். ஒரு காலத்துல இந்தியாவுல \"கார்\"னு சொன்னாலே… அது இந்த ஒரு கார் தான். Ambassador.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c001.wav",
+   "sentences": [
+    {
+     "text": "கல்யாண மண்டபத்து வாசல்ல பூ அலங்காரத்தோட நிக்கிற ஒரு வெள்ளை கார்.",
+     "offset_s": 0.0,
+     "duration_s": 4.403
+    },
+    {
+     "text": "Railway station வெளியே வரிசையா நிக்கிற taxi-கள்.",
+     "offset_s": 4.703,
+     "duration_s": 2.799
+    },
+    {
+     "text": "மேல சிவப்பு விளக்கோட ஊருக்குள்ள வேகமா போற அதிகாரிகளோட கார்.",
+     "offset_s": 7.802,
+     "duration_s": 4.284
+    },
+    {
+     "text": "ஒரு காலத்துல இந்தியாவுல \"கார்\"னு சொன்னாலே… அது இந்த ஒரு கார் தான்.",
+     "offset_s": 12.386,
+     "duration_s": 5.59
+    },
+    {
+     "text": "Ambassador.",
+     "offset_s": 18.676,
+     "duration_s": 0.673
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A02.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c002",
+   "text": "ஒரு காலத்துல இந்த காரை வாங்க, பணத்தை கட்டிட்டு வருஷக்கணக்கா காத்திருந்தாங்க. சில நேரங்கள்ல எட்டு வருஷம் வரைக்கும் காத்திருக்க வேண்டி இருந்ததா சொல்லப்படுது. இந்தியாவுல தயாரான கார்கள்ல, மூணுல ரெண்டு பங்கு இந்த ஒரு கார் தான்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c002.wav",
+   "sentences": [
+    {
+     "text": "ஒரு காலத்துல இந்த காரை வாங்க, பணத்தை கட்டிட்டு வருஷக்கணக்கா காத்திருந்தாங்க.",
+     "offset_s": 0.0,
+     "duration_s": 5.444
+    },
+    {
+     "text": "சில நேரங்கள்ல எட்டு வருஷம் வரைக்கும் காத்திருக்க வேண்டி இருந்ததா சொல்லப்படுது.",
+     "offset_s": 5.744,
+     "duration_s": 4.433
+    },
+    {
+     "text": "இந்தியாவுல தயாரான கார்கள்ல, மூணுல ரெண்டு பங்கு இந்த ஒரு கார் தான்.",
+     "offset_s": 10.477,
+     "duration_s": 4.605
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\render\\hf\\wait8.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A04.jpg"
+   },
+   "hf": "wait8"
+  },
+  {
+   "id": "c003",
+   "text": "ஆனா இரண்டாயிரத்து பதினான்குல… அந்த தொழிற்சாலையோட கதவு மூடப்பட்டுச்சு. கடைசி மாசத்துல தயாரானது வெறும் ரெண்டு கார்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c003.wav",
+   "sentences": [
+    {
+     "text": "ஆனா இரண்டாயிரத்து பதினான்குல… அந்த தொழிற்சாலையோட கதவு மூடப்பட்டுச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 6.345
+    },
+    {
+     "text": "கடைசி மாசத்துல தயாரானது வெறும் ரெண்டு கார்.",
+     "offset_s": 7.245,
+     "duration_s": 3.288
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A04.jpg",
+    "darken": 0.05,
+    "bias_x": 0.3,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c004",
+   "text": "மூணு வருஷம் கழிச்சு, அந்த பெயரே… Ambassador-ங்கிற அந்த ஒரு வார்த்தையே… ஒரு வெளிநாட்டு கம்பெனிக்கு 80 கோடி ரூபாய்க்கு விற்கப்பட்டது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c004.wav",
+   "sentences": [
+    {
+     "text": "மூணு வருஷம் கழிச்சு, அந்த பெயரே… Ambassador-ங்கிற அந்த ஒரு வார்த்தையே… ஒரு வெளிநாட்டு கம்பெனிக்கு 80 கோடி ரூபாய்க்கு விற்கப்பட்டது.",
+     "offset_s": 0.0,
+     "duration_s": 9.917
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A20.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c005",
+   "text": "எட்டு வருஷம் காத்திருந்து வாங்கின கார்… எப்படி யாருக்குமே வேண்டாத கார் ஆச்சு?",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c005.wav",
+   "sentences": [
+    {
+     "text": "எட்டு வருஷம் காத்திருந்து வாங்கின கார்… எப்படி யாருக்குமே வேண்டாத கார் ஆச்சு?",
+     "offset_s": 0.0,
+     "duration_s": 6.281
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A21.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c006",
+   "text": "இதுக்கு காரணம் ஒரு பெரிய புயல் இல்லை. ஒரு சின்ன தப்பு. முப்பது வருஷமா அந்த கம்பெனிக்குள்ள யாருமே அதை தப்புன்னு நினைக்கல. அதை இந்த வீடியோவுல பார்க்கப் போறோம். கடைசியில ஒரு twist இருக்கு. இந்த கதை முடியுற இடம்… நம்ம தமிழ்நாடு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c006.wav",
+   "sentences": [
+    {
+     "text": "இதுக்கு காரணம் ஒரு பெரிய புயல் இல்லை.",
+     "offset_s": 0.0,
+     "duration_s": 2.34
+    },
+    {
+     "text": "ஒரு சின்ன தப்பு.",
+     "offset_s": 2.64,
+     "duration_s": 1.017
+    },
+    {
+     "text": "முப்பது வருஷமா அந்த கம்பெனிக்குள்ள யாருமே அதை தப்புன்னு நினைக்கல.",
+     "offset_s": 3.957,
+     "duration_s": 4.444
+    },
+    {
+     "text": "அதை இந்த வீடியோவுல பார்க்கப் போறோம்.",
+     "offset_s": 8.701,
+     "duration_s": 2.407
+    },
+    {
+     "text": "கடைசியில ஒரு twist இருக்கு.",
+     "offset_s": 11.408,
+     "duration_s": 1.79
+    },
+    {
+     "text": "இந்த கதை முடியுற இடம்… நம்ம தமிழ்நாடு.",
+     "offset_s": 13.498,
+     "duration_s": 3.861
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A01.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c007",
+   "text": "ஆயிரத்து தொள்ளாயிரத்து நாற்பத்து இரண்டு. இந்தியா இன்னும் சுதந்திரம் வாங்கல. உலகப் போர் நடந்துக்கிட்டு இருக்கு. அப்போ இந்தியாவோட பெரிய தொழிலதிபர்கள்ல ஒருத்தரான பி.எம்.பிர்லா ஒரு கனவு கண்டார். இந்தியர்களுக்கு, இந்தியாவுலயே ஒரு கார்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c007.wav",
+   "sentences": [
+    {
+     "text": "ஆயிரத்து தொள்ளாயிரத்து நாற்பத்து இரண்டு.",
+     "offset_s": 0.0,
+     "duration_s": 2.794
+    },
+    {
+     "text": "இந்தியா இன்னும் சுதந்திரம் வாங்கல.",
+     "offset_s": 3.094,
+     "duration_s": 2.154
+    },
+    {
+     "text": "உலகப் போர் நடந்துக்கிட்டு இருக்கு.",
+     "offset_s": 5.548,
+     "duration_s": 1.817
+    },
+    {
+     "text": "அப்போ இந்தியாவோட பெரிய தொழிலதிபர்கள்ல ஒருத்தரான பி.எம்.பிர்லா ஒரு கனவு கண்டார்.",
+     "offset_s": 7.665,
+     "duration_s": 5.742
+    },
+    {
+     "text": "இந்தியர்களுக்கு, இந்தியாவுலயே ஒரு கார்.",
+     "offset_s": 13.707,
+     "duration_s": 2.619
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A05.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c008",
+   "text": "குஜராத்துல ஓகா-ங்கிற ஒரு சின்ன துறைமுக நகரத்துல Hindustan Motors ஆரம்பிச்சது. போர் முடிஞ்சு, சுதந்திரம் கிடைச்சதுக்கு அப்புறம், தொழிற்சாலை கொல்கத்தா பக்கத்துல உத்தர்பாரா-ங்கிற இடத்துக்கு மாறிச்சு. ஹூக்ளி ஆத்தங்கரையில ஒரு பெரிய தொழிற்சாலை. ஆனா ஒரு பிரச்சனை. ஒரு காரை முழுசா design பண்ண அப்போ இந்தியா கிட்ட தொழில்நுட்பம் இல்லை. அதனால Hindustan Motors ஒரு குறுக்கு வழியை தேர்ந்தெடுத்துச்சு. இங்கிலாந்துல Morris Motors-ங்கிற கம்பெனி Morris Oxford-னு ஒரு கார் தயாரிச்சுக்கிட்டு இருந்துச்சு. அந்த காரோட உரிமையை வாங்கினாங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c008.wav",
+   "sentences": [
+    {
+     "text": "குஜராத்துல ஓகா-ங்கிற ஒரு சின்ன துறைமுக நகரத்துல Hindustan Motors ஆரம்பிச்சது.",
+     "offset_s": 0.0,
+     "duration_s": 5.662
+    },
+    {
+     "text": "போர் முடிஞ்சு, சுதந்திரம் கிடைச்சதுக்கு அப்புறம், தொழிற்சாலை கொல்கத்தா பக்கத்துல உத்தர்பாரா-ங்கிற இடத்துக்கு மாறிச்சு.",
+     "offset_s": 5.962,
+     "duration_s": 7.654
+    },
+    {
+     "text": "ஹூக்ளி ஆத்தங்கரையில ஒரு பெரிய தொழிற்சாலை.",
+     "offset_s": 13.916,
+     "duration_s": 2.898
+    },
+    {
+     "text": "ஆனா ஒரு பிரச்சனை.",
+     "offset_s": 17.514,
+     "duration_s": 1.304
+    },
+    {
+     "text": "ஒரு காரை முழுசா design பண்ண அப்போ இந்தியா கிட்ட தொழில்நுட்பம் இல்லை.",
+     "offset_s": 19.118,
+     "duration_s": 4.558
+    },
+    {
+     "text": "அதனால Hindustan Motors ஒரு குறுக்கு வழியை தேர்ந்தெடுத்துச்சு.",
+     "offset_s": 23.976,
+     "duration_s": 3.868
+    },
+    {
+     "text": "இங்கிலாந்துல Morris Motors-ங்கிற கம்பெனி Morris Oxford-னு ஒரு கார் தயாரிச்சுக்கிட்டு இருந்துச்சு.",
+     "offset_s": 28.144,
+     "duration_s": 4.796
+    },
+    {
+     "text": "அந்த காரோட உரிமையை வாங்கினாங்க.",
+     "offset_s": 33.24,
+     "duration_s": 2.337
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A06.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c009",
+   "text": "ஆயிரத்து தொள்ளாயிரத்து ஐம்பத்து எட்டுல அந்த கார் இந்தியாவுல புது பெயரோட பிறந்தது. Ambassador.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c009.wav",
+   "sentences": [
+    {
+     "text": "ஆயிரத்து தொள்ளாயிரத்து ஐம்பத்து எட்டுல அந்த கார் இந்தியாவுல புது பெயரோட பிறந்தது.",
+     "offset_s": 0.0,
+     "duration_s": 5.824
+    },
+    {
+     "text": "Ambassador.",
+     "offset_s": 6.124,
+     "duration_s": 0.674
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A07.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c010",
+   "text": "பெரிய உடம்பு. உள்ள தாராளமான இடம். ஒரு குடும்பமே உட்காரலாம். குண்டும் குழியுமான இந்திய ரோடுகள்ல அசராம ஓடும். பழுதானா, ஊர்ல எந்த mechanic-ம் சரி பண்ணிடுவார். அந்த காலத்து இந்தியாவுக்கு இது ஒரு சரியான கார். மக்கள் அதை நேசிச்சாங்க. ஆனா அந்த காதலுக்கு பின்னாடி ஒரு உண்மை ஒளிஞ்சு இருந்துச்சு. அந்த உண்மை தான்… அடுத்த ஐம்பது வருஷ கதையை எழுதப் போகுது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c010.wav",
+   "sentences": [
+    {
+     "text": "பெரிய உடம்பு.",
+     "offset_s": 0.0,
+     "duration_s": 0.863
+    },
+    {
+     "text": "உள்ள தாராளமான இடம்.",
+     "offset_s": 1.163,
+     "duration_s": 1.497
+    },
+    {
+     "text": "ஒரு குடும்பமே உட்காரலாம்.",
+     "offset_s": 2.96,
+     "duration_s": 1.651
+    },
+    {
+     "text": "குண்டும் குழியுமான இந்திய ரோடுகள்ல அசராம ஓடும்.",
+     "offset_s": 4.911,
+     "duration_s": 3.335
+    },
+    {
+     "text": "பழுதானா, ஊர்ல எந்த mechanic-ம் சரி பண்ணிடுவார்.",
+     "offset_s": 8.546,
+     "duration_s": 3.036
+    },
+    {
+     "text": "அந்த காலத்து இந்தியாவுக்கு இது ஒரு சரியான கார்.",
+     "offset_s": 11.882,
+     "duration_s": 3.241
+    },
+    {
+     "text": "மக்கள் அதை நேசிச்சாங்க.",
+     "offset_s": 15.823,
+     "duration_s": 1.663
+    },
+    {
+     "text": "ஆனா அந்த காதலுக்கு பின்னாடி ஒரு உண்மை ஒளிஞ்சு இருந்துச்சு.",
+     "offset_s": 17.786,
+     "duration_s": 4.02
+    },
+    {
+     "text": "அந்த உண்மை தான்… அடுத்த ஐம்பது வருஷ கதையை எழுதப் போகுது.",
+     "offset_s": 22.106,
+     "duration_s": 4.873
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A08.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c011",
+   "text": "அந்த காலத்து இந்தியாவை கற்பனை பண்ணி பாருங்க. ஒரு கார் தொழிற்சாலை ஆரம்பிக்கணும்னா அரசாங்க அனுமதி வேணும். எத்தனை கார் தயாரிக்கலாம்னு கூட அரசாங்கம் தான் முடிவு பண்ணும். இதுக்கு பேரு License Raj. வெளிநாட்டு கார் கம்பெனிகள் உள்ளே வர முடியாது. இந்திய ரோட்டுல ஓடின கார்கள்? கிட்டத்தட்ட ரெண்டே ரெண்டு. ஒன்னு Ambassador. இன்னொன்னு Premier Padmini. அவ்வளவு தான்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c011.wav",
+   "sentences": [
+    {
+     "text": "அந்த காலத்து இந்தியாவை கற்பனை பண்ணி பாருங்க.",
+     "offset_s": 0.0,
+     "duration_s": 3.237
+    },
+    {
+     "text": "ஒரு கார் தொழிற்சாலை ஆரம்பிக்கணும்னா அரசாங்க அனுமதி வேணும்.",
+     "offset_s": 3.537,
+     "duration_s": 4.019
+    },
+    {
+     "text": "எத்தனை கார் தயாரிக்கலாம்னு கூட அரசாங்கம் தான் முடிவு பண்ணும்.",
+     "offset_s": 7.856,
+     "duration_s": 3.791
+    },
+    {
+     "text": "இதுக்கு பேரு License Raj.",
+     "offset_s": 11.947,
+     "duration_s": 1.68
+    },
+    {
+     "text": "வெளிநாட்டு கார் கம்பெனிகள் உள்ளே வர முடியாது.",
+     "offset_s": 14.327,
+     "duration_s": 2.869
+    },
+    {
+     "text": "இந்திய ரோட்டுல ஓடின கார்கள்?",
+     "offset_s": 17.496,
+     "duration_s": 1.772
+    },
+    {
+     "text": "கிட்டத்தட்ட ரெண்டே ரெண்டு.",
+     "offset_s": 19.568,
+     "duration_s": 1.487
+    },
+    {
+     "text": "ஒன்னு Ambassador.",
+     "offset_s": 21.355,
+     "duration_s": 1.114
+    },
+    {
+     "text": "இன்னொன்னு Premier Padmini.",
+     "offset_s": 22.769,
+     "duration_s": 1.518
+    },
+    {
+     "text": "அவ்வளவு தான்.",
+     "offset_s": 24.587,
+     "duration_s": 0.772
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A10.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c012",
+   "text": "இப்போ நீங்க ஒரு கார் வாங்கணும்னு நினைக்கிறீங்க. Showroom-க்கு போறீங்க. பணம் கட்டுறீங்க. அப்புறம்? காத்திருக்கணும். மாசக்கணக்கு இல்லை. வருஷக்கணக்கு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c012.wav",
+   "sentences": [
+    {
+     "text": "இப்போ நீங்க ஒரு கார் வாங்கணும்னு நினைக்கிறீங்க.",
+     "offset_s": 0.0,
+     "duration_s": 2.989
+    },
+    {
+     "text": "Showroom-க்கு போறீங்க.",
+     "offset_s": 3.289,
+     "duration_s": 0.689
+    },
+    {
+     "text": "பணம் கட்டுறீங்க.",
+     "offset_s": 4.278,
+     "duration_s": 0.987
+    },
+    {
+     "text": "அப்புறம்?",
+     "offset_s": 5.565,
+     "duration_s": 0.493
+    },
+    {
+     "text": "காத்திருக்கணும்.",
+     "offset_s": 6.358,
+     "duration_s": 0.773
+    },
+    {
+     "text": "மாசக்கணக்கு இல்லை.",
+     "offset_s": 7.431,
+     "duration_s": 1.297
+    },
+    {
+     "text": "வருஷக்கணக்கு.",
+     "offset_s": 9.028,
+     "duration_s": 0.864
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A11.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c013",
+   "text": "எண்பதுகளோட ஆரம்பத்துல கூட, இந்தியாவுல தயாரான கார்கள்ல மூணுல ரெண்டு பங்கு Ambassador தான். உச்சத்துல, ஒரு வருஷத்துக்கு சுமார் 24,000 கார்கள் உத்தர்பாரா தொழிற்சாலையில இருந்து வெளியே வந்துச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c013.wav",
+   "sentences": [
+    {
+     "text": "எண்பதுகளோட ஆரம்பத்துல கூட, இந்தியாவுல தயாரான கார்கள்ல மூணுல ரெண்டு பங்கு Ambassador தான்.",
+     "offset_s": 0.0,
+     "duration_s": 6.743
+    },
+    {
+     "text": "உச்சத்துல, ஒரு வருஷத்துக்கு சுமார் 24,000 கார்கள் உத்தர்பாரா தொழிற்சாலையில இருந்து வெளியே வந்துச்சு.",
+     "offset_s": 7.043,
+     "duration_s": 7.202
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\render\\hf\\peak24k.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A11.jpg"
+   },
+   "hf": "peak24k"
+  },
+  {
+   "id": "c014",
+   "text": "அரசாங்கமே இதோட மிகப் பெரிய customer. பிரதமர்கள், அமைச்சர்கள், கலெக்டர்கள், போலீஸ் அதிகாரிகள்… அரசாங்கத்தோட அடையாளமே வெள்ளை Ambassador ஆச்சு. மக்கள் இதுக்கு ஒரு பேரு வச்சாங்க. \"இந்திய ரோடுகளின் ராஜா.\"",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c014.wav",
+   "sentences": [
+    {
+     "text": "அரசாங்கமே இதோட மிகப் பெரிய customer.",
+     "offset_s": 0.0,
+     "duration_s": 2.704
+    },
+    {
+     "text": "பிரதமர்கள், அமைச்சர்கள், கலெக்டர்கள், போலீஸ் அதிகாரிகள்… அரசாங்கத்தோட அடையாளமே வெள்ளை Ambassador ஆச்சு.",
+     "offset_s": 3.004,
+     "duration_s": 8.519
+    },
+    {
+     "text": "மக்கள் இதுக்கு ஒரு பேரு வச்சாங்க.",
+     "offset_s": 11.823,
+     "duration_s": 2.164
+    },
+    {
+     "text": "\"இந்திய ரோடுகளின் ராஜா.\"",
+     "offset_s": 14.287,
+     "duration_s": 1.769
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A12.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c015",
+   "text": "நீங்க அந்த கம்பெனியோட முதலாளியா இருந்தா எப்படி feel பண்ணுவீங்க? Customer-கள் வருஷக்கணக்கா வரிசையில நிக்கிறாங்க. போட்டியாளர் யாரும் இல்லை. அரசாங்கமே உங்க காரை வாங்குது. இதை விட பாதுகாப்பான business உலகத்துல இருக்குமா? இருக்காது. ஆனா இந்த பாதுகாப்பு தான்… இந்த கதையோட மிகப் பெரிய ஆபத்து.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c015.wav",
+   "sentences": [
+    {
+     "text": "நீங்க அந்த கம்பெனியோட முதலாளியா இருந்தா எப்படி feel பண்ணுவீங்க?",
+     "offset_s": 0.0,
+     "duration_s": 4.566
+    },
+    {
+     "text": "Customer-கள் வருஷக்கணக்கா வரிசையில நிக்கிறாங்க.",
+     "offset_s": 4.866,
+     "duration_s": 2.531
+    },
+    {
+     "text": "போட்டியாளர் யாரும் இல்லை.",
+     "offset_s": 7.697,
+     "duration_s": 1.601
+    },
+    {
+     "text": "அரசாங்கமே உங்க காரை வாங்குது.",
+     "offset_s": 9.598,
+     "duration_s": 2.164
+    },
+    {
+     "text": "இதை விட பாதுகாப்பான business உலகத்துல இருக்குமா?",
+     "offset_s": 12.462,
+     "duration_s": 3.507
+    },
+    {
+     "text": "இருக்காது.",
+     "offset_s": 16.869,
+     "duration_s": 0.658
+    },
+    {
+     "text": "ஆனா இந்த பாதுகாப்பு தான்… இந்த கதையோட மிகப் பெரிய ஆபத்து.",
+     "offset_s": 17.827,
+     "duration_s": 5.23
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A03.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c016",
+   "text": "ஒரு சின்ன கேள்வி கேட்கிறேன். உங்க கடைக்கு முன்னாடி customer-கள் வருஷக்கணக்கா காத்திருக்காங்கன்னா… நீங்க உங்க பொருளை மாத்துவீங்களா? மாத்த மாட்டீங்க. ஏன் மாத்தணும்? எது பண்ணாலும் விக்குது. இது தான் Ambassador-ஓட தப்பு. காத்திருப்பை காதல்னு நினைச்சாங்க. ஆனா உண்மை வேற. மக்கள் Ambassador-க்காக காத்திருந்தது, அது தான் உலகத்துலயே சிறந்த கார்னு இல்லை. வேற வழியே இல்லாததால.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c016.wav",
+   "sentences": [
+    {
+     "text": "ஒரு சின்ன கேள்வி கேட்கிறேன்.",
+     "offset_s": 0.0,
+     "duration_s": 1.556
+    },
+    {
+     "text": "உங்க கடைக்கு முன்னாடி customer-கள் வருஷக்கணக்கா காத்திருக்காங்கன்னா… நீங்க உங்க பொருளை மாத்துவீங்களா?",
+     "offset_s": 1.856,
+     "duration_s": 6.797
+    },
+    {
+     "text": "மாத்த மாட்டீங்க.",
+     "offset_s": 9.353,
+     "duration_s": 1.085
+    },
+    {
+     "text": "ஏன் மாத்தணும்?",
+     "offset_s": 10.738,
+     "duration_s": 0.863
+    },
+    {
+     "text": "எது பண்ணாலும் விக்குது.",
+     "offset_s": 11.901,
+     "duration_s": 1.45
+    },
+    {
+     "text": "இது தான் Ambassador-ஓட தப்பு.",
+     "offset_s": 14.051,
+     "duration_s": 1.341
+    },
+    {
+     "text": "காத்திருப்பை காதல்னு நினைச்சாங்க.",
+     "offset_s": 15.692,
+     "duration_s": 2.141
+    },
+    {
+     "text": "ஆனா உண்மை வேற.",
+     "offset_s": 18.733,
+     "duration_s": 1.229
+    },
+    {
+     "text": "மக்கள் Ambassador-க்காக காத்திருந்தது, அது தான் உலகத்துலயே சிறந்த கார்னு இல்லை.",
+     "offset_s": 20.262,
+     "duration_s": 4.686
+    },
+    {
+     "text": "வேற வழியே இல்லாததால.",
+     "offset_s": 25.248,
+     "duration_s": 1.766
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A13.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c017",
+   "text": "ஒரு விஷயத்தை யோசிங்க. Ambassador எந்த காரை வச்சு உருவாக்கப்பட்டதோ, அந்த Morris Oxford காரை, இங்கிலாந்துல ஆயிரத்து தொள்ளாயிரத்து ஐம்பதுகள்லயே தயாரிக்கிறதை நிறுத்திட்டாங்க. அவங்க அடுத்த காருக்கு போயிட்டாங்க. ஆனா இந்தியாவுல? அதே உடம்பு, அதே வடிவம், கிட்டத்தட்ட ஐம்பத்தாறு வருஷம் ஓடிச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c017.wav",
+   "sentences": [
+    {
+     "text": "ஒரு விஷயத்தை யோசிங்க.",
+     "offset_s": 0.0,
+     "duration_s": 1.531
+    },
+    {
+     "text": "Ambassador எந்த காரை வச்சு உருவாக்கப்பட்டதோ, அந்த Morris Oxford காரை, இங்கிலாந்துல ஆயிரத்து தொள்ளாயிரத்து ஐம்பதுகள்லயே தயாரிக்கிறதை நிறுத்திட்டாங்க.",
+     "offset_s": 1.831,
+     "duration_s": 10.611
+    },
+    {
+     "text": "அவங்க அடுத்த காருக்கு போயிட்டாங்க.",
+     "offset_s": 12.742,
+     "duration_s": 2.059
+    },
+    {
+     "text": "ஆனா இந்தியாவுல?",
+     "offset_s": 15.101,
+     "duration_s": 1.281
+    },
+    {
+     "text": "அதே உடம்பு, அதே வடிவம், கிட்டத்தட்ட ஐம்பத்தாறு வருஷம் ஓடிச்சு.",
+     "offset_s": 16.682,
+     "duration_s": 4.849
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A15.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c018",
+   "text": "அப்பப்போ சின்ன சின்ன மாற்றங்கள் வந்துச்சு. Mark 2, Mark 3, Mark 4, Nova, Grand… புது grill, புது dashboard, புது engine. ஆனா வெளியே பார்த்தா? அதே பழைய Ambassador.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c018.wav",
+   "sentences": [
+    {
+     "text": "அப்பப்போ சின்ன சின்ன மாற்றங்கள் வந்துச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 2.586
+    },
+    {
+     "text": "Mark 2, Mark 3, Mark 4, Nova, Grand… புது grill, புது dashboard, புது engine.",
+     "offset_s": 2.886,
+     "duration_s": 7.753
+    },
+    {
+     "text": "ஆனா வெளியே பார்த்தா?",
+     "offset_s": 10.939,
+     "duration_s": 1.327
+    },
+    {
+     "text": "அதே பழைய Ambassador.",
+     "offset_s": 12.566,
+     "duration_s": 1.484
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\render\\hf\\marks.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A07.jpg"
+   },
+   "hf": "marks"
+  },
+  {
+   "id": "c019",
+   "text": "இதே காலகட்டத்துல ஜப்பான்ல Toyota என்ன பண்ணிச்சு தெரியுமா? தன்னோட கார்களையும் தொழிற்சாலையையும் தினமும் கொஞ்சம் கொஞ்சமா மேம்படுத்திக்கிட்டே இருந்துச்சு. அதுக்கு ஒரு பேரு கூட உண்டு: kaizen. இப்போ Ambassador-ஐ பாருங்க. அதே காலகட்டம். ஆனா நேர் எதிர் பாதை. ஒரு கம்பெனி தினமும் தன்னை மாத்திக்கிச்சு. இன்னொரு கம்பெனி பல வருஷமா கிட்டத்தட்ட எதையும் மாத்தல.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c019.wav",
+   "sentences": [
+    {
+     "text": "இதே காலகட்டத்துல ஜப்பான்ல Toyota என்ன பண்ணிச்சு தெரியுமா?",
+     "offset_s": 0.0,
+     "duration_s": 3.962
+    },
+    {
+     "text": "தன்னோட கார்களையும் தொழிற்சாலையையும் தினமும் கொஞ்சம் கொஞ்சமா மேம்படுத்திக்கிட்டே இருந்துச்சு.",
+     "offset_s": 4.262,
+     "duration_s": 5.492
+    },
+    {
+     "text": "அதுக்கு ஒரு பேரு கூட உண்டு: kaizen.",
+     "offset_s": 10.054,
+     "duration_s": 2.372
+    },
+    {
+     "text": "இப்போ Ambassador-ஐ பாருங்க.",
+     "offset_s": 13.126,
+     "duration_s": 1.256
+    },
+    {
+     "text": "அதே காலகட்டம்.",
+     "offset_s": 14.682,
+     "duration_s": 1.075
+    },
+    {
+     "text": "ஆனா நேர் எதிர் பாதை.",
+     "offset_s": 16.057,
+     "duration_s": 1.506
+    },
+    {
+     "text": "ஒரு கம்பெனி தினமும் தன்னை மாத்திக்கிச்சு.",
+     "offset_s": 17.863,
+     "duration_s": 2.569
+    },
+    {
+     "text": "இன்னொரு கம்பெனி பல வருஷமா கிட்டத்தட்ட எதையும் மாத்தல.",
+     "offset_s": 20.732,
+     "duration_s": 3.819
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A07.jpg",
+    "darken": 0.05,
+    "bias_x": 0.7,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c020",
+   "text": "போட்டி இல்லாத இடத்துல, முன்னேற வேண்டிய அவசியமும் இல்லாம போச்சு. தொழிற்சாலைக்குள்ளும் இதே நிலைமை தான். உற்பத்தி குறைவு. பழைய மெஷின்கள். ஆனா எதுவுமே பிரச்சனையா தெரியல. ஏன்னா கார் எப்படியும் விக்குது. ஆனா ஒரு நாள்… டெல்லியில ஒரு சின்ன கார் பிறந்தது. அந்த நாள்ல இருந்து எல்லாம் மாறிடுச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c020.wav",
+   "sentences": [
+    {
+     "text": "போட்டி இல்லாத இடத்துல, முன்னேற வேண்டிய அவசியமும் இல்லாம போச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 4.953
+    },
+    {
+     "text": "தொழிற்சாலைக்குள்ளும் இதே நிலைமை தான்.",
+     "offset_s": 5.853,
+     "duration_s": 2.136
+    },
+    {
+     "text": "உற்பத்தி குறைவு.",
+     "offset_s": 8.289,
+     "duration_s": 1.129
+    },
+    {
+     "text": "பழைய மெஷின்கள்.",
+     "offset_s": 9.718,
+     "duration_s": 0.941
+    },
+    {
+     "text": "ஆனா எதுவுமே பிரச்சனையா தெரியல.",
+     "offset_s": 10.959,
+     "duration_s": 2.324
+    },
+    {
+     "text": "ஏன்னா கார் எப்படியும் விக்குது.",
+     "offset_s": 13.583,
+     "duration_s": 1.904
+    },
+    {
+     "text": "ஆனா ஒரு நாள்… டெல்லியில ஒரு சின்ன கார் பிறந்தது.",
+     "offset_s": 16.187,
+     "duration_s": 4.24
+    },
+    {
+     "text": "அந்த நாள்ல இருந்து எல்லாம் மாறிடுச்சு.",
+     "offset_s": 20.727,
+     "duration_s": 2.452
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A14.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c021",
+   "text": "டிசம்பர் பதினான்கு, ஆயிரத்து தொள்ளாயிரத்து எண்பத்து மூன்று. டெல்லியில ஒரு பெரிய விழா. அப்போதைய பிரதமர் இந்திரா காந்தி, ஒரு சின்ன காரோட சாவியை ஒரு சாதாரண மனுஷன் கையில கொடுக்கிறார். அதிர்ஷ்ட குலுக்கல்ல ஜெயிச்ச முதல் customer அவர். அந்த கார்… Maruti 800.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c021.wav",
+   "sentences": [
+    {
+     "text": "டிசம்பர் பதினான்கு, ஆயிரத்து தொள்ளாயிரத்து எண்பத்து மூன்று.",
+     "offset_s": 0.0,
+     "duration_s": 4.176
+    },
+    {
+     "text": "டெல்லியில ஒரு பெரிய விழா.",
+     "offset_s": 4.476,
+     "duration_s": 1.739
+    },
+    {
+     "text": "அப்போதைய பிரதமர் இந்திரா காந்தி, ஒரு சின்ன காரோட சாவியை ஒரு சாதாரண மனுஷன் கையில கொடுக்கிறார்.",
+     "offset_s": 6.515,
+     "duration_s": 6.536
+    },
+    {
+     "text": "அதிர்ஷ்ட குலுக்கல்ல ஜெயிச்ச முதல் customer அவர்.",
+     "offset_s": 13.351,
+     "duration_s": 2.798
+    },
+    {
+     "text": "அந்த கார்… Maruti 800.",
+     "offset_s": 16.849,
+     "duration_s": 2.84
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A16.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c022",
+   "text": "அரசாங்கமும் ஜப்பானோட Suzuki-யும் சேர்ந்து உருவாக்கின கார். சின்னது. இலகுவானது. பெட்ரோல் கம்மியா குடிக்கும். நவீன design. விலை சுமார் 47,500 ரூபாய். Middle class குடும்பங்களுக்கு முதல் தடவையா, ஒரு புது கார் கனவு கைக்கு எட்டுற தூரத்துல வந்துச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c022.wav",
+   "sentences": [
+    {
+     "text": "அரசாங்கமும் ஜப்பானோட Suzuki-யும் சேர்ந்து உருவாக்கின கார்.",
+     "offset_s": 0.0,
+     "duration_s": 3.358
+    },
+    {
+     "text": "சின்னது.",
+     "offset_s": 3.658,
+     "duration_s": 0.546
+    },
+    {
+     "text": "இலகுவானது.",
+     "offset_s": 4.504,
+     "duration_s": 0.8
+    },
+    {
+     "text": "பெட்ரோல் கம்மியா குடிக்கும்.",
+     "offset_s": 5.604,
+     "duration_s": 1.568
+    },
+    {
+     "text": "நவீன design.",
+     "offset_s": 7.472,
+     "duration_s": 0.942
+    },
+    {
+     "text": "விலை சுமார் 47,500 ரூபாய்.",
+     "offset_s": 8.714,
+     "duration_s": 2.97
+    },
+    {
+     "text": "Middle class குடும்பங்களுக்கு முதல் தடவையா, ஒரு புது கார் கனவு கைக்கு எட்டுற தூரத்துல வந்துச்சு.",
+     "offset_s": 11.984,
+     "duration_s": 6.442
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\render\\hf\\maruti.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A16.jpg"
+   },
+   "hf": "maruti"
+  },
+  {
+   "id": "c023",
+   "text": "இப்போ Ambassador பக்கத்துல நிறுத்தி பாருங்க. ஒரு பக்கம் ஐம்பதுகள்ல இருந்து வந்த கனமான பழைய கார். மறு பக்கம் எண்பதுகளோட புது, சிக்கனமான சின்ன கார். மக்கள் எதை தேர்ந்தெடுத்தாங்கன்னு சொல்லவே வேண்டாம்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c023.wav",
+   "sentences": [
+    {
+     "text": "இப்போ Ambassador பக்கத்துல நிறுத்தி பாருங்க.",
+     "offset_s": 0.0,
+     "duration_s": 2.805
+    },
+    {
+     "text": "ஒரு பக்கம் ஐம்பதுகள்ல இருந்து வந்த கனமான பழைய கார்.",
+     "offset_s": 3.105,
+     "duration_s": 3.519
+    },
+    {
+     "text": "மறு பக்கம் எண்பதுகளோட புது, சிக்கனமான சின்ன கார்.",
+     "offset_s": 6.924,
+     "duration_s": 3.806
+    },
+    {
+     "text": "மக்கள் எதை தேர்ந்தெடுத்தாங்கன்னு சொல்லவே வேண்டாம்.",
+     "offset_s": 11.03,
+     "duration_s": 2.995
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A17.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c024",
+   "text": "அப்புறம் ஆயிரத்து தொள்ளாயிரத்து தொண்ணூற்று ஒன்று. இந்தியா தன் பொருளாதார கதவுகளை உலகத்துக்கு திறந்துச்சு. ஒவ்வொரு வருஷமும் புது கம்பெனிகள். புது கார்கள். Hyundai, Ford, Honda… நம்ம சென்னை பக்கமே பெரிய பெரிய கார் தொழிற்சாலைகள் வந்துச்சு. Maruti மட்டுமே ஒரு கட்டத்துல இந்திய கார் சந்தையில எண்பது சதவீதத்துக்கு மேல பிடிச்சுது. ஆனா Ambassador? அப்பவும் கிட்டத்தட்ட அதே கார். இன்னும் அரசாங்க order-களும், taxi-களும் இருக்குன்னு ஒரு நம்பிக்கை. வீடு தீப்பிடிச்சு எரிஞ்சுக்கிட்டு இருக்கும் போது, \"இன்னும் ஒரு அறை மிச்சம் இருக்கு\"னு நிம்மதியா இருந்தது மாதிரி.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c024.wav",
+   "sentences": [
+    {
+     "text": "அப்புறம் ஆயிரத்து தொள்ளாயிரத்து தொண்ணூற்று ஒன்று.",
+     "offset_s": 0.0,
+     "duration_s": 3.052
+    },
+    {
+     "text": "இந்தியா தன் பொருளாதார கதவுகளை உலகத்துக்கு திறந்துச்சு.",
+     "offset_s": 3.352,
+     "duration_s": 3.615
+    },
+    {
+     "text": "ஒவ்வொரு வருஷமும் புது கம்பெனிகள்.",
+     "offset_s": 7.267,
+     "duration_s": 2.008
+    },
+    {
+     "text": "புது கார்கள்.",
+     "offset_s": 9.575,
+     "duration_s": 0.659
+    },
+    {
+     "text": "Hyundai, Ford, Honda… நம்ம சென்னை பக்கமே பெரிய பெரிய கார் தொழிற்சாலைகள் வந்துச்சு.",
+     "offset_s": 10.534,
+     "duration_s": 6.536
+    },
+    {
+     "text": "Maruti மட்டுமே ஒரு கட்டத்துல இந்திய கார் சந்தையில எண்பது சதவீதத்துக்கு மேல பிடிச்சுது.",
+     "offset_s": 17.77,
+     "duration_s": 5.858
+    },
+    {
+     "text": "ஆனா Ambassador?",
+     "offset_s": 24.328,
+     "duration_s": 1.158
+    },
+    {
+     "text": "அப்பவும் கிட்டத்தட்ட அதே கார்.",
+     "offset_s": 25.786,
+     "duration_s": 1.911
+    },
+    {
+     "text": "இன்னும் அரசாங்க order-களும், taxi-களும் இருக்குன்னு ஒரு நம்பிக்கை.",
+     "offset_s": 27.997,
+     "duration_s": 3.469
+    },
+    {
+     "text": "வீடு தீப்பிடிச்சு எரிஞ்சுக்கிட்டு இருக்கும் போது, \"இன்னும் ஒரு அறை மிச்சம் இருக்கு\"னு நிம்மதியா இருந்தது மாதிரி.",
+     "offset_s": 32.166,
+     "duration_s": 7.723
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A23.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c025",
+   "text": "இரண்டாயிரங்கள் வந்துச்சு. Ambassador-ஓட கடைசி கோட்டைகள் ஒவ்வொன்னா விழ ஆரம்பிச்சுது. அரசாங்க அதிகாரிகள் புது, வசதியான கார்களுக்கு மாற ஆரம்பிச்சாங்க. Taxi ஓட்டுறவங்களும் கம்மியா பெட்ரோல் குடிக்கிற, பராமரிப்பு செலவு குறைஞ்ச கார்களை தேடினாங்க. ஒரு காலத்துல வருஷக்கணக்கா காத்திருந்த customer-கள், இப்போ showroom-க்கு வரவே இல்லை.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c025.wav",
+   "sentences": [
+    {
+     "text": "இரண்டாயிரங்கள் வந்துச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 1.415
+    },
+    {
+     "text": "Ambassador-ஓட கடைசி கோட்டைகள் ஒவ்வொன்னா விழ ஆரம்பிச்சுது.",
+     "offset_s": 1.715,
+     "duration_s": 3.293
+    },
+    {
+     "text": "அரசாங்க அதிகாரிகள் புது, வசதியான கார்களுக்கு மாற ஆரம்பிச்சாங்க.",
+     "offset_s": 5.708,
+     "duration_s": 4.766
+    },
+    {
+     "text": "Taxi ஓட்டுறவங்களும் கம்மியா பெட்ரோல் குடிக்கிற, பராமரிப்பு செலவு குறைஞ்ச கார்களை தேடினாங்க.",
+     "offset_s": 10.774,
+     "duration_s": 6.183
+    },
+    {
+     "text": "ஒரு காலத்துல வருஷக்கணக்கா காத்திருந்த customer-கள், இப்போ showroom-க்கு வரவே இல்லை.",
+     "offset_s": 17.257,
+     "duration_s": 4.617
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A18.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c026",
+   "text": "எண்கள் கொடூரமா இருந்துச்சு. ஒரு வருஷத்துல 3,471 கார்கள் விற்றது. அடுத்த வருஷம், வெறும் 2,214. அதே வருஷம் இந்தியாவுல மொத்தமா கிட்டத்தட்ட பதினெட்டு லட்சம் கார்கள் விற்பனையாச்சு. அதுல Ambassador-ஓட பங்கு? ஒரு சதவீதம் கூட இல்லை.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c026.wav",
+   "sentences": [
+    {
+     "text": "எண்கள் கொடூரமா இருந்துச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 1.72
+    },
+    {
+     "text": "ஒரு வருஷத்துல 3,471 கார்கள் விற்றது.",
+     "offset_s": 2.02,
+     "duration_s": 4.36
+    },
+    {
+     "text": "அடுத்த வருஷம், வெறும் 2,214.",
+     "offset_s": 6.68,
+     "duration_s": 3.525
+    },
+    {
+     "text": "அதே வருஷம் இந்தியாவுல மொத்தமா கிட்டத்தட்ட பதினெட்டு லட்சம் கார்கள் விற்பனையாச்சு.",
+     "offset_s": 10.505,
+     "duration_s": 5.248
+    },
+    {
+     "text": "அதுல Ambassador-ஓட பங்கு?",
+     "offset_s": 16.053,
+     "duration_s": 1.299
+    },
+    {
+     "text": "ஒரு சதவீதம் கூட இல்லை.",
+     "offset_s": 17.652,
+     "duration_s": 1.622
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\render\\hf\\sales.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A19.jpg"
+   },
+   "hf": "sales"
+  },
+  {
+   "id": "c027",
+   "text": "உத்தர்பாரா தொழிற்சாலையால ஒரு வருஷத்துக்கு 40,000 கார்கள் தயாரிக்க முடியும். ஆனா அங்க இப்போ ஒரு நாளைக்கு ஒரு சில கார்கள் தான் வெளியே வந்துச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c027.wav",
+   "sentences": [
+    {
+     "text": "உத்தர்பாரா தொழிற்சாலையால ஒரு வருஷத்துக்கு 40,000 கார்கள் தயாரிக்க முடியும்.",
+     "offset_s": 0.0,
+     "duration_s": 5.321
+    },
+    {
+     "text": "ஆனா அங்க இப்போ ஒரு நாளைக்கு ஒரு சில கார்கள் தான் வெளியே வந்துச்சு.",
+     "offset_s": 5.621,
+     "duration_s": 4.266
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\render\\hf\\capacity.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A19.jpg"
+   },
+   "hf": "capacity"
+  },
+  {
+   "id": "c028",
+   "text": "கம்பெனியோட நஷ்டம், அதோட மொத்த சொத்து மதிப்பையே தாண்டிடுச்சு. சம்பளம் கொடுக்க பணம் இல்லை. கடன்கள் குவிஞ்சுது. இரண்டாயிரத்து பதினான்கு, மே மாசம் இருபத்து நான்கு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c028.wav",
+   "sentences": [
+    {
+     "text": "கம்பெனியோட நஷ்டம், அதோட மொத்த சொத்து மதிப்பையே தாண்டிடுச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 4.286
+    },
+    {
+     "text": "சம்பளம் கொடுக்க பணம் இல்லை.",
+     "offset_s": 4.586,
+     "duration_s": 1.881
+    },
+    {
+     "text": "கடன்கள் குவிஞ்சுது.",
+     "offset_s": 6.767,
+     "duration_s": 1.152
+    },
+    {
+     "text": "இரண்டாயிரத்து பதினான்கு, மே மாசம் இருபத்து நான்கு.",
+     "offset_s": 8.619,
+     "duration_s": 3.584
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A19.jpg",
+    "darken": 0.05,
+    "bias_x": 0.7,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c029",
+   "text": "Hindustan Motors ஒரு அறிவிப்பு வெளியிட்டுச்சு. உத்தர்பாரா தொழிற்சாலையில வேலை நிறுத்தி வைக்கப்படுது. காரணங்கள்: ரொம்ப குறைஞ்ச உற்பத்தித்திறன். ஒழுங்கின்மை. பணப் பற்றாக்குறை. குவிஞ்ச கடன்கள். அதோட, கடைசியா ஒரு வரி… Ambassador-க்கு தேவையே இல்லை.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c029.wav",
+   "sentences": [
+    {
+     "text": "Hindustan Motors ஒரு அறிவிப்பு வெளியிட்டுச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 2.864
+    },
+    {
+     "text": "உத்தர்பாரா தொழிற்சாலையில வேலை நிறுத்தி வைக்கப்படுது.",
+     "offset_s": 3.164,
+     "duration_s": 3.293
+    },
+    {
+     "text": "காரணங்கள்: ரொம்ப குறைஞ்ச உற்பத்தித்திறன்.",
+     "offset_s": 6.757,
+     "duration_s": 2.653
+    },
+    {
+     "text": "ஒழுங்கின்மை.",
+     "offset_s": 9.71,
+     "duration_s": 0.747
+    },
+    {
+     "text": "பணப் பற்றாக்குறை.",
+     "offset_s": 10.757,
+     "duration_s": 1.017
+    },
+    {
+     "text": "குவிஞ்ச கடன்கள்.",
+     "offset_s": 12.074,
+     "duration_s": 0.94
+    },
+    {
+     "text": "அதோட, கடைசியா ஒரு வரி… Ambassador-க்கு தேவையே இல்லை.",
+     "offset_s": 13.314,
+     "duration_s": 4.143
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A20.jpg",
+    "darken": 0.05,
+    "bias_x": 0.3,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c030",
+   "text": "அந்த மாசம் முழுக்க அங்க தயாரானது, வெறும் ரெண்டு கார்கள்னு அப்போ செய்திகள் சொன்னுச்சு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c030.wav",
+   "sentences": [
+    {
+     "text": "அந்த மாசம் முழுக்க அங்க தயாரானது, வெறும் ரெண்டு கார்கள்னு அப்போ செய்திகள் சொன்னுச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 5.637
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\render\\hf\\two.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A20.jpg"
+   },
+   "hf": "two"
+  },
+  {
+   "id": "c031",
+   "text": "அம்பத்தாறு வருஷம் ஓடின ஒரு சகாப்தம்… அமைதியா முடிஞ்சுது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c031.wav",
+   "sentences": [
+    {
+     "text": "அம்பத்தாறு வருஷம் ஓடின ஒரு சகாப்தம்… அமைதியா முடிஞ்சுது.",
+     "offset_s": 0.0,
+     "duration_s": 5.183
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A20.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c032",
+   "text": "மூணு வருஷம் கழிச்சு, இரண்டாயிரத்து பதினேழு, பிப்ரவரி.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c032.wav",
+   "sentences": [
+    {
+     "text": "மூணு வருஷம் கழிச்சு, இரண்டாயிரத்து பதினேழு, பிப்ரவரி.",
+     "offset_s": 0.0,
+     "duration_s": 4.005
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A21.jpg",
+    "darken": 0.05,
+    "bias_x": 0.3,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c033",
+   "text": "Hindustan Motors ஒரு கடைசி முடிவு எடுத்துச்சு. Ambassador-ங்கிற அந்த பெயரை, அதோட trademark-களோட சேர்த்து, பிரான்ஸ் நாட்டு கார் கம்பெனியான Peugeot-க்கு விற்றது. விலை… 80 கோடி ரூபாய்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c033.wav",
+   "sentences": [
+    {
+     "text": "Hindustan Motors ஒரு கடைசி முடிவு எடுத்துச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 3.037
+    },
+    {
+     "text": "Ambassador-ங்கிற அந்த பெயரை, அதோட trademark-களோட சேர்த்து, பிரான்ஸ் நாட்டு கார் கம்பெனியான Peugeot-க்கு விற்றது.",
+     "offset_s": 3.337,
+     "duration_s": 6.349
+    },
+    {
+     "text": "விலை… 80 கோடி ரூபாய்.",
+     "offset_s": 9.986,
+     "duration_s": 2.544
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\render\\hf\\sold80.mp4",
+    "darken": 0.0,
+    "photo": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A21.jpg"
+   },
+   "hf": "sold80"
+  },
+  {
+   "id": "c034",
+   "text": "ஒரு காலத்துல எட்டு வருஷம் காத்திருந்து வாங்கின கார். இப்போ அதோட பெயருக்கு மட்டும் ஒரு விலை. 80 கோடி.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c034.wav",
+   "sentences": [
+    {
+     "text": "ஒரு காலத்துல எட்டு வருஷம் காத்திருந்து வாங்கின கார்.",
+     "offset_s": 0.0,
+     "duration_s": 3.41
+    },
+    {
+     "text": "இப்போ அதோட பெயருக்கு மட்டும் ஒரு விலை.",
+     "offset_s": 4.31,
+     "duration_s": 2.67
+    },
+    {
+     "text": "80 கோடி.",
+     "offset_s": 7.88,
+     "duration_s": 0.975
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A21.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c035",
+   "text": "இப்போ தான் twist. அதே வருஷம், பிர்லா குழுமமும் அந்த பிரெஞ்சு குழுமமும் சேர்ந்து ஒரு புது கூட்டு நிறுவனம் ஆரம்பிச்சாங்க. இந்தியாவுல பிரெஞ்சு கார்களை தயாரிக்க. எங்க தெரியுமா? நம்ம தமிழ்நாட்டுல. திருவள்ளூர்ல. ஆமாங்க. Hindustan Motors-க்கு திருவள்ளூர்ல ஒரு தொழிற்சாலை இருந்துச்சு. தொண்ணூறுகளோட கடைசியில, ஜப்பானிய Mitsubishi கார்களை தயாரிக்க ஆரம்பிச்ச தொழிற்சாலை. அந்த இடத்துல தான் இப்போ பிரெஞ்சு Citroën கார்கள் தயாராகுது.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c035.wav",
+   "sentences": [
+    {
+     "text": "இப்போ தான் twist.",
+     "offset_s": 0.0,
+     "duration_s": 0.971
+    },
+    {
+     "text": "அதே வருஷம், பிர்லா குழுமமும் அந்த பிரெஞ்சு குழுமமும் சேர்ந்து ஒரு புது கூட்டு நிறுவனம் ஆரம்பிச்சாங்க.",
+     "offset_s": 1.271,
+     "duration_s": 6.436
+    },
+    {
+     "text": "இந்தியாவுல பிரெஞ்சு கார்களை தயாரிக்க.",
+     "offset_s": 8.007,
+     "duration_s": 2.226
+    },
+    {
+     "text": "எங்க தெரியுமா?",
+     "offset_s": 10.533,
+     "duration_s": 0.948
+    },
+    {
+     "text": "நம்ம தமிழ்நாட்டுல.",
+     "offset_s": 12.181,
+     "duration_s": 1.28
+    },
+    {
+     "text": "திருவள்ளூர்ல.",
+     "offset_s": 13.761,
+     "duration_s": 0.774
+    },
+    {
+     "text": "ஆமாங்க.",
+     "offset_s": 15.235,
+     "duration_s": 0.633
+    },
+    {
+     "text": "Hindustan Motors-க்கு திருவள்ளூர்ல ஒரு தொழிற்சாலை இருந்துச்சு.",
+     "offset_s": 16.168,
+     "duration_s": 3.477
+    },
+    {
+     "text": "தொண்ணூறுகளோட கடைசியில, ஜப்பானிய Mitsubishi கார்களை தயாரிக்க ஆரம்பிச்ச தொழிற்சாலை.",
+     "offset_s": 19.945,
+     "duration_s": 6.006
+    },
+    {
+     "text": "அந்த இடத்துல தான் இப்போ பிரெஞ்சு Citroën கார்கள் தயாராகுது.",
+     "offset_s": 26.251,
+     "duration_s": 3.77
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A22.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c036",
+   "text": "இந்த வருஷம், இரண்டாயிரத்து இருபத்து ஆறு செப்டம்பர்ல, Peugeot-ஓட இப்போதைய தாய் நிறுவனமான Stellantis, பிர்லா குழுமத்தோட மீதி பங்கையும் வாங்கி, அந்த திருவள்ளூர் தொழிற்சாலையை முழுசா தன் கையில எடுத்துக்கிச்சு. இந்தியாவுக்கு சொந்த கார் வேணும்னு கனவு கண்ட குடும்பத்தோட கார் கதை… தமிழ்நாட்டு மண்ணுல, ஒரு வெளிநாட்டு கம்பெனியோட கைக்கு போய் முடிஞ்சுது. Ambassador பெயர் இப்போ Peugeot குழுமத்து கிட்ட இருக்கு. புது Ambassador வரும்னு அப்பப்போ செய்திகள் வரும். ஆனா இதுவரைக்கும் புது Ambassador ரோட்டுக்கு வரல.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c036.wav",
+   "sentences": [
+    {
+     "text": "இந்த வருஷம், இரண்டாயிரத்து இருபத்து ஆறு செப்டம்பர்ல, Peugeot-ஓட இப்போதைய தாய் நிறுவனமான Stellantis, பிர்லா குழுமத்தோட மீதி பங்கையும் வாங்கி, அந்த திருவள்ளூர் தொழிற்சாலையை முழுசா தன் கையில எடுத்துக்கிச்சு.",
+     "offset_s": 0.0,
+     "duration_s": 14.258
+    },
+    {
+     "text": "இந்தியாவுக்கு சொந்த கார் வேணும்னு கனவு கண்ட குடும்பத்தோட கார் கதை… தமிழ்நாட்டு மண்ணுல, ஒரு வெளிநாட்டு கம்பெனியோட கைக்கு போய் முடிஞ்சுது.",
+     "offset_s": 14.958,
+     "duration_s": 10.906
+    },
+    {
+     "text": "Ambassador பெயர் இப்போ Peugeot குழுமத்து கிட்ட இருக்கு.",
+     "offset_s": 26.764,
+     "duration_s": 3.287
+    },
+    {
+     "text": "புது Ambassador வரும்னு அப்பப்போ செய்திகள் வரும்.",
+     "offset_s": 30.351,
+     "duration_s": 2.839
+    },
+    {
+     "text": "ஆனா இதுவரைக்கும் புது Ambassador ரோட்டுக்கு வரல.",
+     "offset_s": 33.49,
+     "duration_s": 3.251
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A24.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c037",
+   "text": "சரி. இந்த கதையில இருந்து நாம என்ன கத்துக்கலாம்? நீங்க ஒரு டீக்கடை நடத்தினாலும் சரி, ஒரு பெரிய company நடத்தினாலும் சரி. ஒன்னு. வேற வழி இல்லாம வர்ற customer, உங்க customer இல்லை. அவங்க காத்திருக்கிறது உங்களுக்காக இல்லை, ஒரு நல்ல மாற்று வர்ற வரைக்கும் தான். மாற்று வந்த அன்னைக்கு, ஒரு வார்த்தை கூட சொல்லாம போயிடுவாங்க.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c037.wav",
+   "sentences": [
+    {
+     "text": "சரி.",
+     "offset_s": 0.0,
+     "duration_s": 0.392
+    },
+    {
+     "text": "இந்த கதையில இருந்து நாம என்ன கத்துக்கலாம்?",
+     "offset_s": 0.692,
+     "duration_s": 3.033
+    },
+    {
+     "text": "நீங்க ஒரு டீக்கடை நடத்தினாலும் சரி, ஒரு பெரிய company நடத்தினாலும் சரி.",
+     "offset_s": 4.025,
+     "duration_s": 4.93
+    },
+    {
+     "text": "ஒன்னு.",
+     "offset_s": 9.655,
+     "duration_s": 0.427
+    },
+    {
+     "text": "வேற வழி இல்லாம வர்ற customer, உங்க customer இல்லை.",
+     "offset_s": 10.382,
+     "duration_s": 3.676
+    },
+    {
+     "text": "அவங்க காத்திருக்கிறது உங்களுக்காக இல்லை, ஒரு நல்ல மாற்று வர்ற வரைக்கும் தான்.",
+     "offset_s": 14.358,
+     "duration_s": 4.804
+    },
+    {
+     "text": "மாற்று வந்த அன்னைக்கு, ஒரு வார்த்தை கூட சொல்லாம போயிடுவாங்க.",
+     "offset_s": 19.462,
+     "duration_s": 4.159
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A11.jpg",
+    "darken": 0.05,
+    "bias_x": 0.7,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c038",
+   "text": "ரெண்டு. பாதுகாப்பு உங்களை பலவீனமாக்கும். போட்டி இல்லாத இடத்துல நீங்க வளர மாட்டீங்க. நீங்க தூங்கிட்டு இருக்கும் போது தான் உங்க போட்டியாளர் பிறக்கிறான். மூணு. மாற்றம் கட்டாயம் ஆகுறதுக்கு முன்னாடியே மாறுங்க. Ambassador-க்கு மாற முப்பது வருஷம் இருந்துச்சு. அது மாறல. நாலு. பழைய புகழ் ஒரு சொத்து இல்லை. \"நாங்க தான் ராஜா\"ங்கிற நினைப்பு தான் பல ராஜ்யங்களை அழிச்சிருக்கு.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c038.wav",
+   "sentences": [
+    {
+     "text": "ரெண்டு.",
+     "offset_s": 0.0,
+     "duration_s": 0.422
+    },
+    {
+     "text": "பாதுகாப்பு உங்களை பலவீனமாக்கும்.",
+     "offset_s": 0.722,
+     "duration_s": 2.25
+    },
+    {
+     "text": "போட்டி இல்லாத இடத்துல நீங்க வளர மாட்டீங்க.",
+     "offset_s": 3.272,
+     "duration_s": 2.887
+    },
+    {
+     "text": "நீங்க தூங்கிட்டு இருக்கும் போது தான் உங்க போட்டியாளர் பிறக்கிறான்.",
+     "offset_s": 6.459,
+     "duration_s": 3.685
+    },
+    {
+     "text": "மூணு.",
+     "offset_s": 10.844,
+     "duration_s": 0.462
+    },
+    {
+     "text": "மாற்றம் கட்டாயம் ஆகுறதுக்கு முன்னாடியே மாறுங்க.",
+     "offset_s": 11.606,
+     "duration_s": 3.135
+    },
+    {
+     "text": "Ambassador-க்கு மாற முப்பது வருஷம் இருந்துச்சு.",
+     "offset_s": 15.041,
+     "duration_s": 2.031
+    },
+    {
+     "text": "அது மாறல.",
+     "offset_s": 17.372,
+     "duration_s": 0.736
+    },
+    {
+     "text": "நாலு.",
+     "offset_s": 18.808,
+     "duration_s": 0.449
+    },
+    {
+     "text": "பழைய புகழ் ஒரு சொத்து இல்லை.",
+     "offset_s": 19.557,
+     "duration_s": 1.895
+    },
+    {
+     "text": "\"நாங்க தான் ராஜா\"ங்கிற நினைப்பு தான் பல ராஜ்யங்களை அழிச்சிருக்கு.",
+     "offset_s": 21.752,
+     "duration_s": 4.42
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A12.jpg",
+    "darken": 0.05,
+    "bias_x": 0.3,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c039",
+   "text": "Toyota தினமும் ஒரு சின்ன மாற்றம் பண்ணி உலகத்தை ஜெயிச்சுது. Ambassador பல வருஷமா மாறாம, தன் சொந்த நாட்டையே இழந்துச்சு. இப்போ உங்களுக்கு ஒரு கேள்வி. உங்க வீட்டுலயோ, உங்க ஊர்லயோ ஒரு Ambassador இருந்துச்சா? அந்த நினைவை comment-ல சொல்லுங்க. நான் எல்லாத்தையும் படிக்கிறேன்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c039.wav",
+   "sentences": [
+    {
+     "text": "Toyota தினமும் ஒரு சின்ன மாற்றம் பண்ணி உலகத்தை ஜெயிச்சுது.",
+     "offset_s": 0.0,
+     "duration_s": 4.237
+    },
+    {
+     "text": "Ambassador பல வருஷமா மாறாம, தன் சொந்த நாட்டையே இழந்துச்சு.",
+     "offset_s": 5.137,
+     "duration_s": 4.85
+    },
+    {
+     "text": "இப்போ உங்களுக்கு ஒரு கேள்வி.",
+     "offset_s": 10.887,
+     "duration_s": 1.823
+    },
+    {
+     "text": "உங்க வீட்டுலயோ, உங்க ஊர்லயோ ஒரு Ambassador இருந்துச்சா?",
+     "offset_s": 13.01,
+     "duration_s": 3.973
+    },
+    {
+     "text": "அந்த நினைவை comment-ல சொல்லுங்க.",
+     "offset_s": 17.283,
+     "duration_s": 1.663
+    },
+    {
+     "text": "நான் எல்லாத்தையும் படிக்கிறேன்.",
+     "offset_s": 19.246,
+     "duration_s": 1.868
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A15.jpg",
+    "darken": 0.05,
+    "bias_x": 0.3,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "c040",
+   "text": "ஒரு காலத்துல அந்த காரை வாங்க மக்கள் வருஷக்கணக்கா காத்திருந்தாங்க. கடைசியில, அந்த காருக்காக காத்திருக்க யாருமே இல்லை.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c040.wav",
+   "sentences": [
+    {
+     "text": "ஒரு காலத்துல அந்த காரை வாங்க மக்கள் வருஷக்கணக்கா காத்திருந்தாங்க.",
+     "offset_s": 0.0,
+     "duration_s": 4.618
+    },
+    {
+     "text": "கடைசியில, அந்த காருக்காக காத்திருக்க யாருமே இல்லை.",
+     "offset_s": 4.918,
+     "duration_s": 3.829
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A01.jpg",
+    "darken": 0.05,
+    "bias_x": 0.3,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "c041",
+   "text": "Ambassador தோத்தது போட்டியாளர்களால இல்லை. போட்டி வரும்னு நம்பாததால. இந்த வீடியோவுக்கான எல்லா sources-ம் description-ல இருக்கு. வீடியோ பிடிச்சிருந்தா subscribe பண்ணுங்க. மீண்டும் ஒரு பின்னணியோட சந்திப்போம்.",
+   "audio_file": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\audio\\cues\\c041.wav",
+   "sentences": [
+    {
+     "text": "Ambassador தோத்தது போட்டியாளர்களால இல்லை.",
+     "offset_s": 0.0,
+     "duration_s": 3.036
+    },
+    {
+     "text": "போட்டி வரும்னு நம்பாததால.",
+     "offset_s": 3.936,
+     "duration_s": 2.043
+    },
+    {
+     "text": "இந்த வீடியோவுக்கான எல்லா sources-ம் description-ல இருக்கு.",
+     "offset_s": 6.879,
+     "duration_s": 2.666
+    },
+    {
+     "text": "வீடியோ பிடிச்சிருந்தா subscribe பண்ணுங்க.",
+     "offset_s": 9.845,
+     "duration_s": 2.471
+    },
+    {
+     "text": "மீண்டும் ஒரு பின்னணியோட சந்திப்போம்.",
+     "offset_s": 12.616,
+     "duration_s": 2.25
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\Pinnani\\ep01-ambassador\\flow\\A25.jpg",
+    "darken": 0.05,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  }
+ ]
+}

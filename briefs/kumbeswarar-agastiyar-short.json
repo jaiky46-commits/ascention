@@ -1,0 +1,152 @@
+{
+  "slug": "kumbeswarar-agastiyar-short",
+  "title": "குடத்தில் பிறந்த முனிவர், குடத்தின் ஊரில்! 🔥 அகத்தியர் சன்னதி | கும்பேஸ்வரர் கோயில் #Shorts",
+  "description": "குடத்தில் பிறந்த கும்பமுனி அகத்தியர், குடத்தின் ஊரான கும்பகோணத்தில் – ஆதி கும்பேஸ்வரர் கோயில் அகத்தியர் சன்னதி.",
+  "source": "Adi Kumbeswarar Temple, Kumbakonam -- Agastya sannidhi; belief that Agastya (Kullamuni) worshipped Kumbeswarar and Mangalambigai and merged here (Maalaimalar special article); Agastya utsavar pictured on temple.dinamalar.com (id=591). Agastya as Kumbhayoni / Kumbamuni (born from a pot) and the Kaveri flowing from his kamandalam are puranic traditions, narrated as such. Agastya sculptures shown are from museums / other places, credited.",
+  "format": "short",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "அகத்தியர்",
+    "அகத்தியர் சன்னதி",
+    "கும்பமுனி",
+    "சித்தர்கள்",
+    "கும்பேஸ்வரர் கோயில்",
+    "கும்பகோணம்",
+    "காவிரி",
+    "Agathiyar",
+    "Agastya",
+    "Siddhar",
+    "Kumbeswarar temple",
+    "Kumbakonam temple",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo. Agastya sculptures are from museums / other places, not this temple.",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(149).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_09.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_01.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(151).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Mahamaham_tank_panorama_(2).jpg",
+    "SpeakingArch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sage_Agastya,_South_Indian_Style,_circa_18th_century_CE,_provenance_unknown,_Kerala_Folklore_Museum_Kochi.jpg",
+    "Wikipedia Loves Art participant \"team_a\" -- CC BY-SA 2.5 -- https://commons.wikimedia.org/wiki/File:WLA_lacma_12th_century_Maharishi_Agastya.jpg",
+    "LACMA -- Public domain -- https://commons.wikimedia.org/wiki/File:The_Hindu_Sage_Agastya.jpg",
+    "Yercaud-elango -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Agathiyar_statue-1-JNTBGRI-kerala-India.jpg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/ag_statue_kerala.jpg",
+    "text": "குடத்தில் பிறந்த முனிவர்!",
+    "kicker": "கும்பேஸ்வரர் கோயில் ரகசியம்",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "g01",
+      "text": "குடத்தில் பிறந்த ஒரு முனிவர்... குடத்தின் ஊரிலேயே ஐக்கியமானார்!",
+      "quote": {
+        "text": "குடத்தில் பிறந்த முனிவர்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ag_statue_kerala.jpg",
+        "motion": "still"
+      }
+    },
+    {
+      "id": "g02",
+      "text": "அவர்தான், அகத்தியர். புராணப்படி, ஒரு கும்பத்திலிருந்து பிறந்ததால், கும்பமுனி.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ag_lacma_pd.jpg",
+        "bias_y": 0.3,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "g03",
+      "text": "கும்பகோணம், ஆதி கும்பேஸ்வரர் கோயிலில், அகத்தியருக்கு ஒரு சன்னதி இருக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "bias_y": 0.3,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "g04",
+      "text": "இங்கே, இறைவனையும் அம்பாளையும் தியானித்து, இங்கேயே ஐக்கியமானார் என்பது நம்பிக்கை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_pillared_hall.jpg",
+        "bias_y": 0.4,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "g05",
+      "text": "குடத்தில் பிறந்தவர், குடத்தின் ஊரில்! இது தற்செயலா?",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ag_statue_kerala.jpg",
+        "bias_y": 0.3,
+        "darken": 0.05,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "g06",
+      "text": "இன்னும் ஒரு குடம் இருக்கிறது! அகத்தியரின் கமண்டலத்திலிருந்துதான், காவிரி பெருகியது என்பது மரபு.",
+      "quote": {
+        "text": "இன்னொரு குடம்... காவிரி!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_panorama.jpg",
+        "motion": "still"
+      }
+    },
+    {
+      "id": "g07",
+      "text": "அந்தக் காவிரிக் கரையில்தான், இந்தக் கும்பகோணம்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_tank_view.jpg",
+        "bias_x": 0.55,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "g08",
+      "text": "அந்தச் சன்னதி முன் அமர்ந்து, கண்களை மூடினால், மனம் அமைதியாகும் என்கிறார்கள் பக்தர்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ag_sage_south.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "g09",
+      "text": "உங்கள் ஊரில் அகத்தியர் கோயில் இருக்கிறதா? கமெண்ட்டில் சொல்லுங்கள்!",
+      "quote": {
+        "text": "உங்கள் ஊரில் அகத்தியர் கோயில்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ag_lacma_12c.jpg",
+        "motion": "still"
+      }
+    },
+    {
+      "id": "g10",
+      "text": "முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் இங்கேயே!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg",
+        "bias_y": 0.25,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    }
+  ]
+}

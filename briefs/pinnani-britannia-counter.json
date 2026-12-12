@@ -1,0 +1,178 @@
+{
+  "slug": "pinnani-britannia-counter",
+  "title": "கடைக்காரர் பிஸ்கட் பாக்கெட்டை எப்படி அடுக்குறார் தெரியுமா?! | Britannia vs Parle-G #Shorts",
+  "description": "காலையில கடைக்காரர் பிஸ்கட் பாக்கெட்டை அடுக்கறார். பிராண்ட் பேரை வெச்சு இல்ல. வேற ஒண்ணை வெச்சு. எதை?\nHow does a Tamil Nadu shopkeeper arrange biscuit packets each morning? Not by brand, but by something else. A Tamil business short from Pinnani about the shop counter.\n\nஇது ஒரு உதாரணம்தான். தமிழ்நாட்டில் ஒரு சின்ன டவுன் கடை என்று கற்பனை செய்து பாருங்க; குறிப்பிட்ட கடை இல்ல, குறிப்பிட்ட பிராண்டின் விலையும் இல்ல. காலை ஆறு மணிக்கு கடைக்காரர் கடையைத் திறக்கிறார்.\n\nஅவர் கண்ணுக்கு ஒரு பக்கம் வெறும் பாக்கெட்டுகள் தெரியுது. இன்னொரு பக்கம் வரிசையா வேற வேற அளவுல பாக்கெட்டுகள். ஒரு நிறுவனத்தோட பாக்கெட் அங்க ஒரே ஒரு இடத்துல மட்டும் நிக்குது. இன்னொரு நிறுவனத்தோடது பல இடத்துல நிக்குது.\n\nகல்லாவுல விழற ரூபாய் கணக்கு, இந்த அடுக்குல இருந்து தொடங்குதா? அந்த அடுக்கை அவர் எப்படிப் பிரிக்கிறார்? நீங்க அவர் இடத்துல நின்னா, எதை முதல்ல கவனிப்பீங்க?\n\nஇதற்கான விடை, கீழே இணைக்கப்பட்டிருக்கும் முழு வீடியோவில் இருக்கு. அங்கே எந்த எண்ணும் மூலத்தோடு, மதிப்பீடுகள் மதிப்பீடு என்றே குறிப்பிடப்பட்டிருக்கும்.\n\nஇந்த Short-ல் என்ன இருக்கு:\n- தமிழ்நாட்டு கடைக்காரரின் காலை அடுக்கு (ஒரு உதாரணம்)\n- பிராண்ட் வாரியா இல்லாத வேறொரு முறை\n- கல்லாவில் பணம் எங்கிருந்து தொடங்குகிறது என்ற கேள்வி\n- உங்க ஊர் கடையில் நீங்க பார்த்த அடுக்கு எப்படி இருக்கும் என்ற யோசனை\n\nவிடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில் (linked video). லிங்கைத் தொட்டு இப்போதே பாருங்க.\n👉 பின்னணி சேனலை சப்ஸ்கிரைப் பண்ணுங்க. பிடிச்சிருந்தா லைக் பண்ணி, உங்க பதிலை கமெண்ட்ல சொல்லுங்க.",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "pinnani",
+    "பின்னணி",
+    "pinnani tamil",
+    "shorts",
+    "tamil shorts",
+    "biscuit shelf",
+    "kirana shop",
+    "kirana store india",
+    "shopkeeper tamil",
+    "biscuit packets",
+    "britannia vs parle g",
+    "britannia",
+    "parle g",
+    "retail shelf strategy",
+    "small shop business",
+    "tamil nadu shop",
+    "biscuit business tamil",
+    "indian biscuit industry",
+    "fmcg india",
+    "fmcg distribution india",
+    "business case study tamil",
+    "case study tamil",
+    "tamil business shorts",
+    "tamil business stories",
+    "biscuit market india",
+    "கடை",
+    "பிஸ்கட்"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep08-britannia/flow/B04.jpg",
+    "text": "?!",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு உதாரணத்துக்கு, தமிழ்நாட்டுல ஒரு சின்ன டவுன் கடை.",
+      "en": "For example, a small-town shop in Tamil Nadu.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep08-britannia/flow/B04.jpg",
+        "motion": "still",
+        "scale": 0.85,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "கடைக்காரர் பார்ப்பது?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "காலையில கடைக்காரர் பிஸ்கட் பாக்கெட்டை அடுக்கறார்.",
+      "en": "In the morning the shopkeeper arranges the biscuit packets.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B05.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "பிராண்ட் பேரை வெச்சு இல்ல. வேற ஒண்ணை வெச்சு.",
+      "en": "Not by brand name. By something else.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B06.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "அவர் கண்ணுக்கு ஒரு பக்கம் வெறும் பாக்கெட்டுகள் தெரியுது. இன்னொரு பக்கம் வரிசையா வேற வேற அளவுல பாக்கெட்டுகள்.",
+      "en": "To his eyes, one side is just packets. The other side is rows of packets in different sizes.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B07.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "ஒரு நிறுவனத்தோட பாக்கெட் அங்க ஒரே ஒரு இடத்துல மட்டும் நிக்குது. இன்னொரு நிறுவனத்தோடது, பல இடத்துல நிக்குது.",
+      "en": "One company's packet stands in only one spot there. Another company's stands in many spots.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B24.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "கல்லாவுல விழற ரூபாய் கணக்கு, இந்த அடுக்குல இருந்து தொடங்குதா?",
+      "en": "Does the count of rupees in the till begin from this shelf?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B09.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "இது ஒரு உதாரணம்தான், குறிப்பிட்ட கடை இல்ல. நீங்க அவர் இடத்துல நின்னா, எதை முதல்ல கவனிப்பீங்க? அந்த அடுக்கை அவர் எப்படிப் பிரிக்கிறார்?",
+      "en": "This is only an example, not a particular shop. If you stood in his place, what would you notice first? How does he split that shelf?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B23.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். லிங்கைத் தொட்டு இப்போதே பாருங்க.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B39.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "பின்னணி சேனலை சப்ஸ்கிரைப் பண்ணுங்க.",
+      "en": "Subscribe to the Pinnani channel.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep08-britannia/flow/B08.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

@@ -1,0 +1,831 @@
+{
+  "slug": "parthasarathy-part2",
+  "config": "config_doc.json",
+  "title": "ஒரே கோயில், ஐந்து பெருமாள்! திருவல்லிக்கேணி பார்த்தசாரதி - பாகம் 2 | Parthasarathy Temple Triplicane Part 2",
+  "description": "",
+  "start_bumper": false,
+  "mid_intro": {
+    "after_cue": "c019",
+    "src": "assets/brand/ascension_temple_intro.mp4"
+  },
+  "music_credit": "Original tanpura-style drone made for this channel.",
+  "source": "Parthasarathy Temple (Triplicane) sthala puranam and temple tradition, as written in NARRATION.md; legend and tradition parts are labelled in the script. Pictures are artist's imagination (Google Flow), not photographs.",
+  "tags": [
+    "Parthasarathy Temple",
+    "Triplicane",
+    "Thiruvallikeni",
+    "Venkatakrishnan",
+    "ascension the sacred journey"
+  ],
+  "image_policy": "25 Flow stills + 2 cleaned Veo clips; a few pictures repeat or call back to Part 1 by the user's permission (2026-10-30); all labelled artist's imagination",
+  "thumbnail": {
+    "image": "output/parthasarathy-part2/flow_clean/pt2_01_five_doorways.jpg",
+    "text": "ஒரே கோயில், ஐந்து பெருமாள்?!"
+  },
+  "cues": [
+    {
+      "id": "c000",
+      "text": "ஒரு கோயில். ஒரே வளாகம். ஆனால் உள்ளே, ஐந்து பெருமாள்!",
+      "en": "One temple. One compound. But inside, five Perumals!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c000.mp4",
+        "darken": 0.0,
+        "v": "4128561b89"
+      }
+    },
+    {
+      "id": "c001",
+      "text": "நின்ற கோலத்தில் தேரோட்டி. அமர்ந்த கோலத்தில் ஒரு சிங்கம். சயனக் கோலத்தில் ரங்கநாதர். வில்லுடன் ராமன். கருடன் மேல் ஒரு பெருமாள்!",
+      "en": "A charioteer standing. A lion seated. Ranganatha reclining. Rama with his bow. And a Perumal on Garuda!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c001.mp4",
+        "darken": 0.0,
+        "v": "19b386bb12"
+      }
+    },
+    {
+      "id": "c002",
+      "text": "முதல் பாகத்தில் மீசை வைத்த பார்த்தசாரதியைப் பார்த்தோம். இன்று, மற்ற நான்கு பெருமாள்களின் கதவுகளைத் திறக்கப்போகிறோம்.",
+      "en": "In Part 1 we met Parthasarathy with the moustache. Today, we open the doors of the other four Perumals.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c002.mp4",
+        "darken": 0.0,
+        "v": "b6b3a23ecc"
+      }
+    },
+    {
+      "id": "c003",
+      "text": "மூன்று புதிர்களுக்கு விடை வேண்டும்.",
+      "en": "Three riddles need answers.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c003.mp4",
+        "darken": 0.0,
+        "v": "2671999a43"
+      }
+    },
+    {
+      "id": "c004",
+      "text": "ஒரு சந்நிதியில் மணிகள் இருக்கின்றன, ஆனால் அவற்றில் நாக்கு இல்லை. ஏன்?",
+      "en": "In one shrine there are bells, but the bells have no clappers. Why?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c004.mp4",
+        "darken": 0.0,
+        "v": "25dedc0511"
+      }
+    },
+    {
+      "id": "c005",
+      "text": "இன்னொரு பெருமாள் அடுத்த நொடியே பறக்கத் தயாராக இருக்கிறார். யாருக்காக?",
+      "en": "Another Perumal is ready to fly at the very next moment. For whom?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c005.mp4",
+        "darken": 0.0,
+        "v": "94789d2d24"
+      }
+    },
+    {
+      "id": "c006",
+      "text": "ராமனுடன் ஏன் மூன்று சகோதரர்களும் நிற்கிறார்கள்?",
+      "en": "Why do Rama's three brothers stand with him?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c006.mp4",
+        "darken": 0.0,
+        "v": "af2893ffbe"
+      }
+    },
+    {
+      "id": "c007",
+      "text": "இவை தல புராணம் சொல்லும் கதைகள். பக்தியோடு கேட்போம். இறுதியில், ஐந்து பெருமாள்களையும் இணைக்கும் ஒரு ரகசிய இழையைக் காட்டுகிறேன்.",
+      "en": "These are the stories the sthala puranam tells. Let us listen with faith. At the end, I will show you a secret thread that joins all five Perumals.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c007.mp4",
+        "darken": 0.0,
+        "v": "b826c92bae"
+      }
+    },
+    {
+      "id": "c008",
+      "text": "முதல் கதவு, மேற்குப் பக்கம். யோக நரசிம்மர்.",
+      "en": "The first door, on the west side. Yoga Narasimha.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c008.mp4",
+        "darken": 0.0,
+        "v": "072c3d3c03"
+      }
+    },
+    {
+      "id": "c009",
+      "text": "நரசிம்மரை நினைத்தாலே, கர்ஜனை நினைவுக்கு வரும். இரணியனைக் கிழித்த சினம். ஆனால் இங்கே அவர் அமர்ந்திருக்கிறார். தாமரை ஆசனத்தில். கைகளை முழங்காலில் வைத்து. கண்கள் அமைதியாக!",
+      "en": "Think of Narasimha, and a roar comes to mind. The fury that tore Hiranya apart. But here he sits. On a lotus seat. Hands on his knees. Eyes calm!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c009.mp4",
+        "darken": 0.0,
+        "v": "b996868243"
+      }
+    },
+    {
+      "id": "c010",
+      "text": "அது எப்படி?",
+      "en": "How can that be?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c010.mp4",
+        "darken": 0.0,
+        "v": "206855aabf"
+      }
+    },
+    {
+      "id": "c011",
+      "text": "முதலில் அந்தக் கோபத்தின் கதை. இரணியன் ஒரு வரம் பெற்றிருந்தான். மனிதனாலும் மிருகத்தாலும் சாகக்கூடாது. பகலிலும் இரவிலும் சாகக்கூடாது. வீட்டுக்குள்ளும் வெளியிலும் சாகக்கூடாது.",
+      "en": "First, the story of that anger. Hiranya had received a boon. He must not die by man or beast. Not by day or night. Not indoors or outdoors.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c011.mp4",
+        "darken": 0.0,
+        "v": "8c1f889f22"
+      }
+    },
+    {
+      "id": "c012",
+      "text": "இறைவன் மனிதனும் இல்லாத, மிருகமும் இல்லாத ஒரு வடிவம் எடுத்தார். அந்திப் பொழுதில், வாசற்படியில், தன் மடியில் வைத்து, இரணியனை முடித்தார். அந்த உக்கிரம்தான் நரசிம்மர்!",
+      "en": "The Lord took a form that was neither man nor beast. At twilight, on the threshold, on his own lap, he ended Hiranya. That fierce form is Narasimha!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c012.mp4",
+        "darken": 0.0,
+        "v": "9b4b646121"
+      }
+    },
+    {
+      "id": "c013",
+      "text": "புராணம் சொல்கிறது. பிரகலாதனைக் காத்த பிறகும், நரசிம்மரின் சினம் அடங்கவில்லை. தேவர்களும் முனிவர்களும் அவர் அருகில் போகவே நடுங்கினார்கள்.",
+      "en": "The Purana says that even after he saved Prahlada, Narasimha's anger did not cool. The devas and sages trembled to go near him.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c013.mp4",
+        "darken": 0.0,
+        "v": "2b7a2df950"
+      }
+    },
+    {
+      "id": "c014",
+      "text": "அப்போது பிருகு முனிவர் இந்தப் பிருந்தாரண்யத்துக்கு வந்து தவம் செய்தார். \"இறைவா, சாதாரண மனிதரும் பயமின்றி உன்னை அணுக வேண்டும். சாந்தமாக வா.\"",
+      "en": "Then the sage Bhrigu came to this Brindaranyam and performed penance. \"Lord, let even ordinary people approach you without fear. Come in peace.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c014.mp4",
+        "darken": 0.0,
+        "v": "d882f57eaa"
+      }
+    },
+    {
+      "id": "c015",
+      "text": "இறைவன் இறங்கி வந்தார். குளத்தின் மேற்குக் கரையில், யோகத்தில் அமர்ந்தார்.",
+      "en": "The Lord came down. On the west bank of the pond, he sat in yoga.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c015.mp4",
+        "darken": 0.0,
+        "v": "aa7a01db9d"
+      }
+    },
+    {
+      "id": "c016",
+      "text": "அவரது சினம், தியானமாக மாறியது!",
+      "en": "His anger turned into meditation!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c016.mp4",
+        "darken": 0.0,
+        "v": "28a1c2db0f"
+      }
+    },
+    {
+      "id": "c017",
+      "text": "இப்போது புதிருக்கு விடை. அவர் சந்நிதிக்கு வெளியே தொங்கும் வெண்கல மணிகளுக்கு நாக்கு இல்லை. ஏன் தெரியுமா?",
+      "en": "Now, the answer to the riddle. The bronze bells hanging outside his shrine have no clappers. Do you know why?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c017.mp4",
+        "darken": 0.0,
+        "v": "3fbd64e59f"
+      }
+    },
+    {
+      "id": "c018",
+      "text": "ஓசை எழுந்து, அவரது தியானம் கலையக்கூடாது என்பதற்காக!",
+      "en": "So that no sound would rise and break his meditation!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c018.mp4",
+        "darken": 0.0,
+        "v": "5c6cc8fd34"
+      }
+    },
+    {
+      "id": "c019",
+      "text": "அங்கே பக்தர்கள் மௌனமாக வணங்குகிறார்கள். மணி ஓசையே இல்லாத சந்நிதி. சிங்கத்தின் தவத்துக்குக் கொடுக்கும் மரியாதை!",
+      "en": "There, devotees worship in silence. A shrine without a single bell sound. A mark of respect for the lion's penance!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c019.mp4",
+        "darken": 0.0,
+        "v": "9404b2361c"
+      }
+    },
+    {
+      "id": "c020",
+      "text": "அடுத்த கதவு. கருடன் மேல் அமர்ந்த பெருமாள். கஜேந்திர வரதராஜர்.",
+      "en": "The next door. The Perumal seated on Garuda. Gajendra Varadaraja.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c020.mp4",
+        "darken": 0.0,
+        "v": "3a20d10a3e"
+      }
+    },
+    {
+      "id": "c021",
+      "text": "கஜேந்திரன் ஒரு யானை. முற்பிறவியில் ஒரு மன்னன் என்று புராணம் சொல்கிறது. ஒரு சாபத்தால் யானையாகப் பிறந்தான். ஆனாலும், அவன் மனதில் எப்போதும் பெருமாள் இருந்தார்.",
+      "en": "Gajendra was an elephant. The Purana says that in a previous birth he was a king. A curse made him an elephant. Even so, Perumal was always in his heart.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c021.mp4",
+        "darken": 0.0,
+        "v": "d97cd73783"
+      }
+    },
+    {
+      "id": "c022",
+      "text": "ஒருநாள் அவன் ஒரு தடாகத்தில் இறங்கினான். பெருமாளுக்குத் தாமரை பறிக்க!",
+      "en": "One day he went down into a pond. To pluck lotuses for Perumal!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c022.mp4",
+        "darken": 0.0,
+        "v": "b9aea3525f"
+      }
+    },
+    {
+      "id": "c023",
+      "text": "திடீரென்று ஒரு முதலை அவன் காலைக் கவ்வியது! அந்த முதலையும் ஒரு சாபத்தால் அப்படிப் பிறந்த ஒரு தேவலோகவாசிதான் என்கிறது புராணம்.",
+      "en": "Suddenly a crocodile seized his leg! The Purana says that crocodile too was once a heavenly being, born so by a curse.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c023.mp4",
+        "darken": 0.0,
+        "v": "cbe0f0f882"
+      }
+    },
+    {
+      "id": "c024",
+      "text": "இழுப்பு. இழுப்பு. ஆயிரம் ஆண்டுகள் நீடித்த போராட்டம் என்கிறது கதை.",
+      "en": "Pull. Pull. The story says the struggle lasted a thousand years.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c024.mp4",
+        "darken": 0.0,
+        "v": "75a5e33633"
+      }
+    },
+    {
+      "id": "c025",
+      "text": "அவனது பலம் தீர்ந்தது. அவனது கூட்டம் விலகிப் போனது. அவனது அகங்காரம் உடைந்தது.",
+      "en": "His strength was gone. His herd drifted away. His pride broke.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c025.mp4",
+        "darken": 0.0,
+        "v": "1a908e1dda"
+      }
+    },
+    {
+      "id": "c026",
+      "text": "கடைசியாக, தும்பிக்கையால் தாமரையை உயரே தூக்கிப் பிடித்தான். \"ஆதிமூலமே!\" என்று கதறினான்.",
+      "en": "At last, with his trunk he held a lotus high. \"Adimoolame!\" he cried out.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c026.mp4",
+        "darken": 0.0,
+        "v": "5cdc895753"
+      }
+    },
+    {
+      "id": "c027",
+      "text": "அந்தக் குரலைக் கேட்ட நொடியில்... இறைவன் காத்திருக்கவில்லை! கருடன் மேல் ஏறி, மின்னலாகப் பறந்து வந்தார். சக்கரத்தை ஏவி, முதலையை வீழ்த்தினார்.",
+      "en": "The moment that cry was heard... the Lord did not wait! He mounted Garuda and flew in like lightning. He hurled his discus and struck down the crocodile.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c027.mp4",
+        "darken": 0.0,
+        "v": "34a6ccb107"
+      }
+    },
+    {
+      "id": "c028",
+      "text": "இதே காட்சியைத் தன் கண்ணால் பார்க்க விரும்பினார், மரீசி முனிவர். திருவல்லிக்கேணியில் தவம் செய்தார். இறைவன் இங்கே அதே கோலத்தில் தோன்றினார். பொன் கருடன் மேல். எப்போது வேண்டுமானாலும் பறக்கத் தயாராக!",
+      "en": "The sage Marichi wished to see this very scene with his own eyes. He performed penance in Triplicane. The Lord appeared here in that same form. On a golden Garuda. Ready to fly at any moment!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c028.mp4",
+        "darken": 0.0,
+        "v": "db5c84a456"
+      }
+    },
+    {
+      "id": "c029",
+      "text": "அதுதான் விடை. யாருக்காகப் பறக்கத் தயார்? ஆபத்தில், உண்மையாகக் கூப்பிடும் யாருக்கும்!",
+      "en": "That is the answer. Ready to fly for whom? For anyone who truly calls in danger!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c029.mp4",
+        "darken": 0.0,
+        "v": "a33973b866"
+      }
+    },
+    {
+      "id": "c030",
+      "text": "இதை கஜேந்திர மோட்சம் என்பார்கள். சரணாகதிக்கு மிகப் பிரபலமான எடுத்துக்காட்டு. \"என் பலம் போதும்\" என்று நின்றவரை அல்ல. \"என்னால் முடியாது, நீயே வா\" என்று கதறியவரை, இறைவன் ஓடி வந்து காத்தார்.",
+      "en": "This is called Gajendra Moksham. The most famous example of surrender. Not the one who stood saying \"my strength is enough.\" But the one who cried out, \"I cannot. You come.\" The Lord ran to save him.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c030.mp4",
+        "darken": 0.0,
+        "v": "52d87d50b2"
+      }
+    },
+    {
+      "id": "c031",
+      "text": "மூன்றாவது கதவு. வடக்குப் பக்கம். ராமர் சந்நிதி.",
+      "en": "The third door. On the north side. The Rama shrine.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c031.mp4",
+        "darken": 0.0,
+        "v": "2e6a701924"
+      }
+    },
+    {
+      "id": "c032",
+      "text": "பொதுவாக ராமர் கோயிலில் யார் இருப்பார்கள்? ராமன், சீதை, லட்சுமணன், அனுமன். அவ்வளவுதான்.",
+      "en": "Who is usually in a Rama temple? Rama, Sita, Lakshmana, Hanuman. That is all.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c032.mp4",
+        "darken": 0.0,
+        "v": "9b9c39e8de"
+      }
+    },
+    {
+      "id": "c033",
+      "text": "ஆனால் இங்கே பரதனும் சத்ருக்னனும் கூட நிற்கிறார்கள்! நான்கு சகோதரர்களும் ஒன்றாக!",
+      "en": "But here Bharata and Shatrughna stand too! All four brothers together!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c033.mp4",
+        "darken": 0.0,
+        "v": "e2a63b4ddc"
+      }
+    },
+    {
+      "id": "c034",
+      "text": "ஏன்? மதுமான் என்ற முனிவரின் கதை இதற்கு விடை.",
+      "en": "Why? The story of a sage named Madhuman gives the answer.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c034.mp4",
+        "darken": 0.0,
+        "v": "63b54d059d"
+      }
+    },
+    {
+      "id": "c035",
+      "text": "மதுமான் ராமாயணத்தை உருகி உருகிப் படித்தவர். ஆனால் அவரது மனதை உடைத்த ஒன்று இருந்தது. சகோதரர்கள் பிரிந்த காலங்கள்! பதினான்கு ஆண்டுகள் வனவாசம். பிறகு அரசாட்சியின் பாரம்.",
+      "en": "Madhuman read the Ramayana with melting devotion. But one thing broke his heart. The times the brothers were parted! Fourteen years of exile. Then the burden of ruling.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c035.mp4",
+        "darken": 0.0,
+        "v": "bdf657b77a"
+      }
+    },
+    {
+      "id": "c036",
+      "text": "அவர் இந்தக் காட்டில் தவம் இருந்தார். \"இறைவா, போரிலும் வனவாசத்திலும் அல்ல. உன் சகோதரர்கள் அனைவரும் உன்னைச் சுற்றி மகிழ்ச்சியாக இருக்கும் கோலத்தில் உன்னைக் காணவேண்டும்.\"",
+      "en": "He performed penance in this forest. \"Lord, not in war or in exile. I want to see you with all your brothers around you, happy.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c036.mp4",
+        "darken": 0.0,
+        "v": "3300bfcb1d"
+      }
+    },
+    {
+      "id": "c037",
+      "text": "கோதண்டராமனாக இறைவன் தோன்றினார். கோதண்டம் என்பது அவரது வில். குடும்பம் முழுவதும் சூழ்ந்து, சீதை இடப்பக்கம், தம்பிகள் இருபுறமும்!",
+      "en": "The Lord appeared as Kodandarama. Kodandam is his bow. The whole family around him, Sita on the left, his brothers on both sides!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c037.mp4",
+        "darken": 0.0,
+        "v": "0d86d9cb25"
+      }
+    },
+    {
+      "id": "c038",
+      "text": "அந்தச் சிலைகளில் கூட பாருங்கள். லட்சுமணன் கையில் வில். பரதன் கையில் சாமரம். சத்ருக்னன் கையில் வெண் குடை. இருவரும் ஆயுதம் ஏந்தவில்லை. ராமனுக்குச் சேவை செய்கிறார்கள்.",
+      "en": "Look closely at those images. Lakshmana holds a bow. Bharata holds a chamara fan. Shatrughna holds a white umbrella. Two of them carry no weapon. They serve Rama.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c038.mp4",
+        "darken": 0.0,
+        "v": "172265d93c"
+      }
+    },
+    {
+      "id": "c039",
+      "text": "அனுமன், கைகளை வாயருகே பொத்தி, பணிவோடு நிற்கிறார்.",
+      "en": "Hanuman stands humbly, hands cupped near his mouth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c039.mp4",
+        "darken": 0.0,
+        "v": "b143d5f5c8"
+      }
+    },
+    {
+      "id": "c040",
+      "text": "ஒரு குடும்பம் பிரிந்தால் வருத்தம். ஒன்றாக நின்றால் அதுவே கோயில். அந்தச் செய்தியைத்தான் இந்தச் சந்நிதி சொல்கிறது.",
+      "en": "A family apart brings sorrow. Standing together, it is itself a temple. That is the message this shrine gives.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c040.mp4",
+        "darken": 0.0,
+        "v": "1491bd0c8f"
+      }
+    },
+    {
+      "id": "c041",
+      "text": "அதனால்தான் சகோதரர்களுக்குள் சண்டை வந்தவர்கள், குடும்ப ஒற்றுமைக்காக இங்கே வந்து வேண்டுகிறார்கள் என்று சொல்கிறார்கள்.",
+      "en": "That is why they say people whose brothers have quarrelled come here to pray for family unity.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c041.mp4",
+        "darken": 0.0,
+        "v": "b289d2ef6a"
+      }
+    },
+    {
+      "id": "c042",
+      "text": "ஐந்தாவது கோலம், ரங்கநாதர். ஆதிசேஷன் என்ற பாம்புப் படுக்கையில் சயனித்திருக்கும் பெருமாள். போர்க்களத்தின் இரைச்சலுக்கும், யானையின் கதறலுக்கும், சிங்கத்தின் கர்ஜனைக்கும் நடுவே, இந்தக் கோயிலில் ஒரு அமைதியான உறக்கம்.",
+      "en": "The fifth form, Ranganatha. The Perumal reclining on the serpent bed of Adisesha. Amid the noise of the battlefield, the elephant's cry and the lion's roar, a quiet sleep in this temple.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c042.mp4",
+        "darken": 0.0,
+        "v": "d85dd70c6a"
+      }
+    },
+    {
+      "id": "c043",
+      "text": "ஓடும் பெருமாள். அமரும் பெருமாள். நிற்கும் பெருமாள். படுத்திருக்கும் பெருமாள். வாழ்க்கையின் எல்லா நிலைகளிலும், அவர் உங்களுடன் இருக்கிறார் என்று சொல்வது போலத் தோன்றுகிறது இல்லையா?",
+      "en": "The running Perumal. The seated Perumal. The standing Perumal. The reclining Perumal. Doesn't it seem to say that he is with you in every stage of life?",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c043.mp4",
+        "darken": 0.0,
+        "v": "33f3b92019"
+      }
+    },
+    {
+      "id": "c044",
+      "text": "இந்த ஐந்து சந்நிதிகளையும் தாங்கி நிற்பது, ஒரு கட்டடக் கலை.",
+      "en": "What holds up these five shrines is a great architecture.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c044.mp4",
+        "darken": 0.0,
+        "v": "e89536e1aa"
+      }
+    },
+    {
+      "id": "c045",
+      "text": "பல்லவர்கள் தொடக்கம் செய்தார்கள். சோழர்கள் கல் கருவறைகளைக் கட்டினார்கள். விஜயநகர அரசு தூண் மண்டபங்களையும் கோபுரங்களையும் எழுப்பியது.",
+      "en": "The Pallavas made the beginning. The Cholas built the stone sanctums. The Vijayanagara rulers raised the pillared halls and the gopurams.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c045.mp4",
+        "darken": 0.0,
+        "v": "f8a7077507"
+      }
+    },
+    {
+      "id": "c046",
+      "text": "ஒரு கோயிலுக்கு ஒரே கோபுரம்தான் இருக்கும். இங்கே இரண்டு! கிழக்குக் கோபுரம் தேரோட்டியை நோக்கி அழைக்கிறது. மேற்குக் கோபுரம், யோக நரசிம்மரை நோக்கி.",
+      "en": "A temple usually has one gopuram. Here there are two! The east gopuram calls you toward the charioteer. The west gopuram, toward Yoga Narasimha.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c046.mp4",
+        "darken": 0.0,
+        "v": "d75e94f7b4"
+      }
+    },
+    {
+      "id": "c047",
+      "text": "கருவறைகளின் மேலும் இரண்டு விமானங்கள். தேரோட்டியின் மேல் ஆனந்த விமானம். நரசிம்மரின் மேல் பிரணவ விமானம். ஓம் என்ற எழுத்தின் வடிவில் என்று சொல்வார்கள்.",
+      "en": "Two vimanas rise over the sanctums. The Ananda Vimana over the charioteer. The Pranava Vimana over Narasimha, said to be in the shape of the letter Om.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c047.mp4",
+        "darken": 0.0,
+        "v": "8340a37697"
+      }
+    },
+    {
+      "id": "c048",
+      "text": "திருமொழி மண்டபத்தின் தூண்களைப் பாருங்கள். சிங்க உடலும் யானைத் தலையும் கொண்ட யாளிகள் உங்களைக் கீழே பார்க்கின்றன. ஒவ்வொன்றும் ஒரே கல்லிலிருந்து செதுக்கப்பட்டவை.",
+      "en": "Look at the pillars of the Tirumozhi mandapam. Yalis, with a lion's body and an elephant's head, look down at you. Each one carved from a single stone.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c048.mp4",
+        "darken": 0.0,
+        "v": "cb8ebcb6d1"
+      }
+    },
+    {
+      "id": "c049",
+      "text": "இந்த நான்கு கதைகளையும், நரசிம்மர், ராமன், யானையைக் காத்தவர், தேரோட்டி, ஆழ்வார்களின் பாசுரங்களில் நாம் கேட்கலாம். ஒரே ஊரில், ஒரே கோயிலில், அத்தனை பாசுரங்களின் நாயகர்களும் ஒன்றாக! அந்த வியப்பு, இந்தத் தலத்துக்கே உரியது.",
+      "en": "These four stories, Narasimha, Rama, the protector of the elephant, and the charioteer, we can hear in the Alvars' pasurams. In one town, in one temple, the heroes of all those pasurams together! That wonder belongs to this sacred place alone.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c049.mp4",
+        "darken": 0.0,
+        "v": "b3bf0f7624"
+      }
+    },
+    {
+      "id": "c050",
+      "text": "கோயிலுக்கு முன்னால் கைரவிணி குளம். அங்குதான் மன்னன் சுமதியும் அத்ரி முனிவரும் சந்தித்த இடம்.",
+      "en": "In front of the temple is the Kairavini pond. That is where King Sumati and the sage Atri met.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c050.mp4",
+        "darken": 0.0,
+        "v": "65a9048505"
+      }
+    },
+    {
+      "id": "c051",
+      "text": "கோயிலுக்குப் போனால் ஒரு சின்ன பட்டியல் வைத்துக்கொள்ளுங்கள்.",
+      "en": "If you go to the temple, keep a small list.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c051.mp4",
+        "darken": 0.0,
+        "v": "cf406c4e77"
+      }
+    },
+    {
+      "id": "c052",
+      "text": "ஒன்று. மேற்குச் சந்நிதியில், மணிகளுக்குள் நாக்கு இல்லையா என்று பாருங்கள். பிறகு பேசாமல் நில்லுங்கள். அந்த மௌனமே வழிபாடு.",
+      "en": "One. At the west shrine, check whether the bells have clappers. Then stand silent. That silence is the worship.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c052.mp4",
+        "darken": 0.0,
+        "v": "473ad676ad"
+      }
+    },
+    {
+      "id": "c053",
+      "text": "இரண்டு. கஜேந்திர வரதரின் பொன் கருடனைப் பாருங்கள். சிறகுகள் விரிந்து, புறப்படும் தோரணையில் இருக்கிறதா?",
+      "en": "Two. Look at the golden Garuda of Gajendra Varada. Are the wings spread, in the pose of taking off?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c053.mp4",
+        "darken": 0.0,
+        "v": "05e227e310"
+      }
+    },
+    {
+      "id": "c054",
+      "text": "மூன்று. ராமர் சந்நிதியில், பரதன் கையில் சாமரத்தையும், சத்ருக்னன் கையில் குடையையும் தேடுங்கள். ஆயுதம் இல்லாத இரண்டு தம்பிகள்!",
+      "en": "Three. At the Rama shrine, look for the chamara in Bharata's hand and the umbrella in Shatrughna's. Two brothers without weapons!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c054.mp4",
+        "darken": 0.0,
+        "v": "16caf32960"
+      }
+    },
+    {
+      "id": "c055",
+      "text": "நான்கு. தூண்களில் யாளிகளை எண்ணுங்கள்.",
+      "en": "Four. Count the yalis on the pillars.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c055.mp4",
+        "darken": 0.0,
+        "v": "48e8dafdc4"
+      }
+    },
+    {
+      "id": "c056",
+      "text": "கடைசியாக, தேரோட்டியின் முகத்தை நிதானமாகப் பாருங்கள். மீசை. தழும்பு. புன்னகை.",
+      "en": "Lastly, look slowly at the charioteer's face. The moustache. The scars. The smile.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c056.mp4",
+        "darken": 0.0,
+        "v": "38584fbb88"
+      }
+    },
+    {
+      "id": "c057",
+      "text": "இப்போது நாம் சொன்ன வாக்குறுதியை நிறைவேற்றுகிறேன். ஐந்து பெருமாள்களையும் இணைக்கும் இழை.",
+      "en": "Now I keep the promise we made. The thread that joins all five Perumals.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c057.mp4",
+        "darken": 0.0,
+        "v": "a5e2cff01b"
+      }
+    },
+    {
+      "id": "c058",
+      "text": "மன்னன் சுமதி, தேரோட்டியைக் காண விரும்பினான். பிருகு முனிவர், அமைதியான சிங்கத்தை வேண்டினார். மரீசி முனிவர், யானையைக் காத்த அந்த நொடியைக் கண்டார். மதுமான், ராமனின் முழுக் குடும்பத்தையும் கேட்டார்.",
+      "en": "King Sumati wished to see the charioteer. The sage Bhrigu begged for the calm lion. The sage Marichi saw the moment the elephant was saved. Madhuman asked for Rama's whole family.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c058.mp4",
+        "darken": 0.0,
+        "v": "9c01786318"
+      }
+    },
+    {
+      "id": "c059",
+      "text": "தேரோட்டி, சிங்கம், யானையைக் காத்தவர், ராமனின் குடும்பம். இந்த நான்கு கோலங்களும், நான்கு பக்தர்களின் ஆசைக்காக உருவானவை!",
+      "en": "The charioteer, the lion, the protector of the elephant, Rama's family. These four forms came into being for the wishes of four devotees!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c059.mp4",
+        "darken": 0.0,
+        "v": "5d4cd25631"
+      }
+    },
+    {
+      "id": "c060",
+      "text": "அதனால்தான் இந்தக் கோயிலில், இறைவன் ஒரு ராஜாவாக இல்லை. ஒவ்வொரு பக்தனும் கேட்ட கோலத்தில் வந்து நிற்கும் நண்பனாக இருக்கிறான்.",
+      "en": "That is why in this temple the Lord is not a king. He is a friend who stands in whatever form each devotee asked for.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c060.mp4",
+        "darken": 0.0,
+        "v": "75a1a834f3"
+      }
+    },
+    {
+      "id": "c061",
+      "text": "இப்போது முதல் பாகத்தின் கேள்விக்கு வருவோம். மீசை ஏன்? பீஷ்மரின் அம்புகள் முகத்தில் தழும்பாகியும், அந்தத் தேரோட்டி அழகாகப் புன்னகை செய்கிறார். ஏனென்றால் அவர் வீரர் மட்டுமல்ல. தன் பக்தனுக்காக முன்னால் நிற்கும் காவலர்!",
+      "en": "Now to the question from Part 1. Why the moustache? Even with Bhishma's arrows leaving scars on his face, that charioteer smiles beautifully. Because he is not only a warrior. He is a guardian who stands in front for his devotee!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c061.mp4",
+        "darken": 0.0,
+        "v": "636566152a"
+      }
+    },
+    {
+      "id": "c062",
+      "text": "கடைசியாக, ஒரு இனிப்பு. இந்தக் கோயிலின் சர்க்கரைப் பொங்கல் பிரசாதம் மிகப் புகழ் பெற்றது என்கிறார்கள். பால், நெய், வெல்லம், ஏலக்காய், முந்திரி. பித்தளை உருளியில் மெதுவாகச் சமைத்து.",
+      "en": "Finally, a sweet. The sweet pongal prasadam of this temple is said to be very famous. Milk, ghee, jaggery, cardamom, cashew. Cooked slowly in a brass vessel.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c062.mp4",
+        "darken": 0.0,
+        "v": "3b597993a9"
+      }
+    },
+    {
+      "id": "c063",
+      "text": "இறைவன் கொடுக்கும் பிரசாதம் போலவே, அவன் அன்பும் மெதுவாக, ஆனால் நிறைவாக.",
+      "en": "Like the prasadam the Lord gives, his love too is slow, but full.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c063.mp4",
+        "darken": 0.0,
+        "v": "2410d81691"
+      }
+    },
+    {
+      "id": "c064",
+      "text": "உங்களுக்கு எந்தப் பெருமாள் மிகவும் பிடித்தார்? மீசை வைத்த தேரோட்டியா? மௌன நரசிம்மரா? பறக்கத் தயாராக இருக்கும் கஜேந்திர வரதரா? கீழே கருத்தில் எழுதுங்கள்.",
+      "en": "Which Perumal did you like best? The moustached charioteer? The silent Narasimha? Gajendra Varada, ready to fly? Write in the comments below.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c064.mp4",
+        "darken": 0.0,
+        "v": "d50110c753"
+      }
+    },
+    {
+      "id": "c065",
+      "text": "முதல் பாகத்தில் ஒரு தேரோட்டியின் மீசையைப் பார்த்தோம். இந்தப் பாகத்தில், ஒவ்வொரு பக்தனுக்கும் ஒரு பெருமாள் இருப்பதைப் பார்த்தோம். இவ்வளவு கதைகளும், ஒரே ஒரு குளக்கரையில்!",
+      "en": "In Part 1 we saw a charioteer's moustache. In this part we saw that every devotee has a Perumal. All these stories, on the bank of a single pond!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c065.mp4",
+        "darken": 0.0,
+        "v": "425faf77cf"
+      }
+    },
+    {
+      "id": "c066",
+      "text": "திருவல்லிக்கேணிக்குப் போகும்போது, இந்தக் கதைகளை நினைத்துக்கொண்டு போங்கள். கோயில் உங்களுடன் பேசும்!",
+      "en": "When you go to Triplicane, go remembering these stories. The temple will speak with you!",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part2/slots/pieces/c066.mp4",
+        "darken": 0.0,
+        "v": "56390aae9a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "slug": "pinnani-britannia-packet",
+  "title": "அஞ்சு ரூபா பாக்கெட்… விலை அதே, உள்ள இருக்கிறது அதே இல்லையா?! | Parle-G #Shorts",
+  "description": "அஞ்சு ரூபா பாக்கெட்டை இன்னைக்கு எடுத்துப் பாருங்க. விலை அதேதான். ஆனா உள்ள இருக்கிறது அதே இல்லையா?\nThe Rs 5 biscuit packet: the price stays the same, but what is inside has been changing. Why does one company hold this single price so tightly? A Tamil business short from Pinnani.\n\n2018-ல் Parle-வின் ஒரு நிர்வாகி பத்திரிகைக்குச் சொன்னதாக செய்தி வந்தது: பத்து ரூபாய்க்குக் கீழான பாக்கெட்டுகளில் விலையை ஏத்தாம, பாக்கெட்டுல உள்ள பிஸ்கட் எண்ணிக்கையைக் குறைப்போம், பெரும்பாலும் ஒண்ணு. அதே நிர்வாகி இன்னொண்ணும் சொன்னார்: இரண்டு ரூபாய் பாக்கெட்டுல ஒரு பிஸ்கட்டைக் குறைச்சாலே, விற்பனை முப்பது முதல் ஐம்பது சதவீதம் வரை பாதிக்கலாம்.\n\nசில இணையத் தகவல்கள், அஞ்சு ரூபா பாக்கெட் கிட்டத்தட்ட நூறு கிராமிலிருந்து ஐம்பத்தைந்து கிராம் வரை இறங்கியிருக்கலாம் என்று சொல்கின்றன. இது நிறுவனம் வெளியிட்ட எண் இல்லை. இது ஒரு இரண்டாம் நிலை மதிப்பீடு மட்டும்; உறுதி இல்லை.\n\nவிலை அப்படியே இருக்கு, எடை மட்டும் குறையுது. இதைத்தான் ஷ்ரிங்க்ஃப்ளேஷன் (shrinkflation) என்கிறார்கள். இது பல துறைகளில் இருக்கும் பழக்கம்; ஒரு நிறுவனத்துக்கு மட்டும் உரியது இல்லை.\n\nஅப்படியானால் ஒரு நிறுவனம் ஏன் இந்த ஒரே விலையை மட்டும் இவ்வளவு இறுக்கிப் பிடிக்குது? விலை மாறினா என்ன ஆகும்? எடை மாறினா யாருக்குத் தெரியும்? இந்தக் கேள்விக்கான முழு கணக்கு, கீழே இணைக்கப்பட்டிருக்கும் முழு வீடியோவில் இருக்கு.\n\nஇந்த Short-ல் என்ன இருக்கு:\n- அஞ்சு ரூபா பாக்கெட் மற்றும் விலைப் புள்ளி\n- Parle நிர்வாகியின் 2018 பத்திரிகைத் தகவல்\n- எடை பற்றிய மதிப்பீடு (உறுதி இல்லை, மதிப்பீடு என்றே குறிப்பிட்டுள்ளோம்)\n- ஷ்ரிங்க்ஃப்ளேஷன் என்றால் என்ன\n\nவிடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில் (linked video). லிங்கைத் தொட்டு இப்போதே பாருங்க.\n👉 பின்னணி சேனலை சப்ஸ்கிரைப் பண்ணுங்க. பிடிச்சிருந்தா லைக் பண்ணி, உங்க பதிலை கமெண்ட்ல சொல்லுங்க.",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "pinnani",
+    "பின்னணி",
+    "pinnani tamil",
+    "shorts",
+    "tamil shorts",
+    "parle g",
+    "parle-g",
+    "parle g rs 5 packet",
+    "rs 5 biscuit packet",
+    "britannia vs parle g",
+    "britannia",
+    "shrinkflation",
+    "shrinkflation india",
+    "biscuit packet weight",
+    "price point strategy",
+    "parle g price",
+    "parle g story tamil",
+    "biscuit business tamil",
+    "fmcg india",
+    "business case study tamil",
+    "case study tamil",
+    "tamil business shorts",
+    "tamil business stories",
+    "indian biscuit industry",
+    "biscuit packet tamil",
+    "பார்லே ஜி",
+    "பிஸ்கட்"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep08-britannia/flow/T1.jpg",
+    "text": "?!",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "அஞ்சு ரூபா பாக்கெட்டை இன்னைக்கு எடுத்துப் பாருங்க.",
+      "en": "Pick up a five-rupee packet today and look at it.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep08-britannia/flow/T1.jpg",
+        "motion": "still",
+        "scale": 0.85,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "அஞ்சு ரூபா ஏமாற்றமா?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "விலை அதேதான். ஆனா உள்ள இருக்கிறது அதே இல்ல.",
+      "en": "The price is the same. But what is inside is not the same.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B01.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "பார்லே நிர்வாகி ஒருத்தர், இரண்டாயிரத்துப் பதினெட்டுல பத்திரிகைக்குச் சொன்னார். விலையை ஏத்த மாட்டோம், பாக்கெட்டுல பிஸ்கட் எண்ணிக்கையைக் குறைப்போம்னு.",
+      "en": "In 2018 a Parle executive told the press: we will not raise the price, we will cut the number of biscuits in the packet.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B16.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "சில இணையத் தகவல்கள், அஞ்சு ரூபா பாக்கெட் நூறு கிராமிலிருந்து ஐம்பத்தைந்து கிராம் வரை இறங்கியிருக்கலாம்னு சொல்லுது. இது உறுதி இல்ல, எங்க மதிப்பீடு மட்டும்.",
+      "en": "Some online accounts say the five-rupee packet may have dropped from a hundred grams to fifty-five. That is not confirmed, only our estimate.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B30.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "அதே நிர்வாகி இன்னொண்ணும் சொன்னார்: இரண்டு ரூபாய் பாக்கெட்டுல ஒரு பிஸ்கட்டைக் குறைச்சாலே, விற்பனை முப்பது முதல் ஐம்பது சதவீதம் வரை பாதிக்கலாம்னு.",
+      "en": "The same executive said one more thing: cutting even one biscuit from a two-rupee packet could hit sales by thirty to fifty percent.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B32.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "விலை அப்படியே இருக்கு, எடை மட்டும் குறையுது.",
+      "en": "The price stays, only the weight goes down.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B31.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "ஒரு நிறுவனம் ஏன் இந்த ஒரே விலையை மட்டும் இவ்வளவு இறுக்கிப் பிடிக்குது?",
+      "en": "Why does a company hold on to this one price so tightly?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B29.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். லிங்கைத் தொட்டு இப்போதே பாருங்க.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B37.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "பின்னணி சேனலை சப்ஸ்கிரைப் பண்ணுங்க.",
+      "en": "Subscribe to the Pinnani channel.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep08-britannia/flow/B36.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

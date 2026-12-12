@@ -1,0 +1,134 @@
+{
+  "slug": "srirangam-true-teaser",
+  "title": "இரண்டு சிலைகள்… எது உண்மையான பெருமாள்?! 😱 | Perumal Temple Mystery #Shorts",
+  "description": "ஒரு கோயிலில் இரண்டு ஒரே மாதிரியான திருமேனிகள். ஒன்று மட்டுமே உண்மையானது. யாராலும் கண்டுபிடிக்க முடியவில்லை. கடைசியில் விடை சொன்னவர், யாரும் எதிர்பார்க்காத ஒருவர். அவர் யார்? இது எந்தக் கோயில்? விடை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nTwo identical sacred images in one temple, and only one is real. No one could tell, until someone nobody expected found the answer. Who, and which temple? The answer is in the linked video (tap the link above the title).",
+  "format": "short",
+  "music": "music/srirangam-true-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Temple tradition (Koil Ozhugu) told in the linked long video.",
+  "tags": [
+    "பெருமாள்",
+    "பெருமாள் கோயில்",
+    "கோயில் ரகசியம்",
+    "கோயில் மர்மம்",
+    "திவ்ய தேசம்",
+    "perumal temple",
+    "temple mystery",
+    "temple secrets",
+    "divya desam",
+    "vishnu temple",
+    "tamil temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/perumal-01/flow/p34_washerman.jpg",
+    "text": "எது உண்மையான பெருமாள்?!",
+    "kicker": "பெருமாள் ரகசியம்",
+    "bias_x": 0.85,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு கோயிலில், இரண்டு திருமேனிகள். இரண்டும் ஒரே மாதிரி.",
+      "en": "In one temple, two sacred images. Both exactly alike.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-01/flow/p34_washerman.jpg",
+        "motion": "still",
+        "scale": 1.1,
+        "bias_x": 0.85
+      },
+      "quote": {
+        "text": "எது உண்மையான பெருமாள்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "ஒன்று உண்மையானது. மற்றொன்று… இல்லை.",
+      "en": "One is the true one. The other… is not.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p34_washerman.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.85
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அதைக் கண்டுபிடிக்க, அங்கே இருந்த யாராலும் முடியவில்லை. அர்ச்சகர்களாலும் முடியவில்லை.",
+      "en": "No one there could tell. Not even the priests.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p23_sanctum_shock.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "கடைசியில் விடை சொன்னவர், யாரும் எதிர்பார்க்காத ஒருவர். அவர் கண்களால் பார்க்கவில்லை.",
+      "en": "In the end the answer came from someone no one expected, and he did not use his eyes.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p29_dark_sanctum.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "அவர் யார்? எப்படிக் கண்டுபிடித்தார்? இது எந்தக் கோயில்?",
+      "en": "Who was he? How did he know? Which temple is this?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p19_thousand_pillars.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "அந்த முழுக் கதையைச் சொல்லும் வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The video with the whole story: we have linked it just below this video. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p38_paramapada_vasal.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-01/flow/p20_sesharaya_horses.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

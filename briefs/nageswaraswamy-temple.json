@@ -1,0 +1,1037 @@
+{
+  "slug": "nageswaraswamy-temple",
+  "title": "1100 ஆண்டு சோழர் கோயில் | நாகேஸ்வரசுவாமி கோயில், கும்பகோணம் | Nageswaraswamy Temple – Chola Heritage",
+  "description": "கும்பகோணம் ஸ்ரீ நாகேஸ்வரசுவாமி கோயில் – ஒன்பதாம் நூற்றாண்டு சோழர் கலையின் அரிய சாட்சி. மனித உயரச் சிற்பங்கள், கல் தேர், கல்வி மையமாக இருந்ததைச் சொல்லும் கல்வெட்டுகள், நாகேஸ்வரர் மரபுக் கதைகள், சித்திரைச் சூரிய ஒளி – எது வரலாறு, எது மரபு.",
+  "source": "Sri Nageswaraswamy Temple (Kudanthai Keezhkottam), Kumbakonam. Documented: built in the 9th century under Aditya Chola I (c. 886 CE commonly cited); inscriptions record Chola, Thanjavur Nayak and Maratha contributions and provisions for teachers and students (Purva Mimamsa); J.C. Harle counts it among the four early extant Chola temples; Nayak-period gopurams; Paadal Petra Sthalam; one of 12 Mahamaham-linked Shiva temples; administered by Tamil Nadu HR&CE. Legends (Adisesha at Kuvivanam, Takshaka/Karkotaka, King Nala) and the sunlight-on-the-deity belief (sources differ: Chithirai vs Panguni) are presented as tradition. Refs: Wikipedia 'Nageswaraswamy Temple' and its sources (Harle 1958; Rajarajan 2008; HR&CE lists).",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-20%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாகேஸ்வரசுவாமி கோயில்",
+    "நாகேஸ்வரன் கோயில்",
+    "கும்பகோணம்",
+    "சோழர் கோயில்",
+    "குடந்தைக் கீழ்க்கோட்டம்",
+    "ஆதித்த சோழன்",
+    "Nageswaraswamy Temple",
+    "Nageswaraswamy Temple Kumbakonam",
+    "Kumbakonam temples",
+    "Chola temples",
+    "Tamil Nadu temples",
+    "Ancient Indian temples",
+    "Shiva temples",
+    "Tamil temple architecture",
+    "South Indian temple architecture"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo.",
+    "Richard Mortel from Riyadh, Saudi Arabia -- CC BY 2.0 -- https://commons.wikimedia.org/wiki/File:9th_century_Nageswaraswami_Temple,_Shiva,_Chola_heritage,_Kumbakonam_Tamil_Nadu_India_(6).jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03093.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03081.jpg",
+    "Jarram4 -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:TEMPLES_OF_KUMBAKONAM.jpg",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nageswaran_temple_Kumbakonam11.JPG",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03126.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03094.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03104.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03092.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03098.jpg",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nageswaran_temple_Kumbakonam9.JPG",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nageswaran_temple_Kumbakonam8.JPG",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03079.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03096.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03095.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03097.jpg",
+    "Adam Jones Adam63 -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Sculpture_at_Nagheshwara_Temple_-_Kumbakonam_-_India_01.JPG",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nageswaran_temple_Kumbakonam5.JPG",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03078.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03089.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03087.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03090.jpg",
+    "Richard Mortel from Riyadh, Saudi Arabia -- CC BY 2.0 -- https://commons.wikimedia.org/wiki/File:9th_century_Nageswaraswami_Temple,_Shiva,_Chola_heritage,_Kumbakonam_Tamil_Nadu_India_(8).jpg",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nageswaran_temple_Kumbakonam1.JPG",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03121.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03099.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03119.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03082.jpg",
+    "Some photos were supplied by the channel (sources to be confirmed).",
+    "Sky / water scenes are AI-generated illustrative art, not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/ng_figure_a.jpg",
+    "text": "1100 ஆண்டு சோழர் கலை",
+    "kicker": "நாகேஸ்வரசுவாமி கோயில்"
+  },
+  "cues": [
+    {
+      "id": "a01",
+      "text": "கும்பகோணம். அதிகாலை. நகரம் இன்னும் முழுமையாக விழிக்கவில்லை.",
+      "en": "Kumbakonam. Dawn. The town has not fully woken.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_gopuram_wide.jpg",
+        "darken": 0.15
+      }
+    },
+    {
+      "id": "a02",
+      "text": "ஆனால், இந்தக் கற்கள், ஆயிரம் ஆண்டுகளுக்கும் மேலாக விழித்தே இருக்கின்றன.",
+      "en": "But these stones have been awake for more than a thousand years.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gopuram_east.jpg",
+        "darken": 0.1,
+        "bias_y": 0.2,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "a03",
+      "text": "இங்கே, சுவர்களில், கிட்டத்தட்ட மனித உயரத்தில் செதுக்கப்பட்ட உருவங்கள், அமைதியாக நம்மைப் பார்த்துக்கொண்டிருக்கின்றன.",
+      "en": "Here, figures carved almost life-size stand in the walls, quietly watching us.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_a.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3
+      }
+    },
+    {
+      "id": "a04",
+      "text": "ஒரு கல் தேர். அதை இழுத்துச் செல்லும் கல் குதிரைகள்.",
+      "en": "A chariot of stone, drawn by horses of stone.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_chariot_wheel_horse.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "a05",
+      "text": "ஆண்டின் ஒரு குறிப்பிட்ட காலத்தில், சூரிய ஒளி கருவறைக்குள் நுழைவதாக, ஒரு மரபு சொல்கிறது.",
+      "en": "And a tradition says that, at one time each year, sunlight enters the sanctum.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_sanctum_deity_lamps.jpg",
+        "darken": 0.1,
+        "bias_y": 0.35
+      }
+    },
+    {
+      "id": "a06",
+      "text": "சோழர்களின் தொடக்க காலத்திலிருந்து, இன்றுவரை நிற்கும் ஒரு கோயில். இந்தக் கற்கள், நம்மிடம் என்ன சொல்ல வருகின்றன?",
+      "en": "A temple standing since the early days of the Cholas. What are these stones trying to tell us?",
+      "quote": {
+        "text": "நாகேஸ்வரசுவாமி கோயில், கும்பகோணம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_gopuram_night.jpg"
+      }
+    },
+    {
+      "id": "b00",
+      "text": "ஒன்று. கோபுரம்.",
+      "en": "Part one. The Gopuram.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_u_gopuram_front.jpg"
+      }
+    },
+    {
+      "id": "b01",
+      "text": "கோயிலை நெருங்கும்போது, முதலில் நம்மை வரவேற்பது, இந்த நுழைவாயில் கோபுரம்.",
+      "en": "As we approach, the first thing to greet us is this gateway tower, the gopuram.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_gopuram_front.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "b02",
+      "text": "கோயிலுக்கு, கிழக்கு, மேற்கு, தெற்கு என, மூன்று திசைகளில் கோபுரங்கள் உள்ளன.",
+      "en": "The temple has gateway towers on three sides: east, west and south.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_gopuram_street.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "b03",
+      "text": "ஆனால், ஒரு சுவாரஸ்யமான உண்மை. இந்த உயர்ந்த கோபுரங்கள், கோயிலின் மிகப் பழைய பகுதி அல்ல. அவை, பதினாறாம் நூற்றாண்டில், தஞ்சாவூர் நாயக்கர் காலத்தில் சேர்க்கப்பட்டவை என்று வரலாற்றாசிரியர்கள் கருதுகிறார்கள்.",
+      "en": "But here is an interesting fact. These tall towers are not the oldest part of the temple. Historians attribute them to the Thanjavur Nayak period, in the sixteenth century.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gopuram_street.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "b04",
+      "text": "அடுக்கடுக்காக உயரும் நிலைகள். ஒவ்வொன்றிலும் வண்ணச் சுதைச் சிற்பங்கள். தெய்வங்கள், காவலர்கள், புராணக் காட்சிகள்.",
+      "en": "Tier upon tier, each crowded with painted stucco figures: deities, guardians, scenes from the Puranas.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_shrine_tower_colour.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3
+      }
+    },
+    {
+      "id": "b05",
+      "text": "மேலே செல்லச் செல்ல, கோபுரம் மெல்லக் குறுகுகிறது. அதனால், கீழே நின்று பார்ப்பவருக்கு, அது இன்னும் உயரமாகத் தோன்றுகிறது.",
+      "en": "As it rises, the tower gently narrows, so to someone standing below it seems even taller.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_gopuram_south.jpg",
+        "darken": 0.1,
+        "bias_y": 0.2,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "b06",
+      "text": "ஆனால், உண்மையான புதையல், இந்தக் கோபுரத்துக்குப் பின்னால் இருக்கிறது. அதைவிடப் பல நூற்றாண்டுகள் பழமையான, ஒரு சிறிய கற்கோயில்.",
+      "en": "But the real treasure lies beyond this tower: a small stone temple, centuries older.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gate_view.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4
+      }
+    },
+    {
+      "id": "c00",
+      "text": "இரண்டு. சோழர்களின் தொடக்கம்.",
+      "en": "Part two. Where the Cholas began.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_vimana.jpg"
+      }
+    },
+    {
+      "id": "c01",
+      "text": "ஒன்பதாம் நூற்றாண்டு. தஞ்சாவூரை மையமாகக் கொண்டு, சோழர்கள் மீண்டும் எழுச்சி பெறும் காலம்.",
+      "en": "The ninth century. Centred on Thanjavur, the Cholas are rising again.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c02",
+      "text": "காவிரிக் கரையில் அமைந்த கும்பகோணம், அந்தச் சோழர் இதயப் பகுதியின் நடுவில் இருந்தது. அருகிலுள்ள பழையாறை, சோழர்களின் தலைநகரங்களில் ஒன்றாக இருந்ததாக வரலாறு கூறுகிறது.",
+      "en": "Kumbakonam, on the Kaveri, lay at the centre of that Chola heartland. Nearby Pazhayarai is remembered as one of their capitals.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_courtyard_gopuram.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c03",
+      "text": "அந்தக் காலத்தில், ஆதித்த சோழன் இந்தக் கோயிலைக் கட்டியதாக வரலாறு சொல்கிறது. பல ஆதாரங்கள், இதன் தொடக்கத்தை, பொது ஆண்டு எண்ணூற்று எண்பத்தாறு என்று குறிப்பிடுகின்றன.",
+      "en": "History credits Aditya Chola the First with building this temple. Many sources date its beginning to around 886 CE.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_side.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c04",
+      "text": "ஒரு சிறிய காலக்கோடு. ஒன்பதாம் நூற்றாண்டில், சோழர் கற்கோயில். பதினாறாம் நூற்றாண்டில், நாயக்கர் கோபுரங்கள். பின்னர், மராட்டியர் காலப் பங்களிப்புகள்.",
+      "en": "A short timeline. Ninth century: the Chola stone temple. Sixteenth century: the Nayak gateway towers. Later: contributions from the Maratha period.",
+      "quote": {
+        "text": "9-ஆம் நூற்றாண்டு: சோழர். 16-ஆம் நூற்றாண்டு: நாயக்கர். பின்னர்: மராட்டியர்."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_vimana_wall.jpg"
+      }
+    },
+    {
+      "id": "c05",
+      "text": "கோயிலில் உள்ள பல கல்வெட்டுகள், சோழர்கள், தஞ்சாவூர் நாயக்கர்கள், மராட்டியர்கள் என, பல காலங்களின் கொடைகளைப் பதிவு செய்திருக்கின்றன.",
+      "en": "Many inscriptions in the temple record gifts from the Cholas, the Thanjavur Nayaks and the Marathas.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_inscription_wall.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4
+      }
+    },
+    {
+      "id": "c06",
+      "text": "இன்னொரு வியப்பான தகவல். அந்தக் கல்வெட்டுகளின்படி, இந்தக் கோயில் ஒரு காலத்தில் கல்வி மையமாகவும் இருந்தது. பூர்வ மீமாம்சை போன்ற பாடங்கள் இங்கே கற்பிக்கப்பட்டன. ஆசிரியர்களுக்கும் மாணவர்களுக்கும், உணவும் பராமரிப்பும் வழங்கப்பட்டன.",
+      "en": "Another surprise. According to those inscriptions, the temple was once a centre of learning. Subjects such as Purva Mimamsa were taught here, and teachers and students were given food and upkeep.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figures_pair.jpg",
+        "darken": 0.1,
+        "bias_y": 0.35,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c07",
+      "text": "கலை வரலாற்றாசிரியர் ஜேம்ஸ் ஹார்லே, இதைச் சோழப் பேரரசின் தொடக்க காலத்தில், இன்றும் நிற்கும் நான்கு கோயில்களில் ஒன்றாகக் குறிப்பிடுகிறார்.",
+      "en": "The art historian James Harle counted it among the four early Chola temples still standing.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_figures.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c07b",
+      "text": "மற்ற மூன்று கோயில்கள், சீனிவாசநல்லூர் கோரங்கநாதர் கோயில், கொடும்பாளூர் மூவர் கோயில், புள்ளமங்கை பிரம்மபுரீஸ்வரர் கோயில். நான்குமே, அளவில் சிறியவை. ஆனால், கலையில் பெரியவை.",
+      "en": "The other three are the Koranganatha Temple at Srinivasanallur, the Moovar Koil at Kodumbalur and the Brahmapureeswarar Temple at Pullamangai. All four are small in size, but great in art.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_side.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3
+      }
+    },
+    {
+      "id": "c08",
+      "text": "அதனால்தான், தென்னிந்தியக் கோயில் கட்டடக் கலை எப்படி வளர்ந்தது என்பதைப் புரிந்துகொள்ள விரும்புபவர்களுக்கு, இந்தக் கோயில் ஒரு முக்கியமான பக்கம்.",
+      "en": "That is why, for anyone who wants to understand how South Indian temple architecture grew, this temple is an important page.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_courtyard.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "d00",
+      "text": "மூன்று. கல்லில் உயிர்.",
+      "en": "Part three. Life in stone.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_figure_b.jpg"
+      }
+    },
+    {
+      "id": "d01",
+      "text": "கருவறையின் வெளிச்சுவரைப் பாருங்கள். அதில், மாடங்கள் எனப்படும் சிறிய பிறைகள். ஒவ்வொன்றிலும், ஒரு சிற்பம்.",
+      "en": "Look at the outer wall of the sanctum. It is lined with small niches, and each holds a sculpture.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_wall.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "d02",
+      "text": "இந்த மாடங்களில், அர்த்தநாரீஸ்வரர், பிரம்மா, தட்சிணாமூர்த்தி போன்ற தெய்வ உருவங்கள் இடம்பெற்றிருக்கின்றன.",
+      "en": "In these niches stand deities such as Ardhanarishvara, Brahma and Dakshinamurthy.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_niche_front.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4
+      }
+    },
+    {
+      "id": "d03",
+      "text": "ஆனால், பலரை வியக்க வைப்பது, மாடங்களுக்கு இடையே நிற்கும் இந்த உருவங்கள். கிட்டத்தட்ட மனித உயரம்.",
+      "en": "But what astonishes many visitors are these figures standing between the niches, almost life-size.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_b.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "d04",
+      "text": "இவர்கள் யார்? கோயிலுக்குக் கொடை அளித்தவர்களா? அக்கால இளவரசர்களும் இளவரசிகளுமா? ஆய்வாளர்கள் அப்படிக் கருதுகிறார்கள். ஆனால், யாராலும் உறுதியாகச் சொல்ல முடியாது.",
+      "en": "Who are they? Donors to the temple? Princes and princesses of that age? Scholars have suggested so, but no one can say for certain.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_c.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3
+      }
+    },
+    {
+      "id": "d05",
+      "text": "மெல்லிய உடல் வளைவு. அமைதியான முகம். ஆடையின் மடிப்புகள் கூட, கல்லில் தெரிகின்றன.",
+      "en": "A gentle curve of the body. A calm face. Even the folds of cloth show in the stone.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_d.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "d06",
+      "text": "கீழே, அடித்தளத்தில், சிறிய புடைப்புச் சிற்பங்களில், இதிகாசக் காட்சிகள் செதுக்கப்பட்டிருக்கின்றன.",
+      "en": "Lower down, on the base, scenes from the epics are carved in low relief.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_carving_frieze.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "d07",
+      "text": "ஆயிரம் ஆண்டுகள் கடந்தும், இந்த முகங்களில் இன்னும் உயிர் இருக்கிறது.",
+      "en": "A thousand years on, these faces still feel alive.",
+      "quote": {
+        "text": "ஆயிரம் ஆண்டுகள். இன்னும் உயிருள்ள முகங்கள்."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_figure_a.jpg"
+      }
+    },
+    {
+      "id": "e00",
+      "text": "நான்கு. உள்ளே.",
+      "en": "Part four. Crossing the threshold.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_entrance.jpg"
+      }
+    },
+    {
+      "id": "e01",
+      "text": "வெளியே, நகரத்தின் ஓசை. வாகனங்கள். குரல்கள்.",
+      "en": "Outside, the noise of the town. Vehicles. Voices.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_courtyard_gopuram.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "e02",
+      "text": "வாசலைக் கடக்கிறோம்.",
+      "en": "We cross the threshold.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_entrance.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4
+      }
+    },
+    {
+      "id": "e03",
+      "text": "ஒரு அடி. இரண்டு அடி. ஓசை, மெல்லக் குறைகிறது.",
+      "en": "One step. Two. The noise slowly fades.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gate_view.jpg",
+        "darken": 0.1,
+        "bias_y": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "e04",
+      "text": "கற்தரையின் குளிர்ச்சி. தூரத்தில், ஒரு மணி ஓசை.",
+      "en": "The coolness of the stone floor. A bell, far away.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_mandapam.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "e05",
+      "text": "உள்ளே, திறந்த பிராகாரம். சுற்றுப் பாதை. நடுவில், பழமையான கருவறை.",
+      "en": "Inside, the open courtyard, the path around the shrine, and at its centre, the ancient sanctum.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_courtyard.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "e06",
+      "text": "நந்தி, அமைதியாகக் காத்திருக்கிறார். கருவறையை நோக்கியபடி.",
+      "en": "Nandi waits quietly, facing the sanctum.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_nandi_mandapam.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "f00",
+      "text": "ஐந்து. மண்டபம்.",
+      "en": "Part five. The Mandapam.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_painted_ceiling.jpg"
+      }
+    },
+    {
+      "id": "f01",
+      "text": "மண்டபம் என்பது, தூண்கள் தாங்கும் ஒரு கூடம். பக்தர்கள் கூடவும், விழாக்கள் நடத்தவும் உருவானது.",
+      "en": "A mandapam is a hall carried on pillars, where devotees gather and festivals unfold.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_mandapam.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "f02",
+      "text": "வரிசை வரிசையாகத் தூண்கள். ஒரே இடைவெளி. ஒரே உயரம். நம் கண்கள், தாமாகவே உள்ளே இழுக்கப்படுகின்றன.",
+      "en": "Row after row of pillars, evenly spaced, of equal height. The eye is drawn inward on its own.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_mandapam_b.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "f03",
+      "text": "இப்போது, மேலே பாருங்கள். வண்ண ஓவியங்கள் நிறைந்த கூரை.",
+      "en": "Now look up. A ceiling filled with painted colour.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_ceiling_painted_hall.jpg",
+        "darken": 0.1,
+        "bias_y": 0.2,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "f04",
+      "text": "எண்கோண வடிவில் விரியும் ஒரு மலர் போல, மையத்திலிருந்து வெளிப்புறமாக, வண்ணங்கள் பரவுகின்றன.",
+      "en": "Like a flower opening in eight directions, colour radiates outward from the centre.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_painted_ceiling.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "f05",
+      "text": "இந்த வண்ண ஓவியங்கள், பிற்காலத்தில் சேர்க்கப்பட்டவையாக இருக்கலாம். ஆனால், பழைய கல்லும் புதிய வண்ணமும், இங்கே ஒன்றாகக் கலந்து நிற்கின்றன.",
+      "en": "These paintings are probably later additions, but here old stone and newer colour stand together.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_ceiling_detail.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "f06",
+      "text": "தூண்களின் தாளம். ஒளியும் நிழலும். இது, கல்லால் எழுதப்பட்ட ஒரு இசை போல.",
+      "en": "The rhythm of pillars. Light and shadow. Like music written in stone.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_mandapam_nandi_view.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "g00",
+      "text": "ஆறு. கல் தேர்.",
+      "en": "Part six. The stone chariot.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_chariot_wheel_horse.jpg"
+      }
+    },
+    {
+      "id": "g01",
+      "text": "இப்போது, ஒரு விவரத்தை நெருங்கிப் பார்ப்போம். பல பார்வையாளர்கள், இதைக் கவனிக்காமல் கடந்து சென்றுவிடுவார்கள்.",
+      "en": "Now let us look closer at one detail that many visitors walk straight past.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_chariot_side.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "g02",
+      "text": "இதோ, ஒரு பெரிய கல் சக்கரம். அருகில், பாய்ந்து செல்லும் ஒரு குதிரை.",
+      "en": "Here is a great stone wheel. Beside it, a leaping horse.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_chariot_wheel_horse.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "g03",
+      "text": "உற்றுப் பாருங்கள். சக்கரத்தின் ஆரங்கள். குதிரையின் தசைகள். அதன் கால்களின் அசைவு.",
+      "en": "Look closer. The spokes of the wheel. The muscles of the horse. The movement in its legs.",
+      "quote": {
+        "text": "உற்றுப் பாருங்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_chariot_wheel_horse.jpg"
+      }
+    },
+    {
+      "id": "g04",
+      "text": "நடராஜர் சன்னதி, குதிரைகள் இழுக்கும், சக்கரங்கள் கொண்ட ஒரு தேரின் வடிவில் அமைக்கப்பட்டிருக்கிறது.",
+      "en": "The Nataraja shrine is built in the form of a chariot on wheels, drawn by horses.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_chariot_side.jpg",
+        "darken": 0.1,
+        "bias_x": 0.3
+      }
+    },
+    {
+      "id": "g05",
+      "text": "இதே கருத்தை, தாராசுரம் ஐராவதேஸ்வரர் கோயிலிலும், சாரங்கபாணி கோயிலிலும் காணலாம். கோயிலையே ஒரு தெய்வீகத் தேராகக் காணும் ஒரு அழகான கற்பனை.",
+      "en": "The same idea appears at the Airavatesvara Temple in Darasuram and at the Sarangapani Temple: the temple imagined as a divine chariot.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "g06",
+      "text": "இன்னொரு சிறப்பு. பழைய கருவறையும், அதன் முன் மண்டபமும், சுற்றியுள்ள தரையை விடச் சற்றுத் தாழ்வாக அமைந்திருக்கின்றன. தொடக்ககாலச் சோழர் கோயில்களில் காணப்படும் ஒரு பண்பு இது.",
+      "en": "Another feature: the old sanctum and its porch sit slightly below the surrounding ground, a trait of early Chola temples.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_side.jpg",
+        "darken": 0.1,
+        "bias_y": 0.5
+      }
+    },
+    {
+      "id": "g06b",
+      "text": "இன்னும் ஒரு முறை, உற்றுப் பாருங்கள். கருவறையின் அடித்தளத்தில், தாமரை இதழ்கள் போன்ற வளைவுகள். பத்மோபானம் எனப்படும் இந்த அடித்தளம், மிகுந்த உயிரோட்டத்துடன் செதுக்கப்பட்டிருப்பதாக ஆய்வாளர்கள் குறிப்பிடுகிறார்கள்.",
+      "en": "Look closer once more. At the base of the sanctum, curves like lotus petals. Scholars note that this lotus base, the padmopana, is carved with remarkable vitality.",
+      "quote": {
+        "text": "உற்றுப் பாருங்கள்: தாமரை அடித்தளம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_vimana_side.jpg"
+      }
+    },
+    {
+      "id": "g07",
+      "text": "தஞ்சைப் பெரிய கோயில் போல, பிரம்மாண்டமானது அல்ல இது. சிறியது. ஆனால், அந்தப் பெருங்கோயில்களுக்கு முன், சோழக் கலை எப்படி வளர்ந்தது என்பதை, இந்தச் சிறிய கோயில் காட்டுகிறது.",
+      "en": "It is not vast like the great temple of Thanjavur. It is small. But it shows how Chola art was growing, before those great temples rose.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_shrine_tower.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "h00",
+      "text": "ஏழு. நாகேஸ்வரர்.",
+      "en": "Part seven. Nageswarar.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_naga_hood.jpg"
+      }
+    },
+    {
+      "id": "h01",
+      "text": "கருவறையில், சிவபெருமான், நாகேஸ்வரர் என்ற திருப்பெயரில், லிங்க வடிவில் வழிபடப்படுகிறார்.",
+      "en": "In the sanctum, Shiva is worshipped as Nageswarar, in the form of the linga.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_sanctum_deity_lamps.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "h02",
+      "text": "நாகேஸ்வரர் என்றால், நாகங்களின் ஈசன். சைவ மரபில், சிவன் பாம்புகளை அணிகலன்களாக அணிந்தவர். நாகம், காலத்தையும் புத்துயிர்ப்பையும் குறிப்பதாகப் பலர் பொருள் கொள்கிறார்கள்.",
+      "en": "Nageswara means Lord of the serpents. In Shaiva tradition Shiva wears serpents as ornaments, and many read the serpent as a sign of time and renewal.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_naga_hood.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "h03",
+      "text": "இறைவியின் திருப்பெயர், பெரியநாயகி.",
+      "en": "The Goddess here is Periyanayagi.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_niche_deity.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4
+      }
+    },
+    {
+      "id": "h04",
+      "text": "திருஞானசம்பந்தர், திருநாவுக்கரசர், சுந்தரர் ஆகிய நாயன்மார்கள், இந்தத் தலத்தைத் தேவாரப் பாடல்களில் போற்றியதாகக் குறிப்பிடப்படுகிறது. அவற்றில், இது குடந்தைக் கீழ்க்கோட்டம் என்று அழைக்கப்படுகிறது.",
+      "en": "The Nayanar saints Sambandar, Appar and Sundarar are said to have praised this shrine in the Tevaram hymns, where it is called Kudanthai Keezhkottam.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_door_deity.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "h05",
+      "text": "அதனால், இது இருநூற்று எழுபத்தைந்து பாடல் பெற்ற தலங்களில் ஒன்றாகப் போற்றப்படுகிறது.",
+      "en": "It is therefore counted among the two hundred and seventy-five Paadal Petra Sthalams.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_figures.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "h05b",
+      "text": "கோயிலில், பிரளயம் காத்த நாதருக்கு ஒரு சன்னதியும் உண்டு. கங்கை விநாயகர் என்று அழைக்கப்படும் ஒரு விநாயகர் சிலை, வங்காளத்தின் பால கலைப் பாணியில் அமைந்ததாகக் குறிப்பிடப்படுகிறது. தமிழ் மண்ணில், ஒரு தொலைதூரக் கலைப் பாணியின் சுவடு.",
+      "en": "The temple also has a shrine to Pralayamkathanathar. A Ganesha image known as Gangai Vinayagar is described as being in the Pala style of Bengal: a trace of a distant art tradition on Tamil soil.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_door_deity.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3
+      }
+    },
+    {
+      "id": "h05c",
+      "text": "பங்குனி மாதப் பிரம்மோற்சவம், மகா சிவராத்திரி, பிரதோஷம் என, ஆண்டு முழுவதும் இங்கே விழாக்கள் நடைபெறுகின்றன.",
+      "en": "Through the year there are festivals here: the Brahmotsavam in Panguni, Maha Shivaratri, and Pradosham.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vahana_elephant.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "h06",
+      "text": "மகாமகத் திருவிழாவுடன் தொடர்புடைய, பன்னிரண்டு சிவன் கோயில்களிலும் இதுவும் ஒன்று.",
+      "en": "It is also one of the twelve Shiva temples connected with the Mahamaham festival.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_shrine_tower_colour.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "i00",
+      "text": "எட்டு. மரபுக் கதைகள்.",
+      "en": "Part eight. Legends of the temple.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/gen_starfield_ridge.png"
+      }
+    },
+    {
+      "id": "i01",
+      "text": "இனி வருவது, வரலாறு அல்ல. பக்தர்களின் மனதில் வாழும், மரபுக் கதைகள்.",
+      "en": "What follows is not history, but legends that live in the hearts of devotees.",
+      "quote": {
+        "text": "மரபுக் கதை"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_starfield_ridge.png"
+      }
+    },
+    {
+      "id": "i02",
+      "text": "முதல் கதை. உலகையே தலையில் தாங்கும், ஆதிசேஷன் என்ற பெரும் நாகம். ஒரு காலத்தில், அந்தப் பாரத்தால் அவன் சோர்ந்தான் என்கிறது மரபு.",
+      "en": "The first legend. Adisesha, the great serpent who bears the world. Once, tradition says, he grew weary under its weight.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_wave_pause.png",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "i03",
+      "text": "அவன், அக்காலத்தில் குவிவனம் என்று அழைக்கப்பட்ட இந்த இடத்தில், தவம் செய்தான். பார்வதி தேவி அவனுக்குக் காட்சி தந்து, மீண்டும் வலிமை அருளினாள், என்பது அந்தக் கதை.",
+      "en": "He did penance here, at a place then called Kuvivanam, and Goddess Parvati appeared and restored his strength. So the story goes.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_naga_hood.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "i04",
+      "text": "தக்ஷன், கார்க்கோடகன் போன்ற புராண நாகங்களும், இங்கே சிவனை வழிபட்டதாக மரபு சொல்கிறது. அதனால்தான், இறைவன், நாகேஸ்வரர்.",
+      "en": "Tradition also says that serpents of myth, such as Takshaka and Karkotaka, worshipped Shiva here. And so the Lord is Nageswarar.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_wall.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "i05",
+      "text": "கோயிலின் புனித நீர்நிலை, நாக தீர்த்தம் என்று அழைக்கப்படுகிறது.",
+      "en": "The temple's sacred water is called the Naga Theertham.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_courtyard.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "i06",
+      "text": "இரண்டாவது, சூரியனைப் பற்றியது. சூரிய ஒளி இறைவன் மீது விழுவதை, சூரியனே சிவனை வழிபடுவதாகப் பக்தர்கள் கருதுகிறார்கள். அதனால், இந்தக் கோயில் சூரியக் கோட்டம் என்றும் அழைக்கப்படுவதாகக் குறிப்பிடப்படுகிறது.",
+      "en": "The second concerns the Sun. Devotees see sunlight falling on the deity as the Sun himself worshipping Shiva, and the temple is also referred to as Surya Kottam.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "i07",
+      "text": "மூன்றாவது. திருநள்ளாறு போலவே, நள மன்னனும் இங்கே சிவனை வழிபட்டதாக, ஒரு மரபு உண்டு.",
+      "en": "Third, a tradition holds that King Nala worshipped Shiva here too, as at Thirunallar.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_gopuram_south.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "i08",
+      "text": "இன்றும், நாக தோஷம் நீங்க வேண்டி, ஒரே நாளில், காலையில் குடந்தை நாகேஸ்வரர், மதியம் திருநாகேஸ்வரம், மாலையில் திருப்பாம்புரம், இரவில் நாகூர் என, நான்கு தலங்களை வழிபடும் ஒரு பக்தி மரபும் சொல்லப்படுகிறது.",
+      "en": "Even today a devotional practice is described: to worship, in a single day, Kudanthai Nageswarar in the morning, Thirunageswaram at noon, Thirupamburam in the evening and Nagore at night.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_courtyard_gopuram.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "i09",
+      "text": "கதைகள் மாறலாம். நம்பிக்கை நிலைக்கிறது.",
+      "en": "Stories may change. Faith endures.",
+      "quote": {
+        "text": "கதைகள் மாறலாம். நம்பிக்கை நிலைக்கிறது."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_naga_hood.jpg"
+      }
+    },
+    {
+      "id": "j00",
+      "text": "ஒன்பது. சித்திரைச் சூரியன்.",
+      "en": "Part nine. The Chithirai sun.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/gen_open_sky_dawn.png"
+      }
+    },
+    {
+      "id": "j01",
+      "text": "இப்போது, இந்தக் கோயிலைப் பற்றி அதிகம் பேசப்படும் ஒரு கூற்றை, கவனமாகப் பார்ப்போம்.",
+      "en": "Now let us look carefully at the claim most often made about this temple.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gopuram_east.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "j02",
+      "text": "சித்திரை மாதத்தின் முதல் சில நாட்களில், காலைச் சூரியனின் ஒளி, வாசல் வழியாக நுழைந்து, கருவறையில் இறைவன் மீது விழுகிறது, என்று சொல்லப்படுகிறது.",
+      "en": "It is said that in the first days of the Tamil month of Chithirai, the morning sun enters through the gateway and falls on the deity in the sanctum.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_sanctum_deity_lamps.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3
+      }
+    },
+    {
+      "id": "j03",
+      "text": "ஆனால், இதில் எது உறுதியானது? எது மரபு?",
+      "en": "But what here is documented, and what is tradition?",
+      "quote": {
+        "text": "எது உறுதியானது? எது மரபு?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png"
+      }
+    },
+    {
+      "id": "j04",
+      "text": "பல தென்னிந்தியக் கோயில்கள், கிழக்கு நோக்கி, வாசல் முதல் கருவறை வரை, ஒரே நேர்கோட்டில் அமைக்கப்படுகின்றன. அப்படி அமைந்தால், ஆண்டின் சில நாட்களில், உதயச் சூரிய ஒளி உள்ளே வருவது, இயல்பாகவே சாத்தியம்.",
+      "en": "Many South Indian temples are laid out facing east, from gateway to sanctum in one straight line. With such a layout, it is naturally possible for the rising sun to reach inside on certain days of the year.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gate_view.jpg",
+        "darken": 0.1,
+        "bias_y": 0.4,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "j05",
+      "text": "ஆனால், ஆதாரங்களே வேறுபடுகின்றன. சில குறிப்புகள், சித்திரை மாதம் என்கின்றன. இன்னொரு குறிப்பு, இதைப் பங்குனி மாத விழாவோடு தொடர்புபடுத்துகிறது. இது எவ்வளவு துல்லியமானது என்பதை அளந்த, உறுதியான ஆய்வு எதுவும் எங்களுக்குக் கிடைக்கவில்லை.",
+      "en": "But the sources themselves differ. Some say Chithirai; another links it to the festival in Panguni. We found no firm study that measures how precise it is.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_mandapam_b.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "j06",
+      "text": "எனவே, இதை நாம் இப்படிச் சொல்லலாம். இது, பக்தர்கள் பல தலைமுறைகளாகக் கொண்டாடும் ஒரு மரபு. சூரிய ஒளி இறைவனைத் தொடுவதை, சூரியனின் வழிபாடாகவே அவர்கள் காண்கிறார்கள்.",
+      "en": "So we can put it this way: it is a tradition devotees have celebrated for generations. They see the sunlight touching the deity as the Sun's own act of worship.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "j07",
+      "text": "சித்திரை மாதத்தில் நீங்கள் அங்கே சென்றால், அந்த ஒளியை நீங்களே பாருங்கள். பார்த்தவர்கள், உங்கள் அனுபவத்தைக் கமெண்டில் பகிருங்கள்.",
+      "en": "If you are there in Chithirai, watch for the light yourself. And if you have seen it, share your experience in the comments.",
+      "quote": {
+        "text": "சித்திரையில் நீங்களே சென்று பாருங்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_gopuram_east.jpg"
+      }
+    },
+    {
+      "id": "k00",
+      "text": "நிறைவாக.",
+      "en": "In closing.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_gopuram_night.jpg"
+      }
+    },
+    {
+      "id": "k01",
+      "text": "மாலை. விளக்குகள் ஏற்றப்படுகின்றன.",
+      "en": "Evening. The lamps are lit.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gopuram_night.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "k02",
+      "text": "ஆயிரம் ஆண்டுகளுக்கு முன், பெயர் தெரியாத சிற்பிகள், இந்தக் கற்களைச் செதுக்கினார்கள்.",
+      "en": "A thousand years ago, sculptors whose names we do not know carved these stones.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_gopuram_wide.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "k03",
+      "text": "அவர்களின் பெயர்கள் மறைந்துவிட்டன. ஆனால், அவர்களின் கைவண்ணம், இன்றும் இங்கே நிற்கிறது.",
+      "en": "Their names are lost. Their craft still stands.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_a.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "k04",
+      "text": "அரசுகள் மாறின. நகரம் மாறியது. ஆனால், ஒவ்வொரு காலையிலும், இங்கே ஒரு விளக்கு ஏற்றப்படுகிறது.",
+      "en": "Kingdoms changed. The town changed. Yet every morning, a lamp is lit here.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_nandi_mandapam.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "k05",
+      "text": "காலம் கடந்து நிற்பது, கல் மட்டுமல்ல. நம்பிக்கையும்தான்.",
+      "en": "What outlasts time is not stone alone. It is faith, too.",
+      "quote": {
+        "text": "காலம் கடந்து நிற்பது கல் மட்டுமல்ல. நம்பிக்கையும்தான்."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_gopuram_night.jpg"
+      }
+    },
+    {
+      "id": "k06",
+      "text": "கும்பகோணத்தின் ஆதி கும்பேஸ்வரர், சாரங்கபாணி கோயில்களின் பயணங்களும், எங்கள் சேனலில் உள்ளன. இந்தப் பயணம் பிடித்திருந்தால், இந்தியாவின் பழம்பெரும் கோயில்களுக்குள் இன்னும் பல பயணங்களுக்கு, அசென்ஷன் சேனலைப் பின்தொடருங்கள்.",
+      "en": "Our journeys through Kumbakonam's Adi Kumbeswarar and Sarangapani temples are on the channel too. If this journey spoke to you, subscribe to Ascension for more journeys into India's ancient temples.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "k07",
+      "text": "அடுத்த புனிதப் பயணம் வரை. ஓம் நமசிவாய.",
+      "en": "Until the next sacred journey. Om Namah Shivaya.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/ng_u_gopuram_front.jpg"
+      }
+    }
+  ]
+}

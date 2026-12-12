@@ -1,0 +1,33 @@
+{
+  "slug": "vbt-ch02-short",
+  "title": "மூச்சுக்கு இடையே ஒரு உலகம் | விக்யான பைரவ தந்திரம் Shorts",
+  "description": "மூச்சின் இடைவெளியை கவனிக்கும் தியான வழிமுறை -- 60 வினாடிகளில். முழு வீடியோ: பாகம் 2.",
+  "source": "Osho's 'Vigyan Bhairav Tantra / The Book of the Secrets' discourse -- condensed from this channel's own vbt-ch02 narration (itself a paraphrase/adaptation, not a translation).",
+  "format": "short",
+  "tags": ["ஓஷோ", "விக்யான பைரவ தந்திரம்", "Shorts", "மூச்சு தியானம்", "breath meditation", "மன விழிப்பு"],
+  "music": "music/spiritual_pad.mp3",
+  "music_credit": "Original ambient pad, generated for this channel -- no external source.",
+  "photo_credits": [
+    "Osho Rajneesh 2 & 3 (1972 discourse) -- Jayendra Lashkari, via Wikimedia Commons, CC BY-SA 3.0",
+    "All non-Osho background/atmosphere scenes -- AI-generated (FLUX.1-dev, run locally), no real identifiable people depicted"
+  ],
+  "thumbnail": {
+    "image": "assets/images/osho_discourse_1972_a.jpg",
+    "text": "மூச்சுக்கு இடையே ஒரு உலகம்!",
+    "kicker": "மன விழிப்புணர்வு"
+  },
+  "cues": [
+    {"id": "c00", "text": "மூச்சு உள்ளே வருகிறது. மூச்சு வெளியே போகிறது. அந்த இடையே, ஒரு உலகம் மறைந்திருக்கிறது.",
+     "visual": {"kind": "chapter", "bg": "assets/images/gen_breath_dawn.png"}},
+    {"id": "c01", "text": "நாம் ஒவ்வொரு நொடியும் மூச்சு விடுகிறோம், பிறந்ததிலிருந்து, ஒரு நொடி கூட நிறுத்தாமல்.",
+     "visual": {"kind": "portrait", "src": "assets/images/osho_discourse_1972_a.jpg"}},
+    {"id": "c02", "text": "ஒவ்வொரு சுவாசமும் ஒரு அலை. உச்சத்தில், ஒரு கணம் அலை நிற்கிறது.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_wave_pause.png"}},
+    {"id": "c03", "text": "வெறும் கவனி. சாதாரணமாக மூச்சு விடு, ஆனால் ஒரு சாட்சியாக இரு.",
+     "visual": {"kind": "bg", "src": "assets/images/gen_candle_flame.png"}},
+    {"id": "c04", "text": "ஒரு குழந்தை தூங்கும்போது பார், மூச்சு எவ்வளவு இயல்பாக இருக்கிறது.",
+     "visual": {"kind": "bg", "src": "assets/images/gen_hands_mudra.png"}},
+    {"id": "c05", "text": "முழு வீடியோ கீழே -- இப்போது பாருங்கள்.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_breath_dawn.png"}}
+  ]
+}

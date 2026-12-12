@@ -1,0 +1,177 @@
+{
+  "slug": "pinnani-tesla-india-teaser-1",
+  "title": "டெஸ்லா இந்தியாவுக்கு வர இவ்வளவு லேட் ஏன்?! 🚗 | Tesla India #Shorts",
+  "description": "அமெரிக்கா, சீனா, ஜெர்மனி, இங்கிலாந்து: எல்லா இடத்திலும் டெஸ்லா. ஆனால் உலகின் மிகப்பெரிய கார் சந்தைகளில் ஒன்றான இந்தியாவுக்கு வர ஏன் இவ்வளவு ஆண்டுகள் ஆனது? 2025-ல் மும்பையில் முதல் ஷோரூம். அதற்கு முன் என்ன தடை? விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nUSA, China, Germany, UK: Tesla was everywhere. So why did it take so long to enter India, one of the world's biggest car markets? The first Mumbai showroom opened in 2025. What held it back? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-KaniNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "+0Hz",
+  "voice_fx": "highpass=f=70,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "tesla india",
+    "tesla india tamil",
+    "tesla india launch",
+    "tesla mumbai showroom",
+    "tesla model y india",
+    "tesla case study tamil",
+    "elon musk india",
+    "ev india tamil",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "டெஸ்லா",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C01.png",
+    "text": "ஏன்?!",
+    "bias_x": 0.45,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "அமெரிக்கா. சீனா. ஜெர்மனி. இங்கிலாந்து. எல்லா இடத்திலும் டெஸ்லா. இந்தியாவில்?",
+      "en": "USA. China. Germany. UK. Tesla everywhere. And India?",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C01.png",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.45
+      },
+      "quote": {
+        "text": "இந்தியாவுக்கு இவ்வளவு லேட் ஏன்?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "இந்தியா, உலகின் மிகப்பெரிய கார் சந்தைகளில் ஒன்று.",
+      "en": "India is one of the biggest car markets in the world.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C03.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "கார் வாங்க விரும்பும் கோடிக்கணக்கான மக்கள்.",
+      "en": "Crores of people who want to buy a car.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C27.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "வேகமாக வளரும் மின்சார வாகனச் சந்தை. இளம் தலைமுறை.",
+      "en": "A fast-growing EV market. A young generation.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C05.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "இவ்வளவு வாய்ப்பிருந்தும், மஸ்க் இந்தியாவை உடனே தேர்ந்தெடுக்கவில்லை.",
+      "en": "Despite such an opportunity, Musk did not choose India right away.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C15.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "டெஸ்லா இந்தியாவைப் புறக்கணிக்கவில்லை. ஆனால் அந்தப் பயணம் பல ஆண்டுகள் எடுத்தது.",
+      "en": "Tesla did not ignore India. But the journey took many years.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C19.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "இரண்டாயிரத்து இருபத்தைந்தில், மும்பையில் முதல் ஷோரூம். மாடல் ஒய் அறிமுகம்.",
+      "en": "In 2025, the first showroom in Mumbai. The Model Y launched.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C25.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "அதுவரை தடையாக இருந்தது எது? வரியா? அரசின் கொள்கைகளா? அல்லது டெஸ்லாவின் வணிகக் கணக்கா?",
+      "en": "What stood in the way until then? Tax? Government policy? Or Tesla's own business sums?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C30.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C28.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s09",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C28.png",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

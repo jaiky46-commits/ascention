@@ -1,0 +1,217 @@
+{
+  "slug": "pathala-short-3",
+  "title": "சொர்க்கவாசலே இல்லாத கோயில்?! கும்பகோணம் | Sarangapani Temple Kumbakonam #Shorts",
+  "description": "வைகுண்ட ஏகாதசி சொர்க்கவாசல் இல்லாத திவ்ய தேசம்! இரண்டு வாசல்கள், முதலில் தாயார். காரணம் என்ன? விடை, இணைக்கப்பட்ட முழு வீடியோவில்.\nA Divya Desam with no heaven gate, and Thayar worshipped first. The answer is in the linked full video.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Temple tradition (Dinamalar, TN Temples Project); told as legend; the answer is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "sarangapani temple",
+    "sarangapani temple kumbakonam",
+    "pathala srinivasan",
+    "kumbakonam",
+    "kumbakonam temples",
+    "lord vishnu",
+    "lord vishnu temple tamil",
+    "perumal temple",
+    "divya desam",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "temple stories tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "tamil shorts",
+    "சாரங்கபாணி",
+    "கும்பகோணம்",
+    "sorga vasal",
+    "vaikunta ekadasi",
+    "uttarayana dakshinayana gate",
+    "shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_23.jpg",
+    "text": "சொர்க்கவாசல் இல்லை?!",
+    "kicker": "",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "வைணவக் கோயில்களில், வைகுண்ட ஏகாதசியன்று சொர்க்கவாசல் திறக்கும்.",
+      "en": "In Vaishnava temples, the heaven gate opens on Vaikuntha Ekadashi.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_23.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "ஆனால் கும்பகோணத்தில் ஒரு திவ்ய தேசத்தில்... சொர்க்கவாசலே இல்லை!",
+      "en": "But in one Divya Desam in Kumbakonam... there is no heaven gate at all!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_23.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "சொர்க்கவாசலே இல்லை!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "ஏன்?",
+      "en": "Why?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_06.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "வைகுண்டத்துக்குப் போக வழியே வேண்டாமா?",
+      "en": "Does one not need a way to Vaikuntha?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_23.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "அதற்குப் பதிலாக, இங்கே இரண்டு வாசல்கள். ஒன்று திறந்திருந்தால், மற்றது பூட்டியிருக்கும்.",
+      "en": "Instead, here are two gates. When one is open, the other is shut.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_06.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இன்னொரு விந்தை.",
+      "en": "Another wonder.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_20.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "இன்னொரு விந்தை!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "எல்லாக் கோயில்களிலும் முதலில் பெருமாள். இங்கே முதலில் தாயார்!",
+      "en": "In every temple the Perumal comes first. Here, Thayar comes first!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_20.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "இந்த மூன்று மர்மங்களுக்கும், ஒரே காரணம் இருக்கிறது.",
+      "en": "All three mysteries have one single reason.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_22.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "ஒரே காரணம்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "அது ஒரு திருமணக் கதை.",
+      "en": "It is a wedding story.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_22.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "அந்தக் கதை, இணைக்கப்பட்ட முழு வீடியோவில்.",
+      "en": "That story is in the linked full video.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_12.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "அந்தக் கதை?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_23.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s11",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_25.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

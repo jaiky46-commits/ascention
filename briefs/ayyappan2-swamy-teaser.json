@@ -1,0 +1,120 @@
+{
+  "slug": "ayyappan2-swamy-teaser",
+  "title": "டீக்கடைக்காரரும் \"சாமி\" ஏன்?! 🙏 ஒரே வார்த்தையில் ரகசியம் | Sabarimala #Shorts",
+  "description": "மாலை அணிந்தவுடன், டீக்கடைக்காரரும் சாமி, பேருந்து ஓட்டுநரும் சாமி. ஏன் யாரையும் பெயர் சொல்லி அழைப்பதில்லை? அதற்கான விடை, சன்னிதானத்தின் முன் ஒரே ஒரு வார்த்தையில் எழுதப்பட்டிருக்கிறது. அந்த வார்த்தை என்ன? விடை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nOnce the mala is on, the tea-seller is Swamy, the bus driver is Swamy. Why? The answer is written in a single word before the sanctum. What word? The answer is in the linked video (tap the link above the title).",
+  "format": "short",
+  "music": "music/ayyappan2-swamy-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sabarimala tradition, explained in the linked long video.",
+  "tags": [
+    "ஐயப்பன்",
+    "சாமி",
+    "சபரிமலை",
+    "ஐயப்பன் விரதம்",
+    "சாமியே சரணம் ஐயப்பா",
+    "ayyappa",
+    "why ayyappa devotees called swamy",
+    "sabarimala",
+    "ayyappa viratham",
+    "sabarimala 2026",
+    "tamil devotional",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+    "text": "டீக்கடைக்காரரும் சாமியா?!",
+    "kicker": "ஐயப்பன் விரதம்",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "மாலை அணிந்தவுடன், டீக்கடைக்காரரும் சாமி. பேருந்து ஓட்டுநரும் சாமி. உங்கள் மேலாளரும் சாமி.",
+      "en": "Once the mala is on, the tea-seller is Swamy. The bus driver is Swamy. Your manager is Swamy.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "motion": "still",
+        "scale": 0.9
+      },
+      "quote": {
+        "text": "டீக்கடைக்காரரும் சாமியா?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "ஏன் யாரையும் பெயர் சொல்லி அழைப்பதில்லை?",
+      "en": "Why is no one called by name?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v07_black_blue_saffron.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அதற்கான விடை, சபரிமலை சன்னிதானத்தின் முன்பே எழுதப்பட்டிருக்கிறது. ஒரே ஒரு வார்த்தையில்.",
+      "en": "The answer is written right in front of the Sabarimala sanctum, in a single word.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "அந்த வார்த்தை என்ன? அதன் பொருள் தெரிந்தால், ஒவ்வொரு முகத்தையும் நீங்கள் பார்க்கும் விதமே மாறும்.",
+      "en": "What is that word? Know its meaning, and you will look at every face differently.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v15_meditation.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "முழு விளக்கத்தைச் சொல்லும் வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The video with the full explanation: we have linked it just below this video. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v16_bhajan.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-02/flow/v03_yoga_shrine.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

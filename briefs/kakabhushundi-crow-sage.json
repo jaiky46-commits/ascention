@@ -1,0 +1,1493 @@
+{
+  "slug": "kakabhushundi-crow-sage",
+  "config": "config_doc.json",
+  "title": "காகபுசுண்டி: காகத்தில் ஒரு முனிவர் | Kakabhushundi, the Crow Sage",
+  "description": "",
+  "start_bumper": false,
+  "mid_intro": {
+    "after_cue": "c020",
+    "src": "assets/brand/ascension_bumper.mp4"
+  },
+  "music_credit": "Original tanpura-style drone made for this channel.",
+  "source": "Wikipedia (Kakabhushundi, Kaagapujandar), Ramcharitmanas, Yoga Vasishtha, Tamil Siddhar tradition, as written in output/Ascention/kakabhushundi-crow-sage/NARRATION.md; tradition and unverified parts are labelled in the script.",
+  "tags": [
+    "Kakabhushundi",
+    "Kakabhusundi",
+    "Kagapujandar",
+    "crow sage",
+    "Siddhar",
+    "ascension the sacred journey"
+  ],
+  "photo_credits": [
+    "\"House Crow Sandynullah Ooty Aug21 D72 20420\" by Timothy A. Gonsalves, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:House_Crow_Sandynullah_Ooty_Aug21_D72_20420.jpg)",
+    "\"House crow (Corvus splendens) from Villupuram dt IMG 3907 \" by P Jeganathan, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:House_crow_%28Corvus_splendens%29_from_Villupuram_dt_IMG_3907_.jpg)",
+    "\"HOUSE CROW\" by AJ12119, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:HOUSE_CROW.jpg)",
+    "\"Great Banyan Tree - Indian Botanic Garden - Howrah 2012-09-20 0066\" by Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Great_Banyan_Tree_-_Indian_Botanic_Garden_-_Howrah_2012-09-20_0066.JPG)",
+    "\"Banyan tree, Roots, Paliem, Goa, India\" by Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Banyan_tree%2C_Roots%2C_Paliem%2C_Goa%2C_India.jpg)",
+    "\"Nanda Devi before sunrise\" by Harshit SR, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Nanda_Devi_before_sunrise.jpg)",
+    "\"Sunrise over the Nanda Devi Biosphere 06\" by Drashokk, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sunrise_over_the_Nanda_Devi_Biosphere_06.jpg)",
+    "\"Ram Ki Paidi ghats\" by Aliva Sahoo, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ram_Ki_Paidi_ghats.jpg)",
+    "\"Sarayu River night view, Ayodhya 001\" by रूही, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarayu_River_night_view%2C_Ayodhya_001.jpg)",
+    "\"River Saryu, Guptar Ghat\" by Prashant Kharote, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:River_Saryu%2C_Guptar_Ghat.jpg)",
+    "\"Hanuman temple Mudbidri Karnataka, from left Lakshmana Hanuman Rama Sita\" by Ms Sarah Welch, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hanuman_temple_Mudbidri_Karnataka%2C_from_left_Lakshmana_Hanuman_Rama_Sita.jpg)",
+    "\"Yoga Rama, Lakshmana and Sita in Ahobilam, February 2024\" by Veera Narayana, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Yoga_Rama%2C_Lakshmana_and_Sita_in_Ahobilam%2C_February_2024.jpg)",
+    "\"Garuda statue of Rama temple, Charamangalam\" by Vis M, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Garuda_statue_of_Rama_temple%2C_Charamangalam.jpg)",
+    "\"Brihadeeswarar Temple Shiva lingams\" by Prabhachatterji, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Brihadeeswarar_Temple_Shiva_lingams.jpg)",
+    "\"Statue of Vasishtha\" by অজয় দাস, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Statue_of_Vasishtha.jpg)",
+    "\"Manuscript - Olai Chuvadigal\" by எஸ்ஸார், CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Manuscript_-_Olai_Chuvadigal.jpg)",
+    "\"SriKagapujandar\" by Arulraja, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:SriKagapujandar.JPG)",
+    "\"Thiruvannamalai Annamalaiyar Temple Gopuram and Mandapam\" by KARTY JazZ, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Thiruvannamalai_Annamalaiyar_Temple_Gopuram_and_Mandapam.jpg)",
+    "\"Lenticular cloud 4\" by L. Shyamal, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lenticular_cloud_4.jpg)",
+    "\"Adiyogi at Isha Yoga Centre\" by Vishyvishal14, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Adiyogi_at_Isha_Yoga_Centre.jpg)",
+    "\"Sunset on Kaveri\" by Milan Madhav Das, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sunset_on_Kaveri.jpg)",
+    "\"Oil lamp (diyo)\" by Maneesa stha, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Oil_lamp_%28diyo%29.jpg)",
+    "\"Palm-leaf Manuscript-1-auroville-villupuram-India\" by Yercaud-elango, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Palm-leaf_Manuscript-1-auroville-villupuram-India.jpg)"
+  ],
+  "image_policy": "25 Flow stills (watermark removed) + Commons photos + 10 HyperFrames inserts; one unique picture per slot",
+  "thumbnail": {
+    "image": "output/kakabhushundi-crow-sage/flow/kb_03.jpg",
+    "text": "காகத்தில் ஒரு முனிவர்?!"
+  },
+  "cues": [
+    {
+      "id": "c000",
+      "text": "இந்த உலகம் அழிவதை, ஒருவர் பலமுறை பார்த்திருக்கிறார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c000.mp4",
+        "darken": 0.0,
+        "v": "7845f6f34b"
+      },
+      "en": "Someone has watched this world end many times."
+    },
+    {
+      "id": "c001",
+      "text": "ஒரு முறை அல்ல. பலமுறை!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c001.mp4",
+        "darken": 0.0,
+        "v": "368656747d"
+      },
+      "en": "Not once. Many times!"
+    },
+    {
+      "id": "c002",
+      "text": "அவர் ஒரு முனிவர். ஆனால் அவர் இருப்பது ஒரு காகத்தின் உடலில்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c002.mp4",
+        "darken": 0.0,
+        "v": "5ca9b02df6"
+      },
+      "en": "He is a sage. But he lives in the body of a crow!"
+    },
+    {
+      "id": "c003",
+      "text": "அவர் பெயர், காகபுசுண்டி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c003.mp4",
+        "darken": 0.0,
+        "v": "c602e9f430"
+      },
+      "en": "His name is Kakabhushundi."
+    },
+    {
+      "id": "c004",
+      "text": "இன்று, இந்தக் காகத்தின் கதையைச் சொல்லப் போகிறேன். இந்தக் கதையில் மூன்று வழிகள் இருக்கின்றன. ஒன்று, துளசிதாசரின் ராமசரிதமானஸ். இன்னொன்று, யோக வாசிஷ்டம். மூன்றாவது, தமிழ்நாட்டுச் சித்தர் மரபு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c004.mp4",
+        "darken": 0.0,
+        "v": "071b5ac390"
+      },
+      "en": "Today I will tell the story of this crow. There are three paths in this story. One, Tulsidas's Ramcharitmanas. Another, the Yoga Vasishtha. The third, the Tamil Siddhar tradition."
+    },
+    {
+      "id": "c005",
+      "text": "ஒரே காகம். மூன்று கதைகள். ஏன் இப்படி?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c005.mp4",
+        "darken": 0.0,
+        "v": "7e5b8da6e7"
+      },
+      "en": "One crow. Three stories. Why so?"
+    },
+    {
+      "id": "c006",
+      "text": "இதற்கு விடை, கதையின் முடிவில் இருக்கிறது. வாருங்கள், அயோத்தியிலிருந்து தொடங்குவோம்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c006.mp4",
+        "darken": 0.0,
+        "v": "b9117633e4"
+      },
+      "en": "The answer lies at the end of the story. Come, let us begin from Ayodhya."
+    },
+    {
+      "id": "c007",
+      "text": "முன்னொரு காலத்தில், அயோத்தியில் ஓர் இளைஞன் இருந்தான். அவன் சூத்திர குலத்தில் பிறந்தவன், என்கிறது ராமசரிதமானஸ்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c007.mp4",
+        "darken": 0.0,
+        "v": "7c54a3502f"
+      },
+      "en": "Once upon a time, a young man lived in Ayodhya. He was born into the Shudra class, says the Ramcharitmanas."
+    },
+    {
+      "id": "c008",
+      "text": "அவன் சிவபெருமானின் தீவிர பக்தன். ஆனால் ஒரு குறை இருந்தது. விஷ்ணுவையும், விஷ்ணு பக்தர்களையும், அவன் மதிக்கவில்லை. இகழ்ந்தான்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c008.mp4",
+        "darken": 0.0,
+        "v": "267db5e2e3"
+      },
+      "en": "He was an ardent devotee of Lord Shiva. But there was one flaw. He did not respect Vishnu or Vishnu's devotees. He scorned them!"
+    },
+    {
+      "id": "c009",
+      "text": "பக்தி இருக்கிறது. ஆனால் அதில் பெருமிதம் கலந்திருக்கிறது. அதுதான் கதையின் முதல் விதை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c009.mp4",
+        "darken": 0.0,
+        "v": "0f81b0e0af"
+      },
+      "en": "There is devotion. But pride is mixed into it. That is the first seed of the story."
+    },
+    {
+      "id": "c010",
+      "text": "அவனுக்கு ஒரு குரு இருந்தார். மிக மென்மையான மனிதர். சிவாலயத்தில் வழிபாடு நடக்கும்போது, ஒருநாள் குரு அங்கே வந்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c010.mp4",
+        "darken": 0.0,
+        "v": "96e3fa0bf9"
+      },
+      "en": "He had a guru, a very gentle man. One day, while worship was going on in the Shiva temple, the guru came there."
+    },
+    {
+      "id": "c011",
+      "text": "இவன் எழுந்து வணங்கவில்லை. குருவை மதிக்கவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c011.mp4",
+        "darken": 0.0,
+        "v": "415bd3cc57"
+      },
+      "en": "He did not rise to greet him. He did not honour the guru."
+    },
+    {
+      "id": "c012",
+      "text": "குரு எதுவும் சொல்லவில்லை. அமைதியாக இருந்தார். ஆனால் கோயிலுக்குள் இருந்த சிவபெருமான், அதைப் பொறுக்கவில்லை.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c012.mp4",
+        "darken": 0.0,
+        "v": "d4f8b34990"
+      },
+      "en": "The guru said nothing. He stayed quiet. But Lord Shiva, inside the temple, could not bear it."
+    },
+    {
+      "id": "c013",
+      "text": "ஒரு குரல் எழுந்தது. அது இறைவனின் குரல்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c013.mp4",
+        "darken": 0.0,
+        "v": "06588919a8"
+      },
+      "en": "A voice rose. It was the voice of the Lord."
+    },
+    {
+      "id": "c014",
+      "text": "\"குருவை அவமதித்த நீ, ஆயிரம் பிறவிகள் எடுப்பாய். முதலில், பாம்பாகப் பிறப்பாய்!\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c014.mp4",
+        "darken": 0.0,
+        "v": "2b52346ba0"
+      },
+      "en": "\"You who insulted your guru will take a thousand births. First, you will be born as a snake!\""
+    },
+    {
+      "id": "c015",
+      "text": "அவன் நடுங்கினான். குரு அருகே வந்து, இரங்கி வேண்டினார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c015.mp4",
+        "darken": 0.0,
+        "v": "887f434a70"
+      },
+      "en": "He trembled. The guru came near and pleaded with compassion."
+    },
+    {
+      "id": "c016",
+      "text": "சிவபெருமான் மனம் இளகினார். \"பிறவிகள் தொடரும். ஆனால் இறுதியில், நீ ராமபக்தனாவாய்,\" என்றார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c016.mp4",
+        "darken": 0.0,
+        "v": "8d24b6d23b"
+      },
+      "en": "Lord Shiva relented. \"The births will continue. But in the end, you will become a devotee of Rama,\" he said."
+    },
+    {
+      "id": "c017",
+      "text": "அதுதான் அவனுக்குக் கிடைத்த வரம். சாபத்திற்குள்ளேயே, ஒரு வரம்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c017.mp4",
+        "darken": 0.0,
+        "v": "39f920c2bf"
+      },
+      "en": "That was the boon he received. A boon inside the curse itself!"
+    },
+    {
+      "id": "c018",
+      "text": "அவன் ஆயிரம் பிறவிகள் எடுத்தான். மீண்டும் மீண்டும் பிறந்தான். ஒவ்வொரு பிறவியிலும், இறைவன் நினைவு மட்டும் மறையவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c018.mp4",
+        "darken": 0.0,
+        "v": "3ab885655a"
+      },
+      "en": "He took a thousand births. Born again and again. In every birth, only the memory of God never faded."
+    },
+    {
+      "id": "c019",
+      "text": "இறுதியில், அவன் மீண்டும் ஒரு பிராமணனாகப் பிறந்தான். இப்போது அவன் ராமனின் பக்தன். முனிவன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c019.mp4",
+        "darken": 0.0,
+        "v": "fd9c933999"
+      },
+      "en": "In the end, he was born once more as a Brahmin. Now he was a devotee of Rama. A sage."
+    },
+    {
+      "id": "c020",
+      "text": "கதை இங்கே முடிந்திருக்கலாம். ஆனால் முடியவில்லை. ஏனென்றால், இன்னும் ஒரு சோதனை மீதம் இருந்தது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c020.mp4",
+        "darken": 0.0,
+        "v": "5878642221"
+      },
+      "en": "The story could have ended here. But it did not. Because one more test remained."
+    },
+    {
+      "id": "c021",
+      "text": "அவன் லோமச முனிவரிடம் சென்றான். லோமசர் மிகப் பெரிய ஞானி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c021.mp4",
+        "darken": 0.0,
+        "v": "731e3b986e"
+      },
+      "en": "He went to the sage Lomasha. Lomasha was a great sage."
+    },
+    {
+      "id": "c022",
+      "text": "அவர் இறைவனைப் பற்றிச் சொன்னார். \"இறைவன் உருவமற்றவன்; நிர்க்குணன்; அவனை உணர்வதே வழி.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c022.mp4",
+        "darken": 0.0,
+        "v": "316497303a"
+      },
+      "en": "He spoke about God. \"God is formless, without attributes. Realising Him is the way.\""
+    },
+    {
+      "id": "c023",
+      "text": "இவன் மறுத்தான். \"இல்லை. இறைவனுக்கு உருவம் உண்டு. ராமனே இறைவன். உருவ வழிபாடே சிறந்தது,\" என்று வாதாடினான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c023.mp4",
+        "darken": 0.0,
+        "v": "c5d92b6535"
+      },
+      "en": "He refused. \"No. God has a form. Rama is God. Worship with form is best,\" he argued."
+    },
+    {
+      "id": "c024",
+      "text": "இங்கே கவனியுங்கள். அவன் சொன்னது தவறா? இல்லை. ஆனால் அவன் சொன்ன விதம்? அடுத்தவரின் வழியை இகழும் விதம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c024.mp4",
+        "darken": 0.0,
+        "v": "d688fd056f"
+      },
+      "en": "Notice this. Was what he said wrong? No. But how he said it? In a way that scorned another's path."
+    },
+    {
+      "id": "c025",
+      "text": "லோமசருக்குக் கோபம் வந்தது. அவர் சாபமிட்டார். \"நீ காகமாகப் போவாய்!\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c025.mp4",
+        "darken": 0.0,
+        "v": "c001bb09a4"
+      },
+      "en": "Lomasha grew angry. He cursed him. \"Become a crow!\""
+    },
+    {
+      "id": "c026",
+      "text": "அவன் அந்தக் கணமே காகமானான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c026.mp4",
+        "darken": 0.0,
+        "v": "7e1cca5d18"
+      },
+      "en": "At that very moment he became a crow."
+    },
+    {
+      "id": "c027",
+      "text": "ஆனால், லோமசர் உடனே மனமிரங்கினார். ராம மந்திரத்தை அவனுக்கு உபதேசித்தார். அந்தக் காகம், அந்த மந்திரத்துடன் பறந்து சென்றது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c027.mp4",
+        "darken": 0.0,
+        "v": "271a0804c7"
+      },
+      "en": "But Lomasha soon took pity. He taught him the Rama mantra. The crow flew away with that mantra."
+    },
+    {
+      "id": "c028",
+      "text": "அது எங்கே போனது தெரியுமா? ஒரு நீல மலைக்கு. அங்கே ஓர் ஆலமரம். அதுதான் அவன் இல்லம்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c028.mp4",
+        "darken": 0.0,
+        "v": "4bb62b3c09"
+      },
+      "en": "Do you know where it went? To a blue mountain. There stood a banyan tree. That became his home."
+    },
+    {
+      "id": "c029",
+      "text": "அந்தக் காகம், ஒவ்வொரு திரேதா யுகத்திலும், அயோத்திக்குப் போகும். ஏன்? ஒரு குழந்தையைப் பார்ப்பதற்காக.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c029.mp4",
+        "darken": 0.0,
+        "v": "de90b5af68"
+      },
+      "en": "In every Treta Yuga, that crow would go to Ayodhya. Why? To see a child."
+    },
+    {
+      "id": "c030",
+      "text": "அந்தக் குழந்தை, ராமன்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c030.mp4",
+        "darken": 0.0,
+        "v": "8bd9bcef5e"
+      },
+      "en": "That child was Rama!"
+    },
+    {
+      "id": "c031",
+      "text": "குழந்தை ராமன் முற்றத்தில் தவழ்ந்து விளையாடுவான். காகம் அவன் அருகே சுற்றிச் சுற்றிப் பறக்கும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c031.mp4",
+        "darken": 0.0,
+        "v": "6a43255740"
+      },
+      "en": "Baby Rama would crawl and play in the courtyard. The crow would circle close around him."
+    },
+    {
+      "id": "c032",
+      "text": "ஒருநாள், ராமன் கையில் ஓர் உணவை வைத்திருந்தான். காகம் அதைப் பறிக்க வந்தது. குழந்தை சிரித்தான். காகம் மீண்டும் வந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c032.mp4",
+        "darken": 0.0,
+        "v": "9c05da02bf"
+      },
+      "en": "One day, Rama held some food in his hand. The crow came to snatch it. The child laughed. The crow came again."
+    },
+    {
+      "id": "c033",
+      "text": "அந்தக் காகத்திற்கு ஒரு சந்தேகம் இருந்தது. \"இவன் குழந்தை. இவன் எப்படி இறைவனாக இருக்க முடியும்?\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c033.mp4",
+        "darken": 0.0,
+        "v": "d58542c540"
+      },
+      "en": "That crow had a doubt. \"He is a child. How can he be God?\""
+    },
+    {
+      "id": "c034",
+      "text": "குழந்தை ராமன், காகத்தைப் பிடிக்க வந்தான். காகம் பறந்தது. எங்கெல்லாம் பறந்தாலும், ராமனின் கை அருகிலேயே இருந்தது. உலகம் முழுவதும் பறந்தது. பிரம்மலோகம் வரை போனது. அங்கும், அந்தக் கை!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c034.mp4",
+        "darken": 0.0,
+        "v": "3dc24d05eb"
+      },
+      "en": "Baby Rama came to catch the crow. The crow flew. Wherever it flew, Rama's hand was right beside it. It flew across the whole world. It went as far as Brahma's realm. Even there, that hand!"
+    },
+    {
+      "id": "c035",
+      "text": "பயந்து போன காகம், திரும்பி வந்தது. அப்போது, குழந்தை ராமன் சிரித்தான். வாயைத் திறந்தான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c035.mp4",
+        "darken": 0.0,
+        "v": "8d6904fa8e"
+      },
+      "en": "The frightened crow came back. Then baby Rama laughed. He opened his mouth."
+    },
+    {
+      "id": "c036",
+      "text": "அந்த வாய்க்குள், காகம் கண்டது... ஒரு பிரபஞ்சம்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c036.mp4",
+        "darken": 0.0,
+        "v": "90a7d11719"
+      },
+      "en": "Inside that mouth, the crow saw... a universe!"
+    },
+    {
+      "id": "c037",
+      "text": "கோடி கோடி உலகங்கள். எண்ணற்ற சூரியர்கள். எண்ணற்ற பிரம்மாக்கள். எல்லாம் அந்தச் சிறு வாய்க்குள்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c037.mp4",
+        "darken": 0.0,
+        "v": "dc97542012"
+      },
+      "en": "Crores upon crores of worlds. Countless suns. Countless Brahmas. All inside that tiny mouth!"
+    },
+    {
+      "id": "c038",
+      "text": "காகம் அதிர்ந்தது. தன் சந்தேகம் எவ்வளவு சிறியது என்பது அதற்குப் புரிந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c038.mp4",
+        "darken": 0.0,
+        "v": "77ec6677db"
+      },
+      "en": "The crow was stunned. It understood how small its doubt had been."
+    },
+    {
+      "id": "c039",
+      "text": "அது வணங்கியது. ராமன் வரம் தரத் தயாரானான். மோட்சம் வேண்டுமா, என்று கேட்டான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c039.mp4",
+        "darken": 0.0,
+        "v": "b3bce9757e"
+      },
+      "en": "It bowed. Rama was ready to grant a boon. He asked whether it wanted liberation."
+    },
+    {
+      "id": "c040",
+      "text": "காகம் என்ன கேட்டது தெரியுமா? \"எனக்கு மோட்சம் வேண்டாம். இந்த உடலிலேயே, உன் புகழைப் பாடிக்கொண்டிருக்க வேண்டும்!\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c040.mp4",
+        "darken": 0.0,
+        "v": "e1479e89e5"
+      },
+      "en": "Do you know what the crow asked? \"I do not want liberation. In this very body, I want to keep singing your glory!\""
+    },
+    {
+      "id": "c041",
+      "text": "ராமன் புன்னகைத்தான். அந்தக் காகம், அன்றிலிருந்து சிரஞ்சீவி. கலியுகம் முடியும் வரை, பூமியிலேயே வாழும் முனிவர்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c041.mp4",
+        "darken": 0.0,
+        "v": "c7525717ad"
+      },
+      "en": "Rama smiled. From that day, that crow became immortal. A sage who lives on earth until the Kali Yuga ends."
+    },
+    {
+      "id": "c042",
+      "text": "இந்த நீல மலை ஆலமரத்தடிக்கு, ஒருநாள் ஒரு பெரும் விருந்தினர் வந்தார். அவர், கருடன்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c042.mp4",
+        "darken": 0.0,
+        "v": "760809c78f"
+      },
+      "en": "One day a great guest came to this banyan on the blue mountain. It was Garuda!"
+    },
+    {
+      "id": "c043",
+      "text": "கருடனுக்கும் ஒரு சந்தேகம் இருந்தது. ராமனும், நாக பாசத்தில் கட்டுண்டு கிடந்தானே. அவன் எப்படி இறைவனாக இருக்க முடியும்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c043.mp4",
+        "darken": 0.0,
+        "v": "3e4493020d"
+      },
+      "en": "Garuda too had a doubt. Rama had lain bound in the serpent noose. How could he be God?"
+    },
+    {
+      "id": "c044",
+      "text": "அவர் பலரிடம் கேட்டார். யாரும் தெளிவாகச் சொல்லவில்லை. இறுதியில், சிவபெருமான் அவரிடம் சொன்னார். \"காகபுசுண்டியிடம் செல்.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c044.mp4",
+        "darken": 0.0,
+        "v": "1aeabf2c3e"
+      },
+      "en": "He asked many. No one answered clearly. In the end, Lord Shiva told him, \"Go to Kakabhushundi.\""
+    },
+    {
+      "id": "c045",
+      "text": "ஒரு பறவைக்குள், இன்னொரு பறவையின் சந்தேகம் தீர்ந்தது!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c045.mp4",
+        "darken": 0.0,
+        "v": "5f253e0530"
+      },
+      "en": "Inside one bird, another bird's doubt was dispelled!"
+    },
+    {
+      "id": "c046",
+      "text": "கருடன் அமர்ந்தார். காகம் தன் கதையைச் சொன்னது. ஆயிரம் பிறவிகள், சாபம், குழந்தை ராமன், பிரபஞ்சம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c046.mp4",
+        "darken": 0.0,
+        "v": "a7142b4b3a"
+      },
+      "en": "Garuda sat down. The crow told his story. A thousand births, the curse, baby Rama, the universe."
+    },
+    {
+      "id": "c047",
+      "text": "இங்கே ஒன்றைக் கவனியுங்கள். ராமசரிதமானஸ் கதை, இந்தக் காகத்தின் வாயிலேயே சொல்லப்படுகிறது. உலகத்திற்கே கதை சொல்ல, ஒரு காகம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c047.mp4",
+        "darken": 0.0,
+        "v": "cdd06057ac"
+      },
+      "en": "Notice one thing here. The Ramcharitmanas story is told through the mouth of this very crow. To tell the story to the whole world, a crow."
+    },
+    {
+      "id": "c048",
+      "text": "அந்த ஆலமரத்தடியில், கருடன் நீண்ட நேரம் அமர்ந்திருந்தார். வானத்தையே ஆளும் பறவை, ஒரு சிறிய காகத்தின் முன் அமைதியாகக் கேட்டுக்கொண்டிருந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c048.mp4",
+        "darken": 0.0,
+        "v": "038dc19351"
+      },
+      "en": "Under that banyan tree, Garuda sat for a long time. The bird that rules the sky listened quietly before a small crow."
+    },
+    {
+      "id": "c049",
+      "text": "காகம் இன்னொன்றையும் சொன்னது. ராமாயணம் ஒருமுறை மட்டும் நடக்கவில்லை. ஒவ்வொரு கல்பத்திலும் நடக்கிறது. சில சமயம் ஒரு விதமாக, சில சமயம் வேறு விதமாக. அவன் அத்தனையும் பார்த்திருக்கிறான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c049.mp4",
+        "darken": 0.0,
+        "v": "1f2d4e7567"
+      },
+      "en": "The crow said one more thing. The Ramayana did not happen only once. It happens in every kalpa. Sometimes one way, sometimes another. He has seen all of it."
+    },
+    {
+      "id": "c050",
+      "text": "இந்தக் கருத்து, கதைக்கு ஒரு புதிய ஆழத்தைத் தருகிறது. இறைவனின் லீலை ஒரு நாள் நிகழ்ந்து முடிந்த செய்தி அல்ல. அது காலத்தின் சுழற்சி. அதைக் கண்டவர், ஒரு காகம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c050.mp4",
+        "darken": 0.0,
+        "v": "7e19742cde"
+      },
+      "en": "This idea gives the story new depth. The Lord's play is not news of a single day. It is the cycle of time. The one who watched it was a crow."
+    },
+    {
+      "id": "c051",
+      "text": "கருடனின் சந்தேகம் மறைந்தது. வாதத்தால் அல்ல. ஒரு கதையைக் கேட்டதால்!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c051.mp4",
+        "darken": 0.0,
+        "v": "53dd5abcd9"
+      },
+      "en": "Garuda's doubt vanished. Not through argument. By listening to a story!"
+    },
+    {
+      "id": "c052",
+      "text": "இப்போது, கதை வேறு திசைக்குத் திரும்புகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c052.mp4",
+        "darken": 0.0,
+        "v": "4f11828b9c"
+      },
+      "en": "Now the story turns in another direction."
+    },
+    {
+      "id": "c053",
+      "text": "யோக வாசிஷ்டம். இது வசிஷ்ட முனிவர், இளம் ராமனுக்குச் சொல்லும் ஞான நூல். அதில் ஒரு கதை வருகிறது. புசுண்டனின் கதை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c053.mp4",
+        "darken": 0.0,
+        "v": "5852c2e66a"
+      },
+      "en": "The Yoga Vasishtha. A book of wisdom that sage Vasishtha tells young Rama. In it comes a story. The story of Bhushunda."
+    },
+    {
+      "id": "c054",
+      "text": "இங்கே அவன் பிறப்பே வேறு. சண்டை என்ற ஒரு காகம். அவள் அலம்புஷா என்ற தேவியுடன் தொடர்புடையவள். அவளுக்கும், தெய்வீக அன்னப் பறவைகளுக்கும், புசுண்டன் பிறந்தான் என்று சொல்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c054.mp4",
+        "darken": 0.0,
+        "v": "8b9ddac225"
+      },
+      "en": "Here his birth is different. A crow named Chanda, linked with a goddess called Alambusha. It says Bhushunda was born to her and to divine swans."
+    },
+    {
+      "id": "c055",
+      "text": "சாபம் இல்லை. ஆயிரம் பிறவிகள் இல்லை. இங்கே அவன் பிறப்பிலேயே ஒரு யோகி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c055.mp4",
+        "darken": 0.0,
+        "v": "a3c2acf2ff"
+      },
+      "en": "There is no curse. There are no thousand births. Here he is a yogi from birth."
+    },
+    {
+      "id": "c056",
+      "text": "அவன் வாழ்வது, மேரு மலையில். ஒரு கற்பக மரத்தின் மேல்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c056.mp4",
+        "darken": 0.0,
+        "v": "eacddb4ee0"
+      },
+      "en": "He lives on Mount Meru. On a wish-fulfilling tree!"
+    },
+    {
+      "id": "c057",
+      "text": "ஒருநாள், வசிஷ்டர் அங்கே சென்றார். இந்த உலகின் மிக நீண்ட ஆயுள் கொண்டவரைச் சந்திக்க.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c057.mp4",
+        "darken": 0.0,
+        "v": "e8cbdffe11"
+      },
+      "en": "One day, Vasishtha went there. To meet the longest-lived being in this world."
+    },
+    {
+      "id": "c058",
+      "text": "வசிஷ்டர் கேட்டார். \"நீங்கள் எத்தனை யுகங்களைப் பார்த்தீர்கள்? எப்படி இவ்வளவு காலம் வாழ்கிறீர்கள்?\"",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c058.mp4",
+        "darken": 0.0,
+        "v": "3f7310895a"
+      },
+      "en": "Vasishtha asked, \"How many ages have you seen? How do you live so long?\""
+    },
+    {
+      "id": "c059",
+      "text": "புசுண்டன் சொன்னான். அவன் கண்ணால், எத்தனையோ கல்பங்கள் தோன்றி மறைந்ததைப் பார்த்திருக்கிறான். எத்தனையோ பிரம்மாக்கள் வந்து போயிருக்கிறார்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c059.mp4",
+        "darken": 0.0,
+        "v": "dfd861ecb6"
+      },
+      "en": "Bhushunda said that with his own eyes he has seen many kalpas arise and vanish. Many Brahmas have come and gone."
+    },
+    {
+      "id": "c060",
+      "text": "அவன் உடல், எப்படி நிலைத்தது? அவன் சொன்ன ரகசியம், மிக எளிமையானது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c060.mp4",
+        "darken": 0.0,
+        "v": "d61c10db34"
+      },
+      "en": "How did his body endure? The secret he told was very simple."
+    },
+    {
+      "id": "c061",
+      "text": "பிராணாயாமம். மூச்சை அடக்கும் பயிற்சி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c061.mp4",
+        "darken": 0.0,
+        "v": "bd7bd062e3"
+      },
+      "en": "Pranayama. The practice of controlling the breath."
+    },
+    {
+      "id": "c062",
+      "text": "மூச்சு அமைதியானால், மனம் அமைதியாகும். மனம் அமைதியானால், ஆசைகள் அடங்கும். ஆசைகள் அடங்கினால், பயம் மறையும். பயம் மறைந்தால், மரணம் அவனைத் தொடாது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c062.mp4",
+        "darken": 0.0,
+        "v": "d139eae8ce"
+      },
+      "en": "When the breath is calm, the mind becomes calm. When the mind is calm, desires subside. When desires subside, fear disappears. When fear disappears, death cannot touch him."
+    },
+    {
+      "id": "c063",
+      "text": "இதுதான் அவன் சொன்னது. வியப்பாக இருக்கிறதல்லவா? எத்தனையோ யுகங்கள் வாழ்ந்த காகத்தின் ரகசியம், மூச்சு!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c063.mp4",
+        "darken": 0.0,
+        "v": "b291690d8f"
+      },
+      "en": "This is what he said. Isn't it astonishing? The secret of a crow who lived through so many ages, the breath!"
+    },
+    {
+      "id": "c064",
+      "text": "அதனால்தான், இந்த நூல் அவனை \"ஜீவன் முக்தன்\" என்கிறது. உடலோடு வாழ்ந்தாலும், உள்ளே விடுதலை பெற்றவன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c064.mp4",
+        "darken": 0.0,
+        "v": "fc0c9a1146"
+      },
+      "en": "That is why this book calls him a \"jivanmukta\". One who, though living in a body, is free within."
+    },
+    {
+      "id": "c065",
+      "text": "ஒன்றை இங்கே நிறுத்திக் கவனியுங்கள். ராமசரிதமானஸ் காகம் பக்தியால் உயர்ந்தது. யோக வாசிஷ்ட காகம் அமைதியால் உயர்ந்தது. வழிகள் வேறு. சிகரம் ஒன்று.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c065.mp4",
+        "darken": 0.0,
+        "v": "718efa7902"
+      },
+      "en": "Pause here for a moment. The crow of the Ramcharitmanas rose through devotion. The crow of the Yoga Vasishtha rose through calm. The paths differ. The summit is one."
+    },
+    {
+      "id": "c066",
+      "text": "இன்னொரு விஷயம் வியப்பானது. இந்தக் காகத்துக்கு, காலம் ஒரு நதி போல. அவன் கரையில் அமர்ந்து, அதன் ஓட்டத்தைப் பார்க்கிறான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c066.mp4",
+        "darken": 0.0,
+        "v": "ce39b0abc8"
+      },
+      "en": "Another thing is astonishing. For this crow, time is like a river. He sits on the bank and watches it flow."
+    },
+    {
+      "id": "c067",
+      "text": "யுகங்கள் தோன்றுகின்றன. மறைகின்றன. அரசர்கள் வருகிறார்கள். போகிறார்கள். அவன் அசையவில்லை. கோபப்படவில்லை. பயப்படவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c067.mp4",
+        "darken": 0.0,
+        "v": "8dba1f12ed"
+      },
+      "en": "Ages arise. They vanish. Kings come. They go. He does not move. He is not angry. He is not afraid."
+    },
+    {
+      "id": "c068",
+      "text": "நாமோ, ஒரு சிறிய செய்திக்கே கலங்குகிறோம். ஒரு சிறிய இழப்புக்கே உடைகிறோம். இந்தக் காகம் நமக்கு ஒரு கண்ணாடி. நம் பதற்றத்தை நமக்குக் காட்டும் கண்ணாடி.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c068.mp4",
+        "darken": 0.0,
+        "v": "806b215937"
+      },
+      "en": "We, however, are shaken by a small piece of news. We break over a small loss. This crow is a mirror for us. A mirror that shows us our own agitation."
+    },
+    {
+      "id": "c069",
+      "text": "இன்னொரு இடமும் இருக்கிறது. இது கோயில் அல்ல. ஓர் ஏரி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c069.mp4",
+        "darken": 0.0,
+        "v": "456e1566f9"
+      },
+      "en": "There is another place too. It is not a temple. It is a lake."
+    },
+    {
+      "id": "c070",
+      "text": "இமயமலையில், உத்தராகண்ட் பகுதியில், மிக உயரத்தில், காகபுசுண்டி தால் என்ற ஓர் ஏரி இருப்பதாகச் சொல்கிறார்கள். காகபுசுண்டி அங்கே தவம் செய்தார் என்பது பக்தர்களின் மரபு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c070.mp4",
+        "darken": 0.0,
+        "v": "1cf3914bb6"
+      },
+      "en": "In the Himalayas, in the Uttarakhand region, very high up, there is said to be a lake called Kakbhushundi Tal. It is the devotees' tradition that Kakabhushundi did penance there."
+    },
+    {
+      "id": "c071",
+      "text": "அங்கே செல்வதற்கு, பல நாட்கள் கடினமான மலைப்பாதையில் நடக்க வேண்டும் என்று சொல்கிறார்கள். சாதாரண யாத்திரை அல்ல.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c071.mp4",
+        "darken": 0.0,
+        "v": "3e4c4a51a1"
+      },
+      "en": "To reach it, they say, one must walk for many days on a hard mountain trail. It is no ordinary pilgrimage."
+    },
+    {
+      "id": "c072",
+      "text": "இந்தத் தகவல், நான் படித்த விக்கிப்பீடியா கட்டுரையில் இல்லை. இது மலையேற்றக்காரர்களும், பக்தர்களும் சொல்லும் செய்தி. அதனால், இதையும் மரபு என்றே வைத்துக்கொள்வோம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c072.mp4",
+        "darken": 0.0,
+        "v": "43bcd7b03a"
+      },
+      "en": "This detail is not in the Wikipedia article I read. It is what trekkers and devotees say. So let us hold this too as tradition."
+    },
+    {
+      "id": "c073",
+      "text": "ஆனால் பாருங்கள். தமிழ்நாட்டில் ஒரு சமாதி. இமயத்தில் ஒரு ஏரி. அயோத்தியில் ஒரு குழந்தை. மேருவில் ஒரு மரம். ஒரே காகம், இத்தனை இடங்களில்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c073.mp4",
+        "darken": 0.0,
+        "v": "9deeee7305"
+      },
+      "en": "But look. A samadhi in Tamil Nadu. A lake in the Himalayas. A child in Ayodhya. A tree on Meru. One crow, in so many places."
+    },
+    {
+      "id": "c074",
+      "text": "அநேகமாக, இதுதான் அந்தக் காகத்தின் உண்மையான ரகசியம். அவன் ஒரு இடத்தில் இல்லை. தேடுபவர் மனதில் இருக்கிறான்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c074.mp4",
+        "darken": 0.0,
+        "v": "b03a554dbb"
+      },
+      "en": "Perhaps this is the crow's true secret. He is not in one place. He is in the mind of the seeker."
+    },
+    {
+      "id": "c075",
+      "text": "இப்போது, தமிழ்நாட்டுக்கு வருவோம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c075.mp4",
+        "darken": 0.0,
+        "v": "2c5ddf38c4"
+      },
+      "en": "Now let us come to Tamil Nadu."
+    },
+    {
+      "id": "c076",
+      "text": "பதினெட்டுச் சித்தர்கள். தமிழ் மரபின் ஞானியர். அவர்களில் ஒருவர், காகபுஜண்டர்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c076.mp4",
+        "darken": 0.0,
+        "v": "5ce823f407"
+      },
+      "en": "The eighteen Siddhars. The sages of the Tamil tradition. One of them is Kagapujandar."
+    },
+    {
+      "id": "c077",
+      "text": "இவர் பெயரில் உள்ள \"காகம்\" என்ற சொல்லே, அந்தக் காகக் கதையின் அடையாளம். இவர், பிரபஞ்சம் அழிந்து மீண்டும் தோன்றுவதைப் பலமுறை கண்டவர் என்கிறது மரபு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c077.mp4",
+        "darken": 0.0,
+        "v": "75c5701631"
+      },
+      "en": "The word \"crow\" in his name is itself the sign of that crow story. Tradition says he saw the universe dissolve and arise again many times."
+    },
+    {
+      "id": "c078",
+      "text": "இவர் வாழ்ந்தது ஏழாம் நூற்றாண்டு என்று, மரபு சொல்கிறது. இது நூல் சான்றுடன் நிரூபிக்கப்பட்ட தேதி அல்ல. மரபின் கணக்கு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c078.mp4",
+        "darken": 0.0,
+        "v": "47f7c96159"
+      },
+      "en": "Tradition says he lived in the seventh century. This is not a date proved by textual evidence. It is tradition's reckoning."
+    },
+    {
+      "id": "c079",
+      "text": "இவர் வசிஷ்டருக்கே உபதேசம் செய்தவர் என்றும் சொல்கிறார்கள். அதாவது, யோக வாசிஷ்டத்தின் அந்தப் புசுண்டனே, இந்தச் சித்தர் என்று தமிழ் மரபு இணைக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c079.mp4",
+        "darken": 0.0,
+        "v": "b44dad7d30"
+      },
+      "en": "They also say he gave teaching to Vasishtha himself. That is, Tamil tradition links the Bhushunda of the Yoga Vasishtha with this Siddhar."
+    },
+    {
+      "id": "c080",
+      "text": "அவருக்குப் பிறந்த நட்சத்திரம், ஆயில்யம். அவர் மகன், ரோம ரிஷி என்று சொல்கிறார்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c080.mp4",
+        "darken": 0.0,
+        "v": "06630e6f46"
+      },
+      "en": "His birth star, they say, is Ayilyam. His son, they say, is Roma Rishi."
+    },
+    {
+      "id": "c081",
+      "text": "இவர் பெயரில், பல ஓலைச்சுவடிகள் உண்டு. அவற்றில் பல, காலப்போக்கில் காகிதத்துக்கு மாற்றப்பட்டதாகச் சொல்கிறார்கள். இன்றும் \"காகபுஜண்டர் நாடி\" என்று ஒரு நாடி ஜோதிடம் அவர் பெயரில் நடக்கிறது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c081.mp4",
+        "darken": 0.0,
+        "v": "2f6cb87a8e"
+      },
+      "en": "Many palm-leaf manuscripts exist in his name. Many of them, they say, were transferred to paper over time. Even today a nadi astrology called \"Kagapujandar Nadi\" is practised in his name."
+    },
+    {
+      "id": "c082",
+      "text": "சித்தர் மரபில், காகபுஜண்டரின் பெயர் இன்னொரு இடத்திலும் கேட்கிறது. அது, நாடி ஜோதிடம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c082.mp4",
+        "darken": 0.0,
+        "v": "134354d303"
+      },
+      "en": "In the Siddhar tradition, Kagapujandar's name is heard in one more place. That is nadi astrology."
+    },
+    {
+      "id": "c083",
+      "text": "பழைய ஓலைச்சுவடிகளில், ஒவ்வொருவரின் வாழ்க்கையும் எழுதப்பட்டிருக்கிறது என்பது அந்த நம்பிக்கை. அந்தச் சுவடிகளில் ஒரு வகை, \"காகபுஜண்டர் நாடி\" என்று அழைக்கப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c083.mp4",
+        "darken": 0.0,
+        "v": "f800026a3b"
+      },
+      "en": "The belief is that in old palm-leaf manuscripts, everyone's life is written. One kind of those manuscripts is called \"Kagapujandar Nadi\"."
+    },
+    {
+      "id": "c084",
+      "text": "இது பக்தர்களின் நம்பிக்கை. இதற்கு அறிவியல் சான்று இல்லை. நான் இதை உண்மை என்று சொல்லவில்லை. இது மரபு என்று மட்டும் சொல்கிறேன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c084.mp4",
+        "darken": 0.0,
+        "v": "d16bbd4e89"
+      },
+      "en": "This is a belief of devotees. There is no scientific evidence for it. I am not saying it is true. I say only that it is tradition."
+    },
+    {
+      "id": "c085",
+      "text": "ஆனால் ஒன்றைக் கவனியுங்கள். எத்தனை நூற்றாண்டுகள் கடந்தாலும், ஒரு காகத்தின் பெயர் ஏன் மக்கள் மனதில் நிற்கிறது? ஏனென்றால், இந்தக் கதை ஜோதிடத்தைப் பற்றியது அல்ல. காலத்தைக் கடந்து நிற்கும் அமைதியைப் பற்றியது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c085.mp4",
+        "darken": 0.0,
+        "v": "16337b303d"
+      },
+      "en": "But notice one thing. However many centuries pass, why does the name of a crow stay in people's minds? Because this story is not about astrology. It is about a calm that stands beyond time."
+    },
+    {
+      "id": "c086",
+      "text": "இப்போது இந்தக் கதையின் மிக வியப்பான பகுதி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c086.mp4",
+        "darken": 0.0,
+        "v": "f69311b2d0"
+      },
+      "en": "Now the most astonishing part of this story."
+    },
+    {
+      "id": "c087",
+      "text": "இந்தச் சித்தருக்கு, எங்கே சமாதி?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c087.mp4",
+        "darken": 0.0,
+        "v": "5a4e318e6f"
+      },
+      "en": "Where is this Siddhar's samadhi?"
+    },
+    {
+      "id": "c088",
+      "text": "கள்ளக்குறிச்சி மாவட்டம், தென்பொன்பரப்பி என்ற ஊரில் உள்ள சொர்ணபுரீஸ்வரர் கோயிலில், அவர் ஜீவ சமாதி அடைந்தார் என்கிறார்கள். கோயிலின் வடகிழக்கு மூலையில், மனைவி பகுளா தேவியுடன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c088.mp4",
+        "darken": 0.0,
+        "v": "a60a780d91"
+      },
+      "en": "They say he attained jeeva samadhi at the Swarnapureeswarar temple in Thenponparappi, Kallakurichi district. In the north-east corner of the temple, with his wife Bagula Devi."
+    },
+    {
+      "id": "c089",
+      "text": "ஆனால், சென்னை கொரட்டூரிலும் அவருக்கு ஒரு சமாதி உண்டு என்கிறார்கள். திருவண்ணாமலையில் ஒரு காக ஆசிரமம். சென்னை மடம்பாக்கத்தில் ஒரு சித்தர் கோயில்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c089.mp4",
+        "darken": 0.0,
+        "v": "90bd5d30a0"
+      },
+      "en": "But they say he also has a samadhi at Koratur, Chennai. A crow ashram in Thiruvannamalai. A Siddhar temple in Madambakkam, Chennai."
+    },
+    {
+      "id": "c090",
+      "text": "ஒரு தமிழ்க் கட்டுரை, பதினேழுக்கும் மேற்பட்ட இடங்களில், அவர் சமாதி அடைந்ததாகச் சொல்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c090.mp4",
+        "darken": 0.0,
+        "v": "1777a89cb6"
+      },
+      "en": "One Tamil article says he attained samadhi in more than seventeen places."
+    },
+    {
+      "id": "c091",
+      "text": "இது எப்படி முடியும்? ஒருவருக்கு எப்படிப் பல சமாதிகள்?",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c091.mp4",
+        "darken": 0.0,
+        "v": "a364acebb5"
+      },
+      "en": "How can this be? How can one person have many samadhis?"
+    },
+    {
+      "id": "c092",
+      "text": "இங்கே, நான் உங்களிடம் நேர்மையாகப் பேசுகிறேன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c092.mp4",
+        "darken": 0.0,
+        "v": "a5e216035e"
+      },
+      "en": "Here, I speak to you honestly."
+    },
+    {
+      "id": "c093",
+      "text": "வரலாற்றுச் சான்று என்று பார்த்தால், இந்த மூன்று கதைகளும் வெவ்வேறு நூல்களிலிருந்து வருகின்றன. யோக வாசிஷ்டம் ஒரு காலத்தில் எழுதப்பட்டது. ராமசரிதமானஸ், துளசிதாசரால், பல நூற்றாண்டுகள் கழித்து எழுதப்பட்டது. தமிழ்ச் சித்தர் மரபு, வாய்மொழி மற்றும் ஓலைச்சுவடி மரபு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c093.mp4",
+        "darken": 0.0,
+        "v": "6d0b34d2dd"
+      },
+      "en": "By historical evidence, these three stories come from different books. The Yoga Vasishtha was written at one time. The Ramcharitmanas, by Tulsidas, centuries later. The Tamil Siddhar tradition is oral and palm-leaf tradition."
+    },
+    {
+      "id": "c094",
+      "text": "இவை எல்லாம் ஒரே நபரைப் பற்றியவை என்று, அறிஞர்கள் நிரூபிக்கவில்லை. இது பக்தி மரபு செய்த இணைப்பு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c094.mp4",
+        "darken": 0.0,
+        "v": "abf5d9fcd8"
+      },
+      "en": "Scholars have not proved that all these are about one person. This is a link made by devotional tradition."
+    },
+    {
+      "id": "c095",
+      "text": "தென்பொன்பரப்பி போன்ற இடங்களின் தகவல்கள் பெரும்பாலும் கோயில் மரபு, உள்ளூர் நம்பிக்கை, பக்தி இதழ்களிலிருந்து வருகின்றன. 1300 ஆண்டுகள் பழமை போன்ற எண்களுக்கு, எனக்குக் கிடைத்த ஆதாரங்களில் வரலாற்று ஆவணம் இல்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c095.mp4",
+        "darken": 0.0,
+        "v": "185a5bcde2"
+      },
+      "en": "Information about places like Thenponparappi comes mostly from temple tradition, local belief and devotional magazines. For figures like 1,300 years old, I found no historical document in my sources."
+    },
+    {
+      "id": "c096",
+      "text": "இதையெல்லாம் ஏன் சொல்கிறேன்? ஏனென்றால், இந்தக் கதையின் மதிப்பு, அந்தச் சான்றுகளில் இல்லை. அது வேறு இடத்தில் இருக்கிறது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c096.mp4",
+        "darken": 0.0,
+        "v": "53debda4bb"
+      },
+      "en": "Why do I say all this? Because the value of this story does not lie in that evidence. It lies elsewhere."
+    },
+    {
+      "id": "c097",
+      "text": "உங்களுக்கு ஒரு கேள்வி எழலாம். இவ்வளவு பெரிய ஞானிக்கு, ஏன் காகத்தின் உடல்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c097.mp4",
+        "darken": 0.0,
+        "v": "010b0abfe2"
+      },
+      "en": "A question may rise in you. For such a great sage, why a crow's body?"
+    },
+    {
+      "id": "c098",
+      "text": "மயில் இல்லை. அன்னம் இல்லை. கருடன் இல்லை. ஒரு காகம்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c098.mp4",
+        "darken": 0.0,
+        "v": "b20223e665"
+      },
+      "en": "Not a peacock. Not a swan. Not Garuda. A crow!"
+    },
+    {
+      "id": "c099",
+      "text": "காகம், நம் வீட்டு முற்றத்தில் அமரும் பறவை. கரும்புள்ளி. எளிதாக விரட்டப்படும் உயிர். யாரும் அதை அழகு என்று சொல்வதில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c099.mp4",
+        "darken": 0.0,
+        "v": "f03a126efa"
+      },
+      "en": "The crow is the bird that sits in our home courtyard. Black-spotted. A creature easily shooed away. No one calls it beautiful."
+    },
+    {
+      "id": "c100",
+      "text": "ஆனால் இந்தக் கதைகள் ஒரு செய்தியைச் சொல்கின்றன. உடல் எவ்வளவு எளிமையாக இருந்தாலும், உள்ளே ஒரு பிரபஞ்சமே இருக்கலாம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c100.mp4",
+        "darken": 0.0,
+        "v": "1eb14649c2"
+      },
+      "en": "But these stories give one message. However simple the body, a whole universe may be inside."
+    },
+    {
+      "id": "c101",
+      "text": "ராமனின் வாய்க்குள், பிரபஞ்சத்தைக் கண்ட காகம். அந்தக் காகத்துக்குள்ளும், ஒரு பிரபஞ்சம்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c101.mp4",
+        "darken": 0.0,
+        "v": "b981c0bd70"
+      },
+      "en": "The crow who saw a universe in Rama's mouth. Inside that crow too, a universe!"
+    },
+    {
+      "id": "c102",
+      "text": "இன்னொன்றையும் பாருங்கள். சாபம், அவனைக் காகமாக்கியது. ஆனால் அந்தச் சாபம்தான் அவனை ராமனிடம் அழைத்துச் சென்றது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c102.mp4",
+        "darken": 0.0,
+        "v": "c8003cefd8"
+      },
+      "en": "See one more thing. The curse made him a crow. But that very curse led him to Rama."
+    },
+    {
+      "id": "c103",
+      "text": "சிவனின் சாபம், அவனுக்குப் பிறவிகளைத் தந்தது. லோமசரின் சாபம், அவனுக்கு இறைவனைத் தந்தது. சில சாபங்கள், வேடமிட்ட வரங்கள்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c103.mp4",
+        "darken": 0.0,
+        "v": "d2ee967bd7"
+      },
+      "en": "Shiva's curse gave him births. Lomasha's curse gave him God. Some curses are boons in disguise."
+    },
+    {
+      "id": "c104",
+      "text": "இன்னொரு விஷயம். முதலில், அந்த இளைஞன் சிவனை உயர்த்தி, விஷ்ணுவை இகழ்ந்தான். பிறகு, லோமசரின் வழியை இகழ்ந்தான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c104.mp4",
+        "darken": 0.0,
+        "v": "88cdfebf63"
+      },
+      "en": "One more thing. First, that young man exalted Shiva and scorned Vishnu. Then he scorned Lomasha's path."
+    },
+    {
+      "id": "c105",
+      "text": "இரண்டு முறையும், அவனுக்குக் கிடைத்த பாடம் ஒன்றே. என் வழி உயர்ந்தது என்று நினைப்பது தவறில்லை. ஆனால், அடுத்தவர் வழியைத் தாழ்த்துவது தவறு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c105.mp4",
+        "darken": 0.0,
+        "v": "41ec0ba1cf"
+      },
+      "en": "Both times the lesson he received was one. It is not wrong to think my path is high. But it is wrong to lower another's path."
+    },
+    {
+      "id": "c106",
+      "text": "அவன் கடைசியில் தெரிந்துகொண்டான். உருவமும் உண்மை. உருவமற்றதும் உண்மை. இரண்டும் ஒரே இறைவனை நோக்கிச் செல்லும் இரு பாதைகள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c106.mp4",
+        "darken": 0.0,
+        "v": "cdd223be50"
+      },
+      "en": "In the end he understood. The form is true. The formless is true. Both are two paths that lead to the same God."
+    },
+    {
+      "id": "c107",
+      "text": "தென்பொன்பரப்பி கோயிலைப் பற்றிச் சொல்லும் மரபும், இதையே சொல்கிறது. அந்த இடத்தில், சிவனுக்குப் பின்னால் மகாவிஷ்ணு காட்சி தருவது, \"நானும் அவனும் ஒன்றே\" என்பதை காகபுஜண்டருக்கு உணர்த்தவே என்கிறார்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c107.mp4",
+        "darken": 0.0,
+        "v": "2258cf7a00"
+      },
+      "en": "The tradition told about the Thenponparappi temple says the same. There, they say, Vishnu appears behind Shiva to show Kagapujandar that \"he and I are one\"."
+    },
+    {
+      "id": "c108",
+      "text": "இது கோயில் மரபு சொல்லும் செய்தி. அது நமக்கும் பொருந்தும்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c108.mp4",
+        "darken": 0.0,
+        "v": "38338c5599"
+      },
+      "en": "This is the message the temple tradition gives. It applies to us too."
+    },
+    {
+      "id": "c109",
+      "text": "இந்த மூன்று கதைகளையும் சேர்த்துப் பார்த்தால், நமக்கு மூன்று பாடங்கள் கிடைக்கின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c109.mp4",
+        "darken": 0.0,
+        "v": "d841b8a945"
+      },
+      "en": "Taking these three stories together, we get three lessons."
+    },
+    {
+      "id": "c110",
+      "text": "ஒன்று: பக்தியில் பெருமிதம் கலக்கக்கூடாது. உன் பாதையை நேசி. அடுத்தவர் பாதையை மதி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c110.mp4",
+        "darken": 0.0,
+        "v": "a286141b92"
+      },
+      "en": "One: do not mix pride into devotion. Love your own path. Respect another's path."
+    },
+    {
+      "id": "c111",
+      "text": "இரண்டு: சந்தேகம் தவறில்லை. அந்தக் காகத்துக்கும் சந்தேகம் இருந்தது. கருடனுக்கும் இருந்தது. ஆனால் சந்தேகத்தோடு நிற்காமல், தேடுபவர்களுக்கே பதில் கிடைத்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c111.mp4",
+        "darken": 0.0,
+        "v": "f3d389fdcb"
+      },
+      "en": "Two: doubt is not wrong. That crow had doubt. Garuda had it too. But those who did not stop at doubt, but sought, found the answer."
+    },
+    {
+      "id": "c112",
+      "text": "மூன்று: அமைதி. மூச்சை அமைதியாக்கு. அதுவே நீண்ட வாழ்க்கையின், ஆழ்ந்த வாழ்க்கையின் ரகசியம்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c112.mp4",
+        "darken": 0.0,
+        "v": "79d9cfc496"
+      },
+      "en": "Three: calm. Make the breath calm. That is the secret of a long life, and of a deep life."
+    },
+    {
+      "id": "c113",
+      "text": "இந்தக் கதைக்கு, ஒரே ஒரு கோயில் இல்லை. அதுதான் இதன் அழகு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c113.mp4",
+        "darken": 0.0,
+        "v": "83048866c7"
+      },
+      "en": "This story does not have just one temple. That is its beauty."
+    },
+    {
+      "id": "c114",
+      "text": "நீங்கள் தென்பொன்பரப்பிக்குச் சென்றால், செல்லும் முன் கோயில் நேரத்தை உறுதி செய்யுங்கள். சமாதி இருப்பதாகக் கூறப்படும் இடத்தில் அமைதியாக இருங்கள். அவருக்கு இது போதும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c114.mp4",
+        "darken": 0.0,
+        "v": "85ca37c507"
+      },
+      "en": "If you go to Thenponparappi, confirm the temple timings before you go. Be quiet at the place said to hold the samadhi. That is enough for him."
+    },
+    {
+      "id": "c115",
+      "text": "ஆனால் நீங்கள் எங்கே இருந்தாலும் சரி, ஒருநாள், உங்கள் வீட்டு முற்றத்தில் ஒரு காகம் வந்து அமரும். அது கரையும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c115.mp4",
+        "darken": 0.0,
+        "v": "32f76b60ac"
+      },
+      "en": "But wherever you are, one day a crow will come and sit in your home courtyard. It will caw."
+    },
+    {
+      "id": "c116",
+      "text": "அன்று, ஒரு நிமிடம் நின்று பாருங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c116.mp4",
+        "darken": 0.0,
+        "v": "237acf40cb"
+      },
+      "en": "On that day, stand for a minute and look."
+    },
+    {
+      "id": "c117",
+      "text": "அந்தக் காகம், உங்களுக்குச் சொல்வது, காகபுசுண்டி சொன்னதுதான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c117.mp4",
+        "darken": 0.0,
+        "v": "d9d94984ec"
+      },
+      "en": "What that crow tells you is just what Kakabhushundi said."
+    },
+    {
+      "id": "c118",
+      "text": "\"உடல் சிறியது. உள்ளம் பெரியது. அமைதியாக இரு.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c118.mp4",
+        "darken": 0.0,
+        "v": "93002d1b79"
+      },
+      "en": "\"The body is small. The heart is vast. Be calm.\""
+    },
+    {
+      "id": "c119",
+      "text": "நன்றி. அடுத்த கதையில் சந்திப்போம்.",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "clip",
+        "src": "output/kakabhushundi-crow-sage/slots/pieces/c119.mp4",
+        "darken": 0.0,
+        "v": "62866770dc"
+      },
+      "en": "Thank you. See you in the next story."
+    }
+  ]
+}

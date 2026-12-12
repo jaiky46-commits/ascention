@@ -1,0 +1,1178 @@
+{
+  "slug": "ayyappan-02",
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "title": "41 நாள் விரதம் — ஒவ்வொரு விதிக்கும் பின்னால் உள்ள காரணம்! | Ayyappa Viratham Rules in Tamil | Sabarimala 2026",
+  "description": "",
+  "music": "music/ayyappan-02_bed.wav",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Common Sabarimala vratham practice (rules vary between guru swamis and families; follow your own guru swami); 'Tat tvam asi' from the Chandogya Upanishad; season dates per the Travancore Devaswom Board calendar. Later retellings and temple traditions are labelled.",
+  "tags": [
+    "ஐயப்பன்",
+    "41 நாள் விரதம்",
+    "Sabarimala",
+    "Lord Ayyappa",
+    "Swamiye Saranam Ayyappa"
+  ],
+  "photo_credits": [
+    "AI-generated illustrations (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/ayyappan-02/flow/v01_dawn_mala.jpg",
+    "text": "ஏன் 41 நாள்?!"
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "கார்த்திகை மாதம் முதல் நாள். அதிகாலை நான்கு மணி. குளிர்ந்த நீரில் குளித்து, கருப்பு வேட்டி அணிந்து, கழுத்தில் ஒரு மாலையை ஏற்கிறார் ஒரு மனிதர்.",
+      "en": "The first day of the month of Karthigai. Four in the morning. A man bathes in cold water, puts on a black dhoti, and accepts a mala around his neck.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v01_dawn_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "அந்த நொடியிலிருந்து அடுத்த 41 நாட்கள், அவர் வாழ்க்கை முழுவதும் மாறுகிறது. அசைவம் இல்லை. செருப்பு இல்லை. மெத்தை இல்லை. கோபம் இல்லை.",
+      "en": "From that moment, for the next 41 days, his whole life changes. No meat. No footwear. No mattress. No anger.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v01_dawn_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "அவர் பெயர் கூட மாறுகிறது. இனி அவர், \"சாமி\".",
+      "en": "Even his name changes. From now on, he is \"Swamy\".",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v01_dawn_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l03",
+      "text": "ஆனால் ஏன்? கருப்பு உடை ஏன்? ஏன் சரியாக 41 நாட்கள்? ஒருவரை ஒருவர் \"சாமி\" என்று ஏன் அழைக்கிறோம்?",
+      "en": "But why? Why black clothes? Why exactly 41 days? Why do we call one another \"Swamy\"?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v02_barefoot_line.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l04",
+      "text": "இந்த வீடியோவில், ஐயப்ப விரதத்தின் ஒவ்வொரு விதிக்கும் பின்னால் உள்ள காரணத்தைப் பார்க்கப் போகிறோம்.",
+      "en": "In this video we'll see the reason behind every rule of the Ayyappa vratham.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v02_barefoot_line.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l05",
+      "text": "பலர் இந்த விரதத்தை ஒரு கடுமையான விதிமுறைப் பட்டியலாகப் பார்க்கிறார்கள். ஆனால் ஒவ்வொரு விதிக்கும் பின்னால் ஒரு காரணம் தெரிந்தால், அது சுமையாக இருக்காது. ஒரு பயிற்சியாக மாறும்.",
+      "en": "Many see this vratham as a harsh list of rules. But once you know the reason behind each rule, it stops being a burden and becomes a training.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v02_barefoot_line.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "நீங்கள் இந்த ஆண்டு மாலை அணியப் போகிறீர்கள் என்றால், அல்லது முதல் முறையாகச் செல்லப் போகிறீர்கள் என்றால், இந்த வீடியோ உங்களுக்கானது. கடைசியில் கன்னி சாமிகளுக்கான முக்கியமான விஷயங்களும் உண்டு.",
+      "en": "If you are going to wear the mala this year, or going for the first time, this video is for you. At the end there are important points for first-time pilgrims too.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v02_barefoot_line.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "இந்த ஆண்டு, 2026 நவம்பர் பதினாறாம் தேதி மாலை, சபரிமலை நடை திறக்கிறது. மறுநாள், நவம்பர் பதினேழு முதல், மண்டல காலம் தொடங்குகிறது.",
+      "en": "This year, Sabarimala opens on the evening of 16 November 2026, and the Mandala season begins the next day, 17 November.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l08",
+      "text": "மண்டல பூஜை, டிசம்பர் இருபத்தேழாம் தேதி. அதன் பிறகு, மகரவிளக்குக்காக மீண்டும் நடை திறக்கும். மகரவிளக்கு, ஜனவரி பதினான்கு அல்லது பதினைந்தாம் தேதி வரும். சரியான தேதியை, தேவஸ்வம் போர்டு அறிவிப்பில் உறுதி செய்துகொள்ளுங்கள்.",
+      "en": "Mandala Pooja is on 27 December. After that the temple reopens for Makaravilakku, which falls on 14 or 15 January; confirm the exact date from the Devaswom Board's announcement.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l09",
+      "text": "தமிழில் கார்த்திகை முதல் நாள். மலையாளத்தில் அதே நாள், விருச்சிக மாதம் முதல் நாள். இரு மொழிகளிலும், இந்த நாளிலிருந்துதான் மண்டல காலம் தொடங்குகிறது.",
+      "en": "In Tamil it is the first of Karthigai; in Malayalam the same day is the first of the month of Vrischikam. In both languages, the Mandala season begins from this day.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v01_dawn_mala.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l10",
+      "text": "முதலில் ஒரு அடிப்படை உண்மை. சபரிமலையில் ஐயப்பன் எந்த நிலையில் அமர்ந்திருக்கிறார் தெரியுமா?",
+      "en": "First, one basic truth. Do you know in what posture Ayyappa sits at Sabarimala?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v03_yoga_shrine.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l11",
+      "text": "யோக நிலையில். கால்களைச் சுற்றி ஒரு யோகப் பட்டை. ஒரு கை ஞான முத்திரையில். பிரம்மச்சாரியாக, தவத்தில் ஆழ்ந்த யோகியாக.",
+      "en": "In a yogic posture: a yoga band around his knees, one hand in the gesture of wisdom. A celibate, a yogi absorbed in penance.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v03_yoga_shrine.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l12",
+      "text": "ஐயப்ப விரதத்தின் முழு அடிப்படையும் இதுதான். 41 நாட்கள், பக்தர் தான் வணங்கும் இறைவனைப் போலவே ஒரு யோகியாக வாழ முயல்கிறார். எளிய உணவு, எளிய உடை, கட்டுப்பாடான மனம்.",
+      "en": "That is the whole basis of the Ayyappa vratham. For 41 days, the devotee tries to live as a yogi, just like the Lord he worships: simple food, simple clothes, a disciplined mind.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v03_yoga_shrine.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l13",
+      "text": "இன்னொரு முக்கியமான மரபும் உண்டு. சன்னிதானத்தின் முன் உள்ள பதினெட்டுப் படிகளில், விரதம் இருந்து, தலையில் இருமுடி சுமந்து வருபவர்கள் மட்டுமே ஏறுகிறார்கள். மற்றவர்கள் வேறு வழியாகச் செல்கிறார்கள்.",
+      "en": "There is another important tradition: only those who have kept the vratham and carry the irumudi on their heads climb the eighteen steps before the sanctum. Others go by another way.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l14",
+      "text": "அதாவது, அந்த 41 நாள் விரதம்தான், அந்தப் படிகளில் கால் வைக்கும் தகுதியைத் தருகிறது.",
+      "en": "In other words, it is the 41-day vratham that gives one the right to set foot on those steps.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l15",
+      "text": "ஏன் 41 நாட்கள்? இந்தக் காலத்துக்கு \"மண்டலம்\" என்று பெயர். நம் மரபில் ஒரு மண்டலம் என்பது, ஒரு முழுமையான சாதனைக் காலமாகக் கருதப்படுகிறது.",
+      "en": "Why 41 days? This period is called a \"mandalam\". In our tradition a mandalam is considered one complete period of spiritual practice.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/ayyappan-02/hf/fx_days41.mp4",
+        "darken": 0.0,
+        "photo": "output/ayyappan-02/flow/v04_calendar_lamp.jpg"
+      }
+    },
+    {
+      "id": "l16",
+      "text": "மண்டல காலம் நிறைவடையும் நாளில்தான், சபரிமலையில் மண்டல பூஜை நடக்கிறது. 41 நாள் விரதமும், 41 நாள் மண்டல காலமும், ஒரே தாளத்தில் ஓடுகின்றன.",
+      "en": "It is on the day the Mandala season ends that the Mandala Pooja is held at Sabarimala. The 41-day vratham and the 41-day season run to the same rhythm.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v04_calendar_lamp.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l17",
+      "text": "ஒரு சிறிய குறிப்பு. மண்டலம் என்பதன் நாள் கணக்கு இடத்துக்கு இடம் மாறுபடுகிறது. சபரிமலையில் அது 41 நாட்கள். பல கோயில்களின் மண்டல பூஜையிலும், சித்த மருத்துவத்திலும், அது பெரும்பாலும் 48 நாட்களாகக் கணக்கிடப்படுகிறது.",
+      "en": "A small note: the count of days in a mandalam varies from place to place. At Sabarimala it is 41 days; in many temples' mandala pooja and in Siddha medicine, it is often counted as 48 days.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/ayyappan-02/hf/fx_mandala.mp4",
+        "darken": 0.0,
+        "photo": "output/ayyappan-02/flow/v04_calendar_lamp.jpg"
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l18",
+      "text": "ஆனால் எண்ணிக்கை எதுவானாலும், கருத்து ஒன்றுதான். ஒரு பழக்கத்தை மாற்றவோ, ஒரு புதிய ஒழுக்கத்தை உடலிலும் மனதிலும் நிலைநிறுத்தவோ, சில நாட்கள் போதாது. ஒரு முழு மண்டலம் வேண்டும் என்பதுதான் நம் முன்னோர்களின் பார்வை.",
+      "en": "But whatever the number, the idea is the same. A few days are not enough to change a habit or to settle a new discipline into body and mind; it takes a whole mandalam. That was our ancestors' view.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v04_calendar_lamp.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l19",
+      "text": "இன்றைய உளவியலாளர்களும், ஒரு புதிய பழக்கம் நிலைபெறச் சில வாரங்கள் தேவை என்கிறார்கள். நம் முன்னோர்கள் அதை ஒரு விரதமாக்கினார்கள்.",
+      "en": "Psychologists today also say a new habit needs some weeks to settle. Our ancestors made it a vratham.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v04_calendar_lamp.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "விரதம் தொடங்குவது மாலை அணிவதிலிருந்து. பெரும்பாலும் துளசி மணி மாலை, அல்லது ருத்ராட்ச மாலை. அதில் ஐயப்பனின் உருவம் பதித்த ஒரு டாலர்.",
+      "en": "The vratham begins with wearing the mala: usually a tulsi bead mala or a rudraksha mala, with a pendant bearing Ayyappa's image.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v05_mala_closeup.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "துளசி, விஷ்ணுவுக்கு உகந்தது. ருத்ராட்சம், சிவனுக்கு உகந்தது. ஹரிஹரபுத்திரனின் மாலையில், இரண்டுமே இடம் பெறுகின்றன.",
+      "en": "Tulsi is dear to Vishnu; rudraksha is dear to Shiva. In the mala of Hariharaputra, the son of both, there is room for each.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/ayyappan-02/hf/fx_mala.mp4",
+        "darken": 0.0,
+        "photo": "output/ayyappan-02/flow/v05_mala_closeup.jpg"
+      },
+      "tag": "பெரியோர் விளக்கம்"
+    },
+    {
+      "id": "l22",
+      "text": "இந்த மாலையைத் தானே அணிந்துகொள்வதில்லை. ஒரு குருசாமி, பல ஆண்டுகள் மலைக்குச் சென்று வந்த அனுபவமுள்ளவர், அல்லது கோயில் அர்ச்சகர், அதை அணிவிக்கிறார்.",
+      "en": "One does not put on this mala oneself. A guru swamy, someone who has made the climb for many years, or a temple priest puts it on.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v06_guru_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l23",
+      "text": "மாலை கழுத்தில் ஏறிய நொடியிலிருந்து, அவர் ஒரு சாதாரண மனிதர் அல்ல. ஐயப்பனின் அடியார்.",
+      "en": "From the moment the mala is around his neck, he is no ordinary man. He is a devotee of Ayyappa.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v06_guru_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "மலைக்குச் சென்று திரும்பி வந்து, குருசாமியின் கையால் மாலை கழற்றப்படும் வரை, அந்த மாலை கழுத்தை விட்டு இறங்குவதில்லை.",
+      "en": "Until he goes to the hill, comes back, and the guru swamy removes it with his own hand, that mala does not leave his neck.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v06_guru_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l25",
+      "text": "உறங்கும்போதும், குளிக்கும்போதும் கூட, மாலை கழற்றப்படுவதில்லை என்பது பெரும்பாலான குருசாமிகள் சொல்லும் வழக்கம்.",
+      "en": "Most guru swamys say the mala is not taken off even while sleeping or bathing.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v05_mala_closeup.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l26",
+      "text": "பெரும்பாலான பக்தர்கள், மலைக்குச் செல்லும் நாளுக்குக் குறைந்தது 41 நாட்களுக்கு முன்பே மாலை அணிகிறார்கள். அதனால்தான் கார்த்திகை முதல் நாளில், கோயில்களில் மாலை அணிய அவ்வளவு கூட்டம்.",
+      "en": "Most devotees wear the mala at least 41 days before the day they go to the hill. That is why the temples are so crowded on the first of Karthigai for the mala.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v06_guru_mala.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l27",
+      "text": "மாலை என்பது ஒரு நினைவூட்டல். கோபம் வரும் நொடியில், ஒரு தவறான வார்த்தை வாயில் வரும் நொடியில், கழுத்தில் இருக்கும் அந்த மாலை சொல்கிறது: \"நீ இப்போது சாமி.\"",
+      "en": "The mala is a reminder. In the moment anger rises, in the moment a wrong word comes to the lips, the mala at the neck says: \"You are Swamy now.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v05_mala_closeup.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l28",
+      "text": "மாலை அணியும் நாளில் என்னென்ன செய்ய வேண்டும் என்பதை, விரிவாக அடுத்த வீடியோவில் பார்ப்போம்.",
+      "en": "What to do on the day you wear the mala, we will see in detail in the next video.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v05_mala_closeup.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "ஐயப்ப பக்தர்களை நாம் தூரத்திலிருந்தே அடையாளம் கண்டுகொள்வது, அவர்களின் கருப்பு உடையால். சிலர் நீலமும், சிலர் காவியும் அணிகிறார்கள். ஆனால் பெரும்பாலானோர் அணிவது கருப்பு.",
+      "en": "We recognise Ayyappa devotees from afar by their black clothes. Some wear blue and some saffron, but most wear black.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v07_black_blue_saffron.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "ஏன் கருப்பு? இதற்குப் பல விளக்கங்கள் சொல்லப்படுகின்றன.",
+      "en": "Why black? Several explanations are given.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "ஏன் கருப்பு?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-02/flow/v07_black_blue_saffron.jpg",
+        "motion": "still",
+        "scale": 2.6
+      }
+    },
+    {
+      "id": "l31",
+      "text": "முதலாவது, துறவு. அலங்காரமான, வண்ணமயமான உடைகளை விட்டு, எளிய ஒரே நிற உடை. உலக ஆசைகளிலிருந்து விலகி இருக்கிறேன் என்பதன் அடையாளம்.",
+      "en": "First, renunciation: leaving ornate, colourful clothes for a simple single colour. A sign that I am standing apart from worldly desires.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v07_black_blue_saffron.jpg",
+        "darken": 0.0
+      },
+      "tag": "பெரியோர் விளக்கம்"
+    },
+    {
+      "id": "l32",
+      "text": "இரண்டாவது, சமத்துவம். பணக்காரரும் ஏழையும், முதலாளியும் தொழிலாளியும், ஒரே கருப்பு வேட்டியில். உடையைப் பார்த்து யார் யார் என்று சொல்ல முடியாது. மலையில் அனைவரும் ஒன்றுதான்.",
+      "en": "Second, equality: rich and poor, employer and worker, all in the same black dhoti. You cannot tell who is who from their clothes. On the hill, all are one.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v08_rich_poor_meal.jpg",
+        "darken": 0.0
+      },
+      "tag": "பெரியோர் விளக்கம்"
+    },
+    {
+      "id": "l33",
+      "text": "மூன்றாவது, சனி பகவானுடன் தொடர்புடைய விளக்கம். கருப்பு, சனிக்குரிய நிறம். ஐயப்ப விரதம் இருப்பவர்களுக்குச் சனியின் தாக்கம் குறையும் என்று பல பக்தர்கள் நம்புகிறார்கள்.",
+      "en": "Third, an explanation linked to Lord Shani: black is Shani's colour, and many devotees believe the effects of Shani lessen for those who keep the Ayyappa vratham.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v07_black_blue_saffron.jpg",
+        "darken": 0.0
+      },
+      "tag": "பக்தர்களின் நம்பிக்கை"
+    },
+    {
+      "id": "l34",
+      "text": "இன்னொரு நடைமுறைக் காரணமும் சொல்லப்படுகிறது. பல நாள் காட்டு வழிப் பயணத்தில், தூசியும் சேறும் படிந்தாலும் கருப்பு உடை எளிதில் அழுக்காகத் தெரியாது.",
+      "en": "A practical reason is also given: on a journey of many days through the forest, black clothes do not easily show the dust and mud.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v07_black_blue_saffron.jpg",
+        "darken": 0.0
+      },
+      "tag": "பெரியோர் விளக்கம்"
+    },
+    {
+      "id": "l35",
+      "text": "காரணம் எதுவாக இருந்தாலும், அந்தக் கருப்பு உடை சொல்லும் செய்தி ஒன்றுதான். நான் இப்போது விரதத்தில் இருக்கிறேன்.",
+      "en": "Whatever the reason, the message of that black cloth is the same: I am now under a vow.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/ayyappan-02/hf/fx_black.mp4",
+        "darken": 0.0,
+        "photo": "output/ayyappan-02/flow/v07_black_blue_saffron.jpg"
+      }
+    },
+    {
+      "id": "l36",
+      "text": "விரத காலத்தில் உணவு மிக எளிமையானது. அசைவம் முழுமையாகத் தவிர்க்கப்படுகிறது. மது, புகையிலை, போதைப் பொருட்கள். எதுவும் இல்லை. பலர் வெங்காயம், பூண்டு கூடத் தவிர்க்கிறார்கள்.",
+      "en": "During the vratham, food is very simple. Meat is avoided completely. Alcohol, tobacco, intoxicants: none at all. Many even avoid onion and garlic.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v09_simple_meal.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l37",
+      "text": "சிலர் ஒரு வேளை மட்டுமே முழு உணவு உண்கிறார்கள். பலர் வீட்டில் சமைத்த சாத்விக உணவை மட்டுமே எடுத்துக்கொள்கிறார்கள்.",
+      "en": "Some eat only one full meal a day. Many take only sattvic food cooked at home.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v09_simple_meal.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l38",
+      "text": "ஏன்? நம் மரபு உணவை மனதோடு இணைத்துப் பார்க்கிறது. கனமான, காரமான உணவு மனதைக் கிளர்ச்சியடையச் செய்கிறது. எளிய உணவு மனதை அமைதிப்படுத்துகிறது.",
+      "en": "Why? Our tradition sees food as linked to the mind. Heavy, spicy food stirs the mind; simple food calms it.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v09_simple_meal.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l39",
+      "text": "\"உணவே மனம்\" என்று ஒரு பழமொழி உண்டு. மனம் அமைதியாக இருந்தால்தான், இறைவனை நினைக்க முடியும்.",
+      "en": "There is a saying, \"as the food, so the mind\". Only when the mind is calm can it think of God.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v09_simple_meal.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l40",
+      "text": "இன்னொரு அழகான பழக்கம், அன்னதானம். விரத காலத்தில் பல பக்தர்கள் மற்ற சாமிகளுக்கு உணவளிக்கிறார்கள். பசித்தவருக்கு உணவளிப்பது, இறைவனுக்கே உணவளிப்பதாகக் கருதப்படுகிறது.",
+      "en": "Another beautiful custom is annadanam. During the vratham, many devotees feed other Swamys. Feeding the hungry is considered feeding God himself.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v10_annadanam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l41",
+      "text": "பல பக்தர்கள், குளித்து, பூஜை செய்த பிறகுதான் உணவு உண்கிறார்கள். வெளி உணவையும், பழைய உணவையும் தவிர்க்கிறார்கள். உணவு, உடலுக்கு மட்டும் அல்ல, ஒரு வழிபாட்டின் பகுதி.",
+      "en": "Many devotees eat only after bathing and doing pooja, and avoid outside food and stale food. Food is not only for the body; it is part of worship.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v09_simple_meal.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l42",
+      "text": "பல குடும்பங்களில், விரதம் இருப்பவருக்கென்று தனியாகச் சமைக்கிறார்கள். சிலர் தாங்களே சமைத்துக்கொள்கிறார்கள். சமைக்கும்போதே சரணம் சொல்லும் பழக்கமும் உண்டு.",
+      "en": "In many families food is cooked separately for the one keeping the vratham; some cook for themselves, and there is a custom of chanting the saranams even while cooking.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v09_simple_meal.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l43",
+      "text": "சபரிமலைப் பாதையிலும், சன்னிதானத்திலும், ஒவ்வொரு நாளும் ஆயிரக்கணக்கானோருக்கு அன்னதானம் நடக்கிறது.",
+      "en": "Along the Sabarimala route and at the sanctum, annadanam feeds thousands every single day.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v10_annadanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l44",
+      "text": "விரத காலத்தில் பல பக்தர்கள் செருப்பு அணிவதில்லை. சூடான சாலைகளிலும், கல் தரைகளிலும், வெறுங்காலுடன் நடக்கிறார்கள்.",
+      "en": "During the vratham many devotees wear no footwear. They walk barefoot on hot roads and stone floors.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v11_bare_feet.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l45",
+      "text": "இதற்கு இரண்டு காரணங்கள் சொல்லப்படுகின்றன. ஒன்று, பணிவு. இறைவனின் முன் நாம் எல்லோரும் எளியவர்கள்.",
+      "en": "Two reasons are given. One: humility. Before God, we are all simple people.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v11_bare_feet.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l46",
+      "text": "இரண்டு, பயிற்சி. சபரிமலைப் பயணம், குறிப்பாகக் காட்டு வழிப் பாதை, எளிதானது அல்ல. 41 நாட்கள் வெறுங்காலுடன் நடந்த பாதங்கள், அந்தப் பயணத்துக்குத் தயாராகின்றன.",
+      "en": "Two: training. The Sabarimala journey, especially the forest path, is not easy. Feet that have walked barefoot for 41 days are ready for it.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v11_bare_feet.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l47",
+      "text": "பம்பையிலிருந்து சன்னிதானம் வரை மட்டுமே, ஏறக்குறைய ஐந்து கிலோமீட்டர் செங்குத்தான மலைப்பாதை. நீலிமலை ஏற்றம் அதில் மிகக் கடினமானது.",
+      "en": "From Pampa to the sanctum alone is roughly five kilometres of steep hill path, and the climb up Neelimala is the hardest part of it.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/ayyappan-02/hf/fx_climb.mp4",
+        "darken": 0.0,
+        "photo": "output/ayyappan-02/flow/v11_bare_feet.jpg"
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l48",
+      "text": "எருமேலியிலிருந்து தொடங்கும் பாரம்பரியக் காட்டு வழி, பெருவழிப் பாதை, நாற்பது கிலோமீட்டருக்கும் மேல் நீள்கிறது. அந்தப் பாதையில் நடப்பவர்களுக்கு, இந்த 41 நாள் பயிற்சி உண்மையிலேயே தேவை.",
+      "en": "The traditional forest route from Erumeli, the great path, runs more than forty kilometres. For those who walk it, these 41 days of training are truly needed.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v11_bare_feet.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l49",
+      "text": "ஏற்றத்தில் களைப்பு வரும்போது, பக்தர்கள் ஒருவருக்கொருவர் சொல்லிக்கொள்ளும் ஒரு கோஷம் உண்டு. \"சாமி பாதம், ஐயப்பன் பாதம்.\" ஒவ்வொரு அடியையும் இறைவனின் அடியாக நினைத்து நடப்பது.",
+      "en": "When fatigue comes on the climb, devotees call out a chant to one another: \"Swamy paadam, Ayyappan paadam\", walking as if every step were the Lord's own step.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v11_bare_feet.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l50",
+      "text": "அதே போல் மெத்தையில் தூங்காமல், தரையில் ஒரு பாயில் உறங்குகிறார்கள். முடி வெட்டுவதும், சவரம் செய்வதும் பெரும்பாலும் தவிர்க்கப்படுகிறது.",
+      "en": "In the same way, they sleep not on a mattress but on a mat on the floor. Haircuts and shaving are mostly avoided.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v12_floor_mat.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l51",
+      "text": "இவை அனைத்தும் ஒரே திசையில் செல்கின்றன. உடலின் சுகங்களைக் குறைத்து, மனதின் கவனத்தை இறைவனிடம் திருப்புவது. சுகம் குறையும்போது, சகிப்புத்தன்மை வளர்கிறது.",
+      "en": "All of these point the same way: reducing the body's comforts and turning the mind's attention to God. As comfort shrinks, endurance grows.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v12_floor_mat.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l52",
+      "text": "இப்போது இந்த விரதத்தின் மிக அழகான பகுதிக்கு வருவோம்.",
+      "en": "Now we come to the most beautiful part of this vratham.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l53",
+      "text": "மாலை அணிந்த நொடியிலிருந்து, ஒருவரை ஒருவர் பெயர் சொல்லி அழைப்பதில்லை. எல்லோரும் \"சாமி\". பெண் பக்தர்களும் சிறுமிகளும், \"மாளிகைப்புறம்\" என்று அன்போடு அழைக்கப்படுகிறார்கள்.",
+      "en": "From the moment the mala is worn, no one calls another by name. Everyone is \"Swamy\". Women and girl devotees are lovingly called \"Malikappuram\".",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l54",
+      "text": "டீக்கடையில் டீ கொடுப்பவரும் சாமி. பேருந்து ஓட்டுநரும் சாமி. உங்கள் அலுவலக மேலாளரும் சாமி. நீங்களும் சாமி.",
+      "en": "The man handing you tea at the stall is Swamy. The bus driver is Swamy. Your office manager is Swamy. You are Swamy too.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l55",
+      "text": "ஏன்?",
+      "en": "Why?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l56",
+      "text": "சபரிமலை சன்னிதானத்தின் முன்பு, ஒரு வாசகம் எழுதப்பட்டிருக்கிறது. \"தத்வமசி\".",
+      "en": "In front of the Sabarimala sanctum, a phrase is written: \"Tat tvam asi\".",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/ayyappan-02/hf/fx_tattvamasi.mp4",
+        "darken": 0.0,
+        "photo": "output/ayyappan-02/flow/v14_sannidhanam.jpg"
+      }
+    },
+    {
+      "id": "l57",
+      "text": "இது உபநிடதங்களின் மகாவாக்கியங்களில் ஒன்று. சாந்தோக்ய உபநிடதத்தில், ஒரு தந்தை தன் மகனுக்குச் சொல்லும் வாக்கியமாக அது வருகிறது.",
+      "en": "It is one of the great sayings of the Upanishads. In the Chandogya Upanishad, it comes as words a father speaks to his son.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l58",
+      "text": "அதன் பொருள், \"அது நீயே\". நீ தேடி வந்த இறைவன், உனக்கு வெளியே இல்லை. உனக்குள்ளேயே இருக்கிறான்.",
+      "en": "Its meaning: \"That thou art.\" The God you came seeking is not outside you. He is within you.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "அது நீயே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "motion": "still",
+        "scale": 2.6
+      }
+    },
+    {
+      "id": "l59",
+      "text": "யோசித்துப் பாருங்கள். பல நாள் விரதம் இருந்து, மலை ஏறி, பதினெட்டுப் படிகள் கடந்து வரும் பக்தருக்கு, முதலில் கண்ணில் படும் வாசகம் இது. நீ தேடியது, நீயே.",
+      "en": "Think about it: after days of the vow, the climb and the eighteen steps, this is the first phrase the devotee's eyes fall on. What you were seeking is you.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l60",
+      "text": "அதனால்தான் ஒவ்வொரு பக்தரும் \"சாமி\". நான் வணங்கும் இறைவன் உன்னிலும் இருக்கிறான். உன்னை \"சாமி\" என்று அழைக்கும்போது, உனக்குள் இருக்கும் இறைவனை நான் வணங்குகிறேன்.",
+      "en": "That is why every devotee is \"Swamy\". The God I worship is in you too. When I call you \"Swamy\", I bow to the God within you.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l61",
+      "text": "அதனால்தான், மாலை அணிந்த ஒருவர் உங்களிடம் உதவி கேட்டால், அவர் யார் என்று பார்க்காமல் உதவுங்கள் என்று பெரியோர்கள் சொல்கிறார்கள். அவர் சாமி.",
+      "en": "That is why elders say: if someone wearing the mala asks you for help, help without asking who he is. He is Swamy.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "darken": 0.0
+      },
+      "tag": "பெரியோர் விளக்கம்"
+    },
+    {
+      "id": "l62",
+      "text": "41 நாட்கள். சாதி, மதம், பணம், பதவி. எதுவும் இல்லை. எல்லோரும் சாமி. இதைவிடப் பெரிய சமத்துவப் பாடம் உண்டா?",
+      "en": "For 41 days: no caste, no creed, no wealth, no rank. Everyone is Swamy. Is there a greater lesson in equality?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v08_rich_poor_meal.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l63",
+      "text": "விரத காலத்தில், \"வணக்கம்\" கூட மாறுகிறது. இரண்டு ஐயப்ப பக்தர்கள் சந்தித்தால், \"சாமி சரணம்\" என்றுதான் வாழ்த்திக்கொள்கிறார்கள்.",
+      "en": "During the vratham even the greeting changes: when two Ayyappa devotees meet, they greet each other with \"Swamy Saranam\".",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l64",
+      "text": "உடலுக்கான விதிகளைப் பார்த்தோம். ஆனால் ஐயப்ப விரதத்தின் உண்மையான சோதனை, மனதில்தான்.",
+      "en": "We have seen the rules for the body. But the real test of the Ayyappa vratham is in the mind.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v15_meditation.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l65",
+      "text": "பிரம்மச்சரியம். கோபம் இல்லை. பொய் இல்லை. கடுஞ்சொல் இல்லை. யாரையும் புண்படுத்தக் கூடாது.",
+      "en": "Celibacy. No anger. No lies. No harsh words. Hurt no one.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v15_meditation.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l66",
+      "text": "பலர் இந்த நாட்களில், திரைப்படங்களையும், கேளிக்கைகளையும் கூடத் தவிர்க்கிறார்கள். மனதை வெளியே சிதறவிடாமல், உள்ளே திருப்புவதுதான் நோக்கம்.",
+      "en": "Many even avoid films and entertainment in these days. The aim is to turn the mind inward instead of letting it scatter outside.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v15_meditation.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l67",
+      "text": "ஒரு சாதாரண விரத நாள் இப்படி இருக்கும். அதிகாலை எழுந்து குளியல். விளக்கேற்றி சரண கோஷம். எளிய உணவு. அன்றாட வேலை, அமைதியான மனதுடன். மாலையில் மீண்டும் குளியல், பஜனை. தரையில் உறக்கம்.",
+      "en": "An ordinary vratham day looks like this: rise early and bathe; light the lamp and chant the saranams; simple food; the day's work, with a calm mind; another bath in the evening, bhajan; sleep on the floor.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/ayyappan-02/hf/fx_day.mp4",
+        "darken": 0.0,
+        "photo": "output/ayyappan-02/flow/v15_meditation.jpg"
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l68",
+      "text": "இவற்றைக் கடைப்பிடிப்பதுதான் கடினம். கருப்பு வேட்டி அணிவது எளிது. ஆனால் போக்குவரத்து நெரிசலில் யாராவது இடித்தால், கோபப்படாமல் \"சாமி, பரவாயில்லை\" என்று சொல்வது. அதுதான் உண்மையான விரதம்.",
+      "en": "Keeping these is the hard part. Wearing a black dhoti is easy. But when someone bumps into you in traffic, saying \"Swamy, it's fine\" without anger: that is the real vratham.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v15_meditation.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l69",
+      "text": "ஒரு நாள் தவறு நடந்துவிட்டால்? ஒரு கோபமான வார்த்தை வந்துவிட்டால்? விரதம் உடைந்துவிட்டது என்று விட்டுவிட வேண்டாம். ஐயப்பனிடம் மன்னிப்பு கேட்டு, மீண்டும் உறுதியோடு தொடருங்கள். விரதம் என்பது தோல்வியில்லாத வாழ்க்கை அல்ல. ஒவ்வொரு முறையும் மீண்டும் எழுவது.",
+      "en": "What if you slip one day, or an angry word escapes? Do not give up, thinking the vratham is broken. Ask Ayyappa's forgiveness and carry on with resolve. A vratham is not a life without failure; it is rising again every time.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v15_meditation.jpg",
+        "darken": 0.0
+      },
+      "tag": "பெரியோர் விளக்கம்"
+    },
+    {
+      "id": "l70",
+      "text": "காலையிலும் மாலையிலும் குளித்து, ஐயப்பனின் படத்தின் முன் விளக்கேற்றி, சரண கோஷம் சொல்வது. மாலையில் பஜனைகளில் கலந்துகொள்வது. கோயில்களுக்குச் செல்வது.",
+      "en": "Bathing morning and evening, lighting a lamp before Ayyappa's picture and chanting the saranam calls; joining bhajans in the evening; visiting temples.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v16_bhajan.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l71",
+      "text": "இவை மனதை, அந்த 41 நாட்களும், ஒரே திசையில் வைத்திருக்க உதவுகின்றன.",
+      "en": "These help keep the mind pointed in one direction for all 41 days.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v16_bhajan.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l72",
+      "text": "பல குழுக்களில், ஐயப்பனின் நூற்றியெட்டுச் சரணங்களை, ஒவ்வொரு மாலையும் ஒன்றாகச் சொல்லும் பழக்கம் உண்டு. ஒருவர் சொல்ல, மற்றவர்கள் \"சரணம் ஐயப்பா\" என்று பதில் சொல்வார்கள்.",
+      "en": "In many groups there is a custom of chanting Ayyappa's hundred and eight saranams together every evening: one leads, and the others answer \"Saranam Ayyappa\".",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v16_bhajan.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l73",
+      "text": "பயணத்துக்கு முந்தைய நாள், \"கெட்டு நிறை\" என்ற சடங்கு நடக்கிறது. குருசாமியின் முன்னிலையில், இருமுடியைக் கட்டி, தேங்காயில் நெய் நிரப்புவது. அந்த இருமுடியின் கதையைத் தனி வீடியோவில் பார்ப்போம்.",
+      "en": "The day before the journey comes the ceremony called \"Kettu Nira\": in the guru swamy's presence the irumudi is tied and the coconut is filled with ghee. We will see the story of the irumudi in a separate video.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v16_bhajan.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l74",
+      "text": "நெய் நிரப்பிய அந்தத் தேங்காய்க்கு ஒரு ஆழமான பொருள் சொல்லப்படுகிறது. தேங்காய் நம் உடல், அதில் நிரம்பிய நெய் நம் ஆன்மா, ஜீவாத்மா என்று பெரியோர்கள் விளக்குகிறார்கள். அதன் முழு விளக்கம், நெய்யபிஷேகம் பற்றிய பகுதியில்.",
+      "en": "A deep meaning is given to that ghee-filled coconut: elders explain that the coconut is our body and the ghee within it our soul, the jeevatma. The full explanation comes in the episode on neyyabhishekam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v16_bhajan.jpg",
+        "darken": 0.0
+      },
+      "tag": "பெரியோர் விளக்கம்"
+    },
+    {
+      "id": "l75",
+      "text": "\"சாமியே சரணம் ஐயப்பா\". இந்த மந்திரத்தின் பொருள், \"இறைவா, உன்னைச் சரணடைகிறேன்\". விரதத்தின் முழு நோக்கமும் இந்த ஒரு வரியில் இருக்கிறது.",
+      "en": "\"Swamiye Saranam Ayyappa\" means \"Lord, I surrender to you.\" The whole purpose of the vratham lies in this one line.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v15_meditation.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l76",
+      "text": "முதல் முறையாக மலைக்குச் செல்பவர்களுக்கு, \"கன்னி சாமி\" என்று பெயர். அவர்களுக்குச் சில தனிச் சிறப்பான மரபுகள் உண்டு.",
+      "en": "Those going to the hill for the first time are called \"Kanni Swamy\". There are some special traditions for them.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "கன்னி சாமி"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-02/flow/v17_kanni_swamy.jpg",
+        "motion": "still",
+        "scale": 2.4
+      }
+    },
+    {
+      "id": "l77",
+      "text": "பல ஊர்களில், மலைக்குப் புறப்படும் முன், கன்னி சாமிகள் தங்கள் வீட்டில் ஒரு சிறப்புப் பூஜை செய்கிறார்கள். அதைக் கன்னி பூஜை என்று அழைக்கிறார்கள். உறவினர்களுக்கும் மற்ற சாமிகளுக்கும் அன்று உணவளிப்பதும் வழக்கம்.",
+      "en": "In many towns, before setting out for the hill, first-timers hold a special pooja at home called Kanni Pooja, and it is customary to feed relatives and other Swamys that day.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v17_kanni_swamy.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l78",
+      "text": "உதாரணமாக, சபரிமலைப் பாதையில் உள்ள சரங்குத்தியில், கன்னி சாமிகள் தாங்கள் கொண்டு வந்த அம்புகளைச் செலுத்தும் மரபு இருக்கிறது. அதன் பின்னால் உள்ள கதையை, இந்தத் தொடரின் ஆறாம் பகுதியில் பார்ப்போம்.",
+      "en": "For example, at Saramkuthi on the Sabarimala path, there is a tradition of first-timers placing the arrows they have brought. We will see the story behind it in the sixth part of this series.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v17_kanni_swamy.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l79",
+      "text": "எருமேலியில் நடக்கும் பேட்டை துள்ளலிலும், கன்னி சாமிகளுக்கு ஒரு தனி இடம் உண்டு. அந்தக் கதையும் இந்தத் தொடரில் வரும்.",
+      "en": "In the Petta Thullal at Erumeli, too, first-timers have a special place. That story is also coming in this series.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v17_kanni_swamy.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l80",
+      "text": "கன்னி சாமிகளைப் பற்றி இன்னொரு அழகான கதையும் உண்டு. சன்னிதானத்தின் அருகே இருக்கும் மாளிகைப்புறத்து அம்மன், ஐயப்பனை மணக்கக் காத்திருக்கிறார். ஐயப்பன் சொன்னாராம். \"எந்த ஆண்டு ஒரு கன்னி சாமி கூட வரவில்லையோ, அந்த ஆண்டு உன்னை மணப்பேன்.\"",
+      "en": "There is another beautiful story about first-timers. Malikappurathamma, near the sanctum, waits to marry Ayyappa, and Ayyappa is said to have told her: \"The year not a single first-timer comes, that year I will marry you.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v17_kanni_swamy.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l81",
+      "text": "ஒவ்வொரு ஆண்டும் கன்னி சாமிகள் வருகிறார்கள். அந்தக் காத்திருப்பு இன்னும் தொடர்கிறது. அந்த அம்மனின் முழுக் கதை, இந்தத் தொடரின் ஏழாம் பகுதியில்.",
+      "en": "Every year first-timers come, and so that waiting still goes on. That goddess's full story is in the seventh part of this series.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v17_kanni_swamy.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l82",
+      "text": "கன்னி சாமிகளுக்கு ஒரு முக்கியமான அறிவுரை. உங்கள் குருசாமியை நம்புங்கள். விரத காலத்தில் வீட்டில் ஏதாவது எதிர்பாராத நிகழ்வு நடந்தாலோ, எந்த விதியிலாவது சந்தேகம் வந்தாலோ, உங்கள் குருசாமியிடம் கேளுங்கள்.",
+      "en": "One important piece of advice for first-timers: trust your guru swamy. If something unexpected happens at home during the vratham, or you have a doubt about any rule, ask your guru swamy.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v06_guru_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l83",
+      "text": "ஒவ்வொரு குடும்பத்துக்கும், ஒவ்வொரு குருசாமிக்கும், சில மரபுகள் சற்று மாறுபடலாம். அவருடைய வழிகாட்டுதலே உங்களுக்குச் சரியானது.",
+      "en": "Some customs may differ a little from family to family and guru swamy to guru swamy. His guidance is what is right for you.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v06_guru_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l84",
+      "text": "கடைசியாக ஒரு முக்கியமான விஷயம். உங்களுக்கு நீரிழிவு, இதய நோய், உயர் ரத்த அழுத்தம் போன்ற உடல்நலப் பிரச்சனைகள் இருந்தால், உணவுக் கட்டுப்பாடுகளையும் மலை ஏற்றத்தையும் தொடங்கும் முன், உங்கள் மருத்துவரிடம் ஆலோசனை பெறுங்கள்.",
+      "en": "One last important thing. If you have health problems such as diabetes, heart disease or high blood pressure, consult your doctor before starting the food restrictions and the climb.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v18_health.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l85",
+      "text": "தேவையான மருந்துகளைத் தொடர்ந்து எடுத்துக்கொள்ளுங்கள். இறைவன் நம்மிடம் கேட்பது பக்தியை. நம் உடல்நலத்தை இழப்பதை அல்ல.",
+      "en": "Keep taking the medicines you need. What God asks of us is devotion, not the loss of our health.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v18_health.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l86",
+      "text": "சபரிமலை ஏற்றம் செங்குத்தானது. விரத காலத்திலேயே, தினமும் கொஞ்சம் நடைப்பயிற்சி செய்வது, பயணத்தை எளிதாக்கும்.",
+      "en": "The Sabarimala climb is steep. A little walking every day during the vratham itself will make the journey easier.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v18_health.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l87",
+      "text": "முதியவர்களையும் குழந்தைகளையும் அழைத்துச் செல்லும்போது, கூடுதல் ஓய்வும் தண்ணீரும் தேவை. குழுவில் உள்ள எல்லோரும் ஒருவரை ஒருவர் கவனித்துக்கொள்வதும், சாமிக்குச் செய்யும் சேவைதான்.",
+      "en": "When taking the elderly and children along, they need extra rest and water. Everyone in the group looking after one another is service to Swamy too.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v18_health.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l88",
+      "text": "இன்னொரு வேண்டுகோள். பம்பை ஒரு புனித நதி. அதில் துணிகளையும், பிளாஸ்டிக் பொருட்களையும் விட்டுவிட்டு வர வேண்டாம். காட்டையும் நதியையும் சுத்தமாக வைத்திருப்பதும், ஐயப்பனுக்குச் செய்யும் சேவைதான்.",
+      "en": "One more request. The Pampa is a sacred river; do not leave clothes or plastic in it. Keeping the forest and the river clean is also service to Ayyappa.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v18_health.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l89",
+      "text": "அதே பம்பையில், மகரவிளக்குக்கு முன், பக்தர்கள் விளக்குகளை நதியில் மிதக்கவிடும் பம்பை விளக்கு என்ற அழகான மரபும் உண்டு. அந்த நதியின் கதையையும் இந்தத் தொடரில் பார்ப்போம்.",
+      "en": "On the same Pampa, before Makaravilakku, there is the beautiful tradition of Pampa Vilakku, when devotees float lamps on the river. We will see that river's story in this series too.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v02_barefoot_line.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l90",
+      "text": "41 நாட்கள். ஒரு மாலை. ஒரு கருப்பு வேட்டி. ஆனால் அதன் உண்மையான நோக்கம், அந்த 41 நாட்களுக்குப் பிறகும் நம்மிடம் மிஞ்சும் பொறுமையும் அமைதியும்தான்.",
+      "en": "Forty-one days. One mala. One black dhoti. But the real purpose is the patience and peace that remain with us after those 41 days.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v02_barefoot_line.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l91",
+      "text": "இன்று நாம் பார்த்த ஒவ்வொரு விதியும், ஒரே இடத்தை நோக்கிச் செல்கிறது. மாலை, நினைவூட்டல். கருப்பு, துறவும் சமத்துவமும். எளிய உணவு, அமைதியான மனம். வெறுங்கால், பணிவும் பயிற்சியும். \"சாமி\", ஒவ்வொருவருக்குள்ளும் இறைவன்.",
+      "en": "Every rule we saw today points to the same place. The mala: a reminder. Black: renunciation and equality. Simple food: a calm mind. Bare feet: humility and training. \"Swamy\": God within every person.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/ayyappan-02/hf/fx_recap.mp4",
+        "darken": 0.0,
+        "photo": "output/ayyappan-02/flow/v02_barefoot_line.jpg"
+      }
+    },
+    {
+      "id": "l92",
+      "text": "ஒரு சின்ன சவால். இந்த ஆண்டு நீங்கள் மாலை அணியாவிட்டாலும், இந்த 41 நாட்களில் ஒரே ஒரு விதியை மட்டும் எடுத்துக்கொள்ளுங்கள். கோபம் இல்லாமல் இருப்பது. அல்லது யாரையும் புண்படுத்தாமல் இருப்பது. அதுவும் ஒரு விரதம்தான்.",
+      "en": "A small challenge: even if you are not wearing the mala this year, take up just one rule for these 41 days, being without anger, or hurting no one. That too is a vratham.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v15_meditation.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l93",
+      "text": "மாலை கழற்றப்படலாம். ஆனால் அந்த 41 நாட்களில் கற்றுக்கொண்டது, வாழ்நாள் முழுவதும் கழுத்தில் இருக்க வேண்டும்.",
+      "en": "The mala may be taken off. But what we learned in those 41 days should stay around our necks for life.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v02_barefoot_line.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l94",
+      "text": "மலையிலிருந்து திரும்பி வந்த பிறகு, வீட்டுப் பூஜை அறையின் முன், அல்லது குருசாமியின் முன், ஒரு தேங்காய் உடைத்து, மாலை கழற்றப்படுகிறது. அப்போதுதான் விரதம் நிறைவடைகிறது.",
+      "en": "After returning from the hill, before the home shrine or the guru swamy, a coconut is broken and the mala is removed. Only then is the vratham complete.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v06_guru_mala.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l95",
+      "text": "அடுத்த வீடியோவில், மாலை அணியும் முதல் நாள். எப்போது அணிவது? யாரிடம் அணிவது? அன்று என்ன செய்ய வேண்டும்? கார்த்திகை முதல் நாளுக்கு முன் பாருங்கள்.",
+      "en": "In the next video: the first day of wearing the mala. When to wear it? From whom? What to do that day? Watch it before the first day of Karthigai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v01_dawn_mala.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l96",
+      "text": "கமெண்டில் சொல்லுங்கள். இந்த ஆண்டு நீங்கள் மாலை அணிகிறீர்களா? நீங்கள் கன்னி சாமியா? உங்கள் ஊர் பெயரையும் எழுதுங்கள். இந்த வீடியோவை உங்கள் குழுவில் உள்ள கன்னி சாமிகளுக்கு அனுப்புங்கள்.",
+      "en": "Tell us in the comments: are you wearing the mala this year? Are you a first-timer? Write your town's name too, and send this video to the first-timers in your group.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v13_tea_stall.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l97",
+      "text": "சாமியே சரணம் ஐயப்பா!",
+      "en": "Swamiye Saranam Ayyappa!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/ayyappan-02/flow/v03_yoga_shrine.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l98",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "quote",
+        "bg": "output/ayyappan-02/flow/v14_sannidhanam.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      }
+    }
+  ]
+}

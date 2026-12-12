@@ -1,0 +1,60 @@
+{
+  "channel_name": "Ascension – The Sacred Journey",
+  "channel_name_ta": "Ascension – The Sacred Journey",
+  "language": "ta",
+  "tts": {
+    "voice": "en-IN-PrabhatNeural",
+    "rate": "-6%",
+    "pitch": "-2Hz",
+    "style": "storyteller",
+    "voice_fx": "bass=g=2:f=120,aecho=0.8:0.6:40|75:0.14|0.07",
+    "words_per_second": 2.4
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "text": {
+    "font_regular": "C:/Windows/Fonts/segoeui.ttf",
+    "font_bold": "C:/Windows/Fonts/segoeuib.ttf",
+    "font_serif_bold": "fonts/NotoSerifTamil-Bold.ttf",
+    "font_display": "C:/Windows/Fonts/segoeuib.ttf",
+    "caption_enabled": true,
+    "caption_size": 46,
+    "caption_y": 0.88,
+    "caption_max_chars": 46,
+    "quote_size": 64,
+    "quote_max_chars": 26,
+    "font_latin": "C:/Windows/Fonts/seguisb.ttf",
+    "caption_font": "Segoe UI Semibold"
+  },
+  "theme": {
+    "ink": "#f5e9d8",
+    "accent": "#d4af37",
+    "bg_dark": "#0b0b0d"
+  },
+  "music": {
+    "file": "music/spiritual_pad.mp3",
+    "bed_db": -24
+  },
+  "render": {
+    "loudness_lufs": -16,
+    "crf": 16,
+    "preset": "medium",
+    "bumper": "assets/brand/ascension_bumper.mp4",
+    "engine": "cv2",
+    "look": {
+      "warmth": 0.045,
+      "contrast": 0.08,
+      "vignette": 0.22,
+      "dissolve_s": 0.4
+    },
+    "zoom_rate": 0.012,
+    "zoom_max": 0.07,
+    "parallax": {
+      "enabled": true,
+      "px": 14
+    }
+  }
+}

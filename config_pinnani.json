@@ -1,0 +1,56 @@
+{
+  "channel_name": "Pinnani – பின்னணி",
+  "channel_name_ta": "Pinnani – பின்னணி",
+  "language": "ta",
+  "tts": {
+    "voice": "ta-LK-KumarNeural",
+    "rate": "-8%",
+    "pitch": "-4Hz",
+    "style": "storyteller",
+    "voice_fx": "anull",
+    "words_per_second": 2.0
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "text": {
+    "font_regular": "fonts/NotoSansTamil-Regular.ttf",
+    "font_bold": "fonts/NotoSansTamil-Bold.ttf",
+    "font_serif_bold": "fonts/NotoSerifTamil-Bold.ttf",
+    "font_display": "fonts/NotoSerifTamil-Bold.ttf",
+    "caption_enabled": true,
+    "caption_size": 46,
+    "caption_y": 0.88,
+    "caption_max_chars": 38,
+    "quote_size": 64,
+    "quote_max_chars": 26,
+    "font_latin": "C:/Windows/Fonts/seguisb.ttf"
+  },
+  "theme": {
+    "ink": "#f2efe9",
+    "accent": "#e8a33d",
+    "bg_dark": "#0a0d10"
+  },
+  "music": {
+    "file": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+    "bed_db": -27
+  },
+  "render": {
+    "loudness_lufs": -16,
+    "crf": 17,
+    "preset": "medium",
+    "engine": "cv2",
+    "look": {
+      "warmth": 0.0,
+      "contrast": 0.04,
+      "vignette": 0.18,
+      "dissolve_s": 0.6
+    },
+    "parallax": {
+      "enabled": true,
+      "px": 14
+    }
+  }
+}

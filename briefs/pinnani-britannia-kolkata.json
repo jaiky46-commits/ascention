@@ -1,0 +1,191 @@
+{
+  "slug": "pinnani-britannia-kolkata",
+  "title": "ரூபாய் இருநூற்று தொண்ணூற்றைந்து?! கல்கத்தா வீட்டுல தொடங்கிய பிஸ்கட் கதை | #Shorts",
+  "description": "கல்கத்தா, ஆயிரத்து எண்ணூற்று தொண்ணூற்றிரண்டு. ஒரு வீட்டுல ஒரு சின்ன பிஸ்கட் தொழில். தொடக்க முதலீடு வெறும் இருநூற்று தொண்ணூற்றைந்து ரூபாய் என்று சொல்லப்படுது. இன்னைக்கு?\nKolkata, 1892: a small biscuit business in a house, with a starting capital reported as just Rs 295. Today it is a company with thousands of crores in revenue. What carried it this far? A Tamil business short from Pinnani.\n\nபிரிட்டிஷ் வியாபாரிகள் தொடங்கினதாகச் சொல்லப்படுது; பிறகு குப்தா சகோதரர்கள் அதை வாங்கினாங்க. இருநூற்று தொண்ணூற்றைந்து ரூபாய் என்ற எண் விக்கிபீடியா தகவல்; அதனால் \"சொல்லப்படுது\" என்று மட்டுமே சொல்கிறோம், உறுதியா இல்ல.\n\nஆயிரத்துத் தொள்ளாயிரத்துப் பதினெட்டுல அது ஒரு கம்பெனியா பதிவானது. ஆயிரத்துத் தொள்ளாயிரத்து இருபத்துநாலுல மும்பையில தொழிற்சாலை. ஆயிரத்துத் தொள்ளாயிரத்து எழுபத்தொன்பதுல இப்போ இருக்கிற பெயர் Britannia Industries.\n\nஒரு வீட்டுத் தொழில், இன்னைக்கு நாடு முழுக்க கடைகள்ல. இந்தக் கதையில ஒரு விஷயம் பலருக்கும் புரியாமலே இருக்கு. அந்த சின்ன வீட்டுல இருந்து, இவ்வளவு தூரம் இந்த நிறுவனத்தைக் கொண்டு வந்தது எது?\n\nஅந்தக் கேள்விக்கான முழு விடை, கீழே இணைக்கப்பட்டிருக்கும் முழு வீடியோவில் இருக்கு. இது முழு வரலாறு இல்லை; நிறுவனத்தின் முக்கிய ஆண்டுகள் மட்டும்.\n\nஇந்த Short-ல் என்ன இருக்கு:\n- 1892 கல்கத்தா தொடக்கம் (தகவல் மூலம்: Wikipedia, நிறுவனக் கால அட்டவணை)\n- தொடக்க முதலீடு: சொல்லப்படுவது ரூ.295\n- 1918, 1924, 1979: நிறுவனத்தின் முக்கிய ஆண்டுகள்\n- ஒரு வீட்டுத் தொழிலிலிருந்து நாடு முழுக்கக் கடைகள் வரை\n\nவிடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில் (linked video). லிங்கைத் தொட்டு இப்போதே பாருங்க.\n👉 பின்னணி சேனலை சப்ஸ்கிரைப் பண்ணுங்க. பிடிச்சிருந்தா லைக் பண்ணி, உங்க பதிலை கமெண்ட்ல சொல்லுங்க.",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "pinnani",
+    "பின்னணி",
+    "pinnani tamil",
+    "shorts",
+    "tamil shorts",
+    "britannia",
+    "britannia history",
+    "britannia industries",
+    "britannia story tamil",
+    "britannia 1892",
+    "britannia kolkata",
+    "britannia calcutta",
+    "britannia origin story",
+    "britannia vs parle g",
+    "parle g",
+    "history of biscuits india",
+    "indian biscuit industry",
+    "biscuit business tamil",
+    "fmcg india",
+    "indian company history",
+    "business case study tamil",
+    "case study tamil",
+    "tamil business shorts",
+    "tamil business stories",
+    "company origin story",
+    "பிரிட்டானியா",
+    "கல்கத்தா"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep08-britannia/flow/B13.jpg",
+    "text": "தொண்ணூற்றைந்து?!",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "கல்கத்தா. ஆயிரத்து எண்ணூற்று தொண்ணூற்றிரண்டு.",
+      "en": "Calcutta. Eighteen ninety-two.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep08-britannia/flow/B13.jpg",
+        "motion": "still",
+        "scale": 0.85,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ரூபாய் இருநூற்று தொண்ணூற்றைந்து?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "ஒரு வீட்டுல ஒரு சின்ன பிஸ்கட் தொழில். பிரிட்டிஷ் வியாபாரிகள் தொடங்கினதா சொல்லப்படுது, பிறகு குப்தா சகோதரர்கள் அதை வாங்கினாங்க.",
+      "en": "A small biscuit business in a house. It is said to have been started by British traders, and then the Gupta brothers bought it.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B14.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "தொடக்க முதலீடு, வெறும் இருநூற்று தொண்ணூற்றைந்து ரூபாய்னு சொல்லப்படுது.",
+      "en": "The starting investment is said to be just two hundred and ninety-five rupees.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B09.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "இன்னைக்கு அந்தப் பெயர்ல ஆயிரக்கணக்கான கோடி ரூபாய் வருமானம். ஒரு வீட்டுத் தொழில், இன்னைக்கு நாடு முழுக்க கடைகள்ல.",
+      "en": "Today that name earns thousands of crores of rupees. A house business, now in shops across the country.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B39.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "ஆயிரத்துத் தொள்ளாயிரத்துப் பதினெட்டுல அது ஒரு கம்பெனியா பதிவானது.",
+      "en": "In 1918 it was registered as a company.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B16.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "ஆயிரத்துத் தொள்ளாயிரத்து இருபத்துநாலுல மும்பையில தொழிற்சாலை. ஆயிரத்துத் தொள்ளாயிரத்து எழுபத்தொன்பதுல இப்போ இருக்கிற பெயர்.",
+      "en": "In 1924, a factory in Mumbai. In 1979, the name it carries today.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B15.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "ஆனா இந்தக் கதையில ஒரு விஷயம், பலருக்கும் புரியாமலே இருக்கு.",
+      "en": "But in this story there is one thing many people still do not understand.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B04.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "அந்த சின்ன வீட்டுல இருந்து, இவ்வளவு தூரம் இந்த நிறுவனத்தைக் கொண்டு வந்தது எது?",
+      "en": "What carried this company from that small house all this way?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B28.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். லிங்கைத் தொட்டு இப்போதே பாருங்க.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B38.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s09",
+      "text": "பின்னணி சேனலை சப்ஸ்கிரைப் பண்ணுங்க.",
+      "en": "Subscribe to the Pinnani channel.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep08-britannia/flow/B47.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

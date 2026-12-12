@@ -1,0 +1,176 @@
+{
+  "slug": "pinnani-aircel-jersey-teaser",
+  "title": "CSK ஜெர்சியில இருந்த அந்த பெயர்… இன்னைக்கு எங்கே?! 🏏 | Aircel #Shorts",
+  "description": "IPL தொடங்கிய ஆரம்ப வருஷங்கள். சென்னை அணியின் ஜெர்சியில் மார்பில் இருந்த பெயர். அணியின் கேப்டன் அதன் விளம்பர தூதுவர். அவர்கள் தொடங்கிய 'புலிகளை காப்போம்' பிரச்சாரம் நாடு முழுக்க பேசப்பட்டது. அவ்வளவு பெரிய பிராண்ட் இன்று எங்கே? விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nThe early IPL years: the name across the chest of the Chennai team's jersey, with the captain as its brand ambassador and a tiger campaign the whole country talked about. Where is that brand today? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "aircel",
+    "aircel csk",
+    "csk jersey sponsor",
+    "aircel case study tamil",
+    "aircel story tamil",
+    "save our tigers",
+    "ipl sponsor history",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "ஏர்செல்",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep03-aircel/flow/C15.jpg",
+    "text": "இன்னைக்கு எங்கே?!",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "சென்னை அணியோட ஜெர்சியில இருந்த அந்த பெயர். இன்னைக்கு அது எங்க இருக்கு?",
+      "en": "That name on the Chennai team's jersey. Where is it today?",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep03-aircel/flow/C15.jpg",
+        "motion": "still",
+        "scale": 0.85,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஜெர்சியில இருந்த பெயர்… எங்கே?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "IPL தொடங்கின ஆரம்ப வருஷங்கள்.",
+      "en": "The early years of the IPL.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C16.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "சென்னை அணியோட ஜெர்சியில, மார்புல இருந்த பெயர் அது.",
+      "en": "It was the name across the chest of the Chennai team's jersey.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C15.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "சென்னை அணி வெல்லும்போது, அந்த பெயரும் சேர்ந்து வெல்லுது.",
+      "en": "When the Chennai team won, that name won along with it.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C16.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.45
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "அணியோட கேப்டன், அந்த கம்பெனியோட விளம்பர தூதுவர்.",
+      "en": "The team's captain was that company's brand ambassador.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C11.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "அவங்க தொடங்கின புலிகளை காப்போம் பிரச்சாரம், நாடு முழுக்க பேசப்பட்டுச்சு.",
+      "en": "The Save Our Tigers campaign they started was talked about across the country.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C17.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "அப்போ அது அசைக்க முடியாத ஒரு பிராண்ட். தமிழ்நாட்டுல நம்ம ஊர் கம்பெனி.",
+      "en": "Back then it was an unshakeable brand. In Tamil Nadu, it was our own company.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C10.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "இன்னைக்கு அந்த பெயர் எங்கயும் இல்லை. அவ்வளவு பெரிய பிராண்ட், எப்படி மறைஞ்சது?",
+      "en": "Today that name is nowhere. How did a brand that big disappear?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C03.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep03-aircel/flow/C24.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s09",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep03-aircel/flow/C24.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

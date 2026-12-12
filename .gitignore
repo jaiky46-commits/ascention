@@ -1,0 +1,43 @@
+.venv/
+__pycache__/
+*.pyc
+work/
+output/
+music/
+.DS_Store
+voice-key
+.env
+
+# Source scripture PDFs (Osho Foundation / Sri Ramanasramam material) --
+# used as research input, still under the publisher's copyright even
+# though freely distributed for personal reading. Not a pipeline
+# deliverable -- the derived, cited script lives in briefs/*.json instead.
+*.pdf
+
+# Raw pasted-screenshot photo dumps used to source a teacher's cleared
+# photo pool (see project memory) -- includes at least one image with
+# unverified/unchecked rights that was deliberately excluded from any
+# brief. Only the rights-checked, actually-used copies in assets/images/
+# are tracked.
+ramana/
+
+# --- added for GitHub push (2026-12-12) ---
+.venv3d/
+tts_venv/
+models/
+*.log
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.bak*
+
+# code+memory only
+assets/
+claude-config/skills/
+work_*
+cap_*.srt

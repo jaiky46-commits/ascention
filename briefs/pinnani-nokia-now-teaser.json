@@ -1,0 +1,162 @@
+{
+  "slug": "pinnani-nokia-now-teaser",
+  "title": "Nokia போன்கள் பிறந்த தொழிற்சாலை… இப்போ அங்கே என்ன?! 🤯 | Nokia Chennai #Shorts",
+  "description": "ஒரு காலத்தில் மொபைல் போன் என்றாலே Nokia. அந்த போன்களில் கோடிக்கணக்கானவை நம்ம ஸ்ரீபெரும்புதூரில் தயாரானவை. 2014-ல் உற்பத்தி நின்றது. அந்த பெரிய கட்டிடம் வருஷக்கணக்காக காலியாக நின்றது. இன்று அங்கே என்ன நடக்கிறது? விடை, இணைக்கப்பட்டுள்ள வீடியோவின் கடைசியில்.\nOnce, 'mobile phone' meant Nokia, and many millions of them were made in Sriperumbudur. In 2014 production stopped and the huge building stood empty for years. What happens inside it today? The answer is at the end of the linked video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "nokia chennai plant",
+    "nokia sriperumbudur",
+    "nokia factory now",
+    "nokia 1100",
+    "nokia story tamil",
+    "old nokia phone",
+    "sriperumbudur",
+    "case study tamil",
+    "pinnani",
+    "நோக்கியா",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep02-nokia/flow/N06.jpg",
+    "text": "இப்போ என்ன?!",
+    "bias_x": 0.53,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு காலத்துல, உலகமே கையில வச்சிருந்த போன் இங்க தான் தயாரானது. இன்னைக்கு அந்த இடத்துல என்ன இருக்கு?",
+      "en": "Once, the phone the whole world held was made right here. What is in that place today?",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep02-nokia/flow/N35.jpg",
+        "motion": "still",
+        "scale": 1.1,
+        "bias_x": 0.4
+      },
+      "quote": {
+        "text": "அந்த கட்டிடத்தில் இப்போ என்ன?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "ஒரு காலத்துல, மொபைல் போன்னாலே அது Nokia தான்.",
+      "en": "At one time, \"mobile phone\" simply meant Nokia.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N06.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.53
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "அந்த போன்கள்ல கோடிக்கணக்கானது, நம்ம தமிழ்நாட்டுல, ஸ்ரீபெரும்புதூர்ல தயாரானது.",
+      "en": "Many millions of those phones were made in our Tamil Nadu, at Sriperumbudur.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N03.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "ஆனா இரண்டாயிரத்து பதினாலுல, அந்த தொழிற்சாலையில உற்பத்தி நின்னுடுச்சு.",
+      "en": "But in 2014, production at that factory stopped.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N29.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "அந்த பிரமாண்டமான கட்டிடம், வருஷக்கணக்கா காலியா நின்னுச்சு.",
+      "en": "That enormous building stood empty for years.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N35.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.4
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "இன்னைக்கு அந்த கட்டிடத்துக்குள்ள என்ன நடக்குது தெரியுமா? கேட்டா, நீங்க நிச்சயமா ஆச்சரியப்படுவீங்க.",
+      "en": "Do you know what happens inside that building today? When you hear it, you will surely be surprised.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N23.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "ஏன்னா, அந்த பதிலுக்கும், Nokia-வோட கதைக்கும், ஒரு நேரடி தொடர்பு இருக்கு.",
+      "en": "Because that answer has a direct link to Nokia's own story.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N18.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N01.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep02-nokia/flow/N29.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

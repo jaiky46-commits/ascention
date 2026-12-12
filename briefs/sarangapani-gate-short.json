@@ -1,0 +1,127 @@
+{
+  "slug": "sarangapani-gate-short",
+  "title": "6 மாதம் மட்டுமே திறக்கும் கோயில் வாசல்! 😱 சாரங்கபாணி கோயில் ரகசியம் | கும்பகோணம் #Shorts",
+  "description": "உத்தராயண வாசல், தட்சிணாயன வாசல் – சூரியனின் பயணத்தோடு மாறும் சாரங்கபாணி கோயில் வாசல்கள்.",
+  "source": "Sri Sarangapani Temple, Kumbakonam (Divya Desam) -- history, architecture and festival details as commonly documented (e.g. Wikipedia 'Sarangapani Temple', 'Nathamuni', 'Nalayira Divya Prabandham'; Tamil Nadu HR&CE temple information). Legends (Hema Rishi and Komalavalli, Vishnu's descent in a chariot, the devotee's last rites) and the Guruparampara account of Nathamuni are narrated as legend/tradition; uncertain details hedged. Visiting hours: verify locally.",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "சாரங்கபாணி கோயில்",
+    "உத்தராயண வாசல்",
+    "தட்சிணாயன வாசல்",
+    "கும்பகோணம்",
+    "திவ்ய தேசம்",
+    "புரட்டாசி",
+    "பெருமாள்",
+    "Sarangapani Temple",
+    "Kumbakonam",
+    "Uttarayana",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo (CC BY-SA 4.0 / 3.0, CC BY 2.0, CC0, public domain).",
+    "Chandramohan latha -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_temple_door.jpg",
+    "B Balaji -- CC BY 2.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_-_Kumbakonam.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Sarangapani_Temple-WUS03065.jpg",
+    "Ilya Mauter -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Vishnu_temple_Kumbakonam.JPG",
+    "Legend / sky / nature scenes are AI-generated illustrative art, not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/sp_temple_door.jpg",
+    "text": "6 மாத வாசல்!",
+    "kicker": "சாரங்கபாணி கோயில்",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "g00",
+      "text": "இந்தக் கோயிலில், ஆறு மாதம் மட்டுமே திறக்கும் வாசல் இருக்கிறது, தெரியுமா?",
+      "quote": {
+        "text": "6 மாதம் மட்டுமே திறக்கும் வாசல்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_temple_door.jpg"
+      }
+    },
+    {
+      "id": "g01",
+      "text": "கும்பகோணம், சாரங்கபாணி கோயில். நூற்றெட்டு திவ்ய தேசங்களில் ஒன்று.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_gopuram_tall_bright.jpg",
+        "darken": 0.05,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "g02",
+      "text": "தை முதல் ஆனி வரை, சூரியன் வடக்கு நோக்கிப் பயணிக்கும் காலம். அப்போது, உத்தராயண வாசல்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "g03",
+      "text": "ஆடி முதல் மார்கழி வரை, தெற்கு நோக்கிய காலம். அப்போது, தட்சிணாயன வாசல்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_starfield_ridge.png",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "g04",
+      "text": "ஒவ்வொரு காலத்திலும், அதற்குரிய வாசல் வழியாகவே பக்தர்கள் செல்வதாகச் சொல்லப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_inner_corridor.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "g05",
+      "text": "சூரியன் மாறினால், வாசலும் மாறும்!",
+      "quote": {
+        "text": "சூரியன் மாறினால், வாசலும் மாறும்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_temple_door.jpg"
+      }
+    },
+    {
+      "id": "g06",
+      "text": "இப்போது, எந்த வாசல் திறந்திருக்கும்? கமெண்டில் சொல்லுங்கள்!",
+      "quote": {
+        "text": "இப்போது எந்த வாசல்? கமெண்டில் சொல்லுங்கள்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png"
+      }
+    },
+    {
+      "id": "g07",
+      "text": "இந்தக் கோயிலின் ஏழு அதிசயங்கள், பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. சப்ஸ்கிரைப் செய்யுங்கள்.",
+      "quote": {
+        "text": "7 அதிசயங்கள்: முழு வீடியோ, லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_gopuram_golden.jpg"
+      }
+    }
+  ],
+  "format": "short"
+}

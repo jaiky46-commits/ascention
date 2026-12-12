@@ -1,0 +1,129 @@
+{
+  "slug": "sarangapani-stone-chariot-short",
+  "title": "நகராத தேர்! 🛕 கல்லில் செதுக்கிய தேர் வடிவக் கருவறை | சாரங்கபாணி கோயில் அதிசயம் #Shorts",
+  "description": "கும்பகோணம் சாரங்கபாணி கோயிலின் கருவறையே ஒரு தேர் – கல் சக்கரங்கள், கல் யானைகள்.",
+  "source": "Sri Sarangapani Temple, Kumbakonam (Divya Desam) -- history, architecture and festival details as commonly documented (e.g. Wikipedia 'Sarangapani Temple', 'Nathamuni', 'Nalayira Divya Prabandham'; Tamil Nadu HR&CE temple information). Legends (Hema Rishi and Komalavalli, Vishnu's descent in a chariot, the devotee's last rites) and the Guruparampara account of Nathamuni are narrated as legend/tradition; uncertain details hedged. Visiting hours: verify locally.",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "சாரங்கபாணி கோயில்",
+    "தேர் வடிவக் கருவறை",
+    "கல் தேர்",
+    "கும்பகோணம்",
+    "கோயில் சிற்பம்",
+    "திவ்ய தேசம்",
+    "Sarangapani Temple",
+    "chariot shaped sanctum",
+    "temple architecture",
+    "Kumbakonam",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo (CC BY-SA 4.0 / 3.0, CC BY 2.0, CC0, public domain).",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(33).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(34).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(58).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(60).jpg",
+    "Sharvarism -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Colourful_Gopuram_of_Sri_Sarangapani_Temple.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(78).jpg",
+    "Ilya Mauter -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Vishnu_temple_Kumbakonam.JPG"
+  ],
+  "thumbnail": {
+    "image": "assets/images/sp_stone_wheel.jpg",
+    "text": "நகராத தேர்!",
+    "kicker": "சாரங்கபாணி கோயில்",
+    "bias_x": 0.5,
+    "bias_y": 0.4
+  },
+  "cues": [
+    {
+      "id": "r00",
+      "text": "இது ஒரு தேரின் சக்கரம். ஆனால் இந்தத் தேர், பல நூற்றாண்டுகளாக நகரவே இல்லை!",
+      "quote": {
+        "text": "நகரவே நகராத தேர்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_stone_wheel.jpg"
+      }
+    },
+    {
+      "id": "r01",
+      "text": "கும்பகோணம் சாரங்கபாணி கோயிலின் கருவறையே, ஒரு தேரின் வடிவில் கட்டப்பட்டிருக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_chariot_sanctum_side.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "r02",
+      "text": "கல்லில் செதுக்கிய பெரிய சக்கரங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_stone_wheel.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "r03",
+      "text": "அதை இழுப்பது போல, கல் யானைகள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_stone_elephant.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "r04",
+      "text": "ஏன் தெரியுமா? கோமளவல்லித் தாயாரை மணக்க, திருமால் வைகுண்டத்திலிருந்து தேரில் இறங்கி வந்தார் என்கிறது புராணம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_stone_elephant_b.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "r05",
+      "text": "அந்த தெய்வீகப் பயணத்தையே, சிற்பிகள் கல்லில் நிரந்தரமாக்கிவிட்டார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_gopuram_colour_detail.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "r06",
+      "text": "நகராத தேர். ஆனால், நம் மனதை நகர்த்தும் தேர்.",
+      "quote": {
+        "text": "நகராத தேர். நம் மனதை நகர்த்தும் தேர்."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_stone_elephant_c.jpg"
+      }
+    },
+    {
+      "id": "r07",
+      "text": "இந்தக் கோயிலின் ஏழு அதிசயங்கள், பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. சப்ஸ்கிரைப் செய்யுங்கள்.",
+      "quote": {
+        "text": "7 அதிசயங்கள்: முழு வீடியோ, லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_gopuram_golden.jpg"
+      }
+    }
+  ],
+  "format": "short"
+}

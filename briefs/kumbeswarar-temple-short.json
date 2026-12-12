@@ -1,0 +1,116 @@
+{
+  "slug": "kumbeswarar-temple-short",
+  "title": "கும்பகோணம் பெயர் ரகசியம் | ஆதி கும்பேஸ்வரர் கோயில் Shorts",
+  "description": "கும்பகோணம் ஆதி கும்பேஸ்வரர் கோயில் -- கும்பம் உடைந்த புராணக் கதை, ஊரின் பெயர் பிறந்த விதம், மகாமகத் தொடர்பு, 60 வினாடிகளில்.",
+  "source": "Adi Kumbeswarar Temple, Kumbakonam (Thanjavur district) -- general temple history and the traditional sthala purana (Brahma's pot of amrita and the seed of creation, broken by Shiva's arrow at the end of the pralaya) as commonly retold, e.g. Wikipedia 'Adi Kumbeswarar Temple' and Tamil Nadu HR&CE temple information. Legend is narrated as legend; condensed/paraphrased into Tamil for this channel.",
+  "format": "short",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-20%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "tags": [
+    "ஆதி கும்பேஸ்வரர்",
+    "கும்பகோணம்",
+    "Kumbakonam",
+    "Adi Kumbeswarar Temple",
+    "மகாமகம்",
+    "சிவன் கோயில்",
+    "தமிழ் ஆன்மீகம்",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Temple photos via Wikimedia Commons, licensed CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), cropped/resized with slow zoom:",
+    "Gopuram & tank -- Ssriram mt, https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_09.jpg",
+    "Temple tank view -- Ssriram mt, https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_01.jpg",
+    "Temple chariots -- Ssriram mt, https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_11.jpg",
+    "Gopuram from corridor -- Vinayaraj, https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(149).jpg",
+    "Pillared hall -- Vinayaraj, https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(151).jpg",
+    "Legend scenes (pot in water, Shiva & Devi) are AI-generated illustrative art (FLUX.1-dev), not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+    "text": "கும்பகோணம் பெயர் ரகசியம்!",
+    "kicker": "ஆதி கும்பேஸ்வரர்",
+    "bias_x": 0.5,
+    "bias_y": 0.1
+  },
+  "cues": [
+    {
+      "id": "c00",
+      "text": "கும்பகோணம் என்ற பெயர் எப்படி வந்தது தெரியுமா?",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_kumbeswarar_tank_view.jpg"
+      }
+    },
+    {
+      "id": "c01",
+      "text": "கும்பகோணம் ஆதி கும்பேஸ்வரர் கோயிலில், சிவபெருமான் அன்னை மங்களாம்பிகையுடன் அருள்பாலிக்கிறார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c02",
+      "text": "புராணப்படி, பிரளய காலத்தில், அமுதமும் படைப்பின் விதையும் நிறைந்த ஒரு கும்பம், வெள்ளத்தில் மிதந்து இங்கே வந்து சேர்ந்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_water_ripple.png",
+        "bias_x": 0.5,
+        "darken": 0.15
+      }
+    },
+    {
+      "id": "c03",
+      "text": "வேடன் வடிவில் வந்த சிவன், அம்பு எய்து கும்பத்தை உடைத்தார். அமுதம் கலந்த மண்ணில் லிங்கம் உருவானது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_shiva_devi_dialogue.png",
+        "bias_x": 0.8,
+        "darken": 0.15,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c04",
+      "text": "கும்பம் தங்கிய தலம், கும்பகோணம் ஆனது.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_two_pots_pond.png"
+      }
+    },
+    {
+      "id": "c05",
+      "text": "தேவாரப் பாடல் பெற்ற இந்தத் தலம், சோழர் காலத்துப் பெருமை கொண்டது. கிழக்கு ராஜகோபுரம் பதினொரு நிலைகளுடன் உயர்ந்து நிற்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "bias_y": 0.2,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c06",
+      "text": "பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை நடக்கும் மகாமகத் திருவிழாவுடனும், இந்தக் கோயில் நெருங்கிய தொடர்பு கொண்டது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_chariots.jpg",
+        "bias_x": 0.5,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c07",
+      "text": "கும்பகோணம் சென்றால், ஆதி கும்பேஸ்வரரை தரிசிக்க மறவாதீர்கள். மேலும் ஆன்மீகத் தலங்களுக்கு சேனலை பின்தொடருங்கள்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_kumbeswarar_pillared_hall.jpg"
+      }
+    }
+  ],
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source."
+}

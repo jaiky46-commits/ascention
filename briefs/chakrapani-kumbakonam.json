@@ -1,0 +1,2037 @@
+{
+  "slug": "chakrapani-kumbakonam",
+  "config": "config_doc.json",
+  "title": "கும்பகோணம் சக்கரபாணி: சூரியனின் ஒளி மங்கியது ஏன்? 8 கரங்கள், 3 கண்கள் | Chakrapani Temple Kumbakonam",
+  "description": "",
+  "start_bumper": false,
+  "mid_intro": {
+    "after_cue": "c031",
+    "src": "assets/brand/ascension_bumper.mp4"
+  },
+  "music_credit": "Original tanpura-style drone made for this channel.",
+  "source": "Chakrapani Temple (Kumbakonam) sthala puranam and temple tradition, as written in output/Ascention/chakrapani-kumbakonam/NARRATION.md; legend and tradition parts are labelled in the script.",
+  "tags": [
+    "Chakrapani Temple",
+    "Kumbakonam",
+    "Sudarshana Chakra",
+    "ascension the sacred journey"
+  ],
+  "photo_credits": [
+    "\"Chakrapani Temple, Kumbakonam\" by Rsmn, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AChakrapani_Temple%2C_Kumbakonam.JPG)",
+    "\"Kumbakonam Cauvery\" by Ssriram mt, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AKumbakonam_Cauvery.jpg)",
+    "\"Colourful Gopuram of Sri Sarangapani Temple\" by Sharvarism, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AColourful_Gopuram_of_Sri_Sarangapani_Temple.jpg)",
+    "\"Kumbeswarar temple 02\" by Ssriram mt, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AKumbeswarar_temple_02.jpg)",
+    "\"Kumbeswarar temple 03\" by Ssriram mt, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AKumbeswarar_temple_03.jpg)",
+    "\"Sarangapani Temple Kumbhakonam ttkcvrvb122k23iph (93)\" by Vinayaraj, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3ASarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_%2893%29.jpg)",
+    "\"Kumbakonam ramasamykovil17\" by பா.ஜம்புலிங்கம், CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AKumbakonam_ramasamykovil17.jpg)",
+    "\"Sarangapani temple, Kumbakonam\" by Rsmn, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3ASarangapani_temple%2C_Kumbakonam.JPG)",
+    "\"Masimagam2\" by Ssriram mt, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AMasimagam2.jpg)",
+    "\"Mahamaham Tank\" by Shanze1, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AMahamaham_Tank.jpg)",
+    "\"Kumbakonam ramasamykovil12\" by பா.ஜம்புலிங்கம், CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File%3AKumbakonam_ramasamykovil12.jpg)"
+  ],
+  "image_policy": "reduced image set chosen by the user: 15 Flow stills + 11 Commons photos for 48 slots; every slot is a distinct crop",
+  "thumbnail": {
+    "image": "output/Ascention/chakrapani-kumbakonam/flow/ck_01.jpg",
+    "zones": {
+      "top": "சூரியனை மிஞ்சிய ஒளி?!",
+      "center": "சக்கரபாணி",
+      "bottom": "கும்பகோணத்தின் மர்மம்"
+    },
+    "bias_x": 0.5,
+    "bias_y": 0.38
+  },
+  "cues": [
+    {
+      "id": "c000",
+      "text": "இந்த உலகத்தையே ஒளியால் நிரப்பும் சக்தி யாருக்கு இருக்கிறது?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c000.mp4",
+        "darken": 0.0,
+        "v": "e331dcea1d"
+      },
+      "en": "Who has the power to fill this entire world with light?"
+    },
+    {
+      "id": "c001",
+      "text": "சூரியனுக்கு!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c001.mp4",
+        "darken": 0.0,
+        "v": "e68ceaacc3"
+      },
+      "en": "The Sun!"
+    },
+    {
+      "id": "c002",
+      "text": "ஆனால், அந்தச் சூரியனின் ஒளியையே மங்கச் செய்யக்கூடிய ஒரு தெய்வீக சக்தி இருந்தால்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c002.mp4",
+        "darken": 0.0,
+        "v": "7e13f7253e"
+      },
+      "en": "But what if there were a divine power that could dim even the Sun's light?"
+    },
+    {
+      "id": "c003",
+      "text": "அந்த சக்தி ஒரு அரசனிடமோ, அசுரனிடமோ, வேறு எந்தத் தெய்வத்திடமோ இல்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c003.mp4",
+        "darken": 0.0,
+        "v": "759189637c"
+      },
+      "en": "That power is not with a king, nor with an asura, nor with any other god."
+    },
+    {
+      "id": "c004",
+      "text": "மகாவிஷ்ணுவின் கரத்தில் சுழன்றுகொண்டிருக்கும் சுதர்சன சக்கரத்திடம்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c004.mp4",
+        "darken": 0.0,
+        "v": "6c4f7a7e86"
+      },
+      "en": "It is with the Sudarshana Chakra, spinning in the hand of Lord Vishnu!"
+    },
+    {
+      "id": "c005",
+      "text": "பாதாள உலகத்திற்குள் சென்று ஓர் அசுரனை அழித்துவிட்டு, காவிரி நதியின் வழியாக வெளிப்பட்டதாகக் கூறப்படும் ஒரு தெய்வீக ஆயுதம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c005.mp4",
+        "darken": 0.0,
+        "v": "672ccfed25"
+      },
+      "en": "A divine weapon said to have gone into the underworld, destroyed an asura, and emerged through the river Kaveri."
+    },
+    {
+      "id": "c006",
+      "text": "அதன் ஒளியைக் கண்டு வியந்த படைப்புக் கடவுள் பிரம்மா!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c006.mp4",
+        "darken": 0.0,
+        "v": "ad9bb65268"
+      },
+      "en": "Brahma, the creator, was amazed when he saw its light!"
+    },
+    {
+      "id": "c007",
+      "text": "அந்த ஒளியின் முன்னால் தன்னுடைய பிரகாசமே மங்கியதாக உணர்ந்த சூரிய பகவான்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c007.mp4",
+        "darken": 0.0,
+        "v": "632989a348"
+      },
+      "en": "And Surya, the Sun God, felt that his own radiance had dimmed before that light!"
+    },
+    {
+      "id": "c008",
+      "text": "இந்த இரண்டு புராண நிகழ்வுகளுடனும் தொடர்புடைய ஒரு தனித்துவமான திருக்கோயில் கும்பகோணத்தில் இருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c008.mp4",
+        "darken": 0.0,
+        "v": "e0e76ac31d"
+      },
+      "en": "A unique temple connected with both of these legends stands in Kumbakonam."
+    },
+    {
+      "id": "c009",
+      "text": "இன்னும் ஆச்சரியமான விஷயம் என்ன தெரியுமா?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c009.mp4",
+        "darken": 0.0,
+        "v": "f4971f09b1"
+      },
+      "en": "And do you know what is even more astonishing?"
+    },
+    {
+      "id": "c010",
+      "text": "இங்கே காட்சியளிக்கும் பெருமாளுக்கு எட்டு கரங்கள் இருக்கின்றன. நெற்றியில் மூன்றாவது கண்ணும் இருக்கிறது!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c010.mp4",
+        "darken": 0.0,
+        "v": "cc79f12481"
+      },
+      "en": "The Perumal who appears here has eight arms. And a third eye on his forehead!"
+    },
+    {
+      "id": "c011",
+      "text": "அப்படியென்றால், சக்கரபாணிப் பெருமாளின் இந்த அபூர்வத் திருக்கோலத்திற்குப் பின்னால் இருக்கும் கதை என்ன?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c011.mp4",
+        "darken": 0.0,
+        "v": "d007d8af21"
+      },
+      "en": "So what is the story behind this rare form of Chakrapani Perumal?"
+    },
+    {
+      "id": "c012",
+      "text": "வாருங்கள்... அந்த மர்மத்தைத் தெரிந்துகொள்ள, முதலில் அந்தத் தெய்வீக ஆயுதத்தின் மகிமையைப் புரிந்துகொள்வோம்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c012.mp4",
+        "darken": 0.0,
+        "v": "2349ddb502"
+      },
+      "en": "Come... to learn that mystery, let us first understand the glory of that divine weapon."
+    },
+    {
+      "id": "c013",
+      "text": "மகாவிஷ்ணுவின் நான்கு கரங்களில் சங்கு, சக்கரம், கதை, தாமரை ஆகியவை இடம்பெறுவதை நாம் பல திருவுருவங்களில் பார்த்திருப்போம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c013.mp4",
+        "darken": 0.0,
+        "v": "fd60e30adb"
+      },
+      "en": "In many sacred images, we have seen the four arms of Lord Vishnu holding the conch, the discus, the mace and the lotus."
+    },
+    {
+      "id": "c014",
+      "text": "அவற்றில் சக்கரம் என்பது வெறும் போர்க்கருவி அல்ல.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c014.mp4",
+        "darken": 0.0,
+        "v": "d8498e64f6"
+      },
+      "en": "Among them, the discus is not merely a weapon of war."
+    },
+    {
+      "id": "c015",
+      "text": "அது சுதர்சன சக்கரம்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c015.mp4",
+        "darken": 0.0,
+        "v": "422cc23fb2"
+      },
+      "en": "It is the Sudarshana Chakra!"
+    },
+    {
+      "id": "c016",
+      "text": "ஒரு வட்ட வடிவிலான தெய்வீக ஆயுதம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c016.mp4",
+        "darken": 0.0,
+        "v": "3b2df17062"
+      },
+      "en": "A divine weapon of circular form."
+    },
+    {
+      "id": "c017",
+      "text": "அதன் விளிம்புகள் கூர்மையானவை. அதன் மையம் உறுதியானது. அதன் சுழற்சி வேகத்தையும் ஒளியையும் கற்பனை செய்து பாருங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c017.mp4",
+        "darken": 0.0,
+        "v": "241c02c94b"
+      },
+      "en": "Its edges are sharp. Its centre is firm. Imagine the speed of its spin, and its light."
+    },
+    {
+      "id": "c018",
+      "text": "ஒரு கணத்தில் புறப்பட்டு, தீய சக்திகளை அழித்து, தனது கடமையை நிறைவேற்றிவிட்டு மீண்டும் இறைவனிடமே திரும்பும் ஆயுதமாகப் பல புராணங்கள் இதை வர்ணிக்கின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c018.mp4",
+        "darken": 0.0,
+        "v": "610524f39b"
+      },
+      "en": "Many Puranas describe it as a weapon that leaves in an instant, destroys evil forces, completes its duty, and returns to the Lord himself."
+    },
+    {
+      "id": "c019",
+      "text": "சுதர்சன சக்கரத்தின் மகிமையைப் புரிந்துகொள்ள, அதை வெறும் ஆயுதமாகப் பார்க்கக் கூடாது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c019.mp4",
+        "darken": 0.0,
+        "v": "383a544705"
+      },
+      "en": "To understand the glory of the Sudarshana Chakra, we should not see it as a mere weapon."
+    },
+    {
+      "id": "c020",
+      "text": "வைணவ மரபில், அது மகாவிஷ்ணுவின் தெய்வீக ஆற்றலின் வெளிப்பாடாகவும், தர்மத்தை நிலைநாட்டும் சக்தியின் அடையாளமாகவும் கருதப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c020.mp4",
+        "darken": 0.0,
+        "v": "946e45db34"
+      },
+      "en": "In the Vaishnava tradition, it is regarded as the expression of Lord Vishnu's divine power and as a symbol of the force that upholds dharma."
+    },
+    {
+      "id": "c021",
+      "text": "இங்கே ஒரு முக்கியமான விஷயம் இருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c021.mp4",
+        "darken": 0.0,
+        "v": "a0de6c297b"
+      },
+      "en": "There is one important point here."
+    },
+    {
+      "id": "c022",
+      "text": "'சுதர்சனம்' என்ற பெயர் மங்களகரமான தரிசனம் அல்லது சிறப்பான பார்வை என்ற பொருள்களுடன் தொடர்புபடுத்தப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c022.mp4",
+        "darken": 0.0,
+        "v": "3c5176cf71"
+      },
+      "en": "The name 'Sudarshanam' is associated with meanings such as auspicious sight, or excellent vision."
+    },
+    {
+      "id": "c023",
+      "text": "இந்தச் சக்கரம் தெய்வீக வடிவில் வழிபடப்படும்போது, சக்கரத்தாழ்வார் என்று போற்றப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c023.mp4",
+        "darken": 0.0,
+        "v": "b96b23ea7b"
+      },
+      "en": "When this discus is worshipped in divine form, it is revered as Chakkarattalvar."
+    },
+    {
+      "id": "c024",
+      "text": "அப்படியானால், சக்கரம் என்பது அழிப்பதற்கான சக்தி மட்டும்தானா?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c024.mp4",
+        "darken": 0.0,
+        "v": "9fff9fdef0"
+      },
+      "en": "So, is the discus only a power of destruction?"
+    },
+    {
+      "id": "c025",
+      "text": "இல்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c025.mp4",
+        "darken": 0.0,
+        "v": "ebcad34bb7"
+      },
+      "en": "No."
+    },
+    {
+      "id": "c026",
+      "text": "தர்மத்தைக் காப்பது, தீமையை அகற்றுவது, உலகத்தின் ஒழுங்கைப் பாதுகாப்பது போன்ற கருத்துகளுடனும் இது இணைக்கப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c026.mp4",
+        "darken": 0.0,
+        "v": "b28f15fdcb"
+      },
+      "en": "It is also linked with ideas such as protecting dharma, removing evil, and safeguarding the order of the world."
+    },
+    {
+      "id": "c027",
+      "text": "ஆனால், கும்பகோணத்தில் இந்தத் தெய்வீகச் சக்கரத்தைப் பற்றிய புராணம் ஒரு புதிய திருப்பத்தைப் பெறுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c027.mp4",
+        "darken": 0.0,
+        "v": "2c5d70800f"
+      },
+      "en": "But in Kumbakonam, the legend of this divine discus takes a new turn."
+    },
+    {
+      "id": "c028",
+      "text": "ஏனென்றால், இந்தக் கதையில் சக்கரம் வானில் மட்டும் சுழலவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c028.mp4",
+        "darken": 0.0,
+        "v": "57e5dde516"
+      },
+      "en": "Because in this story, the discus does not spin only in the sky."
+    },
+    {
+      "id": "c029",
+      "text": "அது பாதாள உலகத்திற்குள் செல்கிறது!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c029.mp4",
+        "darken": 0.0,
+        "v": "6b73cccc81"
+      },
+      "en": "It goes into the underworld!"
+    },
+    {
+      "id": "c030",
+      "text": "அங்கிருந்து காவிரியின் வழியாக வெளிப்படுகிறது!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c030.mp4",
+        "darken": 0.0,
+        "v": "772215b139"
+      },
+      "en": "And from there it emerges through the Kaveri!"
+    },
+    {
+      "id": "c031",
+      "text": "அந்த நிகழ்வு எப்படித் தொடங்கியது?",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c031.mp4",
+        "darken": 0.0,
+        "v": "cd2e517f2f"
+      },
+      "en": "How did that event begin?"
+    },
+    {
+      "id": "c032",
+      "text": "இந்தத் தலத்தின் புராண மரபின்படி, ஜலந்தாசுரன் என்ற அசுரன் தேவர்களுக்கும் முனிவர்களுக்கும் துன்பம் அளித்ததாகக் கூறப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c032.mp4",
+        "darken": 0.0,
+        "v": "626df46e5e"
+      },
+      "en": "According to the sacred tradition of this place, an asura named Jalandhara is said to have tormented the devas and the sages."
+    },
+    {
+      "id": "c033",
+      "text": "அந்தத் தீய சக்தியை அடக்க வேண்டிய சூழல் உருவானது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c033.mp4",
+        "darken": 0.0,
+        "v": "edeb6a3574"
+      },
+      "en": "A situation arose in which that evil force had to be subdued."
+    },
+    {
+      "id": "c034",
+      "text": "அப்போது மகாவிஷ்ணு தனது தெய்வீக ஆயுதமான சுதர்சன சக்கரத்தை ஏவினார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c034.mp4",
+        "darken": 0.0,
+        "v": "9d594d87e5"
+      },
+      "en": "Then Lord Vishnu launched his divine weapon, the Sudarshana Chakra."
+    },
+    {
+      "id": "c035",
+      "text": "கற்பனை செய்து பாருங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c035.mp4",
+        "darken": 0.0,
+        "v": "72887f0cbc"
+      },
+      "en": "Just imagine."
+    },
+    {
+      "id": "c036",
+      "text": "அமைதியாக இருந்த பிரபஞ்சத்தில், ஒளியால் ஆன ஒரு சக்கரம் புறப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c036.mp4",
+        "darken": 0.0,
+        "v": "10fb5663ea"
+      },
+      "en": "In a calm universe, a wheel made of light sets out."
+    },
+    {
+      "id": "c037",
+      "text": "அது நிலத்தை நோக்கிச் செல்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c037.mp4",
+        "darken": 0.0,
+        "v": "c70f30a2b7"
+      },
+      "en": "It heads towards the land."
+    },
+    {
+      "id": "c038",
+      "text": "பூமியின் ஆழத்திற்குள் நுழைந்து, பாதாள உலகத்தை அடைகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c038.mp4",
+        "darken": 0.0,
+        "v": "72cae0aac1"
+      },
+      "en": "It enters the depths of the earth and reaches the underworld."
+    },
+    {
+      "id": "c039",
+      "text": "அங்கே ஜலந்தாசுரனை அழித்து, தனது கடமையை நிறைவேற்றியதாக இந்தத் தலபுராணம் கூறுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c039.mp4",
+        "darken": 0.0,
+        "v": "c9ede53cbb"
+      },
+      "en": "There it destroyed Jalandhara and fulfilled its duty, says this sthala puranam."
+    },
+    {
+      "id": "c040",
+      "text": "ஆனால், கதையின் முக்கியமான பகுதி இதற்குப் பிறகுதான் தொடங்குகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c040.mp4",
+        "darken": 0.0,
+        "v": "54d4804b7b"
+      },
+      "en": "But the most important part of the story begins only after this."
+    },
+    {
+      "id": "c041",
+      "text": "சுதர்சன சக்கரம் திரும்பி வருகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c041.mp4",
+        "darken": 0.0,
+        "v": "367ba71582"
+      },
+      "en": "The Sudarshana Chakra comes back."
+    },
+    {
+      "id": "c042",
+      "text": "அது வெளிப்பட்ட இடம் சாதாரணமானதல்ல.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c042.mp4",
+        "darken": 0.0,
+        "v": "b63ee657b6"
+      },
+      "en": "The place where it emerged is no ordinary place."
+    },
+    {
+      "id": "c043",
+      "text": "காவிரி நதி!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c043.mp4",
+        "darken": 0.0,
+        "v": "ba3c655e3f"
+      },
+      "en": "The river Kaveri!"
+    },
+    {
+      "id": "c044",
+      "text": "தமிழகத்தின் பண்பாட்டிலும் ஆன்மிக மரபிலும் காவிரிக்கு மிக முக்கியமான இடம் உண்டு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c044.mp4",
+        "darken": 0.0,
+        "v": "423408425b"
+      },
+      "en": "In the culture and spiritual tradition of Tamil Nadu, the Kaveri holds a very important place."
+    },
+    {
+      "id": "c045",
+      "text": "அதன் கரைகளில் எண்ணற்ற கோயில்கள் எழுந்துள்ளன. பல தலைமுறைகளாக மக்கள் அதில் நீராடி, வழிபட்டு, தங்களுடைய வாழ்க்கையுடன் அந்த நதியை இணைத்துள்ளனர்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c045.mp4",
+        "darken": 0.0,
+        "v": "b8092b172d"
+      },
+      "en": "Countless temples have risen on its banks. For generations, people have bathed in it, worshipped, and bound their lives to that river."
+    },
+    {
+      "id": "c046",
+      "text": "அப்படிப்பட்ட காவிரியின் வழியாக ஒரு தெய்வீக ஆயுதம் வெளிப்படுகிறது என்றால், அந்தக் காட்சி எவ்வளவு பிரம்மாண்டமாக இருந்திருக்கும்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c046.mp4",
+        "darken": 0.0,
+        "v": "7e467a15d7"
+      },
+      "en": "If a divine weapon emerges through such a Kaveri, how magnificent that sight must have been!"
+    },
+    {
+      "id": "c047",
+      "text": "இந்தப் புராணத்தின்படி, அந்த நேரத்தில் பிரம்மா அங்கு இருந்ததாகக் கூறப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c047.mp4",
+        "darken": 0.0,
+        "v": "b9617f59ce"
+      },
+      "en": "According to this legend, Brahma is said to have been present there at that time."
+    },
+    {
+      "id": "c048",
+      "text": "படைப்புக் கடவுளான அவர், தெய்வீகச் சக்கரத்தின் மகிமையைக் கண்டு வியந்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c048.mp4",
+        "darken": 0.0,
+        "v": "cdeccf329a"
+      },
+      "en": "The creator god was amazed when he saw the glory of the divine discus."
+    },
+    {
+      "id": "c049",
+      "text": "அதன் ஒளியையும் ஆற்றலையும் உணர்ந்த பிரம்மா, அந்த இடத்தில் சுதர்சனரின் திருவுருவத்தை நிறுவியதாகத் தலபுராணம் கூறுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c049.mp4",
+        "darken": 0.0,
+        "v": "fc822948fc"
+      },
+      "en": "Realising its light and power, Brahma is said, in the sthala puranam, to have installed the sacred form of Sudarshana at that place."
+    },
+    {
+      "id": "c050",
+      "text": "இதுதான் சக்கரபாணித் திருக்கோயிலின் முக்கியமான தலபுராணங்களில் ஒன்று.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c050.mp4",
+        "darken": 0.0,
+        "v": "3a6cd0719e"
+      },
+      "en": "This is one of the principal sthala puranas of the Chakrapani temple."
+    },
+    {
+      "id": "c051",
+      "text": "ஆனால், இந்தக் கதையில் நம்மை இன்னும் ஆச்சரியப்படுத்தும் ஒரு விஷயம் இருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c051.mp4",
+        "darken": 0.0,
+        "v": "cb871b48bf"
+      },
+      "en": "But there is something in this story that surprises us even more."
+    },
+    {
+      "id": "c052",
+      "text": "சுதர்சன சக்கரம் ஓர் அசுரனை அழித்த ஆயுதம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c052.mp4",
+        "darken": 0.0,
+        "v": "cb11408bf5"
+      },
+      "en": "The Sudarshana Chakra, the weapon that destroyed an asura."
+    },
+    {
+      "id": "c053",
+      "text": "பிரம்மாவால் வியந்து போற்றப்பட்ட தெய்வீக வடிவம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c053.mp4",
+        "darken": 0.0,
+        "v": "601a09bc32"
+      },
+      "en": "A divine form revered in wonder by Brahma."
+    },
+    {
+      "id": "c054",
+      "text": "ஆனால், அதன் மகிமையை உணர்ந்த மற்றொரு தெய்வம் யார் தெரியுமா?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c054.mp4",
+        "darken": 0.0,
+        "v": "a428ff8219"
+      },
+      "en": "But do you know which other god realised its glory?"
+    },
+    {
+      "id": "c055",
+      "text": "உலகத்திற்கே ஒளி வழங்கும் சூரிய பகவான்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c055.mp4",
+        "darken": 0.0,
+        "v": "27b91fe6cd"
+      },
+      "en": "Surya Bhagavan, who gives light to the whole world!"
+    },
+    {
+      "id": "c056",
+      "text": "அந்தச் சூரியனுக்கும் சுதர்சன சக்கரத்திற்கும் இடையே என்ன நிகழ்ந்தது?",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c056.mp4",
+        "darken": 0.0,
+        "v": "e3457b5bbe"
+      },
+      "en": "What happened between the Sun and the Sudarshana Chakra?"
+    },
+    {
+      "id": "c057",
+      "text": "சூரியன் என்றாலே நமக்கு நினைவுக்கு வருவது ஒளி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c057.mp4",
+        "darken": 0.0,
+        "v": "afa7686945"
+      },
+      "en": "When we think of the Sun, what comes to mind is light."
+    },
+    {
+      "id": "c058",
+      "text": "இருளை அகற்றும் ஒளி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c058.mp4",
+        "darken": 0.0,
+        "v": "6c57e05cb4"
+      },
+      "en": "Light that removes darkness."
+    },
+    {
+      "id": "c059",
+      "text": "உலகிற்கு வெப்பம் வழங்கும் ஒளி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c059.mp4",
+        "darken": 0.0,
+        "v": "f5de7cc3f8"
+      },
+      "en": "Light that gives the world warmth."
+    },
+    {
+      "id": "c060",
+      "text": "பகலையும் இரவையும் உணர்த்தும் ஒளி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c060.mp4",
+        "darken": 0.0,
+        "v": "1d57511857"
+      },
+      "en": "Light that marks day and night."
+    },
+    {
+      "id": "c061",
+      "text": "அப்படிப்பட்ட சூரிய பகவானின் பிரகாசமே மங்கிவிட்டதாக இந்தத் தலத்தின் புராணம் கூறுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c061.mp4",
+        "darken": 0.0,
+        "v": "e15f077375"
+      },
+      "en": "The legend of this place says that the brilliance of such a Sun God dimmed."
+    },
+    {
+      "id": "c062",
+      "text": "சுதர்சன சக்கரத்தின் தெய்வீக ஒளி அளப்பரியதாக இருந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c062.mp4",
+        "darken": 0.0,
+        "v": "f1712299da"
+      },
+      "en": "The divine light of the Sudarshana Chakra was immeasurable."
+    },
+    {
+      "id": "c063",
+      "text": "அந்த ஒளிக்கு முன்னால் சூரியனுடைய பிரகாசம் குறைந்ததாகக் கூறப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c063.mp4",
+        "darken": 0.0,
+        "v": "0f39215184"
+      },
+      "en": "Before that light, the Sun's brightness is said to have lessened."
+    },
+    {
+      "id": "c064",
+      "text": "இதை ஒரு சாதாரணப் போட்டியாக நினைத்துவிட வேண்டாம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c064.mp4",
+        "darken": 0.0,
+        "v": "dad20d5a1c"
+      },
+      "en": "Please do not think of this as an ordinary contest."
+    },
+    {
+      "id": "c065",
+      "text": "இந்தக் கதையின் மையத்தில் ஒரு முக்கியமான உணர்வு இருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c065.mp4",
+        "darken": 0.0,
+        "v": "ec7b29ceda"
+      },
+      "en": "At the heart of this story lies an important feeling."
+    },
+    {
+      "id": "c066",
+      "text": "சூரிய பகவான் தனது ஒளியால் உலகையே பிரகாசிக்கச் செய்பவர்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c066.mp4",
+        "darken": 0.0,
+        "v": "2f7a8423b6"
+      },
+      "en": "Surya Bhagavan is the one who makes the whole world shine with his light."
+    },
+    {
+      "id": "c067",
+      "text": "ஆனால், சுதர்சனத்தின் மகிமையை உணர்ந்தபோது, தனது ஆற்றலின் எல்லையை அவர் புரிந்துகொண்டதாகப் புராணம் எடுத்துரைக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c067.mp4",
+        "darken": 0.0,
+        "v": "e9b1b6634d"
+      },
+      "en": "But when he realised the glory of Sudarshana, he understood the limit of his own power, the Purana relates."
+    },
+    {
+      "id": "c068",
+      "text": "அதன்பிறகு சூரிய பகவான் சுதர்சனரை வழிபட்டதாகக் கூறப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c068.mp4",
+        "darken": 0.0,
+        "v": "3421a99db4"
+      },
+      "en": "After that, Surya Bhagavan is said to have worshipped Sudarshana."
+    },
+    {
+      "id": "c069",
+      "text": "அந்தப் பக்தியில் மகிழ்ந்த சுதர்சனர், சூரிய பகவானுக்குத் தனது ஒளியையும் ஆற்றலையும் மீட்டளித்ததாகத் தலபுராணம் கூறுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c069.mp4",
+        "darken": 0.0,
+        "v": "18861b5048"
+      },
+      "en": "Pleased by that devotion, Sudarshana restored his light and power to Surya Bhagavan, says the sthala puranam."
+    },
+    {
+      "id": "c070",
+      "text": "இதில்தான் இந்தக் கதையின் அழகே இருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c070.mp4",
+        "darken": 0.0,
+        "v": "4e4c15ccc0"
+      },
+      "en": "This is where the beauty of the story lies."
+    },
+    {
+      "id": "c071",
+      "text": "சுதர்சனம் சூரியனின் ஒளியை மங்கச் செய்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c071.mp4",
+        "darken": 0.0,
+        "v": "ee9033ccf3"
+      },
+      "en": "Sudarshana dimmed the Sun's light."
+    },
+    {
+      "id": "c072",
+      "text": "ஆனால், அவரை நிரந்தரமாக இருளில் ஆழ்த்தவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c072.mp4",
+        "darken": 0.0,
+        "v": "9414869e54"
+      },
+      "en": "But he did not plunge him into darkness for ever."
+    },
+    {
+      "id": "c073",
+      "text": "மாறாக, அவரது பக்தியை ஏற்று, அவருடைய பிரகாசத்தை மீட்டளித்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c073.mp4",
+        "darken": 0.0,
+        "v": "f562a53e83"
+      },
+      "en": "Instead, he accepted his devotion and restored his radiance."
+    },
+    {
+      "id": "c074",
+      "text": "இதனைப் பக்தர்கள் தெய்வீக அருள், பணிவு, சரணாகதி ஆகியவற்றின் அடையாளமாகப் புரிந்துகொள்கிறார்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c074.mp4",
+        "darken": 0.0,
+        "v": "eb20655f8d"
+      },
+      "en": "Devotees understand this as a symbol of divine grace, humility and surrender."
+    },
+    {
+      "id": "c075",
+      "text": "சூரிய பகவான் வழிபட்ட இந்தத் தெய்வம், மகாவிஷ்ணுவின் சக்கரத்துடன் தொடர்புடையதால், சக்கரபாணி என்ற திருநாமத்துடன் போற்றப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c075.mp4",
+        "darken": 0.0,
+        "v": "1f7b073833"
+      },
+      "en": "Because the Sun God worshipped this deity, who is linked with Lord Vishnu's discus, he is revered by the sacred name Chakrapani."
+    },
+    {
+      "id": "c076",
+      "text": "சக்கரத்தைத் தனது கரத்தில் கொண்டவர் என்பதே இந்தப் பெயரின் அடிப்படைப் பொருள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c076.mp4",
+        "darken": 0.0,
+        "v": "9dae467f99"
+      },
+      "en": "The basic meaning of this name is \"the one who holds the discus in his hand\"."
+    },
+    {
+      "id": "c077",
+      "text": "சூரியனின் மற்றொரு பெயர் பாஸ்கரன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c077.mp4",
+        "darken": 0.0,
+        "v": "a5b700fd8d"
+      },
+      "en": "Another name of the Sun is Bhaskaran."
+    },
+    {
+      "id": "c078",
+      "text": "இந்தப் புராண மரபில், சூரிய பகவானின் விருப்பத்துடன் இந்தப் பகுதி பாஸ்கர க்ஷேத்திரம் என்ற பெயராலும் தொடர்புபடுத்தப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c078.mp4",
+        "darken": 0.0,
+        "v": "a4b99d2652"
+      },
+      "en": "In this Puranic tradition, at the Sun God's wish, this region is also associated with the name Bhaskara Kshetram."
+    },
+    {
+      "id": "c079",
+      "text": "இந்த நிகழ்வு மாசி மகத்துடன் தொடர்புடையதாகவும் உள்ளூர் வைணவ மரபு எடுத்துரைக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c079.mp4",
+        "darken": 0.0,
+        "v": "44401ebf24"
+      },
+      "en": "The local Vaishnava tradition also relates that this event is connected with Masi Magam."
+    },
+    {
+      "id": "c080",
+      "text": "ஆனால், இங்கே இன்னொரு கேள்வி எழுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c080.mp4",
+        "darken": 0.0,
+        "v": "b5eca370c2"
+      },
+      "en": "But here another question arises."
+    },
+    {
+      "id": "c081",
+      "text": "சூரியனின் ஒளியை மிஞ்சிய அந்தத் தெய்வீக சக்தி, இன்று கோயிலுக்குள் எப்படிக் காட்சியளிக்கிறது?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c081.mp4",
+        "darken": 0.0,
+        "v": "ff17207467"
+      },
+      "en": "How does that divine power, which surpassed the Sun's light, appear inside the temple today?"
+    },
+    {
+      "id": "c082",
+      "text": "அதற்கான பதில், சக்கரபாணிப் பெருமாளின் திருக்கோலத்தில் இருக்கிறது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c082.mp4",
+        "darken": 0.0,
+        "v": "91c5f3a5d9"
+      },
+      "en": "The answer lies in the form of Chakrapani Perumal."
+    },
+    {
+      "id": "c083",
+      "text": "கும்பகோணம் சக்கரபாணித் திருக்கோயிலின் மிக முக்கியமான சிறப்புகளில் ஒன்று, இங்கே காட்சியளிக்கும் பெருமாளின் அபூர்வமான திருக்கோலம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c083.mp4",
+        "darken": 0.0,
+        "v": "6dbe0fa274"
+      },
+      "en": "One of the most important distinctions of the Kumbakonam Chakrapani temple is the rare form in which the Perumal appears here."
+    },
+    {
+      "id": "c084",
+      "text": "எட்டு கரங்கள்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c084.mp4",
+        "darken": 0.0,
+        "v": "0a90e5f435"
+      },
+      "en": "Eight arms!"
+    },
+    {
+      "id": "c085",
+      "text": "ஒவ்வொரு கரத்திலும் தெய்வீக ஆயுதங்கள்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c085.mp4",
+        "darken": 0.0,
+        "v": "7f19361240"
+      },
+      "en": "Divine weapons in every hand!"
+    },
+    {
+      "id": "c086",
+      "text": "நெற்றியில் மூன்றாவது கண்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c086.mp4",
+        "darken": 0.0,
+        "v": "1ac051f7c4"
+      },
+      "en": "A third eye on the forehead!"
+    },
+    {
+      "id": "c087",
+      "text": "இந்த வடிவம், வழக்கமாக நாம் பார்க்கும் நான்கு கரங்களைக் கொண்ட மகாவிஷ்ணுவின் திருக்கோலத்திலிருந்து வேறுபட்டது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c087.mp4",
+        "darken": 0.0,
+        "v": "8ad1a42569"
+      },
+      "en": "This form differs from the usual four-armed form of Lord Vishnu that we see."
+    },
+    {
+      "id": "c088",
+      "text": "இங்கே சக்கரத்தின் தெய்வீக ஆற்றல் மிகவும் வலுவாக முன்னிலைப்படுத்தப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c088.mp4",
+        "darken": 0.0,
+        "v": "7f8c3f0c81"
+      },
+      "en": "Here the divine power of the discus is brought very strongly to the fore."
+    },
+    {
+      "id": "c089",
+      "text": "சக்கரபாணி என்பது வெறும் ஒரு ஆயுதத்தின் பெயரை நினைவூட்டும் திருநாமம் மட்டுமல்ல.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c089.mp4",
+        "darken": 0.0,
+        "v": "0de9b741a2"
+      },
+      "en": "Chakrapani is not merely a name that recalls the name of a weapon."
+    },
+    {
+      "id": "c090",
+      "text": "இந்தத் திருக்கோயிலில் அது ஒரு தனித்துவமான தெய்வீக வடிவத்தின் அடையாளமாக விளங்குகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c090.mp4",
+        "darken": 0.0,
+        "v": "b43f5a6141"
+      },
+      "en": "In this temple, it stands as the mark of a unique divine form."
+    },
+    {
+      "id": "c091",
+      "text": "எட்டு கரங்கள், பல ஆயுதங்கள், மூன்றாவது கண் ஆகியவை இந்த வடிவத்திற்கு ஒரு தனிச்சிறப்பை அளிக்கின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c091.mp4",
+        "darken": 0.0,
+        "v": "e8fdbd277c"
+      },
+      "en": "Eight arms, many weapons and the third eye give this form its special distinction."
+    },
+    {
+      "id": "c092",
+      "text": "இவற்றைப் பார்க்கும்போது, சுதர்சன சக்கரத்தைப் பற்றிய புராணம் நமக்கு மீண்டும் நினைவுக்கு வருகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c092.mp4",
+        "darken": 0.0,
+        "v": "39aa8c6c69"
+      },
+      "en": "Seeing them, the legend of the Sudarshana Chakra comes back to our minds."
+    },
+    {
+      "id": "c093",
+      "text": "தீய சக்திகளை அழிக்கும் ஆற்றல்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c093.mp4",
+        "darken": 0.0,
+        "v": "ffe816bbd5"
+      },
+      "en": "The power to destroy evil forces."
+    },
+    {
+      "id": "c094",
+      "text": "தர்மத்தைக் காக்கும் ஆற்றல்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c094.mp4",
+        "darken": 0.0,
+        "v": "6e5e65fa2a"
+      },
+      "en": "The power to protect dharma."
+    },
+    {
+      "id": "c095",
+      "text": "தெய்வீக சக்தியின் மகிமை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c095.mp4",
+        "darken": 0.0,
+        "v": "d63c83cd3c"
+      },
+      "en": "The glory of divine power."
+    },
+    {
+      "id": "c096",
+      "text": "இவை அனைத்தையும் ஒரே திருக்கோலத்தில் உணர்த்தும் வகையில் பக்தர்கள் இந்த வடிவத்தைப் போற்றுகின்றனர்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c096.mp4",
+        "darken": 0.0,
+        "v": "2e4b858b60"
+      },
+      "en": "Devotees revere this form as expressing all of this in a single sacred form."
+    },
+    {
+      "id": "c097",
+      "text": "ஆனால், எட்டு கரங்களைப் போலவே பலருடைய கவனத்தையும் ஈர்க்கும் இன்னொரு அம்சம் இருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c097.mp4",
+        "darken": 0.0,
+        "v": "2d0a2dd7d1"
+      },
+      "en": "But there is another feature, like the eight arms, that draws many people's attention."
+    },
+    {
+      "id": "c098",
+      "text": "அது நெற்றியில் காணப்படும் மூன்றாவது கண்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c098.mp4",
+        "darken": 0.0,
+        "v": "58bf541bbd"
+      },
+      "en": "It is the third eye seen on the forehead!"
+    },
+    {
+      "id": "c099",
+      "text": "விஷ்ணுவின் திருக்கோலத்தில் மூன்றாவது கண் ஏன்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c099.mp4",
+        "darken": 0.0,
+        "v": "0d4241c968"
+      },
+      "en": "Why a third eye in the form of Vishnu?"
+    },
+    {
+      "id": "c100",
+      "text": "அந்தக் கேள்விக்குப் பின்னால் இந்தத் தலத்தின் தனித்துவமான ஆன்மிக அடையாளம் இருக்கிறது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c100.mp4",
+        "darken": 0.0,
+        "v": "08e15b1efc"
+      },
+      "en": "Behind that question lies this place's unique spiritual identity."
+    },
+    {
+      "id": "c101",
+      "text": "இந்து சமயத்தில் மூன்றாவது கண் என்றாலே பலருக்கு முதலில் நினைவுக்கு வருபவர் சிவபெருமான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c101.mp4",
+        "darken": 0.0,
+        "v": "27b3f30ab4"
+      },
+      "en": "In Hinduism, when people think of the third eye, many first think of Lord Shiva."
+    },
+    {
+      "id": "c102",
+      "text": "ஆனால், கும்பகோணம் சக்கரபாணிப் பெருமாளின் நெற்றியிலும் மூன்றாவது கண் இருப்பதாக இந்தத் தலத்தின் திருவுருவ வர்ணனைகள் குறிப்பிடுகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c102.mp4",
+        "darken": 0.0,
+        "v": "48b331220e"
+      },
+      "en": "But the descriptions of the sacred form at this place mention that Chakrapani Perumal of Kumbakonam also has a third eye on his forehead."
+    },
+    {
+      "id": "c103",
+      "text": "இது இந்தக் கோயிலின் மிகவும் தனித்துவமான அம்சங்களில் ஒன்று.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c103.mp4",
+        "darken": 0.0,
+        "v": "00f8ce39ea"
+      },
+      "en": "This is one of the most unique features of this temple."
+    },
+    {
+      "id": "c104",
+      "text": "சில ஆன்மிக விளக்கங்களில், இந்த மூன்று கண்களும் சூரியன், சந்திரன், அக்னி ஆகியவற்றுடன் தொடர்புபடுத்தப்படுகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c104.mp4",
+        "darken": 0.0,
+        "v": "926dc70011"
+      },
+      "en": "In some spiritual interpretations, these three eyes are linked with the Sun, the Moon and Fire."
+    },
+    {
+      "id": "c105",
+      "text": "ஒளி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c105.mp4",
+        "darken": 0.0,
+        "v": "1b91a920a5"
+      },
+      "en": "Light."
+    },
+    {
+      "id": "c106",
+      "text": "காலம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c106.mp4",
+        "darken": 0.0,
+        "v": "49534116f4"
+      },
+      "en": "Time."
+    },
+    {
+      "id": "c107",
+      "text": "தெய்வீக ஆற்றல்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c107.mp4",
+        "darken": 0.0,
+        "v": "0fd0c6c1aa"
+      },
+      "en": "Divine power."
+    },
+    {
+      "id": "c108",
+      "text": "இந்தக் கருத்துகள், சக்கரபாணிப் பெருமாளின் திருக்கோலத்தைப் பக்தர்கள் எவ்வாறு புரிந்துகொள்கிறார்கள் என்பதை உணர்த்துகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c108.mp4",
+        "darken": 0.0,
+        "v": "9381d85ef3"
+      },
+      "en": "These ideas show how devotees understand the form of Chakrapani Perumal."
+    },
+    {
+      "id": "c109",
+      "text": "இங்கே ஒரு விஷயத்தை நினைவில் கொள்ள வேண்டும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c109.mp4",
+        "darken": 0.0,
+        "v": "703053608c"
+      },
+      "en": "One thing must be remembered here."
+    },
+    {
+      "id": "c110",
+      "text": "இந்த விளக்கங்கள் ஆன்மிக மரபுகளிலும் தலத்துடன் தொடர்புடைய நம்பிக்கைகளிலும் காணப்படுபவை. அவற்றைத் தனித்துவமான வரலாற்று உண்மைகளாகக் கருதுவதற்குப் பதிலாக, அந்தத் திருக்கோலத்தின் மதப் பொருளை விளக்கும் மரபுகளாகப் பார்க்க வேண்டும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c110.mp4",
+        "darken": 0.0,
+        "v": "41655c808b"
+      },
+      "en": "These explanations are found in spiritual traditions and in beliefs connected with the place. Rather than treating them as unique historical facts, we should see them as traditions that explain the religious meaning of that form."
+    },
+    {
+      "id": "c111",
+      "text": "சக்கரபாணிப் பெருமாளின் எட்டு கரங்களும் மூன்றாவது கண்ணும், இந்தக் கோயிலைப் பற்றிய ஆர்வத்தை மேலும் அதிகரிக்கின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c111.mp4",
+        "darken": 0.0,
+        "v": "f4c111ab74"
+      },
+      "en": "The eight arms and the third eye of Chakrapani Perumal raise our curiosity about this temple even more."
+    },
+    {
+      "id": "c112",
+      "text": "ஆனால், இந்தத் திருக்கோயிலின் முக்கியத்துவம் அதன் கருவறையுடன் மட்டும் முடிவடைவதில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c112.mp4",
+        "darken": 0.0,
+        "v": "a2a401457f"
+      },
+      "en": "But the importance of this temple does not end at its sanctum."
+    },
+    {
+      "id": "c113",
+      "text": "கும்பகோணம் என்ற நகரமே பல தலபுராணங்களையும் வழிபாட்டு மரபுகளையும் தன்னகத்தே கொண்டிருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c113.mp4",
+        "darken": 0.0,
+        "v": "3d39ceabc0"
+      },
+      "en": "The city of Kumbakonam itself holds many sthala puranas and traditions of worship."
+    },
+    {
+      "id": "c114",
+      "text": "அந்த நகரத்தின் மிகப் பிரபலமான புராணங்களில் ஒன்று, அமுதக் குடத்தைப் பற்றியது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c114.mp4",
+        "darken": 0.0,
+        "v": "5ba1808a0d"
+      },
+      "en": "One of the best-known legends of that city concerns the pot of nectar."
+    },
+    {
+      "id": "c115",
+      "text": "கும்பகோணம் என்ற பெயருடன் தொடர்புடைய மற்றொரு முக்கியமான புராணம், பிரளயத்தையும் அமுதக் குடத்தையும் பற்றியது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c115.mp4",
+        "darken": 0.0,
+        "v": "65e5618153"
+      },
+      "en": "Another important legend connected with the name Kumbakonam concerns the great flood and the pot of nectar."
+    },
+    {
+      "id": "c116",
+      "text": "புராண மரபின்படி, ஒரு காலத்தில் உலகம் பெருவெள்ளத்தால் சூழப்பட்டபோது, உயிர்களின் மறுதோற்றத்துடன் தொடர்புடைய அமுதம் அடங்கிய குடம் ஒன்று மிதந்து வந்ததாகக் கூறப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c116.mp4",
+        "darken": 0.0,
+        "v": "09c79d60d6"
+      },
+      "en": "According to tradition, when the world was once engulfed by a great flood, a pot holding the nectar linked with the rebirth of living beings is said to have floated along."
+    },
+    {
+      "id": "c117",
+      "text": "அந்தக் குடம் இறுதியில் கும்பகோணப் பகுதியில் வந்து சேர்ந்ததாகத் தலபுராணங்கள் எடுத்துரைக்கின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c117.mp4",
+        "darken": 0.0,
+        "v": "37c34588dd"
+      },
+      "en": "The sthala puranas relate that the pot finally came to rest in the Kumbakonam region."
+    },
+    {
+      "id": "c118",
+      "text": "சிவபெருமான் தனது அம்பால் அந்தக் குடத்தை உடைத்ததாகவும், அதிலிருந்த அமுதம் பல இடங்களில் பரவியதாகவும் ஒரு மரபு கூறுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c118.mp4",
+        "darken": 0.0,
+        "v": "2c5c16ad4d"
+      },
+      "en": "One tradition says that Lord Shiva broke the pot with his arrow and the nectar in it spread to many places."
+    },
+    {
+      "id": "c119",
+      "text": "அமுதம் விழுந்ததாக நம்பப்படும் இடங்களுடன் கும்பேஸ்வரர் கோயில், சாரங்கபாணி கோயில், நாகேஸ்வரர் கோயில், சோமேஸ்வரர் கோயில் மற்றும் சக்கரபாணித் திருக்கோயிலும் தொடர்புபடுத்தப்படுகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c119.mp4",
+        "darken": 0.0,
+        "v": "87dbe8b0c1"
+      },
+      "en": "The Kumbeswarar temple, Sarangapani temple, Nageswarar temple, Someswarar temple and the Chakrapani temple are associated with the places where the nectar is believed to have fallen."
+    },
+    {
+      "id": "c120",
+      "text": "இங்கு ஒரு முக்கியமான வேறுபாட்டைப் புரிந்துகொள்ள வேண்டும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c120.mp4",
+        "darken": 0.0,
+        "v": "ff2f3e5d7a"
+      },
+      "en": "An important difference needs to be understood here."
+    },
+    {
+      "id": "c121",
+      "text": "சுதர்சன சக்கரம் பற்றிய கதை, சக்கரபாணித் திருக்கோயிலின் தனிப்பட்ட தலபுராணத்துடன் தொடர்புடையது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c121.mp4",
+        "darken": 0.0,
+        "v": "0e7d6c5609"
+      },
+      "en": "The story of the Sudarshana Chakra belongs to the Chakrapani temple's own sthala puranam."
+    },
+    {
+      "id": "c122",
+      "text": "அமுதக் குடத்தின் கதை, கும்பகோணத்தின் பல கோயில்களையும் இணைக்கும் பரந்த தலபுராண மரபாகும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c122.mp4",
+        "darken": 0.0,
+        "v": "a376f727c0"
+      },
+      "en": "The story of the pot of nectar is a broader sthala puranic tradition that links many temples of Kumbakonam."
+    },
+    {
+      "id": "c123",
+      "text": "இவை வெவ்வேறு கதைகள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c123.mp4",
+        "darken": 0.0,
+        "v": "55dd5a20bf"
+      },
+      "en": "These are different stories."
+    },
+    {
+      "id": "c124",
+      "text": "ஆனால், இரண்டும் கும்பகோணத்தின் ஆன்மிக அடையாளத்தை மேலும் செழுமைப்படுத்துகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c124.mp4",
+        "darken": 0.0,
+        "v": "86590e5ef5"
+      },
+      "en": "But both enrich the spiritual identity of Kumbakonam."
+    },
+    {
+      "id": "c125",
+      "text": "ஒரு பக்கம் தெய்வீகச் சக்கரம் காவிரியின் வழியாக வெளிப்பட்டதாகக் கூறப்படும் கதை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c125.mp4",
+        "darken": 0.0,
+        "v": "8372b03d78"
+      },
+      "en": "On one side, the story of the divine discus said to have emerged through the Kaveri."
+    },
+    {
+      "id": "c126",
+      "text": "மறுபக்கம், பெருவெள்ளத்திற்குப் பிறகு உயிர்களின் மறுதொடக்கத்துடன் தொடர்புடைய அமுதக் குடத்தின் கதை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c126.mp4",
+        "darken": 0.0,
+        "v": "1dcdc4b6fd"
+      },
+      "en": "On the other, the story of the pot of nectar, linked with the new beginning of life after the great flood."
+    },
+    {
+      "id": "c127",
+      "text": "இரண்டுமே இந்தப் பகுதியைச் சுற்றியுள்ள புனிதத்தன்மை பற்றிய உள்ளூர் நம்பிக்கைகளில் முக்கியமான இடத்தைப் பெற்றுள்ளன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c127.mp4",
+        "darken": 0.0,
+        "v": "102b89add5"
+      },
+      "en": "Both hold an important place in local beliefs about the sanctity of this region."
+    },
+    {
+      "id": "c128",
+      "text": "ஆனால், இந்தக் கதைகள் சொல்லப்படும் கோயிலின் வரலாறு என்ன?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c128.mp4",
+        "darken": 0.0,
+        "v": "b73e3a0a7a"
+      },
+      "en": "But what is the history of the temple in which these stories are told?"
+    },
+    {
+      "id": "c129",
+      "text": "அதன் கட்டிடக்கலை நமக்கு என்ன சொல்கிறது?",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c129.mp4",
+        "darken": 0.0,
+        "v": "2a476f15d0"
+      },
+      "en": "What does its architecture tell us?"
+    },
+    {
+      "id": "c130",
+      "text": "சக்கரபாணித் திருக்கோயிலின் சிறப்பை அதன் புராணங்களால் மட்டும் புரிந்துகொள்ள முடியாது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c130.mp4",
+        "darken": 0.0,
+        "v": "ee44dc678c"
+      },
+      "en": "The greatness of the Chakrapani temple cannot be understood from its legends alone."
+    },
+    {
+      "id": "c131",
+      "text": "அதன் கட்டிட அமைப்பும் முக்கியமானது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c131.mp4",
+        "darken": 0.0,
+        "v": "36505216d7"
+      },
+      "en": "Its architecture is also important."
+    },
+    {
+      "id": "c132",
+      "text": "கோயிலின் ஐந்து நிலை ராஜகோபுரம், கல் தூண்கள், மண்டபங்கள் மற்றும் கருவறையின் உயரமான அமைப்பு ஆகியவை பார்வையாளர்களின் கவனத்தை ஈர்க்கின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c132.mp4",
+        "darken": 0.0,
+        "v": "4967b6140d"
+      },
+      "en": "The five-tier rajagopuram, the stone pillars, the mandapams and the tall structure of the sanctum draw visitors' attention."
+    },
+    {
+      "id": "c133",
+      "text": "இங்கு வரும் ஒருவர் முதலில் காண்பது ராஜகோபுரம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c133.mp4",
+        "darken": 0.0,
+        "v": "d02fc7e7b4"
+      },
+      "en": "The first thing a visitor here sees is the rajagopuram."
+    },
+    {
+      "id": "c134",
+      "text": "ஆனால், கோயிலுக்குள் செல்லச் செல்ல, கட்டிட அமைப்பும் வழிபாட்டு இடங்களும் இந்தத் தலத்தின் தனித்துவத்தை வெளிப்படுத்துகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c134.mp4",
+        "darken": 0.0,
+        "v": "01a7061231"
+      },
+      "en": "But as you go deeper into the temple, the structure and the places of worship reveal the uniqueness of this shrine."
+    },
+    {
+      "id": "c135",
+      "text": "இக்கோயிலின் வரலாற்றைப் பொறுத்தவரை, அதன் துல்லியமான தோற்றக் காலத்தை உறுதியாக நிர்ணயிக்கப் போதுமான கல்வெட்டு ஆதாரங்கள் இல்லை என்று சில வரலாற்று குறிப்புகள் தெரிவிக்கின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c135.mp4",
+        "darken": 0.0,
+        "v": "3c3d08b007"
+      },
+      "en": "As for the history of this temple, some historical notes say there is not enough inscriptional evidence to fix its exact date of origin with certainty."
+    },
+    {
+      "id": "c136",
+      "text": "எனினும், கட்டிடக்கலை அம்சங்களின் அடிப்படையில் இதன் அமைப்பு நாயக்கர் காலத்துடன் தொடர்புபடுத்தப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c136.mp4",
+        "darken": 0.0,
+        "v": "d4c622924e"
+      },
+      "en": "However, on the basis of its architectural features, its structure is associated with the Nayak period."
+    },
+    {
+      "id": "c137",
+      "text": "கி.பி. 1620-ஆம் ஆண்டில் கோவிந்த தீட்சிதர் ராமசுவாமி கோயிலைக் கட்டிய காலத்தில், ஏற்கெனவே இருந்த சக்கரபாணிக் கோயிலுக்கும் புதிய கோயிலுக்கும் இடையே வணிகப் பாதை அல்லது நடைபாதை அமைப்பு உருவாக்கப்பட்டதாக வரலாற்றுக் குறிப்புகள் கூறுகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c137.mp4",
+        "darken": 0.0,
+        "v": "a817e080bc"
+      },
+      "en": "Historical notes say that around 1620 CE, when Govinda Dikshitar built the Ramaswamy temple, a trade route or walkway was created between the existing Chakrapani temple and the new temple."
+    },
+    {
+      "id": "c138",
+      "text": "இந்த விவரம் ஒரு முக்கியமான விஷயத்தை உணர்த்துகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c138.mp4",
+        "darken": 0.0,
+        "v": "f6ebf8789e"
+      },
+      "en": "This detail points to an important fact."
+    },
+    {
+      "id": "c139",
+      "text": "கும்பகோணத்தின் கோயில்கள் தனித்தனியாக மட்டும் வளரவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c139.mp4",
+        "darken": 0.0,
+        "v": "13b42a75fc"
+      },
+      "en": "The temples of Kumbakonam did not grow in isolation."
+    },
+    {
+      "id": "c140",
+      "text": "அவை நகரத்தின் வீதிகள், வழிபாட்டு மரபுகள், வணிகம் மற்றும் சமூக வாழ்க்கையுடனும் இணைந்திருந்தன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c140.mp4",
+        "darken": 0.0,
+        "v": "1b200aa92f"
+      },
+      "en": "They were bound up with the city's streets, worship traditions, trade and social life."
+    },
+    {
+      "id": "c141",
+      "text": "இதனால், சக்கரபாணித் திருக்கோயிலை ஒரு புராணத் தலமாக மட்டுமல்லாமல், கும்பகோணத்தின் நீண்டகால நகர்ப்புற மற்றும் ஆன்மிக வளர்ச்சியின் ஒரு பகுதியாகவும் பார்க்க முடிகிறது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c141.mp4",
+        "darken": 0.0,
+        "v": "2f6f0ac3e8"
+      },
+      "en": "So the Chakrapani temple can be seen not only as a place of legend but also as part of Kumbakonam's long urban and spiritual growth."
+    },
+    {
+      "id": "c142",
+      "text": "சக்கரபாணித் திருக்கோயிலின் புராணம் இன்றும் பக்தர்களின் நினைவில் வாழ்வதற்குக் காரணம், அதன் வழிபாட்டு மரபுகளும் திருவிழாக்களும்தான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c142.mp4",
+        "darken": 0.0,
+        "v": "eff367a69c"
+      },
+      "en": "The reason the legend of the Chakrapani temple still lives in devotees' memory today is its worship traditions and festivals."
+    },
+    {
+      "id": "c143",
+      "text": "சூரிய பகவான் சக்கரபாணியை வழிபட்டதாகக் கூறப்படும் புராணம், மாசி மகம் திருவிழாவுடன் தொடர்புபடுத்தப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c143.mp4",
+        "darken": 0.0,
+        "v": "f97d940197"
+      },
+      "en": "The legend that the Sun God worshipped Chakrapani is associated with the Masi Magam festival."
+    },
+    {
+      "id": "c144",
+      "text": "இந்தத் தலத்தின் மரபில், அந்த நிகழ்வை நினைவுகூரும் வகையில் விழா கொண்டாடப்படுவதாகக் கூறப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c144.mp4",
+        "darken": 0.0,
+        "v": "08341a3c2a"
+      },
+      "en": "In this place's tradition, a festival is said to be celebrated in memory of that event."
+    },
+    {
+      "id": "c145",
+      "text": "கும்பகோணத்தின் மகாமகம் திருவிழாவுடன் தொடர்புடைய ஐந்து முக்கிய வைணவத் திருக்கோயில்களில் சக்கரபாணித் திருக்கோயிலும் ஒன்று.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c145.mp4",
+        "darken": 0.0,
+        "v": "2dccc045b2"
+      },
+      "en": "The Chakrapani temple is one of the five major Vaishnava temples associated with Kumbakonam's Mahamaham festival."
+    },
+    {
+      "id": "c146",
+      "text": "மகாமகம் பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை நடைபெறும் முக்கியமான ஆன்மிக நிகழ்வாகும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c146.mp4",
+        "darken": 0.0,
+        "v": "dddc093ff5"
+      },
+      "en": "The Mahamaham is an important spiritual event held once in twelve years."
+    },
+    {
+      "id": "c147",
+      "text": "இந்தப் பெரிய திருவிழா கும்பகோணத்தின் பல கோயில்களையும் ஒரே ஆன்மிக மரபில் இணைக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c147.mp4",
+        "darken": 0.0,
+        "v": "ae852dbd7d"
+      },
+      "en": "This great festival links many of Kumbakonam's temples in a single spiritual tradition."
+    },
+    {
+      "id": "c148",
+      "text": "ஆனால், சக்கரபாணித் திருக்கோயிலின் அடையாளம் அதன் திருவிழாக்களைக் கடந்து செல்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c148.mp4",
+        "darken": 0.0,
+        "v": "b7e861b3b6"
+      },
+      "en": "But the identity of the Chakrapani temple goes beyond its festivals."
+    },
+    {
+      "id": "c149",
+      "text": "பாதாளத்திற்குள் சென்று அசுரனை அழித்ததாகக் கூறப்படும் சுதர்சன சக்கரம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c149.mp4",
+        "darken": 0.0,
+        "v": "a5246d00a1"
+      },
+      "en": "The Sudarshana Chakra, said to have entered the underworld and destroyed an asura."
+    },
+    {
+      "id": "c150",
+      "text": "காவிரியின் வழியாக வெளிப்பட்டதாகக் கூறப்படும் தெய்வீக ஒளி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c150.mp4",
+        "darken": 0.0,
+        "v": "28a4155a87"
+      },
+      "en": "The divine light said to have emerged through the Kaveri."
+    },
+    {
+      "id": "c151",
+      "text": "அந்த ஒளியைக் கண்டு வியந்த பிரம்மா.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c151.mp4",
+        "darken": 0.0,
+        "v": "bf819cc3ab"
+      },
+      "en": "Brahma, amazed at that light."
+    },
+    {
+      "id": "c152",
+      "text": "தனது பிரகாசம் மங்கியதாக உணர்ந்து சுதர்சனரை வழிபட்டதாகக் கூறப்படும் சூரிய பகவான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c152.mp4",
+        "darken": 0.0,
+        "v": "f1fc263ce3"
+      },
+      "en": "The Sun God, said to have felt his radiance dim and to have worshipped Sudarshana."
+    },
+    {
+      "id": "c153",
+      "text": "எட்டு கரங்களும் மூன்றாவது கண்ணும் கொண்ட சக்கரபாணிப் பெருமாளின் தனித்துவமான திருக்கோலம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c153.mp4",
+        "darken": 0.0,
+        "v": "5ecb8914ee"
+      },
+      "en": "The unique form of Chakrapani Perumal, with eight arms and a third eye."
+    },
+    {
+      "id": "c154",
+      "text": "இந்த அனைத்தையும் இணைத்துப் பார்க்கும்போது, இந்தக் கோயிலின் தனிச்சிறப்பு இன்னும் தெளிவாகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c154.mp4",
+        "darken": 0.0,
+        "v": "6c63ec6217"
+      },
+      "en": "When we put all of this together, the special character of this temple becomes clearer still."
+    },
+    {
+      "id": "c155",
+      "text": "சுதர்சன சக்கரம் என்பது ஒரு தெய்வீக ஆயுதம் மட்டுமல்ல.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c155.mp4",
+        "darken": 0.0,
+        "v": "e6ef460af4"
+      },
+      "en": "The Sudarshana Chakra is not only a divine weapon."
+    },
+    {
+      "id": "c156",
+      "text": "பக்தி மரபில் அது தர்மத்தையும் பாதுகாப்பையும் தெய்வீக ஆற்றலையும் நினைவூட்டும் அடையாளம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c156.mp4",
+        "darken": 0.0,
+        "v": "8a7e6f0544"
+      },
+      "en": "In the devotional tradition it is a symbol that recalls dharma, protection and divine power."
+    },
+    {
+      "id": "c157",
+      "text": "சூரிய பகவானின் புராணம், பெருமை இருந்தாலும் பணிவு முக்கியம் என்பதை உணர்த்தும் ஆன்மிகக் கதையாகப் பார்க்கப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c157.mp4",
+        "darken": 0.0,
+        "v": "cb52096cb2"
+      },
+      "en": "The legend of the Sun God is seen as a spiritual story that teaches that humility matters even when one has greatness."
+    },
+    {
+      "id": "c158",
+      "text": "அதனால்தான் கும்பகோணம் சக்கரபாணித் திருக்கோயில், ஒரு தனித்துவமான தலபுராணத்தைக் கொண்ட வைணவத் தலமாக இன்றும் பக்தர்களின் கவனத்தை ஈர்க்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c158.mp4",
+        "darken": 0.0,
+        "v": "0a0121057a"
+      },
+      "en": "That is why the Kumbakonam Chakrapani temple, a Vaishnava shrine with a unique sthala puranam, still draws devotees' attention today."
+    },
+    {
+      "id": "c159",
+      "text": "அடுத்த முறை நீங்கள் கும்பகோணம் செல்லும்போது, இந்தக் கோயிலின் ராஜகோபுரத்தையும் சிற்பங்களையும் தரிசிப்பதுடன், அதன் பின்னணியில் இருக்கும் இந்தப் புராணங்களையும் நினைவுகூருங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c159.mp4",
+        "darken": 0.0,
+        "v": "1d75ee4c7a"
+      },
+      "en": "The next time you go to Kumbakonam, as you visit the rajagopuram and the sculptures of this temple, also remember the legends behind them."
+    },
+    {
+      "id": "c160",
+      "text": "ஏனென்றால், ஒவ்வொரு கோயிலும் ஒரு கட்டிடம் மட்டுமல்ல.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c160.mp4",
+        "darken": 0.0,
+        "v": "733b979023"
+      },
+      "en": "Because every temple is not just a building."
+    },
+    {
+      "id": "c161",
+      "text": "அது ஒரு நம்பிக்கை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c161.mp4",
+        "darken": 0.0,
+        "v": "f8239609eb"
+      },
+      "en": "It is a belief."
+    },
+    {
+      "id": "c162",
+      "text": "ஒரு மரபு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c162.mp4",
+        "darken": 0.0,
+        "v": "0dfb87ea2b"
+      },
+      "en": "A tradition."
+    },
+    {
+      "id": "c163",
+      "text": "பல தலைமுறைகளாகக் கடத்தப்படும் ஒரு கதை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c163.mp4",
+        "darken": 0.0,
+        "v": "13a4cd1b83"
+      },
+      "en": "A story passed down through generations."
+    },
+    {
+      "id": "c164",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய எங்கள் சேனலை Subscribe செய்யுங்கள்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c164.mp4",
+        "darken": 0.0,
+        "v": "b8f6f3c1a7"
+      },
+      "en": "To learn such temple histories, interesting details and facts, subscribe to our channel!"
+    },
+    {
+      "id": "c165",
+      "text": "ஒவ்வொரு கோயிலும் ஒரு கதை!",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "clip",
+        "src": "output/chakrapani-kumbakonam/slots/pieces/c165.mp4",
+        "darken": 0.0,
+        "v": "9fedd164a9"
+      },
+      "en": "Every temple is a story!"
+    }
+  ]
+}

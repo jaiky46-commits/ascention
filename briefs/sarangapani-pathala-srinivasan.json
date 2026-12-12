@@ -1,0 +1,2610 @@
+{
+  "slug": "sarangapani-pathala-srinivasan",
+  "config": "config_doc.json",
+  "title": "சாரங்கபாணி கோயில்: பாதாளத்தில் ஒளிந்த பெருமாள் | Pathala Srinivasan, Sarangapani Temple Kumbakonam",
+  "description": "",
+  "start_bumper": false,
+  "mid_intro": {
+    "after_cue": "c048",
+    "src": "assets/brand/ascension_bumper.mp4"
+  },
+  "music_credit": "Original tanpura-style drone made for this channel.",
+  "source": "Sarangapani Temple (Kumbakonam) sthala puranam and temple tradition, as written in output/Ascention/sarangapani-pathala-srinivasan/NARRATION.md; legend and tradition parts are labelled in the script.",
+  "tags": [
+    "Sarangapani Temple",
+    "Kumbakonam",
+    "Pathala Srinivasan",
+    "Mettu Srinivasan",
+    "ascension the sacred journey"
+  ],
+  "photo_credits": [
+    "\"Sunset and the Rajagopuram\" by Sharvarism, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sunset_and_the_Rajagopuram.jpg)",
+    "\"Colourful Gopuram of Sri Sarangapani Temple\" by Sharvarism, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Colourful_Gopuram_of_Sri_Sarangapani_Temple.jpg)",
+    "\"Sarangapani1\" by பா.ஜம்புலிங்கம், CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarangapani1.jpg)",
+    "\"Sarangapani Temple Kumbhakonam ttkcvrvb122k23iph (79)\" by Vinayaraj, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(79).jpg)",
+    "\"Sarangapani Temple Kumbhakonam ttkcvrvb122k23iph (80)\" by Vinayaraj, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(80).jpg)",
+    "\"Sarangapani Temple Kumbhakonam ttkcvrvb122k23iph (93)\" by Vinayaraj, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(93).jpg)",
+    "\"Sarangapani Temple Kumbhakonam ttkcvrvb122k23iph (54)\" by Vinayaraj, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(54).jpg)",
+    "\"Kumbakonam-Sarangapani Temple-WUS03062\" by Rainer Halama, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kumbakonam-Sarangapani_Temple-WUS03062.jpg)",
+    "\"Kumbakonam-Sarangapani Temple-WUS03063\" by Rainer Halama, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kumbakonam-Sarangapani_Temple-WUS03063.jpg)",
+    "\"Sarangapani chariot1\" by Ssriram mt, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarangapani_chariot1.jpg)",
+    "\"Sarangapani Temple Kumbhakonam ttkcvrvb122k23iph (106)\" by Vinayaraj, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(106).jpg)",
+    "\"Sarangapani5\" by பா.ஜம்புலிங்கம், CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sarangapani5.jpg)",
+    "\"Sri Ranganathaswamy Temple, dedicated to Vishnu, in Srirangam, near Tiruchirappali (16) (36842412443)\" by Richard Mortel (Riyadh, Saudi Arabia), CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sri_Ranganathaswamy_Temple,_dedicated_to_Vishnu,_in_Srirangam,_near_Tiruchirappali_(16)_(36842412443).jpg)",
+    "\"Sri Ranganathaswamy Temple, dedicated to Vishnu, in Srirangam, near Tiruchirappali (143) (36844693963)\" by Richard Mortel (Riyadh, Saudi Arabia), CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sri_Ranganathaswamy_Temple,_dedicated_to_Vishnu,_in_Srirangam,_near_Tiruchirappali_(143)_(36844693963).jpg)",
+    "\"Sridevi, Vishnu und Bhudevi-WUS02856\" by Wuselig (Rainer Halama), Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sridevi,_Vishnu_und_Bhudevi-WUS02856.jpg)",
+    "\"Sridevi, Vishnu und Bhudevi-WUS02858\" by Wuselig (Rainer Halama), Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Sridevi,_Vishnu_und_Bhudevi-WUS02858.jpg)",
+    "\"Vishnu and Lakshmi on Shesha\" by Tangopaso, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vishnu_and_Lakshmi_on_Shesha.jpg)",
+    "\"Tamil nadu, vishnu narayana, riposante sul serpente dell'eternità, xvii-xviii sec. 01\" by sailko, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Tamil_nadu,_vishnu_narayana,_riposante_sul_serpente_dell'eternit%C3%A0,_xvii-xviii_sec._01.JPG)",
+    "\"Vishnu, later Pandyan style, 13th century - Nelson-Atkins Museum of Art - DSC09150\" by Daderot, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vishnu,_later_Pandyan_style,_13th_century_-_Nelson-Atkins_Museum_of_Art_-_DSC09150.JPG)",
+    "\"MET DT329883\" by The Metropolitan Museum of Art (donated to Commons), CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MET_DT329883.jpg)",
+    "\"Venugopala Swamy temple2\" by Rajasekhar1961, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Venugopala_Swamy_temple2.jpg)",
+    "\"Briguji\" by Shivkumar Singh Kaushikey, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Briguji.jpg)",
+    "\"Vaikuntha Perumal Temple, Kanchipuram, dedicated to Vishnu, Pallava period, 8th century (2)\" by Richard Mortel (Riyadh, Saudi Arabia), CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vaikuntha_Perumal_Temple,_Kanchipuram,_dedicated_to_Vishnu,_Pallava_period,_8th_century_(2).jpg)",
+    "\"Vaikuntha Perumal Temple, Kanchipuram, dedicated to Vishnu, Pallava period, 8th century (6)\" by Richard Mortel (Riyadh, Saudi Arabia), CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Vaikuntha_Perumal_Temple,_Kanchipuram,_dedicated_to_Vishnu,_Pallava_period,_8th_century_(6).jpg)",
+    "\"11th century Tevaram, 18th century palm leaf manuscript\" by Ms Sarah Welch, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:11th_century_Tevaram,_18th_century_palm_leaf_manuscript.jpg)"
+  ],
+  "image_policy": "25 Flow stills (watermark removed) + 25 Commons photos + 12 HyperFrames inserts; one unique picture per slot",
+  "thumbnail": {
+    "image": "output/sarangapani-pathala-srinivasan/flow/ps_01.jpg",
+    "text": "பூமிக்கு அடியில் ஒளிந்த பெருமாள்?!"
+  },
+  "cues": [
+    {
+      "id": "c001",
+      "text": "உலகத்தையே காக்கும் இறைவன்... ஒரு நாள், ஓடி ஒளிந்தார்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c001.mp4",
+        "darken": 0.0,
+        "v": "796e281da6"
+      },
+      "en": "The Lord who protects the whole world... one day, ran away and hid!"
+    },
+    {
+      "id": "c002",
+      "text": "யாரிடமிருந்து தெரியுமா?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c002.mp4",
+        "darken": 0.0,
+        "v": "945f70c04b"
+      },
+      "en": "Do you know from whom?"
+    },
+    {
+      "id": "c003",
+      "text": "தன் மனைவியிடமிருந்து!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c003.mp4",
+        "darken": 0.0,
+        "v": "ca36abfa48"
+      },
+      "en": "From his own wife!"
+    },
+    {
+      "id": "c004",
+      "text": "அதுவும் எங்கே? பூமிக்கு அடியில்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c004.mp4",
+        "darken": 0.0,
+        "v": "d7303b6ecd"
+      },
+      "en": "And where? Beneath the earth!"
+    },
+    {
+      "id": "c005",
+      "text": "அந்தக் காட்சியை, கும்பகோணம் சாரங்கபாணி கோயில் இன்றும் நமக்குச் சொல்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c005.mp4",
+        "darken": 0.0,
+        "v": "30ecba3fd0"
+      },
+      "en": "The Sarangapani Temple in Kumbakonam still tells us that scene today."
+    },
+    {
+      "id": "c006",
+      "text": "கோயிலுக்குள் ஒரு சந்நிதி இருக்கிறது. அதன் பெயர், பாதாள சீனிவாசன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c006.mp4",
+        "darken": 0.0,
+        "v": "31b5359ec6"
+      },
+      "en": "Inside the temple there is a shrine. Its name: Pathala Srinivasan."
+    },
+    {
+      "id": "c007",
+      "text": "அதே கோயிலில், அதே பெருமாளுக்கு, மேடான இடத்தில் இன்னொரு சந்நிதி. அவர் பெயர், மேட்டு சீனிவாசன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c007.mp4",
+        "darken": 0.0,
+        "v": "f8cc4e8611"
+      },
+      "en": "In the same temple, for the same Perumal, there is another shrine on a raised place. His name: Mettu Srinivasan."
+    },
+    {
+      "id": "c008",
+      "text": "ஒரே பெருமாள். ஒரு சந்நிதி பூமிக்குக் கீழே. இன்னொன்று மேலே.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c008.mp4",
+        "darken": 0.0,
+        "v": "718ebe0365"
+      },
+      "en": "One Perumal. One shrine below the earth. Another above."
+    },
+    {
+      "id": "c009",
+      "text": "இந்த இரண்டுக்கும் நடுவே, என்ன நடந்தது?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c009.mp4",
+        "darken": 0.0,
+        "v": "328935912f"
+      },
+      "en": "Between these two, what happened?"
+    },
+    {
+      "id": "c010",
+      "text": "நான்கு கேள்விகளுக்கு, இந்தக் காணொளியில் விடை காண்போம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c010.mp4",
+        "darken": 0.0,
+        "v": "605f9df965"
+      },
+      "en": "In this video we will find the answers to four questions."
+    },
+    {
+      "id": "c011",
+      "text": "பெருமாள் கும்பகோணத்துக்கு ஏன் வந்தார்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c011.mp4",
+        "darken": 0.0,
+        "v": "a580e1c57b"
+      },
+      "en": "Why did Perumal come to Kumbakonam?"
+    },
+    {
+      "id": "c012",
+      "text": "எதற்காக ஒளிந்தார்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c012.mp4",
+        "darken": 0.0,
+        "v": "8b8dd711a0"
+      },
+      "en": "Why did he hide?"
+    },
+    {
+      "id": "c013",
+      "text": "ஒரே பெருமாளுக்கு ஏன் இரண்டு சந்நிதிகள்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c013.mp4",
+        "darken": 0.0,
+        "v": "3d47d1d8ff"
+      },
+      "en": "Why two shrines for one Perumal?"
+    },
+    {
+      "id": "c014",
+      "text": "இந்தக் கோயிலில் ஏன் சொர்க்கவாசலே இல்லை?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c014.mp4",
+        "darken": 0.0,
+        "v": "96c97fe200"
+      },
+      "en": "And why is there no Sorgavasal, no gate of heaven, in this temple?"
+    },
+    {
+      "id": "c015",
+      "text": "இது கோயில் தலபுராணம் சொல்லும் கதை. இதை நாம் நம்பிக்கையோடு கேட்போம். கடைசியில், வரலாறு என்ன சொல்கிறது என்பதையும் நேர்மையாகப் பார்ப்போம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c015.mp4",
+        "darken": 0.0,
+        "v": "f86dc5f4a4"
+      },
+      "en": "This is the story told by the temple's Sthala Purana. We will listen to it with faith. And at the end, we will honestly look at what history says."
+    },
+    {
+      "id": "c016",
+      "text": "இப்போது கதைக்குள் போவோம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c016.mp4",
+        "darken": 0.0,
+        "v": "8d1c8f5a15"
+      },
+      "en": "Now, let us step into the story."
+    },
+    {
+      "id": "c017",
+      "text": "ஆனால் அது தொடங்குவது கும்பகோணத்தில் அல்ல. வைகுண்டத்தில்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c017.mp4",
+        "darken": 0.0,
+        "v": "d480449214"
+      },
+      "en": "But it does not begin in Kumbakonam. It begins in Vaikuntha."
+    },
+    {
+      "id": "c018",
+      "text": "வைகுண்டத்தில் ஒரு நாள், முனிவர்களிடையே ஒரு விவாதம் எழுந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c018.mp4",
+        "darken": 0.0,
+        "v": "e9a0320bf5"
+      },
+      "en": "One day in Vaikuntha, a debate arose among the sages."
+    },
+    {
+      "id": "c019",
+      "text": "மும்மூர்த்திகளில், யார் மிகவும் பொறுமையானவர்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c019.mp4",
+        "darken": 0.0,
+        "v": "5388cb4f08"
+      },
+      "en": "Among the three Gods, who is the most patient?"
+    },
+    {
+      "id": "c020",
+      "text": "யாராலும் முடிவு சொல்ல முடியவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c020.mp4",
+        "darken": 0.0,
+        "v": "21c838115a"
+      },
+      "en": "No one could reach a decision."
+    },
+    {
+      "id": "c021",
+      "text": "அப்போது எழுந்தார் பிருகு முனிவர். நான் சோதித்துப் பார்க்கிறேன் என்றார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c021.mp4",
+        "darken": 0.0,
+        "v": "43da900c1e"
+      },
+      "en": "Then the sage Bhrigu stood up. \"I will test it,\" he said."
+    },
+    {
+      "id": "c022",
+      "text": "நேராக வைகுண்டம் சென்றார். மகாவிஷ்ணுவின் முன்னால் நின்றார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c022.mp4",
+        "darken": 0.0,
+        "v": "e945c3c883"
+      },
+      "en": "He went straight to Vaikuntha and stood before Lord Vishnu."
+    },
+    {
+      "id": "c023",
+      "text": "அந்த அரங்கம் அமைதியாக இருந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c023.mp4",
+        "darken": 0.0,
+        "v": "a23f278d8d"
+      },
+      "en": "The hall was silent."
+    },
+    {
+      "id": "c024",
+      "text": "திடீரென்று...",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c024.mp4",
+        "darken": 0.0,
+        "v": "a7795cf269"
+      },
+      "en": "Suddenly..."
+    },
+    {
+      "id": "c025",
+      "text": "பிருகு தன் காலை உயர்த்தினார். இறைவனின் மார்பில் உதைத்தார்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c025.mp4",
+        "darken": 0.0,
+        "v": "092d5d9172"
+      },
+      "en": "Bhrigu raised his foot. He kicked the Lord on his chest!"
+    },
+    {
+      "id": "c026",
+      "text": "உலகத்தையே ஆளும் இறைவனை, ஒரு முனிவர் உதைத்துவிட்டார்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c026.mp4",
+        "darken": 0.0,
+        "v": "05c71d5bad"
+      },
+      "en": "A sage had kicked the Lord who rules the whole world!"
+    },
+    {
+      "id": "c027",
+      "text": "எல்லோரும் உறைந்து நின்றார்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c027.mp4",
+        "darken": 0.0,
+        "v": "e063d9cb53"
+      },
+      "en": "Everyone stood frozen."
+    },
+    {
+      "id": "c028",
+      "text": "ஆனால் விஷ்ணு? அவர் சினம் கொள்ளவில்லை. எழவும் இல்லை. புன்னகை மாறாமல், பிருகுவின் பாதங்களைப் பிடித்துவிட்டார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c028.mp4",
+        "darken": 0.0,
+        "v": "9afa871e11"
+      },
+      "en": "But Vishnu? He did not get angry. He did not even rise. With his smile unchanged, he pressed Bhrigu's feet."
+    },
+    {
+      "id": "c029",
+      "text": "முனிவரே! உங்கள் பாதங்கள் நோகவில்லையே?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c029.mp4",
+        "darken": 0.0,
+        "v": "8bf4be7261"
+      },
+      "en": "\"Sage! Are your feet not hurt?\""
+    },
+    {
+      "id": "c030",
+      "text": "அந்தப் பொறுமையைக் கண்டு, பிருகுவே ஸ்தம்பித்துப் போனார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c030.mp4",
+        "darken": 0.0,
+        "v": "213dc35080"
+      },
+      "en": "Seeing that patience, even Bhrigu was stunned."
+    },
+    {
+      "id": "c031",
+      "text": "ஆனால் இந்தக் கதையில் ஒருவருக்கு மட்டும் அமைதி வரவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c031.mp4",
+        "darken": 0.0,
+        "v": "03fa2baea1"
+      },
+      "en": "But in this story, one person could not find peace."
+    },
+    {
+      "id": "c032",
+      "text": "அவள்தான் மகாலட்சுமி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c032.mp4",
+        "darken": 0.0,
+        "v": "7f77e2eb76"
+      },
+      "en": "She was Mahalakshmi."
+    },
+    {
+      "id": "c033",
+      "text": "ஏனெனில், பெருமாளின் மார்புதான் அவள் வசிக்கும் இடம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c033.mp4",
+        "darken": 0.0,
+        "v": "732befbcd4"
+      },
+      "en": "Because the Lord's chest is the very place where she lives."
+    },
+    {
+      "id": "c034",
+      "text": "தன் இருப்பிடத்தை ஒருவன் காலால் உதைத்தான். அதைக் கணவன் புன்னகையோடு பொறுத்துக்கொண்டான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c034.mp4",
+        "darken": 0.0,
+        "v": "2b4db3e81f"
+      },
+      "en": "Someone had kicked her dwelling place. And her husband had borne it with a smile."
+    },
+    {
+      "id": "c035",
+      "text": "அவளால் தாங்க முடியவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c035.mp4",
+        "darken": 0.0,
+        "v": "6ef2902987"
+      },
+      "en": "She could not bear it."
+    },
+    {
+      "id": "c036",
+      "text": "அவள் எழுந்தாள்... யாரிடமும் சொல்லாமல், வைகுண்டத்தை விட்டு வெளியேறினாள்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c036.mp4",
+        "darken": 0.0,
+        "v": "7432ff787c"
+      },
+      "en": "She rose... and without telling anyone, left Vaikuntha!"
+    },
+    {
+      "id": "c037",
+      "text": "சிம்மாசனம் வெறுமையானது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c037.mp4",
+        "darken": 0.0,
+        "v": "50a61b11f0"
+      },
+      "en": "The throne became empty."
+    },
+    {
+      "id": "c038",
+      "text": "சீனிவாசன் என்ற பெயரைக் கூர்ந்து பாருங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c038.mp4",
+        "darken": 0.0,
+        "v": "49553f5ff1"
+      },
+      "en": "Look closely at the name Srinivasan."
+    },
+    {
+      "id": "c039",
+      "text": "ஸ்ரீ என்றால் திருமகள். நிவாசம் என்றால் வசிக்கும் இடம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c039.mp4",
+        "darken": 0.0,
+        "v": "24e595959a"
+      },
+      "en": "Sri means Goddess Lakshmi. Nivasam means the place where she lives."
+    },
+    {
+      "id": "c040",
+      "text": "திருமகள் வசிக்கும் இடத்தை உடையவன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c040.mp4",
+        "darken": 0.0,
+        "v": "8294d1aa5f"
+      },
+      "en": "One who has the dwelling place of Lakshmi."
+    },
+    {
+      "id": "c041",
+      "text": "இப்போது அந்த இடமே காலியாகிவிட்டது!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c041.mp4",
+        "darken": 0.0,
+        "v": "0e408626f8"
+      },
+      "en": "And now that very place had become empty!"
+    },
+    {
+      "id": "c042",
+      "text": "அவளை மீண்டும் அடைவதற்காக, இறைவன் எடுத்த பயணம்தான், இந்தக் கதை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c042.mp4",
+        "darken": 0.0,
+        "v": "a20af023f8"
+      },
+      "en": "The journey the Lord took to win her back: that is this story."
+    },
+    {
+      "id": "c043",
+      "text": "ஒரு நிமிடம் நிறுத்தி யோசியுங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c043.mp4",
+        "darken": 0.0,
+        "v": "5ce08848a9"
+      },
+      "en": "Pause for a moment and think."
+    },
+    {
+      "id": "c044",
+      "text": "பிருகு உதைத்தபோது, விஷ்ணு ஏன் கோபப்படவில்லை?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c044.mp4",
+        "darken": 0.0,
+        "v": "83024d74e6"
+      },
+      "en": "When Bhrigu kicked him, why did Vishnu not get angry?"
+    },
+    {
+      "id": "c045",
+      "text": "ஏனெனில், சோதனையில் வென்றவர் அவர்தான். பொறுமையில் மிகச் சிறந்தவர் யார் என்பதற்கு, அந்த உதையே விடை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c045.mp4",
+        "darken": 0.0,
+        "v": "33e7cd35da"
+      },
+      "en": "Because he was the one who won the test. That very kick is the answer to who is the most patient."
+    },
+    {
+      "id": "c046",
+      "text": "ஆனால் அந்த வெற்றிக்கு, அவர் கொடுத்த விலை என்ன தெரியுமா?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c046.mp4",
+        "darken": 0.0,
+        "v": "902cb4e67e"
+      },
+      "en": "But do you know the price he paid for that victory?"
+    },
+    {
+      "id": "c047",
+      "text": "தன் அன்புக்குரியவளையே இழந்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c047.mp4",
+        "darken": 0.0,
+        "v": "7df9fa260b"
+      },
+      "en": "He lost his beloved."
+    },
+    {
+      "id": "c048",
+      "text": "சில நேரங்களில், நாம் காட்டும் பொறுமை, நம் அருகில் இருப்பவர்களின் மனதைக் காயப்படுத்திவிடுகிறது. இந்தக் கதையின் முதல் பாடம் அதுதான்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c048.mp4",
+        "darken": 0.0,
+        "v": "15a7c9cfa4"
+      },
+      "en": "Sometimes, the patience we show hurts the hearts of those close to us. That is the first lesson of this story."
+    },
+    {
+      "id": "c049",
+      "text": "பிருகு முனிவருக்குத் தன் தவறு புரிந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c049.mp4",
+        "darken": 0.0,
+        "v": "f6d16d29ba"
+      },
+      "en": "Sage Bhrigu realised his mistake."
+    },
+    {
+      "id": "c050",
+      "text": "அவர் லட்சுமியின் பாதங்களில் விழுந்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c050.mp4",
+        "darken": 0.0,
+        "v": "630ee9089a"
+      },
+      "en": "He fell at Lakshmi's feet."
+    },
+    {
+      "id": "c051",
+      "text": "தாயே! இது என் சுயநலத்துக்காக அல்ல. தேவர்கள் சொன்னதால் செய்த சோதனை. மன்னியுங்கள்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c051.mp4",
+        "darken": 0.0,
+        "v": "6ccbd83b09"
+      },
+      "en": "\"Mother! This was not for my own selfish gain. It was a test I did because the gods asked. Please forgive me!\""
+    },
+    {
+      "id": "c052",
+      "text": "அவள் அமைதியாகக் கேட்டாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c052.mp4",
+        "darken": 0.0,
+        "v": "a47641d6dc"
+      },
+      "en": "She listened quietly."
+    },
+    {
+      "id": "c053",
+      "text": "பிறகு பிருகு ஒரு வரம் கேட்டார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c053.mp4",
+        "darken": 0.0,
+        "v": "556ba7f7b8"
+      },
+      "en": "Then Bhrigu asked for a boon."
+    },
+    {
+      "id": "c054",
+      "text": "தாயே! நீங்கள் எனக்கு மகளாகப் பிறக்க வேண்டும்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c054.mp4",
+        "darken": 0.0,
+        "v": "395d211012"
+      },
+      "en": "\"Mother! You must be born as my daughter!\""
+    },
+    {
+      "id": "c055",
+      "text": "நினைத்துப் பாருங்கள். தன்னை உதைத்தவரிடமே, மகளாகப் போகிறாள்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c055.mp4",
+        "darken": 0.0,
+        "v": "1ef843a888"
+      },
+      "en": "Just think. She is going to be the daughter of the very one who kicked her husband!"
+    },
+    {
+      "id": "c056",
+      "text": "மகாலட்சுமி புன்னகைத்தாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c056.mp4",
+        "darken": 0.0,
+        "v": "f88ba76a44"
+      },
+      "en": "Mahalakshmi smiled."
+    },
+    {
+      "id": "c057",
+      "text": "சரி. ஆனால், நீங்கள் பூமியில் கும்பகோணம் பகுதிக்குச் சென்று தவம் செய்யுங்கள். நான் அங்கே வருகிறேன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c057.mp4",
+        "darken": 0.0,
+        "v": "b9157d6065"
+      },
+      "en": "\"Very well. But go to the Kumbakonam region on earth and do penance. I will come there.\""
+    },
+    {
+      "id": "c058",
+      "text": "அந்த ஒரு வாக்கு, கும்பகோணத்தின் தலைவிதியை மாற்றியது.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c058.mp4",
+        "darken": 0.0,
+        "v": "394be4c920"
+      },
+      "en": "That one promise changed the destiny of Kumbakonam."
+    },
+    {
+      "id": "c059",
+      "text": "காவிரிக் கரையில், பிருகு தவத்தில் அமர்ந்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c059.mp4",
+        "darken": 0.0,
+        "v": "53d80f3904"
+      },
+      "en": "On the banks of the Kaveri, Bhrigu sat in penance."
+    },
+    {
+      "id": "c060",
+      "text": "நாட்கள் ஓடின. ஆண்டுகள் ஓடின.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c060.mp4",
+        "darken": 0.0,
+        "v": "28ad9c1d38"
+      },
+      "en": "Days passed. Years passed."
+    },
+    {
+      "id": "c061",
+      "text": "ஒரு நாள் விடியலில்... கோயிலை ஒட்டிய பொற்றாமரைக் குளத்தில், ஆயிரம் இதழ்களுடன் ஒரு தாமரை மலர்ந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c061.mp4",
+        "darken": 0.0,
+        "v": "e879024a88"
+      },
+      "en": "One day at dawn... in the golden lotus tank beside the temple, a lotus with a thousand petals bloomed."
+    },
+    {
+      "id": "c062",
+      "text": "அதன் நடுவில்... ஒரு பெண் குழந்தை!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c062.mp4",
+        "darken": 0.0,
+        "v": "95d8db8504"
+      },
+      "en": "In its centre... a baby girl!"
+    },
+    {
+      "id": "c063",
+      "text": "பொன்னிறமாக ஒளிர்ந்தாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c063.mp4",
+        "darken": 0.0,
+        "v": "ed8c4b95b0"
+      },
+      "en": "She shone like gold."
+    },
+    {
+      "id": "c064",
+      "text": "பிருகு ஓடிச் சென்று, அவளைக் கையில் ஏந்தினார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c064.mp4",
+        "darken": 0.0,
+        "v": "ea0e942ac7"
+      },
+      "en": "Bhrigu ran and took her in his arms."
+    },
+    {
+      "id": "c065",
+      "text": "அவளுக்குப் பெயர் வைத்தார். கோமளவல்லி!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c065.mp4",
+        "darken": 0.0,
+        "v": "242c5e1caa"
+      },
+      "en": "He gave her a name: Komalavalli!"
+    },
+    {
+      "id": "c066",
+      "text": "கோமளம் என்றால் மென்மை. மென்மையான கொடி போன்றவள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c066.mp4",
+        "darken": 0.0,
+        "v": "4b208e0236"
+      },
+      "en": "Komalam means tenderness. One who is like a tender creeper."
+    },
+    {
+      "id": "c067",
+      "text": "தன்னை உதைத்த தந்தையின் மடியில், திருமகள் குழந்தையாகச் சிரித்தாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c067.mp4",
+        "darken": 0.0,
+        "v": "1818c91428"
+      },
+      "en": "On the lap of the father who had kicked her husband, Lakshmi laughed as a child."
+    },
+    {
+      "id": "c068",
+      "text": "பிருகு அவளை வளர்த்தார். தினமும் மலர் கொய்து வந்தார். கதை சொன்னார். தாலாட்டுப் பாடினார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c068.mp4",
+        "darken": 0.0,
+        "v": "5c8a611c49"
+      },
+      "en": "Bhrigu raised her. Every day he gathered flowers. He told her stories. He sang her lullabies."
+    },
+    {
+      "id": "c069",
+      "text": "ஒவ்வொரு நாளும், அந்தத் தந்தைக்குள் ஓர் எண்ணம் சுழன்றுகொண்டே இருந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c069.mp4",
+        "darken": 0.0,
+        "v": "ee4841b5b1"
+      },
+      "en": "Every single day, one thought kept turning inside that father."
+    },
+    {
+      "id": "c070",
+      "text": "இவளுக்கு ஏற்ற மணமகன் யார்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c070.mp4",
+        "darken": 0.0,
+        "v": "fcf522329d"
+      },
+      "en": "Who is the right groom for her?"
+    },
+    {
+      "id": "c071",
+      "text": "அவருக்குத் தெரியும். ஆனால் அவர் சொல்லவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c071.mp4",
+        "darken": 0.0,
+        "v": "d4ef7fc182"
+      },
+      "en": "He knew. But he did not say."
+    },
+    {
+      "id": "c072",
+      "text": "அந்த மணமகன் தானாகத் தேடி வருவார் என்று, அவர் காத்திருந்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c072.mp4",
+        "darken": 0.0,
+        "v": "5a75656acd"
+      },
+      "en": "He waited, believing that the groom would come looking for her on his own."
+    },
+    {
+      "id": "c073",
+      "text": "இந்தக் குளத்தின் கதையை, நம் முந்தைய காணொளிகளில் பார்த்தோம். இப்போது, வைகுண்டத்தில் தனியாக இருக்கும் இறைவனிடம் திரும்புவோம்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c073.mp4",
+        "darken": 0.0,
+        "v": "409c78b42b"
+      },
+      "en": "We saw the story of this tank in our earlier videos. Now, let us return to the Lord who is alone in Vaikuntha."
+    },
+    {
+      "id": "c074",
+      "text": "திருமகள் இல்லாத வைகுண்டம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c074.mp4",
+        "darken": 0.0,
+        "v": "e7c8f0d6ab"
+      },
+      "en": "Vaikuntha without Lakshmi."
+    },
+    {
+      "id": "c075",
+      "text": "அதில், ஒரு நாள்கூட இறைவனால் இருக்க முடியவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c075.mp4",
+        "darken": 0.0,
+        "v": "dffb8c0c80"
+      },
+      "en": "In it, the Lord could not stay even one more day."
+    },
+    {
+      "id": "c076",
+      "text": "அவர் புறப்பட்டார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c076.mp4",
+        "darken": 0.0,
+        "v": "9e6a4e95f7"
+      },
+      "en": "He set out."
+    },
+    {
+      "id": "c077",
+      "text": "ஒரு தேரில் ஏறினார். கையில் சார்ங்கம் என்னும் வில்லை எடுத்துக்கொண்டார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c077.mp4",
+        "darken": 0.0,
+        "v": "c0a1f31867"
+      },
+      "en": "He boarded a chariot. In his hand he took the bow called Sarngam."
+    },
+    {
+      "id": "c078",
+      "text": "அந்தத் தேர், பூமியை நோக்கி இறங்கியது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c078.mp4",
+        "darken": 0.0,
+        "v": "56fe568855"
+      },
+      "en": "That chariot descended toward the earth."
+    },
+    {
+      "id": "c079",
+      "text": "பாணி என்றால் கை. சார்ங்கத்தைக் கையில் ஏந்தியவர். அதனால்தான் அவர் பெயர், சார்ங்கபாணி!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c079.mp4",
+        "darken": 0.0,
+        "v": "6dd3c4abf2"
+      },
+      "en": "Pani means hand. The one who holds the Sarngam in his hand. That is why his name is Sarangapani!"
+    },
+    {
+      "id": "c080",
+      "text": "கும்பகோணத்தில் இறங்கிய அந்தத் தேர், இன்று கல்லாக உறைந்து நிற்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c080.mp4",
+        "darken": 0.0,
+        "v": "80f4bc6c8e"
+      },
+      "en": "That chariot, which came down at Kumbakonam, stands today frozen in stone."
+    },
+    {
+      "id": "c081",
+      "text": "கருவறையே ஒரு தேர். கல் சக்கரங்கள். குதிரைகள். யானைகள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c081.mp4",
+        "darken": 0.0,
+        "v": "74d701e529"
+      },
+      "en": "The sanctum itself is a chariot. Stone wheels. Horses. Elephants."
+    },
+    {
+      "id": "c082",
+      "text": "மணமகன் வந்த வாகனத்தையே, கருவறையாக்கிவிட்டார்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c082.mp4",
+        "darken": 0.0,
+        "v": "28f468a4dc"
+      },
+      "en": "They made the very vehicle the groom arrived in into the sanctum."
+    },
+    {
+      "id": "c083",
+      "text": "இப்போது கோமளவல்லியைப் பார்க்கப் போகிறார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c083.mp4",
+        "darken": 0.0,
+        "v": "2ded995ca7"
+      },
+      "en": "Now he is going to see Komalavalli."
+    },
+    {
+      "id": "c084",
+      "text": "ஆனால் அதற்கு முன்பு...",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c084.mp4",
+        "darken": 0.0,
+        "v": "72c1d250eb"
+      },
+      "en": "But before that..."
+    },
+    {
+      "id": "c085",
+      "text": "ஒரு எதிர்பாராத திருப்பம்!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c085.mp4",
+        "darken": 0.0,
+        "v": "5ab9d65883"
+      },
+      "en": "An unexpected twist!"
+    },
+    {
+      "id": "c086",
+      "text": "மணம் நடக்கப் போகிறது. எல்லாம் தயார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c086.mp4",
+        "darken": 0.0,
+        "v": "49df0d9c35"
+      },
+      "en": "The wedding is about to happen. Everything is ready."
+    },
+    {
+      "id": "c087",
+      "text": "திடீரென்று... மணமகன் மறைந்துவிட்டார்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c087.mp4",
+        "darken": 0.0,
+        "v": "e80fdbfa0b"
+      },
+      "en": "Suddenly... the groom disappeared!"
+    },
+    {
+      "id": "c088",
+      "text": "கோமளவல்லி திரும்பிப் பார்த்தாள். அவர் இல்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c088.mp4",
+        "darken": 0.0,
+        "v": "ffd6e2bc5c"
+      },
+      "en": "Komalavalli turned and looked. He was not there."
+    },
+    {
+      "id": "c089",
+      "text": "எங்கே?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c089.mp4",
+        "darken": 0.0,
+        "v": "70f3071f4b"
+      },
+      "en": "Where?"
+    },
+    {
+      "id": "c090",
+      "text": "மண்டபத்தில் தேடினாள். குளக்கரையில் தேடினாள். தோட்டத்தில் தேடினாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c090.mp4",
+        "darken": 0.0,
+        "v": "227bca608b"
+      },
+      "en": "She searched in the hall. She searched by the tank. She searched in the garden."
+    },
+    {
+      "id": "c091",
+      "text": "எங்கும் இல்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c091.mp4",
+        "darken": 0.0,
+        "v": "1b733dde8e"
+      },
+      "en": "He was nowhere."
+    },
+    {
+      "id": "c092",
+      "text": "அவள் கண்களில் கண்ணீர் தளும்பியது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c092.mp4",
+        "darken": 0.0,
+        "v": "7fe47dd80a"
+      },
+      "en": "Tears welled up in her eyes."
+    },
+    {
+      "id": "c093",
+      "text": "அப்போது... பூமிக்குக் கீழே, ஓர் இருண்ட அறையில்...",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c093.mp4",
+        "darken": 0.0,
+        "v": "2f850ace6c"
+      },
+      "en": "Just then... beneath the earth, in a dark chamber..."
+    },
+    {
+      "id": "c094",
+      "text": "இறைவன் ஒளிந்திருந்தார். சிரித்துக்கொண்டே!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c094.mp4",
+        "darken": 0.0,
+        "v": "a34ef401d7"
+      },
+      "en": "the Lord was hiding. Smiling!"
+    },
+    {
+      "id": "c095",
+      "text": "அது ஒரு விளையாட்டு. தன் தேவியோடு ஆடும் ஒளிந்து பிடித்து விளையாட்டு!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c095.mp4",
+        "darken": 0.0,
+        "v": "332ce844ab"
+      },
+      "en": "It was a game. A game of hide and seek with his Devi!"
+    },
+    {
+      "id": "c096",
+      "text": "ஆனால் அவள் தவிப்பைக் கண்டதும், அவரால் தாங்க முடியவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c096.mp4",
+        "darken": 0.0,
+        "v": "c07c034eec"
+      },
+      "en": "But when he saw her anguish, he could not bear it."
+    },
+    {
+      "id": "c097",
+      "text": "அவர் வெளியே வந்தார். அவள் முன் நின்றார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c097.mp4",
+        "darken": 0.0,
+        "v": "c4eadd9b3f"
+      },
+      "en": "He came out. He stood before her."
+    },
+    {
+      "id": "c098",
+      "text": "அவள் அவரை முறைத்தாள். பிறகு சிரித்தாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c098.mp4",
+        "darken": 0.0,
+        "v": "cd41f6171a"
+      },
+      "en": "She glared at him. Then she laughed."
+    },
+    {
+      "id": "c099",
+      "text": "அவர் அவள் கரத்தைப் பிடித்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c099.mp4",
+        "darken": 0.0,
+        "v": "5b71f801d7"
+      },
+      "en": "He took her hand."
+    },
+    {
+      "id": "c100",
+      "text": "அவர் ஒளிந்த அந்த இடம்தான், இன்று பாதாள சீனிவாசன் சந்நிதி!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c100.mp4",
+        "darken": 0.0,
+        "v": "8d54dad643"
+      },
+      "en": "That very place where he hid is today the shrine of Pathala Srinivasan!"
+    },
+    {
+      "id": "c101",
+      "text": "பிறகு திருமணம் நடந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c101.mp4",
+        "darken": 0.0,
+        "v": "326540a306"
+      },
+      "en": "Then the wedding took place."
+    },
+    {
+      "id": "c102",
+      "text": "முனிவர்கள் மந்திரங்கள் ஓதினார்கள். தேவர்கள் மலர் தூவினார்கள். பிருகு முனிவர், தன் மகளைத் தாரை வார்த்துக் கொடுத்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c102.mp4",
+        "darken": 0.0,
+        "v": "e70512fc4b"
+      },
+      "en": "The sages chanted mantras. The gods showered flowers. Sage Bhrigu gave away his daughter in marriage."
+    },
+    {
+      "id": "c103",
+      "text": "உதைத்தவரே, இப்போது மாமனார்! உதை வாங்கியவரே, இப்போது மாப்பிள்ளை!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c103.mp4",
+        "darken": 0.0,
+        "v": "ec3c7eebe4"
+      },
+      "en": "The one who kicked is now the father-in-law! The one who was kicked is now the bridegroom!"
+    },
+    {
+      "id": "c104",
+      "text": "எவ்வளவு அழகான முரண் பாருங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c104.mp4",
+        "darken": 0.0,
+        "v": "2ac91196ca"
+      },
+      "en": "See what a beautiful irony it is."
+    },
+    {
+      "id": "c105",
+      "text": "அன்று வைகுண்டத்தில் தொடங்கிய ஒரு சிறிய தவறு, கும்பகோணத்தில் ஒரு திருமணத்தில் முடிந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c105.mp4",
+        "darken": 0.0,
+        "v": "b182a5d296"
+      },
+      "en": "A small mistake that began that day in Vaikuntha ended in a wedding in Kumbakonam."
+    },
+    {
+      "id": "c106",
+      "text": "அவர்கள் இணைந்த அந்த இடம்தான், இந்தக் கோயில்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c106.mp4",
+        "darken": 0.0,
+        "v": "5b42877a6a"
+      },
+      "en": "The place where they came together is this very temple."
+    },
+    {
+      "id": "c107",
+      "text": "இங்கே ஒரு கேள்வி எழுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c107.mp4",
+        "darken": 0.0,
+        "v": "82a844337c"
+      },
+      "en": "Here a question arises."
+    },
+    {
+      "id": "c108",
+      "text": "உலகையே ஆளும் இறைவன், ஏன் ஒளிந்தார்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c108.mp4",
+        "darken": 0.0,
+        "v": "172da43820"
+      },
+      "en": "Why did the Lord who rules the whole world hide?"
+    },
+    {
+      "id": "c109",
+      "text": "கோயில் மரபு இரண்டு பதில்கள் தருகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c109.mp4",
+        "darken": 0.0,
+        "v": "3eeeab24d9"
+      },
+      "en": "The temple tradition gives two answers."
+    },
+    {
+      "id": "c110",
+      "text": "முதல் பதில்: அது ஒரு திருவிளையாடல்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c110.mp4",
+        "darken": 0.0,
+        "v": "c5e826d40f"
+      },
+      "en": "First answer: it was a divine play."
+    },
+    {
+      "id": "c111",
+      "text": "வைணவத்தில் இதற்கு ஒரு சொல் உண்டு. லீலை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c111.mp4",
+        "darken": 0.0,
+        "v": "73b4030a8a"
+      },
+      "en": "In Vaishnavism there is a word for this. Leela."
+    },
+    {
+      "id": "c112",
+      "text": "நோக்கம் எதுவும் இல்லாமல், அன்பினால் மட்டுமே நடக்கும் தெய்வீக விளையாட்டு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c112.mp4",
+        "darken": 0.0,
+        "v": "ea389001de"
+      },
+      "en": "A divine game that happens with no purpose, only out of love."
+    },
+    {
+      "id": "c113",
+      "text": "கண்ணன் வெண்ணெய் திருடியதும் லீலை. இறைவன் ஒளிந்ததும் லீலை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c113.mp4",
+        "darken": 0.0,
+        "v": "5ff7d644b5"
+      },
+      "en": "Krishna stealing butter was Leela. The Lord hiding was Leela too."
+    },
+    {
+      "id": "c114",
+      "text": "தேடும்போதுதான், தேடப்படுபவரின் அருமை புரிகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c114.mp4",
+        "darken": 0.0,
+        "v": "265e39b419"
+      },
+      "en": "Only when you search do you understand the worth of the one you search for."
+    },
+    {
+      "id": "c115",
+      "text": "கோமளவல்லி தவித்த அந்தச் சில நொடிகள், அவள் அன்பின் ஆழத்தைக் காட்டுகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c115.mp4",
+        "darken": 0.0,
+        "v": "950143c99f"
+      },
+      "en": "Those few moments when Komalavalli anguished show the depth of her love."
+    },
+    {
+      "id": "c116",
+      "text": "இரண்டாவது பதில் இன்னும் சுவாரசியமானது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c116.mp4",
+        "darken": 0.0,
+        "v": "1941caff89"
+      },
+      "en": "The second answer is even more interesting."
+    },
+    {
+      "id": "c117",
+      "text": "அவர் ஒளிந்தது பயத்தால் என்கிறது இன்னொரு மரபு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c117.mp4",
+        "darken": 0.0,
+        "v": "52286ec17b"
+      },
+      "en": "Another tradition says he hid out of fear."
+    },
+    {
+      "id": "c118",
+      "text": "லட்சுமியின் கோபத்துக்குப் பயந்து, பூமிக்கு அடியில் ஒளிந்தாராம்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c118.mp4",
+        "darken": 0.0,
+        "v": "2f2a3bad99"
+      },
+      "en": "Afraid of Lakshmi's anger, he is said to have hidden beneath the earth!"
+    },
+    {
+      "id": "c119",
+      "text": "நினைவிருக்கிறதா? கோபித்துக்கொண்டு வைகுண்டத்தை விட்டுப் போனவள், அவள்தானே!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c119.mp4",
+        "darken": 0.0,
+        "v": "cf5f63d163"
+      },
+      "en": "Remember? She was the one who left Vaikuntha in anger!"
+    },
+    {
+      "id": "c120",
+      "text": "கோபம் தணிந்த பிறகுதான், அவர் வெளியே வந்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c120.mp4",
+        "darken": 0.0,
+        "v": "5182077df7"
+      },
+      "en": "Only after her anger cooled did he come out."
+    },
+    {
+      "id": "c121",
+      "text": "எது உண்மையோ... இரண்டிலும் ஒரே செய்தி தெரிகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c121.mp4",
+        "darken": 0.0,
+        "v": "7e50363e31"
+      },
+      "en": "Whichever is true... the same message shows in both."
+    },
+    {
+      "id": "c122",
+      "text": "உலகையே ஆளும் இறைவன், தன் தேவியின் அன்புக்கு முன்னால், சிறியவனாகிவிடுகிறான்!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c122.mp4",
+        "darken": 0.0,
+        "v": "23048014a3"
+      },
+      "en": "The Lord who rules the whole world becomes small before the love of his Devi!"
+    },
+    {
+      "id": "c123",
+      "text": "இந்தச் சந்நிதியை இன்று எப்படிப் பார்ப்பது?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c123.mp4",
+        "darken": 0.0,
+        "v": "1c543d4f33"
+      },
+      "en": "How can one see this shrine today?"
+    },
+    {
+      "id": "c124",
+      "text": "இது கோயிலுக்குள் இருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c124.mp4",
+        "darken": 0.0,
+        "v": "a1bdf58f7e"
+      },
+      "en": "It is inside the temple."
+    },
+    {
+      "id": "c125",
+      "text": "ஆனால் இதன் தரிசன நேரம் பற்றி, எல்லா இடங்களிலும் தெளிவான தகவல் இல்லை. சில சிறப்பு நாட்களில்தான் திறக்கப்படும் என்று கூறப்படுகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c125.mp4",
+        "darken": 0.0,
+        "v": "4d4a37ee0a"
+      },
+      "en": "But there is no clear information everywhere about its darshan timings. It is said to be opened only on certain special days."
+    },
+    {
+      "id": "c126",
+      "text": "அதனால், செல்வதற்கு முன் கோயிலில் உள்ள பட்டர்களிடம் கேட்டுத் தெரிந்துகொள்ளுங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c126.mp4",
+        "darken": 0.0,
+        "v": "e30ce58ba3"
+      },
+      "en": "So before you go, ask the priests in the temple and find out."
+    },
+    {
+      "id": "c127",
+      "text": "தரிசனம் கிடைக்காவிட்டாலும் வருத்தம் வேண்டாம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c127.mp4",
+        "darken": 0.0,
+        "v": "afa64a7a2b"
+      },
+      "en": "Even if you do not get darshan, do not be sad."
+    },
+    {
+      "id": "c128",
+      "text": "ஏனெனில், இந்தச் சந்நிதியின் சிறப்பு, அது சொல்லும் செய்தியில் இருக்கிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c128.mp4",
+        "darken": 0.0,
+        "v": "db4a5d00da"
+      },
+      "en": "Because the greatness of this shrine lies in the message it gives."
+    },
+    {
+      "id": "c129",
+      "text": "பாதாளம் என்றால் கீழ் உலகம். அங்கே இறங்கிச் செல்வது, பணிவின் அடையாளம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c129.mp4",
+        "darken": 0.0,
+        "v": "aaed633237"
+      },
+      "en": "Pathala means the lower world. Going down there is a sign of humility."
+    },
+    {
+      "id": "c130",
+      "text": "நீங்கள் அந்தப் படிகளில் நின்றால், ஒன்றை நினைத்துக்கொள்ளுங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c130.mp4",
+        "darken": 0.0,
+        "v": "292e224648"
+      },
+      "en": "If you stand on those steps, remember one thing."
+    },
+    {
+      "id": "c131",
+      "text": "உலகின் இறைவனே இங்கே இறங்கி வந்தார், ஒரு தேவிக்காக.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c131.mp4",
+        "darken": 0.0,
+        "v": "ef53ad4a2d"
+      },
+      "en": "The Lord of the world himself came down here, for the sake of a Devi."
+    },
+    {
+      "id": "c132",
+      "text": "அப்படியென்றால், நம் குடும்பத்துக்காக நாம் இறங்கி வருவது, அவ்வளவு பெரிய விஷயமா?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c132.mp4",
+        "darken": 0.0,
+        "v": "3c3e8b3025"
+      },
+      "en": "Then, is it such a big thing for us to come down for our own family?"
+    },
+    {
+      "id": "c133",
+      "text": "அந்த எண்ணத்தோடு கோயிலுக்குள் செல்லுங்கள். தரிசனம் தானாக ஆழமாகும்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c133.mp4",
+        "darken": 0.0,
+        "v": "9f2659f579"
+      },
+      "en": "Go into the temple with that thought. The darshan will deepen by itself."
+    },
+    {
+      "id": "c134",
+      "text": "திருமணம் முடிந்தது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c134.mp4",
+        "darken": 0.0,
+        "v": "4c158495c8"
+      },
+      "en": "The wedding was over."
+    },
+    {
+      "id": "c135",
+      "text": "பூமிக்குள் ஒளிந்திருந்த பெருமாள், இப்போது உயரமான மேடையில் நிற்கிறார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c135.mp4",
+        "darken": 0.0,
+        "v": "8e3e33be61"
+      },
+      "en": "The Perumal who hid within the earth now stands on a high platform."
+    },
+    {
+      "id": "c136",
+      "text": "அருகில் தேவியர். மாலைகள். தீபங்கள். மலர்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c136.mp4",
+        "darken": 0.0,
+        "v": "75ebbb3f2f"
+      },
+      "en": "Beside him, the Devis. Garlands. Lamps. Flowers."
+    },
+    {
+      "id": "c137",
+      "text": "இதுதான், மேட்டு சீனிவாசன்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c137.mp4",
+        "darken": 0.0,
+        "v": "1bf80d1802"
+      },
+      "en": "This is Mettu Srinivasan!"
+    },
+    {
+      "id": "c138",
+      "text": "இரண்டு சந்நிதிகளை, அருகருகே வைத்துப் பாருங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c138.mp4",
+        "darken": 0.0,
+        "v": "ea2293e72e"
+      },
+      "en": "Look at the two shrines side by side."
+    },
+    {
+      "id": "c139",
+      "text": "கீழே... தனியாக, ஒளிந்து நிற்கும் பெருமாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c139.mp4",
+        "darken": 0.0,
+        "v": "4a78aa0460"
+      },
+      "en": "Below... alone, the Perumal hiding."
+    },
+    {
+      "id": "c140",
+      "text": "மேலே... தேவியரோடு, கம்பீரமாக நிற்கும் பெருமாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c140.mp4",
+        "darken": 0.0,
+        "v": "2738721be5"
+      },
+      "en": "Above... with his Devis, the Perumal standing in majesty."
+    },
+    {
+      "id": "c141",
+      "text": "இது ஒரு சந்நிதி அல்ல. இது ஒரு பாடம்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c141.mp4",
+        "darken": 0.0,
+        "v": "29a97a3ff7"
+      },
+      "en": "This is not a shrine. This is a lesson!"
+    },
+    {
+      "id": "c142",
+      "text": "தனிமையில் மறைந்திருந்தவர், இணைந்த பிறகு உயர்ந்து நிற்கிறார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c142.mp4",
+        "darken": 0.0,
+        "v": "b49a7f13cb"
+      },
+      "en": "The one who hid alone stands tall after being united."
+    },
+    {
+      "id": "c143",
+      "text": "இல்லறத்தில்தான் வாழ்க்கை நிறைவடைகிறது என்பதை, இந்த அமைப்பு உணர்த்துகிறது என்கிறது தலபுராணம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c143.mp4",
+        "darken": 0.0,
+        "v": "080f8d2772"
+      },
+      "en": "The Sthala Purana says this arrangement shows that life finds fulfilment in family life."
+    },
+    {
+      "id": "c144",
+      "text": "ஏனெனில், பெருமாள் எப்போதும் ஸ்ரீயுடன் சேர்ந்தவர். அதனால்தான் அவர், ஸ்ரீமன் நாராயணன்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c144.mp4",
+        "darken": 0.0,
+        "v": "fc4b7ff392"
+      },
+      "en": "Because Perumal is always together with Sri. That is why he is Srimannarayanan."
+    },
+    {
+      "id": "c145",
+      "text": "திருமகளைப் பிரிந்தபோது பாதாளம். இணைந்தபோது மேடு.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c145.mp4",
+        "darken": 0.0,
+        "v": "9e96411412"
+      },
+      "en": "When parted from Lakshmi: Pathala. When united: the high ground."
+    },
+    {
+      "id": "c146",
+      "text": "இப்போது நான்காவது கேள்வி.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c146.mp4",
+        "darken": 0.0,
+        "v": "5ea19f7ccf"
+      },
+      "en": "Now the fourth question."
+    },
+    {
+      "id": "c147",
+      "text": "வைணவக் கோயில்களில், வைகுண்ட ஏகாதசியன்று சொர்க்கவாசல் திறக்கும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c147.mp4",
+        "darken": 0.0,
+        "v": "443684c7a7"
+      },
+      "en": "In Vaishnava temples, the Sorgavasal opens on Vaikuntha Ekadashi."
+    },
+    {
+      "id": "c148",
+      "text": "ஆனால் சாரங்கபாணி கோயிலில், தனியாக சொர்க்கவாசலே இல்லை!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c148.mp4",
+        "darken": 0.0,
+        "v": "3e7660c409"
+      },
+      "en": "But in the Sarangapani Temple, there is no separate Sorgavasal!"
+    },
+    {
+      "id": "c149",
+      "text": "ஏன்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c149.mp4",
+        "darken": 0.0,
+        "v": "b4651d79f0"
+      },
+      "en": "Why?"
+    },
+    {
+      "id": "c150",
+      "text": "பதில் அழகானது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c150.mp4",
+        "darken": 0.0,
+        "v": "22ebf21f12"
+      },
+      "en": "The answer is beautiful."
+    },
+    {
+      "id": "c151",
+      "text": "வைகுண்டத்திலிருந்து இறங்கி வந்த மணமகன், இங்கேயே தங்கிவிட்டார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c151.mp4",
+        "darken": 0.0,
+        "v": "defed2387e"
+      },
+      "en": "The groom who came down from Vaikuntha stayed right here."
+    },
+    {
+      "id": "c152",
+      "text": "அப்படியென்றால், வைகுண்டத்துக்குப் போக ஏன் தனி வாசல்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c152.mp4",
+        "darken": 0.0,
+        "v": "2b26b5948d"
+      },
+      "en": "Then why a separate gate to go to Vaikuntha?"
+    },
+    {
+      "id": "c153",
+      "text": "வைகுண்டமே இங்கு வந்துவிட்டது!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c153.mp4",
+        "darken": 0.0,
+        "v": "dde8e3843f"
+      },
+      "en": "Vaikuntha itself has come here!"
+    },
+    {
+      "id": "c154",
+      "text": "அதற்குப் பதிலாக, இந்தக் கோயிலில் இரண்டு வாசல்கள். உத்தராயண வாசல். தட்சிணாயண வாசல்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c154.mp4",
+        "darken": 0.0,
+        "v": "444f063c8d"
+      },
+      "en": "Instead, this temple has two gates. The Uttarayana gate. The Dakshinayana gate."
+    },
+    {
+      "id": "c155",
+      "text": "அவை சூரியனின் பயணத்தோடு மாறுகின்றன.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c155.mp4",
+        "darken": 0.0,
+        "v": "4d6b57bc3d"
+      },
+      "en": "They change with the sun's journey."
+    },
+    {
+      "id": "c156",
+      "text": "அந்த ரகசியத்தை, நம் முந்தைய காணொளியில் பார்த்தோம்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c156.mp4",
+        "darken": 0.0,
+        "v": "ea70fa11f5"
+      },
+      "en": "We saw that secret in our earlier video."
+    },
+    {
+      "id": "c157",
+      "text": "இந்தக் கோயிலில் இன்னொரு ஆச்சரியம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c157.mp4",
+        "darken": 0.0,
+        "v": "489936a111"
+      },
+      "en": "Another surprise in this temple."
+    },
+    {
+      "id": "c158",
+      "text": "எல்லாக் கோயில்களிலும், முதலில் பெருமாள். பிறகு தாயார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c158.mp4",
+        "darken": 0.0,
+        "v": "3923d114f8"
+      },
+      "en": "In all temples, first Perumal. Then Thayar."
+    },
+    {
+      "id": "c159",
+      "text": "ஆனால் இங்கே, முதலில் தாயார் கோமளவல்லி. பிறகுதான் பெருமாள்!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c159.mp4",
+        "darken": 0.0,
+        "v": "d16d6fdebb"
+      },
+      "en": "But here, first Thayar Komalavalli. Only then Perumal!"
+    },
+    {
+      "id": "c160",
+      "text": "கோ பூஜையும் முதலில் தாயார் சந்நிதி முன்புதான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c160.mp4",
+        "darken": 0.0,
+        "v": "a193e53eca"
+      },
+      "en": "The cow puja too is done first in front of the Thayar shrine."
+    },
+    {
+      "id": "c161",
+      "text": "ஏன்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c161.mp4",
+        "darken": 0.0,
+        "v": "7169b97cd8"
+      },
+      "en": "Why?"
+    },
+    {
+      "id": "c162",
+      "text": "ஏனெனில், இது கோமளவல்லியின் பிறந்த வீடு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c162.mp4",
+        "darken": 0.0,
+        "v": "5e004ff608"
+      },
+      "en": "Because this is Komalavalli's birth home."
+    },
+    {
+      "id": "c163",
+      "text": "பெருமாள், இங்கே மாமனார் வீட்டில் தங்கியிருக்கும் மாப்பிள்ளை!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c163.mp4",
+        "darken": 0.0,
+        "v": "933a4dd32c"
+      },
+      "en": "Perumal is the son-in-law living in his father-in-law's house!"
+    },
+    {
+      "id": "c164",
+      "text": "நம் வீடுகளிலும் அப்படித்தானே?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c164.mp4",
+        "darken": 0.0,
+        "v": "53468553ad"
+      },
+      "en": "Isn't it the same in our homes too?"
+    },
+    {
+      "id": "c165",
+      "text": "பிறந்த வீட்டில், மகளுக்கே முதல் மரியாதை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c165.mp4",
+        "darken": 0.0,
+        "v": "1d7e43adf1"
+      },
+      "en": "In the birth home, the daughter gets the first respect."
+    },
+    {
+      "id": "c166",
+      "text": "அந்தக் காட்சியை நினைவில் வையுங்கள்: பாதாளத்தில் ஒளிந்தவர், தேவிக்கு முதல் மரியாதை தருகிறார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c166.mp4",
+        "darken": 0.0,
+        "v": "667dd7d154"
+      },
+      "en": "Hold that scene in mind: the one who hid in Pathala gives first respect to his Devi."
+    },
+    {
+      "id": "c167",
+      "text": "அவர் எவ்வளவு எளிமையானவர் என்பது புரிகிறது அல்லவா?",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c167.mp4",
+        "darken": 0.0,
+        "v": "394b84c463"
+      },
+      "en": "Now you understand how simple and humble he is, don't you?"
+    },
+    {
+      "id": "c168",
+      "text": "இந்தப் பெருமாளை, ஏழு ஆழ்வார்கள் பாடியிருக்கிறார்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c168.mp4",
+        "darken": 0.0,
+        "v": "b1e65e92be"
+      },
+      "en": "Seven Alvars have sung this Perumal."
+    },
+    {
+      "id": "c169",
+      "text": "நம்மாழ்வார் உருகினார்: ஆராவமுதே!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c169.mp4",
+        "darken": 0.0,
+        "v": "ce34a537ba"
+      },
+      "en": "Nammalvar melted: \"Aaraavamude!\""
+    },
+    {
+      "id": "c170",
+      "text": "எவ்வளவு பருகினாலும் திகட்டாத அமுதம் போன்றவனே!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c170.mp4",
+        "darken": 0.0,
+        "v": "4fb62d8ada"
+      },
+      "en": "\"One like nectar that never tires, however much one drinks!\""
+    },
+    {
+      "id": "c171",
+      "text": "திருமழிசை ஆழ்வார் இங்கே வந்தபோது, ஒரு காட்சியைக் கண்டார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c171.mp4",
+        "darken": 0.0,
+        "v": "4fde927dbe"
+      },
+      "en": "When Thirumazhisai Alvar came here, he saw a scene."
+    },
+    {
+      "id": "c172",
+      "text": "பெருமாள் படுத்திருக்கிறார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c172.mp4",
+        "darken": 0.0,
+        "v": "900ba3a6e6"
+      },
+      "en": "Perumal is lying down."
+    },
+    {
+      "id": "c173",
+      "text": "ஆழ்வார் அன்போடு கேட்டார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c173.mp4",
+        "darken": 0.0,
+        "v": "56d3520b07"
+      },
+      "en": "The Alvar asked with love."
+    },
+    {
+      "id": "c174",
+      "text": "நடந்த கால்கள் நொந்தவோ... நடந்து நடந்து உன் கால்கள் களைத்துவிட்டனவோ? அதனால்தான் படுத்திருக்கிறாயோ?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c174.mp4",
+        "darken": 0.0,
+        "v": "731ca93244"
+      },
+      "en": "\"Are your feet sore from walking? Have your feet tired from walking and walking? Is that why you are lying down?\""
+    },
+    {
+      "id": "c175",
+      "text": "பிறகு வேண்டினார்: கிடந்தவாறு எழுந்திருந்து பேசு!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c175.mp4",
+        "darken": 0.0,
+        "v": "71eb86e155"
+      },
+      "en": "Then he pleaded: \"Get up from the way you lie, and speak!\""
+    },
+    {
+      "id": "c176",
+      "text": "படுத்தபடியே இருக்காதே. எழுந்து வா. என்னோடு பேசு!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c176.mp4",
+        "darken": 0.0,
+        "v": "e70dd1ab69"
+      },
+      "en": "\"Don't stay lying down. Get up and come. Speak to me!\""
+    },
+    {
+      "id": "c177",
+      "text": "அதைக் கேட்ட பெருமாள், எழ முயல்கிறார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c177.mp4",
+        "darken": 0.0,
+        "v": "efde687ef2"
+      },
+      "en": "Hearing that, Perumal tries to rise."
+    },
+    {
+      "id": "c178",
+      "text": "அந்தக் கோலம்தான், உத்தான சயனம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c178.mp4",
+        "darken": 0.0,
+        "v": "18e46b7c38"
+      },
+      "en": "That pose is Uttana Sayanam."
+    },
+    {
+      "id": "c179",
+      "text": "பாதாளத்தில் ஒளிந்தாலும், பக்தன் அழைத்தால், இறைவன் எழுந்து வருவான்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c179.mp4",
+        "darken": 0.0,
+        "v": "4575e5c06c"
+      },
+      "en": "Even if he hides in Pathala, when a devotee calls, the Lord will rise and come."
+    },
+    {
+      "id": "c180",
+      "text": "அதுதான் இந்தக் கோயிலின் அன்பு.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c180.mp4",
+        "darken": 0.0,
+        "v": "dc057dc5b3"
+      },
+      "en": "That is the love of this temple."
+    },
+    {
+      "id": "c181",
+      "text": "இப்போது நேர்மையாக ஒன்றைச் சொல்ல வேண்டும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c181.mp4",
+        "darken": 0.0,
+        "v": "a4d2b39d52"
+      },
+      "en": "Now I must honestly say something."
+    },
+    {
+      "id": "c182",
+      "text": "பிருகுவின் சோதனை. பாதாள சீனிவாசன். கோமளவல்லியின் அவதாரம். இவை தலபுராணம் சொல்லும் கதைகள். இவற்றை நிரூபிக்கும் கல்வெட்டு எதையும் நாம் இங்கே காட்டவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c182.mp4",
+        "darken": 0.0,
+        "v": "38289e36b0"
+      },
+      "en": "Bhrigu's test. Pathala Srinivasan. Komalavalli's birth. These are the stories told by the Sthala Purana. We are not showing here any inscription that proves them."
+    },
+    {
+      "id": "c183",
+      "text": "ஆனால், கோயில் பல நூற்றாண்டுகளாக இயங்கி வருகிறது என்பது உண்மை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c183.mp4",
+        "darken": 0.0,
+        "v": "4af851d947"
+      },
+      "en": "But it is a fact that the temple has been in worship for many centuries."
+    },
+    {
+      "id": "c184",
+      "text": "சோழர் காலத்தில் தொடங்கி, நாயக்கர் காலத்தில் பெரிதாக விரிவடைந்தது என்று வரலாற்றாசிரியர்கள் கருதுகிறார்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c184.mp4",
+        "darken": 0.0,
+        "v": "5b40a28587"
+      },
+      "en": "Historians believe it began in the Chola period and expanded greatly in the Nayak period."
+    },
+    {
+      "id": "c185",
+      "text": "கதை நம்பிக்கை. கோயில் வரலாறு ஆதாரம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c185.mp4",
+        "darken": 0.0,
+        "v": "9db716b6d0"
+      },
+      "en": "The story is faith. The temple's history is evidence."
+    },
+    {
+      "id": "c186",
+      "text": "இரண்டையும் தனித்தனியாகப் பார்ப்பதே நேர்மை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c186.mp4",
+        "darken": 0.0,
+        "v": "c761296b5b"
+      },
+      "en": "Looking at the two separately is the honest way."
+    },
+    {
+      "id": "c187",
+      "text": "ஆனால் ஒரு கேள்வி மட்டும் மறையவில்லை.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c187.mp4",
+        "darken": 0.0,
+        "v": "62a19b891d"
+      },
+      "en": "But one question does not go away."
+    },
+    {
+      "id": "c188",
+      "text": "இந்தக் கதையைத் தலைமுறை தலைமுறையாகச் சொன்ன மக்கள், இதன் மூலம் எதைச் சொல்ல விரும்பினார்கள்?",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c188.mp4",
+        "darken": 0.0,
+        "v": "a1c182dc02"
+      },
+      "en": "The people who told this story from generation to generation, what did they wish to say through it?"
+    },
+    {
+      "id": "c189",
+      "text": "நான்கு கேள்விகளுக்கான விடைகள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c189.mp4",
+        "darken": 0.0,
+        "v": "ce9a83e900"
+      },
+      "en": "The answers to the four questions."
+    },
+    {
+      "id": "c190",
+      "text": "பெருமாள் ஏன் வந்தார்? தன் தேவியை மணக்க.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c190.mp4",
+        "darken": 0.0,
+        "v": "b2cc7e6f64"
+      },
+      "en": "Why did Perumal come? To marry his Devi."
+    },
+    {
+      "id": "c191",
+      "text": "ஏன் ஒளிந்தார்? அன்பினால் விளையாட. அல்லது, அவள் கோபத்துக்கு முன் பணிந்து.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c191.mp4",
+        "darken": 0.0,
+        "v": "03b2845b13"
+      },
+      "en": "Why did he hide? To play out of love. Or, to bow before her anger."
+    },
+    {
+      "id": "c192",
+      "text": "ஏன் இரண்டு சந்நிதிகள்? ஒளிந்த இடம் பாதாளம். இணைந்த இடம் மேடு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c192.mp4",
+        "darken": 0.0,
+        "v": "cec36f44a8"
+      },
+      "en": "Why two shrines? The place where he hid is Pathala. The place where they united is the high ground."
+    },
+    {
+      "id": "c193",
+      "text": "ஏன் சொர்க்கவாசல் இல்லை? வைகுண்டமே இங்கு இறங்கி வந்துவிட்டது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c193.mp4",
+        "darken": 0.0,
+        "v": "1bc76c3b08"
+      },
+      "en": "Why no Sorgavasal? Vaikuntha itself has come down here."
+    },
+    {
+      "id": "c194",
+      "text": "இப்போது, அந்த வாழ்க்கைப் பாடம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c194.mp4",
+        "darken": 0.0,
+        "v": "23a83edae7"
+      },
+      "en": "Now, the lesson for life."
+    },
+    {
+      "id": "c195",
+      "text": "எந்த உறவிலும், யாரும் எப்போதும் உயரத்தில் இருக்க முடியாது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c195.mp4",
+        "darken": 0.0,
+        "v": "1314cb8fe5"
+      },
+      "en": "In any relationship, no one can always stay on the heights."
+    },
+    {
+      "id": "c196",
+      "text": "சில நேரங்களில் இறங்கி வர வேண்டும். சில நேரங்களில் பணிய வேண்டும். சில நேரங்களில், தவறு என் பக்கமும் உண்டு என்று ஒத்துக்கொள்ள வேண்டும்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c196.mp4",
+        "darken": 0.0,
+        "v": "14ba5530be"
+      },
+      "en": "Sometimes you must come down. Sometimes you must bow. Sometimes you must admit that the mistake is on my side too."
+    },
+    {
+      "id": "c197",
+      "text": "இறைவனே தன் தேவிக்கு முன்னால் அப்படி இருந்தார் என்றால், நாம் எம்மாத்திரம்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c197.mp4",
+        "darken": 0.0,
+        "v": "26e19437cb"
+      },
+      "en": "If even the Lord was like that before his Devi, then who are we?"
+    },
+    {
+      "id": "c198",
+      "text": "இறங்கி வருபவர்களை, அன்பு உயர்த்துகிறது.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c198.mp4",
+        "darken": 0.0,
+        "v": "746252be7a"
+      },
+      "en": "Love lifts those who come down."
+    },
+    {
+      "id": "c199",
+      "text": "அதையே, அந்த மேட்டு சீனிவாசன் நமக்குக் காட்டுகிறார்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c199.mp4",
+        "darken": 0.0,
+        "v": "335112e827"
+      },
+      "en": "That is exactly what Mettu Srinivasan shows us."
+    },
+    {
+      "id": "c200",
+      "text": "கோயில் காலை ஏழு மணி முதல் நண்பகல் பன்னிரண்டு மணி வரையும், மாலை ஐந்து மணி முதல் இரவு ஒன்பது மணி வரையும் திறந்திருக்கும் என்று கூறப்படுகிறது. செல்லும் முன் உறுதி செய்துகொள்ளுங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c200.mp4",
+        "darken": 0.0,
+        "v": "6a1bf3f2af"
+      },
+      "en": "The temple is said to be open from seven in the morning to twelve noon, and from five in the evening to nine at night. Please confirm before you go."
+    },
+    {
+      "id": "c201",
+      "text": "முதலில் தாயார் கோமளவல்லி சந்நிதி. அதுதான் இங்குள்ள மரபு.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c201.mp4",
+        "darken": 0.0,
+        "v": "f4cbb56504"
+      },
+      "en": "First the Thayar Komalavalli shrine. That is the tradition here."
+    },
+    {
+      "id": "c202",
+      "text": "பாதாள சீனிவாசன் சந்நிதி பற்றி, பட்டர்களிடம் மரியாதையுடன் கேளுங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c202.mp4",
+        "darken": 0.0,
+        "v": "ad4a55ed83"
+      },
+      "en": "Ask the priests respectfully about the Pathala Srinivasan shrine."
+    },
+    {
+      "id": "c203",
+      "text": "எந்த சந்நிதியும் குறிப்பிட்ட பலனைத் தரும் என்று யாராலும் உறுதியளிக்க முடியாது. நம்பிக்கையோடு செல்லுங்கள். அமைதியாக நில்லுங்கள்.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c203.mp4",
+        "darken": 0.0,
+        "v": "6b0c8ecad9"
+      },
+      "en": "No one can promise that any shrine will give a particular benefit. Go with faith. Stand in silence."
+    },
+    {
+      "id": "c204",
+      "text": "ஒரு பெருமாள், பூமிக்குள் ஒளிந்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c204.mp4",
+        "darken": 0.0,
+        "v": "c2b448e4e9"
+      },
+      "en": "A Perumal hid within the earth."
+    },
+    {
+      "id": "c205",
+      "text": "ஒரு தாயார், அவரைத் தேடினாள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c205.mp4",
+        "darken": 0.0,
+        "v": "f5e0dcbf84"
+      },
+      "en": "A Thayar searched for him."
+    },
+    {
+      "id": "c206",
+      "text": "அவர் வெளியே வந்தார். அவள் கரம் பிடித்தார்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c206.mp4",
+        "darken": 0.0,
+        "v": "a845d5709d"
+      },
+      "en": "He came out. He held her hand."
+    },
+    {
+      "id": "c207",
+      "text": "இன்றும் அவர்களை, ஒரே கோயிலில், இரண்டு சந்நிதிகளில் காணலாம்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c207.mp4",
+        "darken": 0.0,
+        "v": "53987f6db3"
+      },
+      "en": "Even today you can see them in one temple, in two shrines."
+    },
+    {
+      "id": "c208",
+      "text": "உங்களுக்கு இந்தக் கதை எப்படித் தோன்றுகிறது?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c208.mp4",
+        "darken": 0.0,
+        "v": "fc8b30430a"
+      },
+      "en": "How does this story seem to you?"
+    },
+    {
+      "id": "c209",
+      "text": "ஒளிந்து விளையாடும் இறைவனின் திருவிளையாடலா? அல்லது, அன்புக்கு முன் பணியும் பணிவா?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c209.mp4",
+        "darken": 0.0,
+        "v": "8e9b4af6f5"
+      },
+      "en": "Is it the divine play of a Lord who plays hide and seek? Or is it the humility that bows before love?"
+    },
+    {
+      "id": "c210",
+      "text": "உங்கள் எண்ணத்தைக் கருத்துப் பெட்டியில் எழுதுங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c210.mp4",
+        "darken": 0.0,
+        "v": "0b1df45067"
+      },
+      "en": "Write your thoughts in the comment box."
+    },
+    {
+      "id": "c211",
+      "text": "நீங்கள் சாரங்கபாணி கோயிலுக்குச் சென்றிருக்கிறீர்களா? பாதாள சீனிவாசனைப் பற்றி உங்கள் ஊர்ப் பெரியவர்கள் என்ன சொல்கிறார்கள்?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c211.mp4",
+        "darken": 0.0,
+        "v": "e7dd9d9df2"
+      },
+      "en": "Have you visited the Sarangapani Temple? What do the elders of your town say about Pathala Srinivasan?"
+    },
+    {
+      "id": "c212",
+      "text": "இது போன்ற திருக்கோயில் கதைகளுக்கு, எங்கள் சேனலைப் பின்தொடருங்கள்.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c212.mp4",
+        "darken": 0.0,
+        "v": "9acd19e463"
+      },
+      "en": "For more temple stories like this, follow our channel."
+    },
+    {
+      "id": "c213",
+      "text": "நன்றி!",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "clip",
+        "src": "output/sarangapani-pathala-srinivasan/slots/pieces/c213.mp4",
+        "darken": 0.0,
+        "v": "6879757ad1"
+      },
+      "en": "Thank you!"
+    }
+  ]
+}

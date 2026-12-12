@@ -1,0 +1,121 @@
+{
+  "slug": "srirangam-water-teaser",
+  "title": "ஒரு சொட்டு நீர் கூட படக்கூடாத பெருமாள்?! 😮 | Perumal Temple Secret #Shorts",
+  "description": "தமிழ்நாட்டில் ஒரு பெருமாள். அவர் மேல் ஒரு சொட்டுத் தண்ணீர் கூடப் படக்கூடாது. ஏன்? ஆண்டுக்கு இரண்டு முறை மட்டும் நடப்பது என்ன? இது எந்தக் கோயில்? விடை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nA Perumal in Tamil Nadu on whom not a single drop of water may fall. Why, and what happens just twice a year? Which temple is it? The answer is in the linked video (tap the link above the title).",
+  "format": "short",
+  "music": "music/srirangam-water-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Temple tradition told in the linked long video.",
+  "tags": [
+    "பெருமாள்",
+    "பெருமாள் கோயில்",
+    "கோயில் ரகசியம்",
+    "அபிஷேகம்",
+    "திவ்ய தேசம்",
+    "perumal temple",
+    "temple secrets",
+    "temple mystery",
+    "divya desam",
+    "vishnu temple",
+    "tamil temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/perumal-01/flow/p29_dark_sanctum.jpg",
+    "text": "தண்ணீர் படக்கூடாதா?!",
+    "kicker": "பெருமாள் ரகசியம்",
+    "bias_x": 0.4,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "பெரும்பாலான கோயில்களில், இறைவனுக்கு அபிஷேகம். பால், தயிர், தேன், தண்ணீர்.",
+      "en": "In most temples the deity is bathed: milk, curd, honey, water.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-01/flow/p29_dark_sanctum.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "தண்ணீர் படக்கூடாதா?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "ஆனால் தமிழ்நாட்டில் ஒரு பெருமாள் இருக்கிறார். அவர் மேல், ஒரு சொட்டுத் தண்ணீர் கூடப் படக்கூடாது.",
+      "en": "But in Tamil Nadu there is one Perumal on whom not a single drop of water may fall.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p10_ranganatha_face.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "ராமரே வணங்கியதாகச் சொல்லப்படும் பெருமாள் அவர்.",
+      "en": "He is said to be the Lord Rama himself worshipped.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p05_ayodhya_shrine.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "புராணம்",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "ஏன் தண்ணீர் கூடாது? அதற்குப் பதிலாக, ஆண்டுக்கு இரண்டு முறை மட்டும் ஒன்று நடக்கிறது. அது என்ன? இது எந்தக் கோயில்?",
+      "en": "Why no water? Instead, something happens just twice a year. What is it? Which temple is this?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p23_sanctum_shock.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "விடையைச் சொல்லும் முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video with the answer: we have linked it just below this video. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-01/flow/p38_paramapada_vasal.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-01/flow/p19_thousand_pillars.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

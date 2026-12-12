@@ -1,0 +1,794 @@
+{
+  "slug": "sarangapani-gates-english",
+  "title": "The 6-Month Secret Gates of Sarangapani Temple",
+  "description": "",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Sri Sarangapani temple, Kumbakonam: Uttarayana / Dakshinayana gates (each open ~6 months); chariot-shaped sanctum. Ayana astronomy; Surya Siddhanta / Puranic deva day-night; Mahabharata (Bhishma); Chandogya Upanishad & Gita 8 (two paths). Architectural climate explanations are presented as interpretation.",
+  "photo_credits": [
+    "AI-generated images (Google Flow) and Wikimedia Commons photos of the Sarangapani temple."
+  ],
+  "tags": [
+    "Sarangapani temple",
+    "Uttarayana gate",
+    "Dakshinayana",
+    "Kumbakonam",
+    "Divya Desam"
+  ],
+  "thumbnail": {
+    "image": "output/sarangapani-gates/flow/two_gates.jpg",
+    "text": "Gates That Open Only 6 Months!",
+    "kicker": "SARANGAPANI TEMPLE",
+    "bias_x": 0.5,
+    "bias_y": 0.4
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "A temple gate… open for six months. For the next six months… locked!",
+      "en": "A temple gate… open for six months. For the next six months… locked!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/locked_gate.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "Two gates. Yet no one can walk through both on the same day.",
+      "en": "Two gates. Yet no one can walk through both on the same day.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/two_gates.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "The journey of the sun… the long wait of Bhishma… the soul's path to liberation… all hidden behind these two doors.",
+      "en": "The journey of the sun… the long wait of Bhishma… the soul's path to liberation… all hidden behind these two doors.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/earth_tilt.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c1",
+      "text": "Chapter 1. The Mysterious Gates and the Cosmic Clock.",
+      "chapter": "The Mysterious Gates and the Cosmic Clock",
+      "quote": {
+        "text": "The Mysterious Gates and the Cosmic Clock"
+      },
+      "en": "Chapter 1: The Mysterious Gates and the Cosmic Clock",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "label": "CHAPTER 1"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l03",
+      "text": "In a human life, time moves in seconds, in minutes, in days.",
+      "en": "In a human life, time moves in seconds, in minutes, in days.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l04",
+      "text": "But can you believe that in an ancient Divya Desam, built many centuries ago, time itself has been carved into stone and doorways?",
+      "en": "But can you believe that in an ancient Divya Desam, built many centuries ago, time itself has been carved into stone and doorways?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/locked_gate.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l05",
+      "text": "In the heart of Kumbakonam stands the Sri Sarangapani temple — one of the most important of the 108 Divya Desams praised by the Alvars.",
+      "en": "In the heart of Kumbakonam stands the Sri Sarangapani temple — one of the most important of the 108 Divya Desams praised by the Alvars.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_panorama.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "On the way to the presiding Lord, Aravamudhan, there are two main gates.",
+      "en": "On the way to the presiding Lord, Aravamudhan, there are two main gates.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/aravamudhan.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "But no devotee can pass through both on the same day. Because each gate stays open for only about six months!",
+      "en": "But no devotee can pass through both on the same day. Because each gate stays open for only about six months!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/two_gates.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l08",
+      "text": "When one gate opens, the other is locked.",
+      "en": "When one gate opens, the other is locked.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/locked_gate.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l09",
+      "text": "Is this just a ritual custom? Or did our ancestors hide a cosmic secret, a piece of sky-science, in the very foundation of this temple?",
+      "en": "Is this just a ritual custom? Or did our ancestors hide a cosmic secret, a piece of sky-science, in the very foundation of this temple?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/ancient_astronomer.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "The strange journey of the sun, the architecture of the ancient Tamils, and the soul's path to liberation — on this journey, we explore the secret that links all three.",
+      "en": "The strange journey of the sun, the architecture of the ancient Tamils, and the soul's path to liberation — on this journey, we explore the secret that links all three.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sun_path_south.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l11",
+      "text": "First… the sun itself has two paths. What are they?",
+      "en": "First… the sun itself has two paths. What are they?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/earth_tilt.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c2",
+      "text": "Chapter 2. The Sun's Two Paths – Dakshinayana and Uttarayana.",
+      "chapter": "The Sun's Two Paths – Dakshinayana and Uttarayana",
+      "quote": {
+        "text": "The Sun's Two Paths – Dakshinayana and Uttarayana"
+      },
+      "en": "Chapter 2: The Sun's Two Paths – Dakshinayana and Uttarayana",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/sarangapani-gates/flow/earth_tilt.jpg",
+        "motion": "still",
+        "label": "CHAPTER 2"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l12",
+      "text": "In astronomy, the Earth does not spin upright. It spins tilted, by about twenty-three and a half degrees.",
+      "en": "In astronomy, the Earth does not spin upright. It spins tilted, by about twenty-three and a half degrees.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/earth_tilt.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l13",
+      "text": "So the sun's path across our sky is not the same all year. For six months it seems to drift south, and for the next six months, north.",
+      "en": "So the sun's path across our sky is not the same all year. For six months it seems to drift south, and for the next six months, north.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sun_arc_sky.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l14",
+      "text": "Our ancestors called these the two ayanas.",
+      "en": "Our ancestors called these the two ayanas.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/tamil_month_wheel.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l15",
+      "text": "The first is Dakshinayana. Dakshina means south. It is the season when the sun travels south — in the Tamil calendar, from the month of Aadi to Margazhi.",
+      "en": "The first is Dakshinayana. Dakshina means south. It is the season when the sun travels south — in the Tamil calendar, from the month of Aadi to Margazhi.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sun_path_south.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l16",
+      "text": "In this season the days slowly grow shorter and the nights longer. The southwest and northeast monsoons embrace the land during these months.",
+      "en": "In this season the days slowly grow shorter and the nights longer. The southwest and northeast monsoons embrace the land during these months.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/monsoon_fields.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l17",
+      "text": "The second is Uttarayana. Uttara means north. In our traditional reckoning, it begins on Makara Sankranti, the first day of the month of Thai.",
+      "en": "The second is Uttarayana. Uttara means north. In our traditional reckoning, it begins on Makara Sankranti, the first day of the month of Thai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/makara_sankranti.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l18",
+      "text": "Through Maasi, Panguni, Chithirai and Vaikasi, until Aani, the sun moves north. The days grow longer, and light and warmth spread across the earth.",
+      "en": "Through Maasi, Panguni, Chithirai and Vaikasi, until Aani, the sun moves north. The days grow longer, and light and warmth spread across the earth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sun_path_north.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l19",
+      "text": "A small note: astronomically, the sun turns north around the twenty-first of December. For centuries, our almanac has celebrated it with the start of Thai.",
+      "en": "A small note: astronomically, the sun turns north around the twenty-first of December. For centuries, our almanac has celebrated it with the start of Thai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sun_arc_sky.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "Now think about it… long before telescopes or spacecraft, someone turned this motion of the sun into the doorways of a temple. What a wonder!",
+      "en": "Now think about it… long before telescopes or spacecraft, someone turned this motion of the sun into the doorways of a temple. What a wonder!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/ancient_astronomer.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "But the sanctum of this temple is itself… a chariot! Why?",
+      "en": "But the sanctum of this temple is itself… a chariot! Why?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/chariot_sanctum.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c3",
+      "text": "Chapter 3. The Secret of the Chariot Sanctum.",
+      "chapter": "The Secret of the Chariot Sanctum",
+      "quote": {
+        "text": "The Secret of the Chariot Sanctum"
+      },
+      "en": "Chapter 3: The Secret of the Chariot Sanctum",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/sarangapani-gates/flow/chariot_sanctum.jpg",
+        "motion": "still",
+        "label": "CHAPTER 3"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l22",
+      "text": "The sanctum of the Sarangapani temple is not an ordinary square shrine. It is a magnificent chariot, with great stone wheels, and galloping horses and elephants.",
+      "en": "The sanctum of the Sarangapani temple is not an ordinary square shrine. It is a magnificent chariot, with great stone wheels, and galloping horses and elephants.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/chariot_sanctum.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l23",
+      "text": "What does this chariot stand for? Not only the vehicle of Vishnu — it is the wheel of time itself. Here, devotees say, time stands still as a chariot.",
+      "en": "What does this chariot stand for? Not only the vehicle of Vishnu — it is the wheel of time itself. Here, devotees say, time stands still as a chariot.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/stone_wheel.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "Two gates lead to this chariot sanctum — the Dakshinayana gate, and the Uttarayana gate.",
+      "en": "Two gates lead to this chariot sanctum — the Dakshinayana gate, and the Uttarayana gate.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/two_gates.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l25",
+      "text": "Some explain that when the ancient sthapathis designed this temple, they looked beyond beauty alone.",
+      "en": "Some explain that when the ancient sthapathis designed this temple, they looked beyond beauty alone.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sthapathi.jpg",
+        "darken": 0.0
+      },
+      "tag": "ONE EXPLANATION"
+    },
+    {
+      "id": "l26",
+      "text": "In the rainy, cool months from Aadi to Margazhi, the Dakshinayana gate may have let in the southern breeze and the low slanting sunlight — that is one explanation.",
+      "en": "In the rainy, cool months from Aadi to Margazhi, the Dakshinayana gate may have let in the southern breeze and the low slanting sunlight — that is one explanation.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/south_gate_rain.jpg",
+        "darken": 0.0
+      },
+      "tag": "ONE EXPLANATION"
+    },
+    {
+      "id": "l27",
+      "text": "And in the summer months from Thai to Aani, the Uttarayana gate may have welcomed the circulating air and the early morning rays, they say.",
+      "en": "And in the summer months from Thai to Aani, the Uttarayana gate may have welcomed the circulating air and the early morning rays, they say.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/north_gate_summer.jpg",
+        "darken": 0.0
+      },
+      "tag": "ONE EXPLANATION"
+    },
+    {
+      "id": "l28",
+      "text": "A living laboratory that brings the body, the mind and worship into rhythm with the seasons of nature.",
+      "en": "A living laboratory that brings the body, the mind and worship into rhythm with the seasons of nature.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sunlight_mandapam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "But the real secret of these gates is not in the sky… it is in the clock of the gods!",
+      "en": "But the real secret of these gates is not in the sky… it is in the clock of the gods!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/devas_night.jpg",
+        "darken": 0.0
+      },
+      "tag": "PURANIC TRADITION"
+    },
+    {
+      "id": "c4",
+      "text": "Chapter 4. The Day and Night of the Devas.",
+      "chapter": "The Day and Night of the Devas",
+      "quote": {
+        "text": "The Day and Night of the Devas"
+      },
+      "en": "Chapter 4: The Day and Night of the Devas",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/sarangapani-gates/flow/surya_siddhanta.jpg",
+        "motion": "still",
+        "label": "CHAPTER 4"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l30",
+      "text": "Science aside, the Vedic philosophy and the Puranic story behind these gates are even more astonishing.",
+      "en": "Science aside, the Vedic philosophy and the Puranic story behind these gates are even more astonishing.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/surya_siddhanta.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l31",
+      "text": "According to the Surya Siddhanta and the Puranas, time is counted differently for humans and for the devas. One full human year is just a single day for the devas!",
+      "en": "According to the Surya Siddhanta and the Puranas, time is counted differently for humans and for the devas. One full human year is just a single day for the devas!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/surya_siddhanta.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l32",
+      "text": "The six months of Dakshinayana are the devas' night.",
+      "en": "The six months of Dakshinayana are the devas' night.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/devas_night.jpg",
+        "darken": 0.0
+      },
+      "tag": "PURANIC TRADITION"
+    },
+    {
+      "id": "l33",
+      "text": "The six months of Uttarayana are their day.",
+      "en": "The six months of Uttarayana are their day.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/devas_day.jpg",
+        "darken": 0.0
+      },
+      "tag": "PURANIC TRADITION"
+    },
+    {
+      "id": "l34",
+      "text": "What does this mean? Tradition says that when Aadi begins, the devas go to sleep.",
+      "en": "What does this mean? Tradition says that when Aadi begins, the devas go to sleep.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/devas_night.jpg",
+        "darken": 0.0
+      },
+      "tag": "PURANIC TRADITION"
+    },
+    {
+      "id": "l35",
+      "text": "That is why, from Aadi to Margazhi, our elders gave importance to fasting, devotion, self-reflection and charity.",
+      "en": "That is why, from Aadi to Margazhi, our elders gave importance to fasting, devotion, self-reflection and charity.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/lamp_vratham.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l36",
+      "text": "Tradition holds that Margazhi is the devas' Brahma muhurtham — their sacred hour before dawn.",
+      "en": "Tradition holds that Margazhi is the devas' Brahma muhurtham — their sacred hour before dawn.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/margazhi_dawn.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l37",
+      "text": "And when Uttarayana begins in Thai, the bright daytime of the devas begins, as they awaken.",
+      "en": "And when Uttarayana begins in Thai, the bright daytime of the devas begins, as they awaken.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/devas_day.jpg",
+        "darken": 0.0
+      },
+      "tag": "PURANIC TRADITION"
+    },
+    {
+      "id": "l38",
+      "text": "For this one belief… a great warrior waited for days on a bed of arrows. Who was he?",
+      "en": "For this one belief… a great warrior waited for days on a bed of arrows. Who was he?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/bhishma_arrows.jpg",
+        "darken": 0.0
+      },
+      "tag": "MAHABHARATA"
+    },
+    {
+      "id": "l39",
+      "text": "In the Mahabharata, Bhishma, fallen in the Kurukshetra war, had the boon of choosing the moment of his own death.",
+      "en": "In the Mahabharata, Bhishma, fallen in the Kurukshetra war, had the boon of choosing the moment of his own death.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/bhishma_arrows.jpg",
+        "darken": 0.0
+      },
+      "tag": "MAHABHARATA"
+    },
+    {
+      "id": "l40",
+      "text": "Lying on his bed of arrows, he could have left his body at once.",
+      "en": "Lying on his bed of arrows, he could have left his body at once.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/bhishma_arrows.jpg",
+        "darken": 0.0
+      },
+      "tag": "MAHABHARATA"
+    },
+    {
+      "id": "l41",
+      "text": "But he did not wish to leave during Dakshinayana. He bore the pain and waited until the holy season of Uttarayana arrived, and then offered his life to the Lord, says the Mahabharata.",
+      "en": "But he did not wish to leave during Dakshinayana. He bore the pain and waited until the holy season of Uttarayana arrived, and then offered his life to the Lord, says the Mahabharata.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/bhishma_dawn.jpg",
+        "darken": 0.0
+      },
+      "tag": "MAHABHARATA"
+    },
+    {
+      "id": "l42",
+      "text": "Because Uttarayana is the passage from darkness into light!",
+      "en": "Because Uttarayana is the passage from darkness into light!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/bhishma_dawn.jpg",
+        "darken": 0.0
+      },
+      "tag": "MAHABHARATA"
+    },
+    {
+      "id": "l43",
+      "text": "And now, the deepest part of this story… the soul, too, has two paths!",
+      "en": "And now, the deepest part of this story… the soul, too, has two paths!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/two_paths.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c5",
+      "text": "Chapter 5. The Two Paths of the Soul – Pitru Yana and Deva Yana.",
+      "chapter": "The Two Paths of the Soul – Pitru Yana and Deva Yana",
+      "quote": {
+        "text": "The Two Paths of the Soul – Pitru Yana and Deva Yana"
+      },
+      "en": "Chapter 5: The Two Paths of the Soul – Pitru Yana and Deva Yana",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Puratasi illustrations/flow/diyas.jpg",
+        "motion": "still",
+        "label": "CHAPTER 5"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l44",
+      "text": "Above all this lies a higher philosophy — these two gates remind us of the two different paths a human soul may travel.",
+      "en": "Above all this lies a higher philosophy — these two gates remind us of the two different paths a human soul may travel.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/flow/diyas.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l45",
+      "text": "The Upanishads, and Lord Krishna in the eighth chapter of the Bhagavad Gita, describe the soul's journey as two paths.",
+      "en": "The Upanishads, and Lord Krishna in the eighth chapter of the Bhagavad Gita, describe the soul's journey as two paths.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/gita_chariot.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l46",
+      "text": "The first is Pitru Yana — the path of the ancestors. It is the path of karma: of duties, of deeds, of desires.",
+      "en": "The first is Pitru Yana — the path of the ancestors. It is the path of karma: of duties, of deeds, of desires.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/pitru_yana.jpg",
+        "darken": 0.0
+      },
+      "tag": "UPANISHADS · GITA"
+    },
+    {
+      "id": "l47",
+      "text": "The devotee who enters the Dakshinayana gate recognises his worldly burdens and his karma, and surrenders himself to the Lord — so goes the philosophy.",
+      "en": "The devotee who enters the Dakshinayana gate recognises his worldly burdens and his karma, and surrenders himself to the Lord — so goes the philosophy.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/south_gate_rain.jpg",
+        "darken": 0.0
+      },
+      "tag": "ONE EXPLANATION"
+    },
+    {
+      "id": "l48",
+      "text": "The second is Deva Yana — the path of light. It is the path of wisdom: freedom from the darkness of ignorance, and moksha, liberation with no rebirth.",
+      "en": "The second is Deva Yana — the path of light. It is the path of wisdom: freedom from the darkness of ignorance, and moksha, liberation with no rebirth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/deva_yana.jpg",
+        "darken": 0.0
+      },
+      "tag": "UPANISHADS · GITA"
+    },
+    {
+      "id": "l49",
+      "text": "When the Uttarayana gate opens in Thai, walking through it is said to symbolise the soul moving toward the divine light of the Lord.",
+      "en": "When the Uttarayana gate opens in Thai, walking through it is said to symbolise the soul moving toward the divine light of the Lord.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/north_gate_summer.jpg",
+        "darken": 0.0
+      },
+      "tag": "ONE EXPLANATION"
+    },
+    {
+      "id": "l50",
+      "text": "The gates of a temple are not merely doors to walk in and out. They are a training ground for the soul — reminding us to turn from worldly desire toward wisdom!",
+      "en": "The gates of a temple are not merely doors to walk in and out. They are a training ground for the soul — reminding us to turn from worldly desire toward wisdom!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/two_paths.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l51",
+      "text": "And the day these gates change… do you know what it looks like?",
+      "en": "And the day these gates change… do you know what it looks like?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/gate_festival.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c6",
+      "text": "Chapter 6. Conclusion.",
+      "chapter": "Conclusion",
+      "quote": {
+        "text": "Conclusion"
+      },
+      "en": "Chapter 6: Conclusion",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/sarangapani-gates/flow/gate_festival.jpg",
+        "motion": "still",
+        "label": "CHAPTER 6"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l52",
+      "text": "Every year at the start of Thai, with drums and pipes, before crowds of devotees, the Uttarayana gate is opened and the Dakshinayana gate is closed. This celebration still takes place at the Sarangapani temple in Kumbakonam.",
+      "en": "Every year at the start of Thai, with drums and pipes, before crowds of devotees, the Uttarayana gate is opened and the Dakshinayana gate is closed. This celebration still takes place at the Sarangapani temple in Kumbakonam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/gate_festival.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l53",
+      "text": "In every Divya Desam our ancestors left behind, science and spiritual wisdom are woven together.",
+      "en": "In every Divya Desam our ancestors left behind, science and spiritual wisdom are woven together.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/ancient_astronomer.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l54",
+      "text": "They carved astronomy, devotion and the soul's search into a single stone — and thinking of that wisdom fills us with pride.",
+      "en": "They carved astronomy, devotion and the soul's search into a single stone — and thinking of that wisdom fills us with pride.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/sun_arc_sky.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l55",
+      "text": "If you ever visit Kumbakonam, worship here with the meaning of these six-month gates in your heart.",
+      "en": "If you ever visit Kumbakonam, worship here with the meaning of these six-month gates in your heart.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_panorama.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l56",
+      "text": "If you enjoyed this, like it and share it with fellow seekers. Which gate have you entered through? Tell us in the comments!",
+      "en": "If you enjoyed this, like it and share it with fellow seekers. Which gate have you entered through? Tell us in the comments!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/closing_light.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l57",
+      "text": "Sarvam Sri Krishnarpanamastu… Namo Narayanaya!",
+      "en": "Sarvam Sri Krishnarpanamastu… Namo Narayanaya!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/sarangapani-gates/flow/closing_light.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l58",
+      "text": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "pause_after": 2.5,
+      "quote": {
+        "text": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      }
+    }
+  ]
+}

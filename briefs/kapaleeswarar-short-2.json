@@ -1,0 +1,209 @@
+{
+ "slug": "kapaleeswarar-short-2",
+ "config": "config_shorts.json",
+ "format": "short",
+ "title": "கையில் மண்டை ஓடு?! | Why Is Shiva Called Kapaleeswarar? Mylapore Temple #shorts",
+ "description": "",
+ "source": "Tamil Shaiva tradition: Sambandar's Poompavai Pathigam and Mylapore temple legends (labelled 'tradition' in the narration).",
+ "tags": [
+  "Kapaleeswarar",
+  "Mylapore",
+  "Poompavai",
+  "Nayanmars"
+ ],
+ "photo_credits": [
+  "AI-generated Thanjavur-style paintings (Google Flow)."
+ ],
+ "voice_fx": "anull",
+ "music": "music/kap_short_bed.wav",
+ "music_duck": true,
+ "thumbnail": {
+  "image": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Shiva_walking_seashore_76feaeae_2K.png",
+  "text": "கையில் மண்டை ஓடு?!",
+  "kicker": "KAPALEESWARAR TEMPLE"
+ },
+ "cues": [
+  {
+   "id": "s01",
+   "text": "ஆனால் இந்தக் கோயிலுக்குள் ஒரு ரகசியம் இருக்கிறது.",
+   "en": "But this temple holds a secret.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-2\\c01.wav",
+   "sentences": [
+    {
+     "text": "ஆனால் இந்தக் கோயிலுக்குள் ஒரு ரகசியம் இருக்கிறது.",
+     "offset_s": 0.27,
+     "duration_s": 2.95
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Kapaleeswarar_temple_glowing_at_…_fea0fb1c_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "ஒரு பெயரின் ரகசியம்… ஒரு மயிலின் ரகசியம்… ஒரு மண்டை ஓட்டின் ரகசியம்…",
+   "en": "A secret about a name. A secret about a peacock. A secret about a skull.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-2\\c02.wav",
+   "sentences": [
+    {
+     "text": "ஒரு பெயரின் ரகசியம்…",
+     "offset_s": 0.185,
+     "duration_s": 1.28
+    },
+    {
+     "text": "ஒரு மயிலின் ரகசியம்…",
+     "offset_s": 1.855,
+     "duration_s": 1.25
+    },
+    {
+     "text": "ஒரு மண்டை ஓட்டின் ரகசியம்…",
+     "offset_s": 3.515,
+     "duration_s": 1.63
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Peahen_worshipping_Shiva_lingam_da877a5c_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "முதலில், இறைவனின் பெயர். ஏன் கபாலீஸ்வரர்?",
+   "en": "First, the name of the Lord. Why Kapaleeswarar?",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-2\\c03.wav",
+   "sentences": [
+    {
+     "text": "முதலில், இறைவனின் பெயர்.",
+     "offset_s": 0.295,
+     "duration_s": 1.8
+    },
+    {
+     "text": "ஏன் கபாலீஸ்வரர்?",
+     "offset_s": 2.765,
+     "duration_s": 1.1
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Kapaleeswarar_temple_gopuram_at_…_4aaf00b2_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "s04",
+   "text": "கபாலம் என்றால் மண்டை ஓடு. பிரம்மனுக்கு ஐந்து தலைகள் இருந்தன. படைப்புத் தொழில் செய்த அவனுக்கு, தானும் சிவனுக்குச் சமம் என்ற ஆணவம் வந்தது.",
+   "en": "Kapalam means skull. Brahma had five heads. The creator grew proud, believing he was equal to Shiva himself.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-2\\c04.wav",
+   "sentences": [
+    {
+     "text": "கபாலம் என்றால் மண்டை ஓடு.",
+     "offset_s": 0.35,
+     "duration_s": 1.94
+    },
+    {
+     "text": "பிரம்மனுக்கு ஐந்து தலைகள் இருந்தன.",
+     "offset_s": 2.88,
+     "duration_s": 2.1
+    },
+    {
+     "text": "படைப்புத் தொழில் செய்த அவனுக்கு, தானும் சிவனுக்குச் சமம் என்ற ஆணவம் வந்தது.",
+     "offset_s": 5.63,
+     "duration_s": 5.1
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Brahma_on_lotus_e6270f2e_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "அப்போது சிவபெருமான், பிரம்மனின் ஐந்தாவது தலையைக் கிள்ளி எறிந்தார்.",
+   "en": "So Shiva plucked off Brahma's fifth head.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-2\\c05.wav",
+   "sentences": [
+    {
+     "text": "அப்போது சிவபெருமான், பிரம்மனின் ஐந்தாவது தலையைக் கிள்ளி எறிந்தார்.",
+     "offset_s": 0.28,
+     "duration_s": 4.2
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Shiva_raising_hand_efe977d2_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "s06",
+   "text": "ஆனால் அந்த மண்டை ஓடு, அவர் கையை விட்டு நீங்கவில்லை. அதுவே அவர் பிச்சைப் பாத்திரமாயிற்று. உலகங்களின் தலைவன், கையில் அந்தச் சுமையுடன் அலைந்தார்.",
+   "en": "But the skull would not leave his hand. It became his begging bowl. The Lord of the worlds wandered, carrying that burden.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-2\\c06.wav",
+   "sentences": [
+    {
+     "text": "ஆனால் அந்த மண்டை ஓடு, அவர் கையை விட்டு நீங்கவில்லை.",
+     "offset_s": 0.27,
+     "duration_s": 3.5
+    },
+    {
+     "text": "அதுவே அவர் பிச்சைப் பாத்திரமாயிற்று.",
+     "offset_s": 4.34,
+     "duration_s": 2.02
+    },
+    {
+     "text": "உலகங்களின் தலைவன், கையில் அந்தச் சுமையுடன் அலைந்தார்.",
+     "offset_s": 6.96,
+     "duration_s": 3.41
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Shiva_walking_seashore_76feaeae_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "s99",
+   "text": "முழுக் கதை — இணைக்கப்பட்ட வீடியோவில்",
+   "en": "The full story is in the linked video.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-2\\cta.wav",
+   "sentences": [
+    {
+     "text": "முழுக் கதை — இணைக்கப்பட்ட வீடியோவில்",
+     "offset_s": 0.0,
+     "duration_s": 3.2
+    }
+   ],
+   "visual": {
+    "kind": "quote",
+    "bg": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Shiva_walking_seashore_76feaeae_2K.png",
+    "label": ""
+   },
+   "quote": {
+    "text": "முழுக் கதை — இணைக்கப்பட்ட வீடியோவில்"
+   }
+  }
+ ]
+}

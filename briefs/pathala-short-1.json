@@ -1,0 +1,230 @@
+{
+  "slug": "pathala-short-1",
+  "title": "ஓடி ஒளிந்த இறைவன்?! மனைவியிடமிருந்து பூமிக்குள்! | Sarangapani Temple Kumbakonam #Shorts",
+  "description": "உலகைக் காக்கும் இறைவன் தன் மனைவியிடமிருந்து ஒளிந்தாரா? கும்பகோணம் சாரங்கபாணி கோயிலின் பாதாள சீனிவாசன் சந்நிதி. விடை, இணைக்கப்பட்ட முழு வீடியோவில்.\nDid the Lord hide from his wife? Pathala Srinivasan shrine, Sarangapani temple Kumbakonam. The answer is in the linked full video.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Temple tradition (Dinamalar, TN Temples Project); told as legend; the answer is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "sarangapani temple",
+    "sarangapani temple kumbakonam",
+    "pathala srinivasan",
+    "kumbakonam",
+    "kumbakonam temples",
+    "lord vishnu",
+    "lord vishnu temple tamil",
+    "perumal temple",
+    "divya desam",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "temple stories tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "tamil shorts",
+    "சாரங்கபாணி",
+    "கும்பகோணம்",
+    "pathala srinivasan",
+    "underground shrine",
+    "mettu srinivasan",
+    "shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_02.jpg",
+    "text": "ஓடி ஒளிந்த இறைவன்?!",
+    "kicker": "",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "உலகைக் காக்கும் இறைவன்... ஓடி ஒளிந்தார்!",
+      "en": "The Lord who protects the world... ran and hid!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_02.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "யாரிடமிருந்து தெரியுமா?",
+      "en": "Do you know from whom?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_02.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "யாரிடமிருந்து?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "தன் மனைவியிடமிருந்து!",
+      "en": "From his own wife!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_15.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "அதுவும் எங்கே? பூமிக்கு அடியில்!",
+      "en": "And where? Under the earth!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_01.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "கும்பகோணம் சாரங்கபாணி கோயிலுக்குள் இன்றும் ஒரு சந்நிதி இருக்கிறது. அதன் பெயர், பாதாள சீனிவாசன்.",
+      "en": "Inside the Kumbakonam Sarangapani temple there is still a shrine, named Pathala Srinivasan.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_16.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "அதே கோயிலில், அதே பெருமாளுக்கு, மேடான இடத்தில் இன்னொரு சந்நிதி.",
+      "en": "In the same temple, for the same Perumal, another shrine on raised ground.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_20.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "ஒரே பெருமாள். ஒரு சந்நிதி பூமிக்குக் கீழே. இன்னொன்று மேலே.",
+      "en": "One Perumal. One shrine below the earth. Another above.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_21.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "கீழே… மேலே…"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "இந்த இரண்டுக்கும் நடுவே, என்ன நடந்தது?",
+      "en": "Between these two, what happened?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_14.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "அவர் யாரைக் கண்டு பயந்தார்? அல்லது... அது ஒரு விளையாட்டா?",
+      "en": "Whom did he fear? Or... was it a game?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_18.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "பயமா? விளையாட்டா?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "விடை, இணைக்கப்பட்ட முழு வீடியோவில்.",
+      "en": "The answer is in the linked full video.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_17.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "அதுவரை, உங்கள் யூகத்தைக் கருத்தில் எழுதுங்கள்!",
+      "en": "Until then, write your guess in the comments!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_15.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "உங்கள் யூகம் என்ன?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s11",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_16.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s12",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_25.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

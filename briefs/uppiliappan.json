@@ -1,0 +1,1699 @@
+{
+  "slug": "uppiliappan",
+  "title": "உப்பு இல்லாத பெருமாள்… ஏன்? 😱 உப்பிலியப்பன் கோவில் ரகசியம் | Uppiliappan Temple Mystery",
+  "description": "உப்பிலியப்பன் கோவில் (திருவிண்ணகர்) – உப்பு இல்லாத நைவேத்யம், ஒரே கருவறையில் தாயார், மார்க்கண்டேயரின் மகள் பூமிதேவி, வாசலில் வந்த வயதான மனிதர்.",
+  "source": "Oppiliappan / Uppiliappan Temple (Thiruvinnagar), near Kumbakonam: 60th Divya Desam; Markandeya, Bhumi Devi found under a tulasi plant, the Lord as an old man, salt-free naivedyam (Wikipedia 'Oppiliappan Temple'; ecoheritage.cpreec.org). Legends narrated as temple tradition.",
+  "music_credit": "No music bed (voice only).",
+  "music": "none",
+  "tags": [
+    "உப்பிலியப்பன் கோவில்",
+    "ஒப்பிலியப்பன்",
+    "திருவிண்ணகர்",
+    "உப்பு இல்லாத நைவேத்யம்",
+    "மார்க்கண்டேயர்",
+    "பூமிதேவி",
+    "கும்பகோணம் கோயில்கள்",
+    "திவ்ய தேசம்",
+    "Uppiliappan Temple",
+    "Oppiliappan Temple",
+    "Thiruvinnagar",
+    "Kumbakonam temples",
+    "Divya Desam",
+    "Tamil temple history"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (licences in output/Photos of Uppiliappan/credits.csv and assets/images credits); dawn/ashram/bell/lamp-flame scenes are AI-generated art; non-temple images are labelled on screen."
+  ],
+  "thumbnail": {
+    "image": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+    "text": "உப்பு இல்லாத பெருமாள்!",
+    "kicker": "உப்பிலியப்பன் கோவில் ரகசியம்",
+    "bias_x": 0.5,
+    "bias_y": 0.2
+  },
+  "cues": [
+    {
+      "id": "l001",
+      "text": "ஒரு பெருமாள் கோயில்…",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "darken": 0.06,
+        "bias_y": 0.2
+      },
+      "pause_after": 0.2,
+      "en": "A Perumal temple…",
+      "hi": "एक पेरुमाल मंदिर…",
+      "kn": "ಒಂದು ಪೆರುಮಾಳ್ ದೇವಾಲಯ…",
+      "te": "ఒక పెరుమాళ్ ఆలయం…"
+    },
+    {
+      "id": "l002",
+      "text": "அங்கே தினமும் நைவேத்யம் தயாராகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_l_lamp1.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "Every day, the sacred offering is prepared here.",
+      "hi": "यहाँ हर दिन नैवेद्य, भगवान का पवित्र भोग, तैयार होता है।",
+      "kn": "ಇಲ್ಲಿ ಪ್ರತಿದಿನ ನೈವೇದ್ಯ, ದೇವರಿಗೆ ಅರ್ಪಿಸುವ ಪವಿತ್ರ ಆಹಾರ, ತಯಾರಾಗುತ್ತದೆ.",
+      "te": "ఇక్కడ ప్రతిరోజూ నైవేద్యం, దేవునికి సమర్పించే పవిత్ర ప్రసాదం, తయారవుతుంది."
+    },
+    {
+      "id": "l003",
+      "text": "சாதம்… குழம்பு… காய்கறிகள்… இனிப்புகள்…",
+      "quote": {
+        "text": "சாதம், குழம்பு, காய்கறிகள், இனிப்புகள்…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_l_lamp3.jpg",
+        "motion": "still",
+        "scale": 1.1
+      },
+      "pause_after": 0.2,
+      "en": "Rice… kuzhambu… vegetables… sweets…",
+      "hi": "चावल… कुळम्बु… सब्ज़ियाँ… मिठाइयाँ…",
+      "kn": "ಅನ್ನ… ಸಾರು… ತರಕಾರಿಗಳು… ಸಿಹಿತಿಂಡಿಗಳು…",
+      "te": "అన్నం… పులుసు… కూరగాయలు… తీపి వంటకాలు…"
+    },
+    {
+      "id": "l004",
+      "text": "ஆனால்…",
+      "quote": {
+        "text": "ஆனால்…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_candle_flame.png",
+        "motion": "still",
+        "scale": 2.0
+      },
+      "pause_after": 0.2,
+      "en": "But…",
+      "hi": "लेकिन…",
+      "kn": "ಆದರೆ…",
+      "te": "కానీ…"
+    },
+    {
+      "id": "l005",
+      "text": "ஒரு பொருள் மட்டும் இல்லை.",
+      "quote": {
+        "text": "ஒரு பொருள் மட்டும் இல்லை…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_candle_flame.png",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "pause_after": 0.2,
+      "en": "One thing is missing.",
+      "hi": "एक चीज़ नहीं है।",
+      "kn": "ಒಂದು ವಸ್ತು ಮಾತ್ರ ಇಲ್ಲ.",
+      "te": "ఒక్క పదార్థం మాత్రం ఉండదు."
+    },
+    {
+      "id": "l006",
+      "text": "உப்பு!",
+      "quote": {
+        "text": "உப்பு!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_l_lamp1.jpg",
+        "motion": "still",
+        "scale": 4.5
+      },
+      "pause_after": 1.0,
+      "en": "Salt!",
+      "hi": "नमक!",
+      "kn": "ಉಪ್ಪು!",
+      "te": "ఉప్పు!"
+    },
+    {
+      "id": "l007",
+      "text": "பல தலைமுறைகளாக, இந்தக் கோயிலின் பெருமாளுக்கு படைக்கப்படும் நைவேத்யம்… உப்பு இல்லாமல்!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "For generations, the offering made to the Lord of this temple… has been made without salt!",
+      "hi": "कई पीढ़ियों से, इस मंदिर के भगवान को चढ़ाया जाने वाला भोग… बिना नमक के बनता है!",
+      "kn": "ಅನೇಕ ತಲೆಮಾರುಗಳಿಂದ, ಈ ದೇವಾಲಯದ ದೇವರಿಗೆ ಅರ್ಪಿಸುವ ನೈವೇದ್ಯ… ಉಪ್ಪಿಲ್ಲದೆ ತಯಾರಾಗುತ್ತದೆ!",
+      "te": "ఎన్నో తరాలుగా, ఈ ఆలయ స్వామికి సమర్పించే నైవేద్యం… ఉప్పు లేకుండానే!"
+    },
+    {
+      "id": "l008",
+      "text": "ஆனால் இது மட்டும் ஆச்சரியம் இல்லை.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_004_Uppiliappan_koil3.jpg",
+        "darken": 0.06,
+        "bias_y": 0.3
+      },
+      "pause_after": 0.2,
+      "en": "But that is not the only surprise.",
+      "hi": "पर हैरानी की बात सिर्फ़ यही नहीं है।",
+      "kn": "ಆದರೆ ಅಚ್ಚರಿ ಇದೊಂದೇ ಅಲ್ಲ.",
+      "te": "కానీ ఆశ్చర్యం ఇదొక్కటే కాదు."
+    },
+    {
+      "id": "l009",
+      "text": "இங்கே பெருமாளுடன் இருக்கும் தாயாருக்கு… தனி கருவறையே கிடையாது.",
+      "quote": {
+        "text": "தாயாருக்குத் தனி கருவறை இல்லை!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "pause_after": 0.2,
+      "en": "Here, the Goddess who is with Perumal… has no separate sanctum of her own.",
+      "hi": "यहाँ भगवान के साथ विराजमान देवी का… कोई अलग गर्भगृह नहीं है।",
+      "kn": "ಇಲ್ಲಿ ದೇವರ ಜೊತೆಗಿರುವ ತಾಯಿಗೆ… ಪ್ರತ್ಯೇಕ ಗರ್ಭಗುಡಿಯೇ ಇಲ್ಲ.",
+      "te": "ఇక్కడ స్వామితో ఉన్న అమ్మవారికి… ప్రత్యేక గర్భగుడే లేదు."
+    },
+    {
+      "id": "l010",
+      "text": "அவரும் பெருமாளும்… ஒரே கருவறையில்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_v_samasthanaka.jpg",
+        "darken": 0.06,
+        "bias_y": 0.25
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 0.2,
+      "en": "She and the Lord… share the same sanctum!",
+      "hi": "वे और भगवान… एक ही गर्भगृह में हैं!",
+      "kn": "ಅವಳೂ ದೇವರೂ… ಒಂದೇ ಗರ್ಭಗುಡಿಯಲ್ಲಿ!",
+      "te": "ఆమె, స్వామి… ఒకే గర్భగుడిలో!"
+    },
+    {
+      "id": "l011",
+      "text": "ஏன்?",
+      "quote": {
+        "text": "ஏன்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_004_Uppiliappan_koil3.jpg",
+        "motion": "still",
+        "scale": 4.5
+      },
+      "pause_after": 0.2,
+      "en": "Why?",
+      "hi": "क्यों?",
+      "kn": "ಏಕೆ?",
+      "te": "ఎందుకు?"
+    },
+    {
+      "id": "l012",
+      "text": "இந்த இரண்டு மர்மங்களுக்கும்… ஒரே ஒரு கதையுடன் தொடர்பு இருக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_005_Uppiliappan_koil1.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "Both these mysteries… are linked to one single story.",
+      "hi": "इन दोनों रहस्यों का संबंध… एक ही कहानी से है।",
+      "kn": "ಈ ಎರಡೂ ರಹಸ್ಯಗಳಿಗೆ… ಒಂದೇ ಕಥೆಯ ನಂಟಿದೆ.",
+      "te": "ఈ రెండు రహస్యాలకూ… ఒకే కథతో సంబంధం ఉంది."
+    },
+    {
+      "id": "l013",
+      "text": "ஒரு முனிவர்… ஒரு சிறுமி… ஒரு வயதான மனிதர்… மற்றும்… ஒரு திருமணம்!",
+      "quote": {
+        "text": "ஒரு முனிவர், ஒரு சிறுமி, ஒரு முதியவர்…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_lotus_pond_dawn.png",
+        "motion": "still",
+        "scale": 1.1
+      },
+      "pause_after": 0.2,
+      "en": "A sage… a little girl… an old man… and… a wedding!",
+      "hi": "एक ऋषि… एक छोटी बच्ची… एक बूढ़ा आदमी… और… एक विवाह!",
+      "kn": "ಒಬ್ಬ ಮುನಿ… ಒಬ್ಬ ಪುಟ್ಟ ಹುಡುಗಿ… ಒಬ್ಬ ಮುದುಕ… ಮತ್ತು… ಒಂದು ಮದುವೆ!",
+      "te": "ఒక ముని… ఒక చిన్నారి… ఒక ముసలివాడు… మరియు… ఒక పెళ్ళి!"
+    },
+    {
+      "id": "l014",
+      "text": "ஆனால் அந்த வயதான மனிதர்… உண்மையில் யார்?",
+      "quote": {
+        "text": "அந்த முதியவர்… யார்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "pause_after": 1.2,
+      "en": "But that old man… who was he really?",
+      "hi": "लेकिन वह बूढ़ा आदमी… असल में कौन था?",
+      "kn": "ಆದರೆ ಆ ಮುದುಕ… ನಿಜವಾಗಿ ಯಾರು?",
+      "te": "కానీ ఆ ముసలివాడు… నిజానికి ఎవరు?"
+    },
+    {
+      "id": "l015",
+      "text": "உப்பிலியப்பன் கோவில். உப்பு இல்லாத பெருமாள்… ஏன்?",
+      "quote": {
+        "text": "உப்பிலியப்பன் கோவில்"
+      },
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "label": "WHY IS THERE NO SALT?",
+        "motion": "still"
+      },
+      "pause_after": 1.4,
+      "en": "Uppiliappan Temple. The Lord without salt… why?",
+      "hi": "उप्पिलियप्पन मंदिर। बिना नमक के भगवान… क्यों?",
+      "kn": "ಉಪ್ಪಿಲಿಯಪ್ಪನ್ ದೇವಾಲಯ. ಉಪ್ಪಿಲ್ಲದ ದೇವರು… ಏಕೆ?",
+      "te": "ఉప్పిలియప్పన్ ఆలయం. ఉప్పు లేని స్వామి… ఎందుకు?"
+    },
+    {
+      "id": "l016",
+      "text": "கும்பகோணம் அருகே அமைந்திருக்கும்… திருவிண்ணகர்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_004_Uppiliappan_koil3.jpg",
+        "darken": 0.06,
+        "bias_y": 0.25
+      },
+      "pause_after": 0.2,
+      "en": "Near Kumbakonam lies… Thiruvinnagar.",
+      "hi": "कुंभकोणम के पास है… तिरुविण्णगर।",
+      "kn": "ಕುಂಭಕೋಣಂ ಬಳಿ ಇದೆ… ತಿರುವಿಣ್ಣಗರ್.",
+      "te": "కుంభకోణం సమీపంలో ఉంది… తిరువిణ్ణగర్."
+    },
+    {
+      "id": "l017",
+      "text": "இன்று, உப்பிலியப்பன் கோயில் என்று பக்தர்களால் அழைக்கப்படும் இந்தத் திருத்தலம், நூற்றெட்டு வைணவ திவ்ய தேசங்களில் ஒன்றாகப் போற்றப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "darken": 0.06,
+        "bias_y": 0.15,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "Today devotees call it the Uppiliappan temple, and it is revered as one of the hundred and eight Vaishnava Divya Desams.",
+      "hi": "आज भक्त इसे उप्पिलियप्पन मंदिर कहते हैं, और यह एक सौ आठ वैष्णव दिव्य देशमों में से एक माना जाता है।",
+      "kn": "ಇಂದು ಭಕ್ತರು ಇದನ್ನು ಉಪ್ಪಿಲಿಯಪ್ಪನ್ ದೇವಾಲಯ ಎನ್ನುತ್ತಾರೆ, ಮತ್ತು ಇದು ನೂರೆಂಟು ವೈಷ್ಣವ ದಿವ್ಯ ದೇಶಗಳಲ್ಲಿ ಒಂದಾಗಿ ಪೂಜಿಸಲ್ಪಡುತ್ತದೆ.",
+      "te": "ఈరోజు భక్తులు దీనిని ఉప్పిలియప్పన్ ఆలయం అని పిలుస్తారు, ఇది నూట ఎనిమిది వైష్ణవ దివ్య దేశాలలో ఒకటిగా పూజించబడుతుంది."
+    },
+    {
+      "id": "l018",
+      "text": "ஆனால் இந்தக் கோயிலைப் புரிந்துகொள்ள… கோயிலின் கற்களைவிட, அதன் கதைக்குள் செல்ல வேண்டும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "But to understand this temple… we must go beyond its stones, and into its story.",
+      "hi": "पर इस मंदिर को समझने के लिए… इसके पत्थरों से आगे, इसकी कहानी में जाना होगा।",
+      "kn": "ಆದರೆ ಈ ದೇವಾಲಯವನ್ನು ಅರಿಯಲು… ಅದರ ಕಲ್ಲುಗಳನ್ನು ಮೀರಿ, ಅದರ ಕಥೆಯೊಳಗೆ ಹೋಗಬೇಕು.",
+      "te": "కానీ ఈ ఆలయాన్ని అర్థం చేసుకోవాలంటే… దాని రాళ్ళను దాటి, దాని కథలోకి వెళ్ళాలి."
+    },
+    {
+      "id": "l019",
+      "text": "ஏனென்றால், இங்கே இருக்கும் ஒவ்வொரு விசித்திரமான மரபுக்கும்… ஒரு கதை இருக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_005_Uppiliappan_koil1.jpg",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "Because every strange tradition here… has a story behind it.",
+      "hi": "क्योंकि यहाँ की हर अनोखी परंपरा के पीछे… एक कहानी है।",
+      "kn": "ಏಕೆಂದರೆ ಇಲ್ಲಿನ ಪ್ರತಿಯೊಂದು ವಿಚಿತ್ರ ಸಂಪ್ರದಾಯದ ಹಿಂದೆ… ಒಂದು ಕಥೆಯಿದೆ.",
+      "te": "ఎందుకంటే ఇక్కడి ప్రతి విచిత్ర సంప్రదాయం వెనుక… ఒక కథ ఉంది."
+    },
+    {
+      "id": "l020",
+      "text": "அந்தக் கதையின் மையத்தில்… மார்க்கண்டேய முனிவர்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/kg_u_37.jpg",
+        "darken": 0.06
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 1.4,
+      "en": "And at the heart of that story… is the sage Markandeya.",
+      "hi": "और उस कहानी के केंद्र में हैं… मार्कंडेय ऋषि।",
+      "kn": "ಆ ಕಥೆಯ ಕೇಂದ್ರದಲ್ಲಿ… ಮಾರ್ಕಂಡೇಯ ಮುನಿ.",
+      "te": "ఆ కథ మధ్యలో… మార్కండేయ మహర్షి."
+    },
+    {
+      "id": "l021",
+      "text": "பல காலங்களுக்கு முன்பு… மார்க்கண்டேய முனிவர், பெருமாளை நோக்கி கடுமையான தவம் செய்துகொண்டிருந்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_ashram_courtyard.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "Long, long ago… the sage Markandeya was performing intense penance to the Lord.",
+      "hi": "बहुत समय पहले… मार्कंडेय ऋषि भगवान के लिए कठोर तपस्या कर रहे थे।",
+      "kn": "ಬಹಳ ಹಿಂದೆ… ಮಾರ್ಕಂಡೇಯ ಮುನಿ ದೇವರನ್ನು ಕುರಿತು ಕಠಿಣ ತಪಸ್ಸು ಮಾಡುತ್ತಿದ್ದರು.",
+      "te": "ఎంతో కాలం క్రితం… మార్కండేయ మహర్షి స్వామి కోసం కఠిన తపస్సు చేస్తున్నారు."
+    },
+    {
+      "id": "l022",
+      "text": "அவருடைய விருப்பம் என்ன?",
+      "quote": {
+        "text": "அவருடைய விருப்பம் என்ன?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_ashram_courtyard.png",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "What was his wish?",
+      "hi": "उनकी इच्छा क्या थी?",
+      "kn": "ಅವರ ಆಸೆ ಏನು?",
+      "te": "ఆయన కోరిక ఏమిటి?"
+    },
+    {
+      "id": "l023",
+      "text": "மகாலட்சுமியே… தனக்கு மகளாகப் பிறக்க வேண்டும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_k_river.jpg",
+        "darken": 0.06,
+        "bias_x": 0.4
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "That Mahalakshmi herself… would be born as his daughter.",
+      "hi": "कि स्वयं महालक्ष्मी… उनकी बेटी बनकर जन्म लें।",
+      "kn": "ಸಾಕ್ಷಾತ್ ಮಹಾಲಕ್ಷ್ಮಿಯೇ… ತಮಗೆ ಮಗಳಾಗಿ ಹುಟ್ಟಬೇಕು.",
+      "te": "సాక్షాత్తు మహాలక్ష్మియే… తనకు కూతురిగా పుట్టాలి."
+    },
+    {
+      "id": "l024",
+      "text": "அந்த மகளை… நாராயணனுக்கே திருமணம் செய்து கொடுக்க வேண்டும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_lotus_pond_dawn.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 1.0,
+      "en": "And that he could give that daughter… in marriage to Narayana himself.",
+      "hi": "और वे उस बेटी का विवाह… स्वयं नारायण से करा सकें।",
+      "kn": "ಮತ್ತು ಆ ಮಗಳನ್ನು… ನಾರಾಯಣನಿಗೇ ಮದುವೆ ಮಾಡಿಕೊಡಬೇಕು.",
+      "te": "ఆ కూతురిని… నారాయణునికే ఇచ్చి పెళ్ళి చేయాలి."
+    },
+    {
+      "id": "l025",
+      "text": "ஒருநாள்… அந்தத் தவத்தின் நடுவில்… ஒரு அதிசயம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_dewdrop_macro.png",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "One day… in the middle of that penance… a miracle.",
+      "hi": "एक दिन… उस तपस्या के बीच… एक चमत्कार हुआ।",
+      "kn": "ಒಂದು ದಿನ… ಆ ತಪಸ್ಸಿನ ನಡುವೆ… ಒಂದು ಪವಾಡ.",
+      "te": "ఒకరోజు… ఆ తపస్సు మధ్యలో… ఒక అద్భుతం."
+    },
+    {
+      "id": "l026",
+      "text": "துளசி செடியின் அடியில்… ஒரு சிறு குழந்தை!",
+      "quote": {
+        "text": "துளசி செடியின் அடியில்… ஒரு குழந்தை!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_dewdrop_macro.png",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "Beneath a tulasi plant… a tiny baby girl!",
+      "hi": "तुलसी के पौधे के नीचे… एक नन्ही बच्ची!",
+      "kn": "ತುಳಸಿ ಗಿಡದ ಕೆಳಗೆ… ಒಂದು ಪುಟ್ಟ ಹೆಣ್ಣು ಮಗು!",
+      "te": "తులసి మొక్క కింద… ఒక చిన్నారి పాప!"
+    },
+    {
+      "id": "l027",
+      "text": "முனிவர் அந்தக் குழந்தையைத் தூக்கிக்கொண்டார். அவள் சாதாரண குழந்தை அல்ல என்பதை அவர் உணர்ந்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_hall_empty_dawn.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "The sage lifted the child into his arms. He knew at once that she was no ordinary child.",
+      "hi": "ऋषि ने बच्ची को गोद में उठा लिया। वे तुरंत समझ गए कि यह कोई साधारण बच्ची नहीं है।",
+      "kn": "ಮುನಿ ಆ ಮಗುವನ್ನು ಎತ್ತಿಕೊಂಡರು. ಅವಳು ಸಾಮಾನ್ಯ ಮಗುವಲ್ಲ ಎಂದು ಅವರಿಗೆ ತಕ್ಷಣ ತಿಳಿಯಿತು.",
+      "te": "ముని ఆ పాపను ఎత్తుకున్నారు. ఆమె సాధారణ పాప కాదని ఆయనకు వెంటనే తెలిసింది."
+    },
+    {
+      "id": "l028",
+      "text": "அந்தக் குழந்தைக்கு, பூமிதேவி என்று பெயரிட்டார். அவளைத் தன் சொந்த மகளாகவே வளர்த்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_ashram_courtyard.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "He named her Bhoomidevi, and raised her as his very own daughter.",
+      "hi": "उन्होंने उसका नाम भूमिदेवी रखा, और उसे अपनी ही बेटी की तरह पाला।",
+      "kn": "ಅವಳಿಗೆ ಭೂಮಿದೇವಿ ಎಂದು ಹೆಸರಿಟ್ಟು, ತಮ್ಮ ಸ್ವಂತ ಮಗಳಂತೆ ಬೆಳೆಸಿದರು.",
+      "te": "ఆమెకు భూమిదేవి అని పేరు పెట్టి, తన సొంత కూతురిలా పెంచారు."
+    },
+    {
+      "id": "l029",
+      "text": "நாட்கள் சென்றன. ஆண்டுகள் சென்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_k_river.jpg",
+        "darken": 0.06,
+        "bias_x": 0.4
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "Days passed. Years passed.",
+      "hi": "दिन बीते। साल बीते।",
+      "kn": "ದಿನಗಳು ಕಳೆದವು. ವರ್ಷಗಳು ಕಳೆದವು.",
+      "te": "రోజులు గడిచాయి. సంవత్సరాలు గడిచాయి."
+    },
+    {
+      "id": "l030",
+      "text": "குழந்தை வளர்ந்து… திருமண வயதை அடைந்தாள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_lotus_pond_dawn.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "The child grew up… and reached the age of marriage.",
+      "hi": "बच्ची बड़ी हुई… और विवाह की उम्र तक पहुँची।",
+      "kn": "ಮಗು ಬೆಳೆದು… ಮದುವೆಯ ವಯಸ್ಸಿಗೆ ಬಂದಳು.",
+      "te": "పాప పెరిగి… పెళ్ళి వయసుకు వచ్చింది."
+    },
+    {
+      "id": "l031",
+      "text": "ஆனால் மார்க்கண்டேய முனிவரின் ஆசை மாறவில்லை. அவருடைய மனதில் ஒரே எண்ணம்…",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_dewdrop_macro.png",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "But the sage's wish never changed. In his heart there was only one thought…",
+      "hi": "पर ऋषि की इच्छा नहीं बदली। उनके मन में बस एक ही विचार था…",
+      "kn": "ಆದರೆ ಮುನಿಯ ಆಸೆ ಬದಲಾಗಲಿಲ್ಲ. ಅವರ ಮನಸ್ಸಿನಲ್ಲಿ ಒಂದೇ ಯೋಚನೆ…",
+      "te": "కానీ ముని కోరిక మారలేదు. ఆయన మనసులో ఒకే ఆలోచన…"
+    },
+    {
+      "id": "l032",
+      "text": "என் மகளுக்குக் கணவனாக வர வேண்டியது… நாராயணன்தான்.",
+      "quote": {
+        "text": "என் மகளுக்கு… நாராயணன்தான்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_ashram_courtyard.png",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "tag": "கோயில் மரபு",
+      "voice": "ta-MY-SuryaNeural",
+      "rate": "-4%",
+      "pitch": "-2Hz",
+      "pause_after": 1.4,
+      "en": "The one who marries my daughter… must be Narayana.",
+      "hi": "मेरी बेटी का पति… नारायण ही होंगे।",
+      "kn": "ನನ್ನ ಮಗಳಿಗೆ ಗಂಡನಾಗಬೇಕಾದವನು… ನಾರಾಯಣನೇ.",
+      "te": "నా కూతురికి భర్త కావలసినవాడు… నారాయణుడే."
+    },
+    {
+      "id": "l033",
+      "text": "ஆனால்… ஒருநாள்… மார்க்கண்டேய முனிவரின் ஆசிரம வாசலில்… ஒரு வயதான மனிதர் வந்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "But… one day… at the door of Markandeya's ashram… an old man arrived.",
+      "hi": "लेकिन… एक दिन… मार्कंडेय के आश्रम के द्वार पर… एक बूढ़ा आदमी आया।",
+      "kn": "ಆದರೆ… ಒಂದು ದಿನ… ಮಾರ್ಕಂಡೇಯರ ಆಶ್ರಮದ ಬಾಗಿಲಿಗೆ… ಒಬ್ಬ ಮುದುಕ ಬಂದ.",
+      "te": "కానీ… ఒకరోజు… మార్కండేయుని ఆశ్రమ ద్వారం దగ్గరకు… ఒక ముసలివాడు వచ్చాడు."
+    },
+    {
+      "id": "l034",
+      "text": "கையில் தண்டம். மெதுவான நடை. வயதான தோற்றம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_ashram_courtyard.png",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "A staff in his hand. A slow walk. An aged face.",
+      "hi": "हाथ में लाठी। धीमी चाल। बूढ़ा चेहरा।",
+      "kn": "ಕೈಯಲ್ಲಿ ಕೋಲು. ನಿಧಾನ ನಡಿಗೆ. ವಯಸ್ಸಾದ ಮುಖ.",
+      "te": "చేతిలో కర్ర. నెమ్మదైన నడక. వృద్ధ రూపం."
+    },
+    {
+      "id": "l035",
+      "text": "ஆனால்… அவருடைய கண்களில்… ஏதோ ஒரு மர்மம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.25
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "But… in his eyes… there was something mysterious.",
+      "hi": "पर… उसकी आँखों में… कुछ रहस्य था।",
+      "kn": "ಆದರೆ… ಅವನ ಕಣ್ಣುಗಳಲ್ಲಿ… ಏನೋ ಒಂದು ರಹಸ್ಯ.",
+      "te": "కానీ… అతని కళ్ళలో… ఏదో రహస్యం."
+    },
+    {
+      "id": "l036",
+      "text": "அவர் முனிவரைப் பார்த்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_temple_ridge_distant.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "He looked at the sage.",
+      "hi": "उसने ऋषि की ओर देखा।",
+      "kn": "ಅವನು ಮುನಿಯನ್ನು ನೋಡಿದ.",
+      "te": "అతను మునిని చూశాడు."
+    },
+    {
+      "id": "l037",
+      "text": "முனிவரே… உங்கள் மகளை நான் திருமணம் செய்துகொள்ள விரும்புகிறேன்.",
+      "quote": {
+        "text": "உங்கள் மகளை நான் மணக்க விரும்புகிறேன்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "tag": "கோயில் மரபு",
+      "voice": "ta-IN-ValluvarNeural",
+      "rate": "-18%",
+      "pitch": "-14Hz",
+      "pause_after": 1.2,
+      "en": "O sage… I wish to marry your daughter.",
+      "hi": "हे ऋषिवर… मैं आपकी बेटी से विवाह करना चाहता हूँ।",
+      "kn": "ಮುನಿವರ್ಯರೇ… ನಿಮ್ಮ ಮಗಳನ್ನು ಮದುವೆಯಾಗಲು ನಾನು ಬಯಸುತ್ತೇನೆ.",
+      "te": "మునివర్యా… మీ కూతురిని నేను పెళ్ళి చేసుకోవాలనుకుంటున్నాను."
+    },
+    {
+      "id": "l038",
+      "text": "மார்க்கண்டேயர் அதிர்ந்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "Markandeya was shaken.",
+      "hi": "मार्कंडेय सन्न रह गए।",
+      "kn": "ಮಾರ್ಕಂಡೇಯರು ಬೆಚ್ಚಿಬಿದ್ದರು.",
+      "te": "మార్కండేయుడు నివ్వెరపోయాడు."
+    },
+    {
+      "id": "l039",
+      "text": "என்ன? என் மகளையா? அவள் இன்னும் சிறியவள்!",
+      "quote": {
+        "text": "என் மகளையா?!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_ashram_courtyard.png",
+        "motion": "still",
+        "scale": 2.0
+      },
+      "tag": "கோயில் மரபு",
+      "voice": "ta-MY-SuryaNeural",
+      "rate": "-4%",
+      "pitch": "-2Hz",
+      "pause_after": 0.2,
+      "en": "What? My daughter? She is still so young!",
+      "hi": "क्या? मेरी बेटी से? वह तो अभी बहुत छोटी है!",
+      "kn": "ಏನು? ನನ್ನ ಮಗಳನ್ನೇ? ಅವಳು ಇನ್ನೂ ಚಿಕ್ಕವಳು!",
+      "te": "ఏమిటి? నా కూతురినా? ఆమె ఇంకా చిన్నపిల్ల!"
+    },
+    {
+      "id": "l040",
+      "text": "அந்த முதியவர் அமைதியாக நின்றார். முனிவர் தொடர்ந்து சொன்னார்…",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_ashram_courtyard.png",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "The old man stood there calmly. The sage went on…",
+      "hi": "बूढ़ा आदमी शांत खड़ा रहा। ऋषि बोलते रहे…",
+      "kn": "ಮುದುಕ ಶಾಂತವಾಗಿ ನಿಂತಿದ್ದ. ಮುನಿ ಮುಂದುವರಿಸಿದರು…",
+      "te": "ముసలివాడు ప్రశాంతంగా నిలబడ్డాడు. ముని కొనసాగించారు…"
+    },
+    {
+      "id": "l041",
+      "text": "அவளுக்குக் குடும்ப வாழ்க்கையைப் பற்றி ஒன்றும் தெரியாது. அவளால் சரியாகச் சமைக்கக்கூட முடியாது!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.25
+      },
+      "tag": "கோயில் மரபு",
+      "voice": "ta-MY-SuryaNeural",
+      "rate": "-4%",
+      "pitch": "-2Hz",
+      "pause_after": 0.2,
+      "en": "She knows nothing of family life. She cannot even cook properly!",
+      "hi": "उसे गृहस्थी के बारे में कुछ नहीं पता। वह ठीक से खाना भी नहीं बना सकती!",
+      "kn": "ಅವಳಿಗೆ ಸಂಸಾರದ ಬಗ್ಗೆ ಏನೂ ಗೊತ್ತಿಲ್ಲ. ಸರಿಯಾಗಿ ಅಡುಗೆ ಮಾಡಲೂ ಬರುವುದಿಲ್ಲ!",
+      "te": "ఆమెకు సంసారం గురించి ఏమీ తెలియదు. సరిగ్గా వంట చేయడం కూడా రాదు!"
+    },
+    {
+      "id": "l042",
+      "text": "உணவில் உப்பு கூட சரியாகப் போடத் தெரியாது!",
+      "quote": {
+        "text": "உப்பு கூட போடத் தெரியாது!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_l_lamp3.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "tag": "கோயில் மரபு",
+      "voice": "ta-MY-SuryaNeural",
+      "rate": "-4%",
+      "pitch": "-2Hz",
+      "pause_after": 1.0,
+      "en": "She doesn't even know how much salt to put in the food!",
+      "hi": "उसे तो खाने में नमक डालना भी ठीक से नहीं आता!",
+      "kn": "ಅಡುಗೆಗೆ ಉಪ್ಪು ಹಾಕುವುದೂ ಸರಿಯಾಗಿ ಗೊತ್ತಿಲ್ಲ!",
+      "te": "వంటలో ఉప్పు వేయడం కూడా సరిగ్గా తెలియదు!"
+    },
+    {
+      "id": "l043",
+      "text": "அந்த வயதான மனிதர்… சிறிது புன்னகைத்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_temple_ridge_distant.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "The old man… smiled a little.",
+      "hi": "बूढ़ा आदमी… थोड़ा मुस्कुराया।",
+      "kn": "ಮುದುಕ… ಸ್ವಲ್ಪ ನಕ್ಕ.",
+      "te": "ముసలివాడు… కొంచెం నవ్వాడు."
+    },
+    {
+      "id": "l044",
+      "text": "அப்படியா? அவள் உப்பு இல்லாமல் சமைத்தாலும்… அதையே நான் சுவையாகச் சாப்பிடுவேன்.",
+      "quote": {
+        "text": "உப்பு இல்லாமல் சமைத்தாலும்… சாப்பிடுவேன்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "tag": "கோயில் மரபு",
+      "voice": "ta-IN-ValluvarNeural",
+      "rate": "-18%",
+      "pitch": "-14Hz",
+      "pause_after": 1.4,
+      "en": "Is that so? Even if she cooks without salt… I will eat it, and find it delicious.",
+      "hi": "अच्छा? अगर वह बिना नमक के भी खाना बनाए… तो भी मैं उसे स्वाद से खाऊँगा।",
+      "kn": "ಹೌದೇ? ಅವಳು ಉಪ್ಪಿಲ್ಲದೆ ಅಡುಗೆ ಮಾಡಿದರೂ… ನಾನು ಅದನ್ನೇ ರುಚಿಯಾಗಿ ತಿನ್ನುತ್ತೇನೆ.",
+      "te": "అలాగా? ఆమె ఉప్పు లేకుండా వండినా… నేను దానినే రుచిగా తింటాను."
+    },
+    {
+      "id": "l045",
+      "text": "மார்க்கண்டேயருக்கு ஒன்றும் புரியவில்லை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_ashram_courtyard.png",
+        "darken": 0.2
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "Markandeya could not understand.",
+      "hi": "मार्कंडेय कुछ समझ नहीं पाए।",
+      "kn": "ಮಾರ್ಕಂಡೇಯರಿಗೆ ಏನೂ ಅರ್ಥವಾಗಲಿಲ್ಲ.",
+      "te": "మార్కండేయునికి ఏమీ అర్థం కాలేదు."
+    },
+    {
+      "id": "l046",
+      "text": "இந்த வயதான மனிதர் யார்? ஏன்… அவருடைய மகளையே திருமணம் செய்ய வேண்டும் என்று இவ்வளவு பிடிவாதம்?",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_temple_bell.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "Who was this old man? And why was he so determined… to marry his daughter?",
+      "hi": "यह बूढ़ा आदमी कौन है? और उनकी बेटी से विवाह की इतनी ज़िद क्यों?",
+      "kn": "ಈ ಮುದುಕ ಯಾರು? ತಮ್ಮ ಮಗಳನ್ನೇ ಮದುವೆಯಾಗಬೇಕೆಂಬ ಇಷ್ಟು ಹಠ ಏಕೆ?",
+      "te": "ఈ ముసలివాడు ఎవరు? తన కూతురినే పెళ్ళి చేసుకోవాలని ఇంత పట్టుదల ఎందుకు?"
+    },
+    {
+      "id": "l047",
+      "text": "முனிவர் அவரைத் தடுக்க முயன்றார். ஆனால்… அந்த முதியவர் செல்லவில்லை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_v_ananta.jpg",
+        "darken": 0.06
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 0.2,
+      "en": "The sage tried to send him away. But… the old man would not leave.",
+      "hi": "ऋषि ने उसे लौटाने की कोशिश की। पर… बूढ़ा आदमी नहीं गया।",
+      "kn": "ಮುನಿ ಅವನನ್ನು ಕಳುಹಿಸಲು ಪ್ರಯತ್ನಿಸಿದರು. ಆದರೆ… ಮುದುಕ ಹೋಗಲಿಲ್ಲ.",
+      "te": "ముని అతన్ని పంపించాలని ప్రయత్నించారు. కానీ… ముసలివాడు వెళ్ళలేదు."
+    },
+    {
+      "id": "l048",
+      "text": "இறுதியில்… மார்க்கண்டேயர் கண்களை மூடினார். அவருடைய மனதில் ஒரே பெயர்…",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_v_chola.jpg",
+        "darken": 0.06,
+        "bias_y": 0.25
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 0.2,
+      "en": "At last… Markandeya closed his eyes. In his heart, only one name…",
+      "hi": "आख़िर में… मार्कंडेय ने आँखें बंद कीं। मन में बस एक नाम…",
+      "kn": "ಕೊನೆಗೆ… ಮಾರ್ಕಂಡೇಯರು ಕಣ್ಣು ಮುಚ್ಚಿದರು. ಮನಸ್ಸಿನಲ್ಲಿ ಒಂದೇ ಹೆಸರು…",
+      "te": "చివరికి… మార్కండేయుడు కళ్ళు మూసుకున్నాడు. మనసులో ఒకే పేరు…"
+    },
+    {
+      "id": "l049",
+      "text": "நாராயணா…",
+      "quote": {
+        "text": "நாராயணா…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_temple_bell.png",
+        "motion": "still",
+        "scale": 2.4
+      },
+      "tag": "கோயில் மரபு",
+      "voice": "ta-MY-SuryaNeural",
+      "rate": "-4%",
+      "pitch": "-2Hz",
+      "pause_after": 1.2,
+      "en": "Narayana…",
+      "hi": "नारायण…",
+      "kn": "ನಾರಾಯಣಾ…",
+      "te": "నారాయణా…"
+    },
+    {
+      "id": "l050",
+      "text": "அவர் கண்களைத் திறந்தார். ஆனால்… அந்த வயதான மனிதர் இல்லை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/kg_u_37.jpg",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 0.2,
+      "en": "He opened his eyes. But… the old man was gone.",
+      "hi": "उन्होंने आँखें खोलीं। पर… बूढ़ा आदमी वहाँ नहीं था।",
+      "kn": "ಅವರು ಕಣ್ಣು ತೆರೆದರು. ಆದರೆ… ಆ ಮುದುಕ ಅಲ್ಲಿರಲಿಲ್ಲ.",
+      "te": "ఆయన కళ్ళు తెరిచారు. కానీ… ఆ ముసలివాడు అక్కడ లేడు."
+    },
+    {
+      "id": "l051",
+      "text": "அங்கே… சங்கு! சக்கரம்! திருமகள்! மற்றும்… அழகிய திருமேனியுடன்… ஸ்ரீமன் நாராயணன்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_alagar_vishnu.jpg",
+        "darken": 0.06,
+        "bias_y": 0.3
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 0.2,
+      "en": "There stood… the conch! The discus! Lakshmi! And… in his radiant divine form… Sriman Narayana!",
+      "hi": "वहाँ थे… शंख! चक्र! लक्ष्मी! और… अपने दिव्य स्वरूप में… श्रीमन् नारायण!",
+      "kn": "ಅಲ್ಲಿ… ಶಂಖ! ಚಕ್ರ! ಲಕ್ಷ್ಮಿ! ಮತ್ತು… ದಿವ್ಯ ರೂಪದಲ್ಲಿ… ಶ್ರೀಮನ್ ನಾರಾಯಣ!",
+      "te": "అక్కడ… శంఖం! చక్రం! లక్ష్మి! మరియు… దివ్య మంగళ రూపంతో… శ్రీమన్నారాయణుడు!"
+    },
+    {
+      "id": "l052",
+      "text": "மார்க்கண்டேயருக்கு எல்லாம் புரிந்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_ashram_courtyard.png",
+        "darken": 0.2
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "Markandeya understood everything.",
+      "hi": "मार्कंडेय सब समझ गए।",
+      "kn": "ಮಾರ್ಕಂಡೇಯರಿಗೆ ಎಲ್ಲವೂ ಅರ್ಥವಾಯಿತು.",
+      "te": "మార్కండేయునికి అంతా అర్థమైంది."
+    },
+    {
+      "id": "l053",
+      "text": "அவர் தேடிய மருமகன்… தானே… ஒரு வயதான மனிதராக… அவருடைய வாசலுக்கு வந்திருந்தார்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_temple_bell.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 1.4,
+      "en": "The son-in-law he had prayed for… had come to his own door… as an old man!",
+      "hi": "जिस दामाद के लिए वे प्रार्थना कर रहे थे… वही स्वयं… एक बूढ़े आदमी के रूप में… उनके द्वार पर आए थे!",
+      "kn": "ಅವರು ಬೇಡಿಕೊಂಡ ಅಳಿಯನೇ… ಒಬ್ಬ ಮುದುಕನಾಗಿ… ಅವರ ಬಾಗಿಲಿಗೆ ಬಂದಿದ್ದ!",
+      "te": "ఆయన కోరుకున్న అల్లుడే… ఒక ముసలివాడిగా… తన ద్వారం దగ్గరకు వచ్చాడు!"
+    },
+    {
+      "id": "l054",
+      "text": "மார்க்கண்டேயர் மகிழ்ச்சியடைந்தார். அவர் வேண்டியது நிறைவேறியது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_lakshmi_narayan.jpg",
+        "darken": 0.06,
+        "bias_y": 0.5,
+        "motion": "zoom_out"
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 0.2,
+      "en": "Markandeya was overjoyed. His prayer had been answered.",
+      "hi": "मार्कंडेय आनंदित हो उठे। उनकी प्रार्थना पूरी हुई।",
+      "kn": "ಮಾರ್ಕಂಡೇಯರು ಆನಂದಪಟ್ಟರು. ಅವರ ಪ್ರಾರ್ಥನೆ ಈಡೇರಿತು.",
+      "te": "మార్కండేయుడు ఆనందించాడు. ఆయన ప్రార్థన నెరవేరింది."
+    },
+    {
+      "id": "l055",
+      "text": "பூமிதேவி… பெருமாளை மணந்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_lakshmi_narayan.jpg",
+        "darken": 0.06,
+        "bias_y": 0.3
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 0.2,
+      "en": "Bhoomidevi… married the Lord.",
+      "hi": "भूमिदेवी… ने भगवान से विवाह किया।",
+      "kn": "ಭೂಮಿದೇವಿ… ದೇವರನ್ನು ವರಿಸಿದಳು.",
+      "te": "భూమిదేవి… స్వామిని వివాహమాడింది."
+    },
+    {
+      "id": "l056",
+      "text": "அந்தத் திருமணத்திற்குப் பிறகு, பெருமாள் இத்தலத்திலேயே எழுந்தருளினார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_lotus_pond_dawn.png",
+        "darken": 0.06
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.2,
+      "en": "After the wedding, the Lord chose to stay right here.",
+      "hi": "विवाह के बाद, भगवान यहीं विराजमान हो गए।",
+      "kn": "ಮದುವೆಯ ನಂತರ, ದೇವರು ಇಲ್ಲಿಯೇ ನೆಲೆಸಿದರು.",
+      "te": "ఆ పెళ్ళి తర్వాత, స్వామి ఇక్కడే కొలువుదీరారు."
+    },
+    {
+      "id": "l057",
+      "text": "அதனால்தான் இன்றும் இந்தத் திருத்தலத்தில், பூமிதேவி தாயார், பெருமாளுடன் இணைந்த திருக்கோலத்தில் இருக்கிறார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "darken": 0.06,
+        "bias_y": 0.2
+      },
+      "pause_after": 0.2,
+      "en": "That is why, even today, Bhoomidevi Thayar stands together with the Lord in this sacred shrine.",
+      "hi": "इसीलिए आज भी इस पवित्र स्थल में, भूमिदेवी तायार भगवान के साथ विराजमान हैं।",
+      "kn": "ಅದಕ್ಕಾಗಿಯೇ ಇಂದಿಗೂ ಈ ಪುಣ್ಯಕ್ಷೇತ್ರದಲ್ಲಿ, ಭೂಮಿದೇವಿ ತಾಯಾರ್ ದೇವರೊಂದಿಗೆ ಜೊತೆಯಾಗಿ ನೆಲೆಸಿದ್ದಾರೆ.",
+      "te": "అందుకే ఈనాటికీ ఈ పుణ్యక్షేత్రంలో, భూమిదేవి తాయార్ స్వామితో కలిసి కొలువై ఉన్నారు."
+    },
+    {
+      "id": "l058",
+      "text": "தனி கருவறையில் அல்ல. ஒரே கருவறையில்.",
+      "quote": {
+        "text": "தனி கருவறையில் அல்ல… ஒரே கருவறையில்."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "pause_after": 0.2,
+      "en": "Not in a separate sanctum. In the same sanctum.",
+      "hi": "अलग गर्भगृह में नहीं। एक ही गर्भगृह में।",
+      "kn": "ಪ್ರತ್ಯೇಕ ಗರ್ಭಗುಡಿಯಲ್ಲಿ ಅಲ್ಲ. ಒಂದೇ ಗರ್ಭಗುಡಿಯಲ್ಲಿ.",
+      "te": "వేరే గర్భగుడిలో కాదు. ఒకే గర్భగుడిలో."
+    },
+    {
+      "id": "l059",
+      "text": "ஒரு திருமணக் கதை… ஒரு கோயில் மரபாக மாறியிருக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_v_samasthanaka.jpg",
+        "darken": 0.06,
+        "bias_y": 0.3
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 1.4,
+      "en": "A wedding story… has become a temple tradition.",
+      "hi": "एक विवाह की कहानी… मंदिर की परंपरा बन गई।",
+      "kn": "ಒಂದು ಮದುವೆಯ ಕಥೆ… ದೇವಾಲಯದ ಸಂಪ್ರದಾಯವಾಗಿದೆ.",
+      "te": "ఒక పెళ్ళి కథ… ఆలయ సంప్రదాయంగా మారింది."
+    },
+    {
+      "id": "l060",
+      "text": "ஆனால்… இந்தக் கதையின் மிகச் சுவையான பகுதி இன்னும் இருக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_l_lamp1.jpg",
+        "darken": 0.06,
+        "bias_x": 0.3
+      },
+      "pause_after": 0.2,
+      "en": "But… the most delicious part of this story is still to come.",
+      "hi": "लेकिन… इस कहानी का सबसे स्वादिष्ट हिस्सा अभी बाकी है।",
+      "kn": "ಆದರೆ… ಈ ಕಥೆಯ ಅತ್ಯಂತ ರುಚಿಯಾದ ಭಾಗ ಇನ್ನೂ ಬಾಕಿ ಇದೆ.",
+      "te": "కానీ… ఈ కథలోని అత్యంత రుచికరమైన భాగం ఇంకా ఉంది."
+    },
+    {
+      "id": "l061",
+      "text": "அந்த வயதான மனிதரிடம், மார்க்கண்டேயர் சொன்ன ஒரு வார்த்தை…",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_l_lamp3.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "One thing Markandeya said to the old man…",
+      "hi": "मार्कंडेय ने उस बूढ़े आदमी से एक बात कही थी…",
+      "kn": "ಮಾರ್ಕಂಡೇಯರು ಆ ಮುದುಕನಿಗೆ ಹೇಳಿದ ಒಂದು ಮಾತು…",
+      "te": "ఆ ముసలివాడితో మార్కండేయుడు అన్న ఒక మాట…"
+    },
+    {
+      "id": "l062",
+      "text": "என் மகளுக்கு உப்பு கூட சரியாகப் போடத் தெரியாது.",
+      "quote": {
+        "text": "உப்பு கூட போடத் தெரியாது…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_l_lamp3.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "voice": "ta-MY-SuryaNeural",
+      "rate": "-4%",
+      "pitch": "-2Hz",
+      "pause_after": 0.2,
+      "en": "My daughter doesn't even know how to add salt properly.",
+      "hi": "मेरी बेटी को तो नमक डालना भी ठीक से नहीं आता।",
+      "kn": "ನನ್ನ ಮಗಳಿಗೆ ಉಪ್ಪು ಹಾಕುವುದೂ ಸರಿಯಾಗಿ ಗೊತ್ತಿಲ್ಲ.",
+      "te": "నా కూతురికి ఉప్పు వేయడం కూడా సరిగ్గా తెలియదు."
+    },
+    {
+      "id": "l063",
+      "text": "அதற்கு அந்த முதியவர் சொன்னார்…",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "And the old man replied…",
+      "hi": "और बूढ़े आदमी ने जवाब दिया…",
+      "kn": "ಅದಕ್ಕೆ ಮುದುಕ ಉತ್ತರಿಸಿದ…",
+      "te": "దానికి ఆ ముసలివాడు అన్నాడు…"
+    },
+    {
+      "id": "l064",
+      "text": "அவள் உப்பு இல்லாமல் சமைத்தாலும்… அதையே நான் சாப்பிடுவேன்.",
+      "quote": {
+        "text": "அதையே நான் சாப்பிடுவேன்."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_l_lamp1.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "voice": "ta-IN-ValluvarNeural",
+      "rate": "-18%",
+      "pitch": "-14Hz",
+      "pause_after": 0.2,
+      "en": "Even if she cooks without salt… I will eat it.",
+      "hi": "अगर वह बिना नमक के भी खाना बनाए… तो भी मैं वही खाऊँगा।",
+      "kn": "ಅವಳು ಉಪ್ಪಿಲ್ಲದೆ ಅಡುಗೆ ಮಾಡಿದರೂ… ನಾನು ಅದನ್ನೇ ತಿನ್ನುತ್ತೇನೆ.",
+      "te": "ఆమె ఉప్పు లేకుండా వండినా… నేను దానినే తింటాను."
+    },
+    {
+      "id": "l065",
+      "text": "அவர் பெருமாள் என்று வெளிப்பட்ட பிறகு… அந்த வார்த்தை, ஒரு மரபாக மாறியது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_005_Uppiliappan_koil1.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "Once he was revealed to be the Lord… those words became a tradition.",
+      "hi": "जब वे भगवान के रूप में प्रकट हुए… तो वे शब्द एक परंपरा बन गए।",
+      "kn": "ಅವನು ದೇವರೆಂದು ಪ್ರಕಟವಾದ ನಂತರ… ಆ ಮಾತು ಒಂದು ಸಂಪ್ರದಾಯವಾಯಿತು.",
+      "te": "ఆయన స్వామిగా ప్రత్యక్షమైన తర్వాత… ఆ మాట ఒక సంప్రదాయంగా మారింది."
+    },
+    {
+      "id": "l066",
+      "text": "இன்றும் உப்பிலியப்பன் கோயிலில், பெருமாளுக்கான நைவேத்யத்தில் உப்பு சேர்க்கப்படுவதில்லை என்று கோயில் மரபு கூறுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_004_Uppiliappan_koil3.jpg",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "Temple tradition says that, even today at Uppiliappan, no salt is added to the offerings made to the Lord.",
+      "hi": "मंदिर की परंपरा कहती है कि आज भी उप्पिलियप्पन में, भगवान के भोग में नमक नहीं डाला जाता।",
+      "kn": "ಇಂದಿಗೂ ಉಪ್ಪಿಲಿಯಪ್ಪನ್‌ನಲ್ಲಿ ದೇವರ ನೈವೇದ್ಯಕ್ಕೆ ಉಪ್ಪು ಸೇರಿಸುವುದಿಲ್ಲ ಎಂದು ದೇವಾಲಯದ ಸಂಪ್ರದಾಯ ಹೇಳುತ್ತದೆ.",
+      "te": "ఈనాటికీ ఉప్పిలియప్పన్‌లో స్వామి నైవేద్యంలో ఉప్పు వేయరని ఆలయ సంప్రదాయం చెబుతుంది."
+    },
+    {
+      "id": "l067",
+      "text": "இதுதான்… உப்பிலியப்பன்!",
+      "quote": {
+        "text": "உப்பிலியப்பன்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "motion": "still",
+        "scale": 2.4,
+        "label": "UPPU ILLATHA APPAN · OPPILLATHA APPAN"
+      },
+      "pause_after": 0.2,
+      "en": "This is… Uppiliappan!",
+      "hi": "यही हैं… उप्पिलियप्पन!",
+      "kn": "ಇವನೇ… ಉಪ್ಪಿಲಿಯಪ್ಪನ್!",
+      "te": "ఈయనే… ఉప్పిలియప్పన్!"
+    },
+    {
+      "id": "l068",
+      "text": "உப்பு இல்லாத அப்பன் என்ற பொருளிலும்… ஒப்பில்லாத அப்பன் என்ற பொருளிலும்… இந்தப் பெயர் விளக்கப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_l_lamp1.jpg",
+        "darken": 0.06,
+        "bias_x": 0.3
+      },
+      "pause_after": 1.4,
+      "en": "The name is explained both as Uppu-illa Appan, the Lord without salt… and as Oppilla Appan, the Lord without equal.",
+      "hi": "इस नाम को \"उप्पु-इल्ला अप्पन\", बिना नमक के भगवान… और \"ओप्पिल्ला अप्पन\", जिनकी कोई बराबरी नहीं… दोनों अर्थों में समझाया जाता है।",
+      "kn": "ಈ ಹೆಸರನ್ನು \"ಉಪ್ಪು-ಇಲ್ಲಾ ಅಪ್ಪನ್\", ಉಪ್ಪಿಲ್ಲದ ದೇವರು… ಮತ್ತು \"ಒಪ್ಪಿಲ್ಲಾ ಅಪ್ಪನ್\", ಸಾಟಿಯಿಲ್ಲದ ದೇವರು… ಎರಡೂ ಅರ್ಥಗಳಲ್ಲಿ ವಿವರಿಸಲಾಗುತ್ತದೆ.",
+      "te": "ఈ పేరును \"ఉప్పు-ఇల్లా అప్పన్\", ఉప్పు లేని స్వామి… \"ఒప్పిల్లా అప్పన్\", సాటిలేని స్వామి… అనే రెండు అర్థాలలో వివరిస్తారు."
+    },
+    {
+      "id": "l069",
+      "text": "ஆனால் ஒரு சின்ன அறிவியல் கேள்வி… உப்பு இல்லாமல் உணவு சுவையாக இருக்குமா?",
+      "quote": {
+        "text": "உப்பு இல்லாமல் சுவை வருமா?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_l_lamp1.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "pause_after": 0.2,
+      "en": "But here's a small science question… can food taste good without salt?",
+      "hi": "पर एक छोटा-सा विज्ञान का सवाल… क्या बिना नमक के खाना स्वादिष्ट हो सकता है?",
+      "kn": "ಆದರೆ ಒಂದು ಸಣ್ಣ ವಿಜ್ಞಾನದ ಪ್ರಶ್ನೆ… ಉಪ್ಪಿಲ್ಲದೆ ಆಹಾರ ರುಚಿಯಾಗಿರಬಹುದೇ?",
+      "te": "కానీ ఒక చిన్న విజ్ఞాన ప్రశ్న… ఉప్పు లేకుండా ఆహారం రుచిగా ఉంటుందా?"
+    },
+    {
+      "id": "l070",
+      "text": "நம்முடைய நாக்கு உணரும் சுவைகளில், உப்பு மட்டும் இல்லை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_dewdrop_macro.png",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "Salt is not the only taste our tongue can sense.",
+      "hi": "हमारी जीभ सिर्फ़ नमक का ही स्वाद नहीं पहचानती।",
+      "kn": "ನಮ್ಮ ನಾಲಿಗೆ ಗುರುತಿಸುವ ರುಚಿ ಉಪ್ಪು ಮಾತ್ರವಲ್ಲ.",
+      "te": "మన నాలుక గుర్తించే రుచి ఉప్పు ఒక్కటే కాదు."
+    },
+    {
+      "id": "l071",
+      "text": "இனிப்பு… புளிப்பு… கசப்பு… உமாமி…",
+      "quote": {
+        "text": "இனிப்பு, புளிப்பு, கசப்பு, உமாமி"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_dewdrop_macro.png",
+        "motion": "still",
+        "scale": 1.1
+      },
+      "pause_after": 0.2,
+      "en": "Sweet… sour… bitter… umami…",
+      "hi": "मीठा… खट्टा… कड़वा… उमामी…",
+      "kn": "ಸಿಹಿ… ಹುಳಿ… ಕಹಿ… ಉಮಾಮಿ…",
+      "te": "తీపి… పులుపు… చేదు… ఉమామి…"
+    },
+    {
+      "id": "l072",
+      "text": "மேலும், மசாலாக்களின் மணம், வறுத்த உணவின் நறுமணம், உணவின் தன்மை… இவை அனைத்தும் சேர்ந்து, நாம் உணவைச் சுவையாக உணரச் செய்கின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_l_lamp3.jpg",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "And the aroma of spices, the fragrance of roasting, the texture of food… all of these together make us feel that food is tasty.",
+      "hi": "और मसालों की खुशबू, भुनने की सुगंध, खाने की बनावट… ये सब मिलकर हमें खाना स्वादिष्ट महसूस कराते हैं।",
+      "kn": "ಮಸಾಲೆಗಳ ಘಮ, ಹುರಿದ ಆಹಾರದ ಪರಿಮಳ, ಆಹಾರದ ಮೃದುತ್ವ… ಇವೆಲ್ಲ ಸೇರಿ ನಮಗೆ ಆಹಾರ ರುಚಿಯಾಗಿದೆ ಎನಿಸುತ್ತದೆ.",
+      "te": "మసాలాల సువాసన, వేయించిన ఆహారపు పరిమళం, ఆహారపు స్వభావం… ఇవన్నీ కలిసి మనకు ఆహారం రుచిగా అనిపించేలా చేస్తాయి."
+    },
+    {
+      "id": "l073",
+      "text": "அதனால், உப்பு இல்லாத உணவு என்றால், சுவையில்லாத உணவு என்று அர்த்தமில்லை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_candle_flame.png",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "So food without salt does not mean food without taste.",
+      "hi": "इसलिए बिना नमक का खाना, बेस्वाद खाना नहीं होता।",
+      "kn": "ಆದ್ದರಿಂದ ಉಪ್ಪಿಲ್ಲದ ಆಹಾರ ಎಂದರೆ ರುಚಿಯಿಲ್ಲದ ಆಹಾರ ಎಂದಲ್ಲ.",
+      "te": "కాబట్టి ఉప్పు లేని ఆహారం అంటే రుచి లేని ఆహారం అని కాదు."
+    },
+    {
+      "id": "l074",
+      "text": "ஆனால் இங்கே முக்கியமானது அறிவியல் அல்ல.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_l_lamp1.jpg",
+        "darken": 0.06,
+        "bias_x": 0.7
+      },
+      "pause_after": 0.2,
+      "en": "But what matters here is not the science.",
+      "hi": "पर यहाँ असली बात विज्ञान नहीं है।",
+      "kn": "ಆದರೆ ಇಲ್ಲಿ ಮುಖ್ಯವಾದುದು ವಿಜ್ಞಾನವಲ್ಲ.",
+      "te": "కానీ ఇక్కడ ముఖ్యమైనది విజ్ఞానం కాదు."
+    },
+    {
+      "id": "l075",
+      "text": "ஒரு பழைய வாக்குறுதி… இன்றும் ஒரு சமையல் மரபாக உயிரோடு இருப்பதுதான்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_dewdrop_macro.png",
+        "darken": 0.06
+      },
+      "pause_after": 1.4,
+      "en": "It is that an old promise… is still alive today as a kitchen tradition.",
+      "hi": "असली बात यह है कि एक पुराना वचन… आज भी रसोई की एक परंपरा बनकर जीवित है।",
+      "kn": "ಒಂದು ಹಳೆಯ ವಾಗ್ದಾನ… ಇಂದಿಗೂ ಅಡುಗೆಯ ಸಂಪ್ರದಾಯವಾಗಿ ಜೀವಂತವಾಗಿರುವುದು.",
+      "te": "ఒక పాత వాగ్దానం… ఈనాటికీ వంటింటి సంప్రదాయంగా జీవించి ఉండటమే."
+    },
+    {
+      "id": "l076",
+      "text": "இப்போது… இன்னொரு கேள்வி.",
+      "quote": {
+        "text": "இன்னொரு கேள்வி…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "pause_after": 0.2,
+      "en": "Now… another question.",
+      "hi": "अब… एक और सवाल।",
+      "kn": "ಈಗ… ಇನ್ನೊಂದು ಪ್ರಶ್ನೆ.",
+      "te": "ఇప్పుడు… మరో ప్రశ్న."
+    },
+    {
+      "id": "l077",
+      "text": "பல வைணவ கோயில்களில், பெருமாளுக்கு ஒரு சன்னதி. தாயாருக்குத் தனி சன்னதி.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_gopuram_golden.jpg",
+        "darken": 0.06
+      },
+      "tag": "ANOTHER VISHNU TEMPLE",
+      "pause_after": 0.2,
+      "en": "In many Vaishnava temples, the Lord has one shrine, and the Goddess has a separate shrine.",
+      "hi": "कई वैष्णव मंदिरों में भगवान की एक सन्निधि होती है, और देवी की अलग सन्निधि।",
+      "kn": "ಅನೇಕ ವೈಷ್ಣವ ದೇವಾಲಯಗಳಲ್ಲಿ ದೇವರಿಗೆ ಒಂದು ಸನ್ನಿಧಿ, ತಾಯಿಗೆ ಪ್ರತ್ಯೇಕ ಸನ್ನಿಧಿ.",
+      "te": "చాలా వైష్ణవ ఆలయాల్లో స్వామికి ఒక సన్నిధి, అమ్మవారికి వేరే సన్నిధి ఉంటుంది."
+    },
+    {
+      "id": "l078",
+      "text": "ஆனால் இங்கே? பூமிதேவி தாயார்… பெருமாளுடன் ஒரே கருவறையில்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_shrine_lamps.jpg",
+        "darken": 0.06
+      },
+      "tag": "ANOTHER VISHNU TEMPLE",
+      "pause_after": 0.2,
+      "en": "But here? Bhoomidevi Thayar… is in the same sanctum as the Lord.",
+      "hi": "पर यहाँ? भूमिदेवी तायार… भगवान के साथ एक ही गर्भगृह में हैं।",
+      "kn": "ಆದರೆ ಇಲ್ಲಿ? ಭೂಮಿದೇವಿ ತಾಯಾರ್… ದೇವರೊಂದಿಗೆ ಒಂದೇ ಗರ್ಭಗುಡಿಯಲ್ಲಿ.",
+      "te": "కానీ ఇక్కడ? భూమిదేవి తాయార్… స్వామితో ఒకే గర్భగుడిలో."
+    },
+    {
+      "id": "l079",
+      "text": "ஏன்? தல மரபு சொல்லும் பதில்… அந்தத் திருமணக் கதை.",
+      "quote": {
+        "text": "ஏன்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "motion": "still",
+        "scale": 4.5
+      },
+      "pause_after": 0.2,
+      "en": "Why? The temple's tradition answers… with that wedding story.",
+      "hi": "क्यों? मंदिर की परंपरा जवाब देती है… उसी विवाह की कहानी से।",
+      "kn": "ಏಕೆ? ಕ್ಷೇತ್ರದ ಸಂಪ್ರದಾಯ ಉತ್ತರಿಸುತ್ತದೆ… ಅದೇ ಮದುವೆಯ ಕಥೆಯಿಂದ.",
+      "te": "ఎందుకు? క్షేత్ర సంప్రదాయం చెప్పే సమాధానం… ఆ పెళ్ళి కథే."
+    },
+    {
+      "id": "l080",
+      "text": "பூமிதேவி இங்கே பெருமாளின் துணைவியாகவே எழுந்தருளியிருப்பதால், அவரைத் தனியாகப் பிரித்து வைக்காமல், பெருமாளுடன் இணைந்த திருக்கோலத்தில் காண்கிறோம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "darken": 0.06,
+        "bias_y": 0.3
+      },
+      "pause_after": 0.2,
+      "en": "Because Bhoomidevi is enshrined here as the Lord's own consort, she is not kept apart. We see her together with him.",
+      "hi": "चूँकि भूमिदेवी यहाँ भगवान की संगिनी के रूप में विराजमान हैं, उन्हें अलग नहीं रखा गया। हम उन्हें भगवान के साथ ही देखते हैं।",
+      "kn": "ಭೂಮಿದೇವಿ ಇಲ್ಲಿ ದೇವರ ಪತ್ನಿಯಾಗಿಯೇ ನೆಲೆಸಿರುವುದರಿಂದ, ಅವಳನ್ನು ಬೇರೆಯಾಗಿ ಇರಿಸದೆ, ದೇವರೊಂದಿಗೆ ಜೊತೆಯಾಗಿ ಕಾಣುತ್ತೇವೆ.",
+      "te": "భూమిదేవి ఇక్కడ స్వామి దేవేరిగా కొలువై ఉన్నందున, ఆమెను వేరుగా ఉంచకుండా, స్వామితో కలిసి దర్శిస్తాము."
+    },
+    {
+      "id": "l081",
+      "text": "ஒரு புராணக் கதை… கோயிலின் அமைப்பில் கூட… எப்படி உயிருடன் இருக்கிறது பாருங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "pause_after": 1.4,
+      "en": "See how a legend lives on… even in the very layout of a temple.",
+      "hi": "देखिए, एक पौराणिक कथा… मंदिर की बनावट में भी कैसे जीवित है।",
+      "kn": "ಒಂದು ಪುರಾಣ ಕಥೆ… ದೇವಾಲಯದ ರಚನೆಯಲ್ಲೂ ಹೇಗೆ ಜೀವಂತವಾಗಿದೆ ನೋಡಿ.",
+      "te": "ఒక పురాణ కథ… ఆలయ నిర్మాణంలో కూడా ఎలా జీవించి ఉందో చూడండి."
+    },
+    {
+      "id": "l082",
+      "text": "ஆனால்… உப்பிலியப்பன் கோயிலுக்குச் செல்லும்போது, இன்னொரு உயிரையும் நீங்கள் கவனிப்பீர்கள். கோயில் யானை.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_001_Temple_Elephant_oppiliappan_temple.jpg",
+        "darken": 0.06,
+        "bias_x": 0.35
+      },
+      "tag": "UPPILIAPPAN TEMPLE ELEPHANT",
+      "pause_after": 0.2,
+      "en": "But… when you visit Uppiliappan, you will notice another living being. The temple elephant.",
+      "hi": "लेकिन… उप्पिलियप्पन जाने पर आप एक और जीव को देखेंगे। मंदिर का हाथी।",
+      "kn": "ಆದರೆ… ಉಪ್ಪಿಲಿಯಪ್ಪನ್‌ಗೆ ಹೋದಾಗ ಇನ್ನೊಂದು ಜೀವವನ್ನೂ ಗಮನಿಸುತ್ತೀರಿ. ದೇವಾಲಯದ ಆನೆ.",
+      "te": "కానీ… ఉప్పిలియప్పన్‌కు వెళ్ళినప్పుడు మీరు మరో జీవిని కూడా గమనిస్తారు. ఆలయ ఏనుగు."
+    },
+    {
+      "id": "l083",
+      "text": "பெரிய உடல். பெரிய காதுகள். பார்க்கும்போதே மனதைக் கவரும் கண்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_001_Temple_Elephant_oppiliappan_temple.jpg",
+        "darken": 0.06,
+        "bias_x": 0.6,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "A huge body. Big ears. Eyes that win your heart at first sight.",
+      "hi": "विशाल शरीर। बड़े कान। ऐसी आँखें जो पहली नज़र में दिल जीत लें।",
+      "kn": "ದೊಡ್ಡ ದೇಹ. ದೊಡ್ಡ ಕಿವಿಗಳು. ನೋಡಿದ ಕ್ಷಣವೇ ಮನಸೆಳೆಯುವ ಕಣ್ಣುಗಳು.",
+      "te": "పెద్ద శరీరం. పెద్ద చెవులు. చూడగానే మనసు దోచే కళ్ళు."
+    },
+    {
+      "id": "l084",
+      "text": "ஆனால்… அது சில நேரங்களில் முன்னும் பின்னும் அசைவதைக் கவனித்திருக்கிறீர்களா?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 1.0,
+      "en": "But… have you noticed how it sometimes sways back and forth?",
+      "hi": "पर… क्या आपने देखा है कि वह कभी-कभी आगे-पीछे झूमता है?",
+      "kn": "ಆದರೆ… ಅದು ಕೆಲವೊಮ್ಮೆ ಮುಂದೆ-ಹಿಂದೆ ತೂಗಾಡುವುದನ್ನು ಗಮನಿಸಿದ್ದೀರಾ?",
+      "te": "కానీ… అది అప్పుడప్పుడు ముందుకు వెనక్కు ఊగడం మీరు గమనించారా?"
+    },
+    {
+      "id": "l085",
+      "text": "அது என்ன? பக்தியா? பழக்கமா? அல்லது… அதற்குப் பின்னால் அறிவியல் இருக்கிறதா?",
+      "quote": {
+        "text": "பக்தியா? பழக்கமா? அறிவியலா?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_001_Temple_Elephant_oppiliappan_temple.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "pause_after": 1.4,
+      "en": "What is that? Devotion? Habit? Or… is there science behind it?",
+      "hi": "वह क्या है? भक्ति? आदत? या… उसके पीछे विज्ञान है?",
+      "kn": "ಅದು ಏನು? ಭಕ್ತಿಯೇ? ಅಭ್ಯಾಸವೇ? ಅಥವಾ… ಅದರ ಹಿಂದೆ ವಿಜ್ಞಾನವಿದೆಯೇ?",
+      "te": "అది ఏమిటి? భక్తా? అలవాటా? లేక… దాని వెనుక విజ్ఞానం ఉందా?"
+    },
+    {
+      "id": "l086",
+      "text": "யானைகள் மிகவும் புத்திசாலித்தனமான சமூக விலங்குகள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_001_Temple_Elephant_oppiliappan_temple.jpg",
+        "darken": 0.06,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.2,
+      "en": "Elephants are highly intelligent, social animals.",
+      "hi": "हाथी बहुत बुद्धिमान, सामाजिक जीव होते हैं।",
+      "kn": "ಆನೆಗಳು ತುಂಬಾ ಬುದ್ಧಿವಂತ, ಸಾಮಾಜಿಕ ಪ್ರಾಣಿಗಳು.",
+      "te": "ఏనుగులు చాలా తెలివైన, సామాజిక జంతువులు."
+    },
+    {
+      "id": "l087",
+      "text": "கட்டுப்படுத்தப்பட்ட சூழலில் இருக்கும் சில யானைகளில், மீண்டும் மீண்டும் முன்னும் பின்னும் அசைவது போன்ற நடத்தைகள், ஆய்வுகளில் பதிவாகியிருக்கின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "In some elephants kept in captivity, studies have recorded repetitive behaviour, such as swaying back and forth.",
+      "hi": "कैद में रखे गए कुछ हाथियों में, आगे-पीछे झूमने जैसा बार-बार दोहराया जाने वाला व्यवहार अध्ययनों में दर्ज किया गया है।",
+      "kn": "ಬಂಧನದಲ್ಲಿರುವ ಕೆಲವು ಆನೆಗಳಲ್ಲಿ, ಮುಂದೆ-ಹಿಂದೆ ತೂಗಾಡುವಂತಹ ಪುನರಾವರ್ತಿತ ನಡವಳಿಕೆಗಳು ಅಧ್ಯಯನಗಳಲ್ಲಿ ದಾಖಲಾಗಿವೆ.",
+      "te": "బందీగా ఉన్న కొన్ని ఏనుగుల్లో, ముందుకు వెనక్కు ఊగడం వంటి పునరావృత ప్రవర్తనలు అధ్యయనాల్లో నమోదయ్యాయి."
+    },
+    {
+      "id": "l088",
+      "text": "சுற்றுச்சூழல், இயக்கத்தின் அளவு, சமூகத் தொடர்பு, தினசரி வழக்கம் போன்ற பல காரணிகள், யானையின் நடத்தையைப் பாதிக்கக்கூடும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_001_Temple_Elephant_oppiliappan_temple.jpg",
+        "darken": 0.06,
+        "bias_x": 0.25,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "Many factors, like their surroundings, how much they can move, social contact and daily routine, can affect an elephant's behaviour.",
+      "hi": "आसपास का माहौल, घूमने-फिरने की आज़ादी, साथियों से संपर्क, रोज़ की दिनचर्या… कई बातें हाथी के व्यवहार पर असर डाल सकती हैं।",
+      "kn": "ಸುತ್ತಲಿನ ಪರಿಸರ, ಚಲನೆಯ ಅವಕಾಶ, ಸಾಮಾಜಿಕ ಸಂಪರ್ಕ, ದಿನಚರಿ… ಹಲವು ಅಂಶಗಳು ಆನೆಯ ನಡವಳಿಕೆಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+      "te": "చుట్టూ ఉన్న వాతావరణం, కదిలే స్వేచ్ఛ, సామాజిక సంబంధం, రోజువారీ దినచర్య… ఎన్నో అంశాలు ఏనుగు ప్రవర్తనపై ప్రభావం చూపవచ్చు."
+    },
+    {
+      "id": "l089",
+      "text": "ஆனால், ஒரு குறிப்பிட்ட யானை ஏன் ஒரு குறிப்பிட்ட நேரத்தில் அசைகிறது என்பதை, ஒரு வீடியோவை மட்டும் பார்த்து உறுதியாகச் சொல்ல முடியாது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_001_Temple_Elephant_oppiliappan_temple.jpg",
+        "darken": 0.06,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.2,
+      "en": "But why one particular elephant sways at one particular moment… no one can say for sure from a video alone.",
+      "hi": "पर कोई एक हाथी किसी एक पल में क्यों झूम रहा है… यह सिर्फ़ एक वीडियो देखकर पक्के तौर पर नहीं कहा जा सकता।",
+      "kn": "ಆದರೆ ಒಂದು ನಿರ್ದಿಷ್ಟ ಆನೆ ಒಂದು ನಿರ್ದಿಷ್ಟ ಕ್ಷಣದಲ್ಲಿ ಏಕೆ ತೂಗಾಡುತ್ತದೆ ಎಂದು… ಒಂದು ವೀಡಿಯೊ ನೋಡಿ ಖಚಿತವಾಗಿ ಹೇಳಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+      "te": "కానీ ఒక ప్రత్యేక ఏనుగు ఒక ప్రత్యేక సమయంలో ఎందుకు ఊగుతుందో… ఒక వీడియో చూసి మాత్రమే ఖచ్చితంగా చెప్పలేము."
+    },
+    {
+      "id": "l090",
+      "text": "அதனால்… நம்பிக்கையை நம்பிக்கையாகப் பார்க்கலாம். அறிவியலை அறிவியலாகப் பார்க்கலாம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "darken": 0.06,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "So… let us see faith as faith, and science as science.",
+      "hi": "इसलिए… आस्था को आस्था की तरह देखें, और विज्ञान को विज्ञान की तरह।",
+      "kn": "ಆದ್ದರಿಂದ… ನಂಬಿಕೆಯನ್ನು ನಂಬಿಕೆಯಾಗಿ ನೋಡೋಣ. ವಿಜ್ಞಾನವನ್ನು ವಿಜ್ಞಾನವಾಗಿ ನೋಡೋಣ.",
+      "te": "కాబట్టి… నమ్మకాన్ని నమ్మకంగా చూద్దాం. విజ్ఞానాన్ని విజ్ఞానంగా చూద్దాం."
+    },
+    {
+      "id": "l091",
+      "text": "இரண்டையும் புரிந்துகொள்ள முயற்சிப்பதுதான்… உண்மையான ஆர்வம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_001_Temple_Elephant_oppiliappan_temple.jpg",
+        "darken": 0.06,
+        "bias_x": 0.25,
+        "motion": "zoom_out"
+      },
+      "pause_after": 1.4,
+      "en": "Trying to understand both… that is true curiosity.",
+      "hi": "दोनों को समझने की कोशिश करना… यही सच्ची जिज्ञासा है।",
+      "kn": "ಎರಡನ್ನೂ ಅರಿಯಲು ಪ್ರಯತ್ನಿಸುವುದೇ… ನಿಜವಾದ ಕುತೂಹಲ.",
+      "te": "రెండింటినీ అర్థం చేసుకునే ప్రయత్నమే… నిజమైన జిజ్ఞాస."
+    },
+    {
+      "id": "l092",
+      "text": "ஒரு கேள்வியோடு நாம் இந்தக் கோயிலுக்குள் வந்தோம். ஏன் இங்கே உப்பு இல்லை?",
+      "quote": {
+        "text": "ஏன் இங்கே உப்பு இல்லை?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "pause_after": 0.2,
+      "en": "We entered this temple with one question. Why is there no salt here?",
+      "hi": "हम एक सवाल लेकर इस मंदिर में आए थे। यहाँ नमक क्यों नहीं है?",
+      "kn": "ನಾವು ಒಂದು ಪ್ರಶ್ನೆಯೊಂದಿಗೆ ಈ ದೇವಾಲಯಕ್ಕೆ ಬಂದೆವು. ಇಲ್ಲಿ ಉಪ್ಪು ಏಕಿಲ್ಲ?",
+      "te": "ఒక ప్రశ్నతో మనం ఈ ఆలయంలోకి వచ్చాం. ఇక్కడ ఉప్పు ఎందుకు లేదు?"
+    },
+    {
+      "id": "l093",
+      "text": "ஆனால்… அந்தக் கேள்விக்குப் பின்னால்…",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "darken": 0.06,
+        "bias_y": 0.15,
+        "motion": "zoom_out"
+      },
+      "pause_after": 0.2,
+      "en": "But… behind that question…",
+      "hi": "लेकिन… उस सवाल के पीछे…",
+      "kn": "ಆದರೆ… ಆ ಪ್ರಶ್ನೆಯ ಹಿಂದೆ…",
+      "te": "కానీ… ఆ ప్రశ్న వెనుక…"
+    },
+    {
+      "id": "l094",
+      "text": "ஒரு முனிவரின் தவம் இருந்தது. ஒரு குழந்தையின் கதை இருந்தது. ஒரு வயதான மனிதர் இருந்தார். ஒரு திருமணம் இருந்தது. ஒரு வாக்குறுதி இருந்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_005_Uppiliappan_koil1.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "there was a sage's penance. There was a child's story. There was an old man. There was a wedding. There was a promise.",
+      "hi": "एक ऋषि की तपस्या थी। एक बच्ची की कहानी थी। एक बूढ़ा आदमी था। एक विवाह था। एक वचन था।",
+      "kn": "ಒಬ್ಬ ಮುನಿಯ ತಪಸ್ಸಿತ್ತು. ಒಂದು ಮಗುವಿನ ಕಥೆಯಿತ್ತು. ಒಬ್ಬ ಮುದುಕನಿದ್ದ. ಒಂದು ಮದುವೆಯಿತ್ತು. ಒಂದು ವಾಗ್ದಾನವಿತ್ತು.",
+      "te": "ఒక ముని తపస్సు ఉంది. ఒక పాప కథ ఉంది. ఒక ముసలివాడు ఉన్నాడు. ఒక పెళ్ళి ఉంది. ఒక వాగ్దానం ఉంది."
+    },
+    {
+      "id": "l095",
+      "text": "அந்த வாக்குறுதி… இன்றும் ஒரு சமையல் மரபாகத் தொடர்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_l_lamp1.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "That promise… still lives on today as a kitchen tradition.",
+      "hi": "वह वचन… आज भी रसोई की एक परंपरा बनकर चल रहा है।",
+      "kn": "ಆ ವಾಗ್ದಾನ… ಇಂದಿಗೂ ಅಡುಗೆಯ ಸಂಪ್ರದಾಯವಾಗಿ ಮುಂದುವರಿದಿದೆ.",
+      "te": "ఆ వాగ్దానం… ఈనాటికీ వంటింటి సంప్రదాయంగా కొనసాగుతోంది."
+    },
+    {
+      "id": "l096",
+      "text": "அதே கதையின் காரணமாக, பூமிதேவி தாயார், பெருமாளுடன் ஒரே கருவறையில் இருப்பதாகத் தல மரபு கூறுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_001_Temple_Elephant_oppiliappan_temple.jpg",
+        "darken": 0.06,
+        "bias_x": 0.4
+      },
+      "pause_after": 0.2,
+      "en": "And because of the same story, temple tradition says Bhoomidevi Thayar stays with the Lord in the same sanctum.",
+      "hi": "और उसी कहानी के कारण, मंदिर की परंपरा कहती है कि भूमिदेवी तायार भगवान के साथ एक ही गर्भगृह में हैं।",
+      "kn": "ಅದೇ ಕಥೆಯ ಕಾರಣದಿಂದ, ಭೂಮಿದೇವಿ ತಾಯಾರ್ ದೇವರೊಂದಿಗೆ ಒಂದೇ ಗರ್ಭಗುಡಿಯಲ್ಲಿದ್ದಾರೆ ಎಂದು ಕ್ಷೇತ್ರದ ಸಂಪ್ರದಾಯ ಹೇಳುತ್ತದೆ.",
+      "te": "అదే కథ కారణంగా, భూమిదేవి తాయార్ స్వామితో ఒకే గర్భగుడిలో ఉన్నారని క్షేత్ర సంప్రదాయం చెబుతుంది."
+    },
+    {
+      "id": "l097",
+      "text": "ஒரு கோயில் என்பது… கல் மட்டும் அல்ல. கோபுரம் மட்டும் அல்ல. சிலை மட்டும் அல்ல.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_lakshmi_narayan.jpg",
+        "darken": 0.06,
+        "bias_y": 0.3
+      },
+      "tag": "ILLUSTRATIVE",
+      "pause_after": 0.2,
+      "en": "A temple is not just stone. Not just a tower. Not just an idol.",
+      "hi": "मंदिर सिर्फ़ पत्थर नहीं है। सिर्फ़ गोपुरम नहीं। सिर्फ़ मूर्ति नहीं।",
+      "kn": "ದೇವಾಲಯ ಎಂದರೆ… ಕೇವಲ ಕಲ್ಲಲ್ಲ. ಕೇವಲ ಗೋಪುರವಲ್ಲ. ಕೇವಲ ವಿಗ್ರಹವಲ್ಲ.",
+      "te": "ఆలయం అంటే… కేవలం రాయి కాదు. కేవలం గోపురం కాదు. కేవలం విగ్రహం కాదు."
+    },
+    {
+      "id": "l098",
+      "text": "ஒரு தலைமுறை சொல்லிய கதையை… அடுத்த தலைமுறை வாழ்ந்து காட்டும் இடம்.",
+      "quote": {
+        "text": "ஒரு தலைமுறை சொன்ன கதை… அடுத்த தலைமுறை வாழ்கிறது"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_temple_ridge_distant.png",
+        "motion": "still",
+        "scale": 1.1
+      },
+      "pause_after": 0.2,
+      "en": "It is a place where the story one generation told… the next generation lives.",
+      "hi": "यह वह जगह है जहाँ एक पीढ़ी की सुनाई कहानी… अगली पीढ़ी जीती है।",
+      "kn": "ಒಂದು ತಲೆಮಾರು ಹೇಳಿದ ಕಥೆಯನ್ನು… ಮುಂದಿನ ತಲೆಮಾರು ಬದುಕಿ ತೋರಿಸುವ ಸ್ಥಳ.",
+      "te": "ఒక తరం చెప్పిన కథను… తర్వాతి తరం జీవించి చూపించే స్థలం."
+    },
+    {
+      "id": "l099",
+      "text": "அதனால்தான், உப்பிலியப்பன் கோயிலில், உப்பு இல்லாத நைவேத்யத்தை விட… அதற்குப் பின்னால் இருக்கும் வாக்குறுதியே பெரியது.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_004_Uppiliappan_koil3.jpg",
+        "darken": 0.06
+      },
+      "pause_after": 3.2,
+      "en": "That is why, at Uppiliappan, the promise behind the saltless offering… is greater than the offering itself.",
+      "hi": "इसीलिए उप्पिलियप्पन में, बिना नमक के भोग से भी बड़ा है… उसके पीछे का वचन।",
+      "kn": "ಅದಕ್ಕಾಗಿಯೇ ಉಪ್ಪಿಲಿಯಪ್ಪನ್‌ನಲ್ಲಿ, ಉಪ್ಪಿಲ್ಲದ ನೈವೇದ್ಯಕ್ಕಿಂತ… ಅದರ ಹಿಂದಿನ ವಾಗ್ದಾನವೇ ದೊಡ್ಡದು.",
+      "te": "అందుకే ఉప్పిలియప్పన్‌లో, ఉప్పు లేని నైవేద్యం కంటే… దాని వెనుక ఉన్న వాగ్దానమే గొప్పది."
+    },
+    {
+      "id": "l100",
+      "text": "அடுத்த முறை நீங்கள் உப்பிலியப்பன் கோயிலுக்குச் சென்றால், ஒரு கேள்வியை மட்டும் நினைத்துப் பாருங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_temple_bell.png",
+        "darken": 0.06
+      },
+      "pause_after": 0.2,
+      "en": "The next time you visit the Uppiliappan temple, just think about one question.",
+      "hi": "अगली बार जब आप उप्पिलियप्पन मंदिर जाएँ, तो बस एक सवाल के बारे में सोचिए।",
+      "kn": "ಮುಂದಿನ ಬಾರಿ ನೀವು ಉಪ್ಪಿಲಿಯಪ್ಪನ್ ದೇವಾಲಯಕ್ಕೆ ಹೋದಾಗ, ಒಂದೇ ಪ್ರಶ್ನೆಯನ್ನು ಯೋಚಿಸಿ.",
+      "te": "మీరు తదుపరిసారి ఉప్పిలియప్పన్ ఆలయానికి వెళ్ళినప్పుడు, ఒక్క ప్రశ్న గురించి ఆలోచించండి."
+    },
+    {
+      "id": "l101",
+      "text": "அந்த நாளில்… அந்த வயதான மனிதர் வாசலுக்கு வரவே இல்லையென்றால்… இன்று இந்தக் கோயிலில் உப்பு இருந்திருக்குமா?",
+      "quote": {
+        "text": "அந்த முதியவர் வரவில்லையென்றால்…?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "pause_after": 1.7,
+      "en": "If that old man had never come to the door that day… would there be salt in this temple today?",
+      "hi": "अगर उस दिन वह बूढ़ा आदमी द्वार पर आया ही न होता… तो क्या आज इस मंदिर में नमक होता?",
+      "kn": "ಆ ದಿನ ಆ ಮುದುಕ ಬಾಗಿಲಿಗೆ ಬರದೇ ಇದ್ದಿದ್ದರೆ… ಇಂದು ಈ ದೇವಾಲಯದಲ್ಲಿ ಉಪ್ಪು ಇರುತ್ತಿತ್ತೇ?",
+      "te": "ఆ రోజు ఆ ముసలివాడు ద్వారం దగ్గరకు రాకపోయి ఉంటే… ఈరోజు ఈ ఆలయంలో ఉప్పు ఉండేదా?"
+    },
+    {
+      "id": "l102",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      },
+      "pause_after": 2.9,
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "hi": "ऐसे ही मंदिरों के इतिहास, रोचक जानकारियों और सच्चाइयों के लिए… हमारे चैनल को सब्सक्राइब करें! हर मंदिर एक कहानी है।",
+      "kn": "ಇಂತಹ ದೇವಾಲಯಗಳ ಇತಿಹಾಸ, ಕುತೂಹಲಕಾರಿ ಮಾಹಿತಿ ಮತ್ತು ಸತ್ಯಗಳನ್ನು ತಿಳಿಯಲು… ನಮ್ಮ ಚಾನೆಲ್ ಅನ್ನು ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ! ಪ್ರತಿಯೊಂದು ದೇವಾಲಯವೂ ಒಂದು ಕಥೆ.",
+      "te": "ఇలాంటి ఆలయ చరిత్రలు, ఆసక్తికరమైన విషయాలు, నిజాలు తెలుసుకోవడానికి… మా ఛానెల్‌ని సబ్‌స్క్రైబ్ చేయండి! ప్రతి ఆలయం ఒక కథ."
+    }
+  ]
+}

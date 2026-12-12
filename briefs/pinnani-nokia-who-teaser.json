@@ -1,0 +1,162 @@
+{
+  "slug": "pinnani-nokia-who-teaser",
+  "title": "20 கோடி போன்கள் செய்த தொழிற்சாலை… கொன்றது யார்?! 🕵️ | Nokia Chennai #Shorts",
+  "description": "ஸ்ரீபெரும்புதூர். ஒரு காலத்தில் உலகின் மிகப் பெரிய மொபைல் போன் தொழிற்சாலை என்று சொல்லப்பட்ட இடம். மூன்று வருஷத்தில் 20 கோடி போன்கள். ஒரு நாள் ஒரு செய்தி: நவம்பர் 1 முதல் இங்கு உற்பத்தி இல்லை. மூன்று சந்தேக நபர்கள். குற்றவாளி யார்? முழு வழக்கு, இணைக்கப்பட்டுள்ள வீடியோவில்.\nSriperumbudur: once called the world's biggest mobile-phone factory, 200 million phones in three years. Then one message: no production from 1 November. Three suspects. Who did it? The full case file is in the linked video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "nokia chennai plant",
+    "nokia sriperumbudur",
+    "nokia factory chennai",
+    "nokia case study tamil",
+    "nokia story tamil",
+    "sriperumbudur",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "நோக்கியா",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep02-nokia/flow/N26.jpg",
+    "text": "கொன்றது யார்?!",
+    "bias_x": 0.62,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "இரண்டாயிரத்து பதினாலு. சென்னைக்கு பக்கத்துல, ஸ்ரீபெரும்புதூர்ல ஒரு பெரிய தொழிற்சாலை.",
+      "en": "2014. A huge factory at Sriperumbudur, near Chennai.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep02-nokia/flow/N26.jpg",
+        "motion": "still",
+        "scale": 0.85,
+        "bias_x": 0.62
+      },
+      "quote": {
+        "text": "தொழிற்சாலையை கொன்றது யார்?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "ஒரு காலத்துல, உலகத்துலயே பெரிய மொபைல் போன் தொழிற்சாலைன்னு இதை சொன்னாங்க.",
+      "en": "At one time, people called it the biggest mobile phone factory in the world.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N01.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "தொடங்கி மூணு வருஷத்துலயே, இருபது கோடிக்கும் மேல போன்கள் இங்க இருந்து வெளியே போச்சு.",
+      "en": "Within three years of opening, more than 200 million phones had left this place.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N11.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "எட்டாயிரத்துக்கும் மேல பேர் நேரடியா வேலை செஞ்சாங்க. அவங்கள்ல பெரும்பாலானவங்க பெண்கள்.",
+      "en": "More than 8,000 people worked here directly. Most of them were women.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N38.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "ஆனா ஒரு நாள், ஒரு செய்தி வந்துச்சு. நவம்பர் ஒன்னாம் தேதியில இருந்து, இங்க உற்பத்தி இல்லை.",
+      "en": "But one day, a message came. From the first of November, there will be no production here.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N04.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.4
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "இது ஒரு சாதாரண தொழிற்சாலை மூடல் இல்லை. இதுல மூணு சந்தேக நபர்கள் இருக்காங்க.",
+      "en": "This is not an ordinary factory closure. There are three suspects in it.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N27.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "இந்த தொழிற்சாலையை கொன்றது யார்? நீங்க யாரை சந்தேகப்படுறீங்க?",
+      "en": "Who killed this factory? Whom do you suspect?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N26.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.62
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep02-nokia/flow/N35.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.4
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep02-nokia/flow/N29.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

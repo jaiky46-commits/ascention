@@ -1,0 +1,140 @@
+{
+  "slug": "ss-six-short",
+  "title": "கந்த சஷ்டி ஏன் சரியாக 6 நாள்? 🔥 ஆறுமுகன் ரகசியம் | Kanda Sashti #Shorts",
+  "description": "கந்த சஷ்டி விரதம் ஏன் சரியாக ஆறு நாட்கள்? ஆறு தீப்பொறிகள், ஆறு குழந்தைகள், ஆறுமுகன், சரவணபவ.\nWhy is the Kanda Sashti fast exactly six days? Six sparks, six children, Arumugan, and Saravanabhava.\nFull story: the Skanda Sashti video.",
+  "format": "short",
+  "music": "music/ss-six-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Kanda Puranam (the six sparks, the Saravana pond, the Karthigai maidens, Arumugan); the six-syllable Saravanabhava mantra.",
+  "tags": [
+    "கந்த சஷ்டி",
+    "ஆறுமுகன்",
+    "சரவணபவ",
+    "முருகன்",
+    "kanda sashti",
+    "skanda sashti fasting",
+    "arumugam",
+    "lord murugan",
+    "murugan story tamil",
+    "tamil devotional",
+    "tamil spiritual",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/skanda-sashti/flow/ss_f07_parvati_embrace.jpg",
+    "text": "ஏன் 6 நாள்?",
+    "kicker": "கந்த சஷ்டி",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "கந்த சஷ்டி விரதம்",
+      "center": "ஏன் 6 நாள்?",
+      "bottom": "ஆறுமுகன் ரகசியம்"
+    }
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "கந்த சஷ்டி விரதம், ஏன் சரியாக ஆறு நாட்கள்?",
+      "en": "Why is the Kanda Sashti fast exactly six days?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f02_six_lamps.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "ஏன் சரியாக 6 நாள்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "சிவபெருமானின் நெற்றிக்கண்ணிலிருந்து, ஆறு தீப்பொறிகள் தோன்றின என்கிறது கந்த புராணம்.",
+      "en": "The Kanda Puranam says six sparks came from Lord Shiva's third eye.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f05_six_sparks.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "சரவணப் பொய்கையில், ஆறு தாமரைகளில், ஆறு குழந்தைகள். ஆறு கார்த்திகைப் பெண்கள் அவர்களை வளர்த்தார்கள்.",
+      "en": "In the Saravana pond, six children on six lotuses, raised by six Karthigai maidens.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f06_saravana_lotus.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "பார்வதி தேவி அணைத்தபோது, ஆறும் ஒன்றாகி, ஆறுமுகன்!",
+      "en": "When Goddess Parvati embraced them, the six became one: Arumugan!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f07_parvati_embrace.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "அவருடைய மந்திரம், சரவணபவ. அதிலும் ஆறு எழுத்துகள்!",
+      "en": "His mantra is Saravanabhava, also six syllables!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f02_six_lamps.jpg",
+        "motion": "still",
+        "scale": 1.8
+      },
+      "quote": {
+        "text": "ச ர வ ண ப வ"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "ஆறு முகங்கள். ஆறு படைவீடுகள். ஆறு நாள் போர். ஆறு நாள் விரதம். முழுக் கதை நம் சேனலில்.",
+      "en": "Six faces. Six abodes. A six-day war. A six-day fast. The full story is on our channel.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f24_six_abodes.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f25_temple_sunset.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

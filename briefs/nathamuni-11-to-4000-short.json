@@ -1,0 +1,191 @@
+{
+  "slug": "nathamuni-11-to-4000-short",
+  "title": "11 பாசுரங்கள்… 4000 பாசுரங்களுக்கான சாவியா? 😮 நாதமுனிகள் | Nathamuni & the 4000 Hymns #Shorts",
+  "description": "11 பாசுரங்கள் எப்படி 4000 பாசுரங்களுக்கான சாவியாக மாறியது? மதுரகவி ஆழ்வாரின் கண்ணிநுண் சிறுத்தாம்பு, 12,000 முறை, வைணவ மரபுப்படி.\nHow did 11 hymns become the key to 4000? Madhurakavi Alvar's Kanninun Siruthambu, recited 12,000 times, as told in Sri Vaishnava tradition.\nFull story: the Nathamuni video.",
+  "format": "short",
+  "music": "music/nathamuni-11-to-4000-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sri Vaishnava tradition: Nathamuni, Madhurakavi Alvar's Kanninun Siruthambu (11 verses) recited 12,000 times; Nammalvar's grace.",
+  "tags": [
+    "நாதமுனிகள்",
+    "கண்ணிநுண் சிறுத்தாம்பு",
+    "மதுரகவி ஆழ்வார்",
+    "நாலாயிர திவ்யப் பிரபந்தம்",
+    "ஆழ்வார்திருநகரி",
+    "Nathamuni",
+    "Kanninun Siruthambu",
+    "Madhurakavi Alvar",
+    "Divya Prabandham",
+    "4000 pasurams",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/nathamuni/flow/nm_kanninun_leaf.jpg",
+    "text": "11… 4000?",
+    "kicker": "நாதமுனிகள்",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "இது எப்படி சாத்தியம்?",
+      "center": "11… 4000?",
+      "bottom": "நாதமுனிகளின் 12,000 முறை தேடல்"
+    }
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "பதினொரு பாடல்கள்… எப்படி 4000 பாடல்களுக்கான சாவியாக மாறின?",
+      "en": "Eleven songs… how did they become the key to 4000 songs?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_kanninun_leaf.jpg",
+        "motion": "still",
+        "scale": 2.6
+      },
+      "quote": {
+        "text": "11… 4000?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "கும்பகோணத்தில் நாதமுனிகள் கேட்டது, பதினொரு பாடல்கள் மட்டுமே.",
+      "en": "In Kumbakonam, all Nathamuni heard was eleven songs.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/aravamudhan.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "ஆனால் அவற்றுக்குப் பின்னால் ஒரு பெரிய தொகுப்பு இருக்கிறது என்று, அந்தப் பாடலே சொன்னது.",
+      "en": "But the song itself said there was a huge collection behind it.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_few_lines.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "இங்கே ஒரு அதிசயத்தைக் கவனித்தீர்களா? அந்தக் கோயில் பெருமாளின் பெயரே \"ஆராவமுதன்\". அதே பாடலின் முதல் வார்த்தை!",
+      "en": "Did you notice a wonder here? The Lord of that temple is named \"Aravamudhan\". The very first word of that song!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/aravamudhan.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "ஆராவமுதன்"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "தேடல் அவரை ஆழ்வார்திருநகரிக்கு அழைத்துச் சென்றது.",
+      "en": "The search took him to Alwarthirunagari.",
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_alwarthirunagari_anim.mp4",
+        "bias_x": 0.4
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "அங்கே கிடைத்த சாவியும்… பதினொரு பாடல்கள்தான். மதுரகவி ஆழ்வாரின் கண்ணிநுண் சிறுத்தாம்பு.",
+      "en": "And the key he found there… was also eleven songs. Madhurakavi Alvar's Kanninun Siruthambu.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_kanninun_leaf.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "பன்னிரண்டாயிரம் முறை ஓத வேண்டும்!",
+      "en": "To be recited twelve thousand times!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_meditation_closeup.jpg",
+        "motion": "still",
+        "scale": 3.0
+      },
+      "quote": {
+        "text": "12,000"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "வைணவ மரபுப்படி, அந்தத் தவத்தின் முடிவில், நம்மாழ்வாரின் அருள் நாதமுனிகளுக்குக் கிடைத்தது.",
+      "en": "By Vaishnava tradition, at the end of that penance, Nathamuni received Nammalvar's grace.",
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_golden_revelation_anim.mp4",
+        "bias_x": 0.5
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "4000 பாசுரங்கள் மீண்டும் உலகிற்கு வந்தன.",
+      "en": "And the 4000 hymns came back to the world.",
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_leaves_multiply_anim.mp4",
+        "bias_x": 0.5
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "நீங்கள் என்ன நினைக்கிறீர்கள்? வரலாறா? ஆன்மீக அற்புதமா? கமெண்டில் சொல்லுங்கள்.",
+      "en": "What do you think? History? Or a spiritual miracle? Tell us in the comments.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_history_faith.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "வரலாறா? ஆன்மீக அற்புதமா?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

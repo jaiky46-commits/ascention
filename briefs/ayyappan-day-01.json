@@ -1,0 +1,457 @@
+{
+  "slug": "ayyappan-day-01",
+  "config": "config_doc.json",
+  "title": "சாமியே சரணம் — மாலை அணியும் முதல் நாள் | Ayyappan Story Day 1 | Sabarimala",
+  "description": "",
+  "music": "music/ayyappan-01_bed.wav",
+  "music_duck": true,
+  "source": "Ayyappa traditions of Kerala and Tamil Nadu; versions differ and are labelled on screen.",
+  "tags": [
+    "ஐயப்பன்",
+    "சாமியே சரணம் — மாலை அணியும் முதல் நாள்",
+    "Sabarimala",
+    "Lord Ayyappa",
+    "Swamiye Saranam Ayyappa"
+  ],
+  "photo_credits": [
+    "AI-generated Thanjavur-style paintings (Google Flow)."
+  ],
+  "start_bumper": false,
+  "mid_intro": {
+    "after_cue": "l13",
+    "src": "assets/brand/ascension_bumper.mp4"
+  },
+  "thumbnail": {
+    "image": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Guru_placing_mala_on_devotee_d3017cc8.jpg",
+    "text": "ஒரு மாலை, 41 நாள்?!"
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "ஒரு மாலை. வெறும் துளசி மணிகள். அதற்குள் ஒரு முழு விரதமே அடங்கியிருக்கிறது. ஆனால் அதை அணிந்த அந்த நொடியில்...",
+      "en": "One mala. Just tulasi beads. Inside it lies an entire vow. But the moment it is worn...",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_receiving_mala_from_guru_d8076e3d.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "நீங்கள் சாதாரண மனிதர் அல்ல. நீங்கள் \"சாமி\". வீடும் வேலையும் அப்படியே இருக்கும். ஆனால் நீங்கள் மாறிவிடுகிறீர்கள்.",
+      "en": "you are no longer an ordinary person. You are \"Swami\". Home and work stay the same, but you change.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_opening_eyes_in_painting_bc21aec7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "முன்பின் தெரியாதவர்களும் ஒருவரை ஒருவர் \"சாமி\" என்று அழைக்கிறார்கள்.",
+      "en": "Even strangers who have never met call one another \"Swami\".",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Two_strangers_greeting_on_street_2fafd8a7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l03",
+      "text": "இது ஐயப்பனின் 41 நாள் விரதம். இன்று, முதல் நாள். நாற்பத்தொரு நாள், கடினமான ஆனால் அழகான பயணம்.",
+      "en": "This is Ayyappa's 41-day vow. Today is Day One. Forty-one days of a hard but beautiful journey.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Lord_Ayyappa_in_yoga_pose_13e10216.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l04",
+      "text": "கார்த்திகை மாதம் பிறந்தது. மண்டல காலம் தொடங்கியது.",
+      "en": "The month of Karthigai has begun, and so has the Mandala season.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Sun_rising_behind_temple_tower_507d1e13.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l05",
+      "text": "இந்த விரதத்தின் கடைசியில் காத்திருப்பது சபரிமலை. ஒவ்வொரு நாளும் அந்த மலைக்கு ஒரு படி நெருக்கம்.",
+      "en": "At the end of this vow, Sabarimala is waiting. Each day brings you a step nearer to that hill.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Pilgrims_walking_to_Sabarimala_s…_cbc6ae44.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "ஆனால் மாலையை எப்படி அணிவது? யார் அணிவிப்பார்கள்? முதலில், அதிகாலையில் நீராடல். குளித்த பின்தான் மாலை. உடலைக் கழுவுவது, மனதைத் தயார் செய்யும் முதல் படி.",
+      "en": "But how is the mala worn, and who puts it on? First, a bath before dawn. The mala comes only after the bath. Washing the body is the first step in preparing the mind.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Man_pouring_water_at_sunrise_da569405.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "புதிய கறுப்பு அல்லது நீல உடை. சிலர் காவி அணிவார்கள்.",
+      "en": "A fresh black or blue dress; some wear saffron.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Black_dhoti_on_brass_plate_2f9aa496.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l08",
+      "text": "வீட்டிலோ கோயிலிலோ விளக்கேற்றி ஐயப்பனை வணங்குகிறார்கள்.",
+      "en": "A lamp is lit at home or in the temple and Ayyappa is worshipped.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Framed_Ayyappa_picture_in_puja_36ef2ee2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l09",
+      "text": "பல ஆண்டுகள் சபரிமலை சென்ற குருசுவாமி மாலையை எடுக்கிறார். அவர் தோளில் பல ஆண்டுகளின் அனுபவம் இருக்கிறது.",
+      "en": "A guru swami who has gone to Sabarimala for many years takes up the mala. On his shoulders rests the experience of many years.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Guru_holding_tulasi_mala_19322b60.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "முதல் முறை செல்பவர், \"கன்னிசுவாமி\", அவர் கையால் மாலை பெறுகிறார். அந்த நொடியில் அவர் குருவாகிறார், இவர் சீடராகிறார்.",
+      "en": "A first-timer, a \"Kanni Swami\", receives it from his hands. In that moment he becomes the guru and the youth the disciple.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Guru_placing_mala_on_youth_461f58ad.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l11",
+      "text": "குருசுவாமி இல்லையென்றால், கோயிலில், அல்லது தாயின் கையால் அணியும் வழக்கமும் உண்டு.",
+      "en": "If there is no guru, it may be worn in the temple, or from the mother's hands, as some families do. [tradition]",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Mother_placing_mala_on_son_2fa4cf6c.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l12",
+      "text": "மூன்று முறை முழங்குகிறார்கள்: \"சாமியே சரணம் ஐயப்பா!\" அந்த ஒலி காற்றில் கலக்கும்போது, உடல் சிலிர்க்கும்.",
+      "en": "They chant three times: \"Swamiye Saranam Ayyappa!\" As the sound mingles with the air, the body shivers.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotees_chanting_gold_syllables_d05df68b.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l13",
+      "text": "சரணம் என்றால் அடைக்கலம். \"உன்னிடம் வந்துவிட்டேன்\" என்று பொருள்.",
+      "en": "Saranam means refuge: \"I have come to you.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Child_running_into_father's_arms_f5e5851c.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l14",
+      "text": "அந்த நொடியிலிருந்து 41 நாள் ஒழுக்கம் தொடங்குகிறது.",
+      "en": "From that moment, forty-one days of discipline begin.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Stone_gateway_with_lamps_92b9da06.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l15",
+      "text": "முதல் விதி: செருப்பு இல்லை. கல்லிலும் முள்ளிலும் வெறும் கால். வலி இருக்கும். ஆனால் அந்த வலியிலும் ஒரு அமைதி இருக்கிறது.",
+      "en": "First rule: no footwear. Bare feet on stone and thorn. There will be pain, yet there is a peace inside that pain.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Bare_feet_on_stones_23c3bfd1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l16",
+      "text": "தினமும் இரு வேளை நீராடல். நெற்றியில் சந்தனம். உடல் தூய்மையானால், மனமும் தெளிவாகும்.",
+      "en": "Bathing twice a day. Sandal paste on the forehead. When the body is clean, the mind becomes clear.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_beside_river_and_lamp_790ac3b8.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l17",
+      "text": "சைவ உணவு மட்டும். எளிய உணவு. வயிறு நிறைந்தால் போதும், ருசி தேவையில்லை.",
+      "en": "Vegetarian food only, and simple. A full stomach is enough; taste is not needed.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Traditional_meal_on_banana_leaf_1881afce.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l18",
+      "text": "முடியும் தாடியும் வெட்டுவதில்லை. அலங்காரம் இல்லை. பார்த்தவுடனே அவர் ஒரு சாமி என்று தெரிந்துவிடும்.",
+      "en": "No cutting of hair or beard, no vanity. [tradition] One look, and you know he is a Swami.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Razor_and_mirror_with_fist_595d04b3.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l19",
+      "text": "கோபம் வேண்டாம். கடுஞ்சொல் வேண்டாம். பேசும் முன் ஒரு கணம் யோசிக்கக் கற்றுக்கொள்கிறார்கள்.",
+      "en": "No anger. No harsh words. They learn to think a moment before they speak.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Angry_man_lowering_raised_fist_d7379708.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "தூய்மை. மனதிலும் உடலிலும் அடக்கம்.",
+      "en": "Purity. Restraint of mind and body.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_with_burning_oil_lamp_1015654a.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "\"ஏன் இவ்வளவு கடினம்?\" என்று கேட்கத் தோன்றும். அந்தக் கேள்விக்கு, கோயிலின் வாசலில் ஒரு பதில் காத்திருக்கிறது.",
+      "en": "You may wonder: \"Why so hard?\" The answer to that question waits at the temple's doorway.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Pilgrim_sitting_contemplating_st…_16da30f6.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l22",
+      "text": "ஐயப்பன் பிரம்மச்சாரியாக அமர்ந்திருக்கிறார் என்பது பக்தர்களின் நம்பிக்கை.",
+      "en": "Devotees believe Ayyappa sits there as a brahmachari. [belief]",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Ayyappa_seated_in_traditional_style_8caef39a.jpg",
+        "darken": 0.0
+      },
+      "tag": "பக்தர்களின் நம்பிக்கை"
+    },
+    {
+      "id": "l23",
+      "text": "அதனால் பக்தரும் அந்த நிலையில் வாழ முயல்கிறார்.",
+      "en": "So the devotee tries to live in that state.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_viewing_glowing_Ayyappa_…_dd92ab8e.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "கோயிலில் ஒரு வாசகம் உண்டு: \"தத்வமஸி\".",
+      "en": "In the temple there is a phrase: \"Tat Tvam Asi\".",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Traditional_Tanjore_painting_of_…_deba168d.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l25",
+      "text": "\"நீயே அது.\" ஐயப்பனைப் பார்ப்பவர், தன்னையே பார்க்கிறார். அந்த ஒரு வரியில், மாலையின் முழு அர்த்தமும் இருக்கிறது.",
+      "en": "\"You are That.\" Whoever looks at Ayyappa sees himself. [explanation] In that single line lies the whole meaning of the mala.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_viewing_golden_idol_72da830a.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l26",
+      "text": "செல்வந்தரும் ஏழையும் ஒரே கறுப்பு உடையில், ஒரே வரிசையில்.",
+      "en": "The rich and the poor in the same black, in the same line.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Merchant_and_farmer_walking_toge…_45457bf6.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l27",
+      "text": "சிறுவனும் \"சாமி\". முதியவரும் \"சாமி\".",
+      "en": "The boy is \"Swami\". The elder is \"Swami\".",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Old_man_bowing_to_boy_67f865b8.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l28",
+      "text": "சில நாட்கள் மனம் பின்வாங்கச் சொல்லும். அப்போது மாலையைத் தொட்டுப் பாருங்கள். நீங்கள் யார் என்று நினைவு வரும்.",
+      "en": "Some days your mind will tell you to turn back. Then touch the mala, and you will remember who you are.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_sitting_with_bowed_head_f69eaa0b.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "அப்போது சக சுவாமிகளின் பஜனை உங்களைத் தாங்கும்.",
+      "en": "Then the bhajans of fellow swamis will carry you.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotees_singing_together_in_circle_5bbbd7fb.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "மாலையில் பஜனை. பிறகு அன்னதானம். எல்லோரும் ஒன்றாக.",
+      "en": "Bhajan in the evening, then a shared meal. All together.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotees_serving_rice_at_meal_4d91f82c.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l31",
+      "text": "41 நாட்கள். ஒவ்வொரு நாளும் ஒரு விளக்கு. நாள் முடிந்தாலும், அந்த விளக்கு அணையாமல் எரிகிறது.",
+      "en": "Forty-one days, each one a lamp. Even when the day ends, that lamp keeps burning.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Clay_lamps_glowing_in_dark_43fffdc5.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l32",
+      "text": "ஏன் 41? ஒரு மண்டலம் என்பது பழக்கம் மனதில் பதியும் காலம் என்று பெரியோர் சொல்வார்கள்.",
+      "en": "Why 41? Elders say a mandala is the time for a habit to settle in the mind. [explanation]",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Teacher_drawing_mandala,_child_w…_91f5b1ad.jpg",
+        "darken": 0.0
+      },
+      "tag": "பெரியோர் விளக்கம்"
+    },
+    {
+      "id": "l33",
+      "text": "இந்த ஆண்டு மண்டல பூஜை டிசம்பர் 27.",
+      "en": "This year, the Mandala Pooja is on 27 December.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Sabarimala_temple_under_calendar…_89af47ee.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l34",
+      "text": "அதுவரை, உங்கள் ஒவ்வொரு நாளும் ஒரு யாத்திரை.",
+      "en": "Until then, each of your days is a pilgrimage.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_looking_at_glowing_hill_cadb98d7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l35",
+      "text": "நாளை, ஒரு அரக்கியின் வரம். அவளால்தான் ஐயப்பன் பிறந்தார்.",
+      "en": "Tomorrow: a demoness's boon. Because of her, Ayyappa was born.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Demoness_rising_behind_dark_clouds_a0876282.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l36",
+      "text": "இன்று ஒரே ஒரு உறுதி எடுங்கள்: இந்த 41 நாள் உண்மையாக வாழ்வேன். ஒரு சிறிய உறுதிதான், பெரிய பயணத்தின் முதல் அடி.",
+      "en": "Take one vow today: I will live these 41 days truly. One small vow is the first step of a great journey.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Tulasi_mala_resting_on_leaf_3c48ca51.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l37",
+      "text": "சாமியே சரணம் ஐயப்பா!",
+      "en": "Swamiye Saranam Ayyappa!",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Ayyappa_glowing_with_devotees_a365b37c.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      }
+    }
+  ]
+}

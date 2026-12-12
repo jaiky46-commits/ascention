@@ -1,0 +1,1126 @@
+{
+  "slug": "thiruparankundram",
+  "title": "திருப்பரங்குன்றம் – மலைக்குள் ஒளிந்த முருகனின் ரகசியங்கள்",
+  "description": "",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Thiruparankundram Murugan temple: Thirumurugatruppadai and Paripadal (Sangam); Pandya rock-cut cave (8th-century inscriptions); Kanda Puranam (Saravana Poigai, Soorapadman, Deivanai); Nakkeerar tradition; six abodes and six chakras as devotional interpretation; Jain beds / Tamil-Brahmi inscriptions as noted by archaeologists.",
+  "tags": [
+    "திருப்பரங்குன்றம்",
+    "ஆறுபடை வீடு",
+    "முருகன்",
+    "Thiruparankundram",
+    "Murugan"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/thiruparankundram-short/flow/tp_vel_abhishekam.jpg",
+    "text": "அபிஷேகம் இல்லை?!",
+    "kicker": "திருப்பரங்குன்றம்",
+    "bias_x": 0.5,
+    "bias_y": 0.4
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "முருகனின் கோயில்… ஆனால் கருவறையில் இருக்கும் முருகனுக்கு… அபிஷேகம் இல்லை?!",
+      "en": "A Murugan temple… yet the Murugan in its sanctum receives… no abhishekam?!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_vel_abhishekam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "ஒரு குகை… அதில் சிறைப்பட்ட ஆயிரம் பேர்… அவர்களைக் காப்பாற்றியது ஒரு கவிதை!",
+      "en": "A cave… a thousand people trapped inside… and the one thing that saved them was a poem!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_demon_cave.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "ஒவ்வொரு ஆண்டும்… தன் அப்பா அம்மாவின் திருமணத்துக்கே சென்று வரும் ஒரு மகன்!",
+      "en": "Every year… a son who goes to attend his own parents' wedding!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_madurai_procession.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l03",
+      "text": "இவை அனைத்தும் ஒரே மலையில். முருகனின் முதல் படை வீடு… திருப்பரங்குன்றம்!",
+      "en": "All of it on one hill. Murugan's first abode… Thiruparankundram!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c1",
+      "text": "அங்கம் ஒன்று. பரங்குன்றம் – பரமனின் மலை.",
+      "chapter": "பரங்குன்றம் – பரமனின் மலை",
+      "quote": {
+        "text": "பரங்குன்றம் – பரமனின் மலை"
+      },
+      "en": "Chapter 1: Parankundram – the hill of the Supreme",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/thiruparankundram/flow/tpl_madurai_road.jpg",
+        "motion": "still",
+        "label": "அங்கம் 1"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l04",
+      "text": "மதுரை நகரிலிருந்து தென்மேற்கே, சுமார் எட்டு கிலோமீட்டர் தொலைவில்… ஒரு பெரிய பாறை மலை எழுந்து நிற்கிறது.",
+      "en": "About eight kilometres south-west of Madurai… a great rock hill rises from the plain.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_madurai_road.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l05",
+      "text": "அதுதான் திருப்பரங்குன்றம்.",
+      "en": "That is Thiruparankundram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "இந்தப் பெயருக்குள்ளேயே ஒரு ரகசியம் இருக்கிறது. திரு… பரன்… குன்றம்.",
+      "en": "There's a secret inside the name itself. Thiru… Paran… Kundram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_shiva_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "பரன் என்றால் பரம்பொருள், சிவபெருமான். குன்றம் என்றால் மலை. பரமனின் புனித மலை!",
+      "en": "Paran means the Supreme, Lord Shiva. Kundram means hill. The sacred hill of the Supreme!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_shiva_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l08",
+      "text": "இது முருகன் கோயில் என்றுதான் நாம் அறிவோம். ஆனால் தல மரபுப்படி, முருகனே இங்கே சிவனை வழிபட்டார்!",
+      "en": "We know it as a Murugan temple. But by the temple's tradition, Murugan himself worshipped Shiva here!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_murugan_worship.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l09",
+      "text": "அதனால்தான், தூரத்திலிருந்து பார்க்கும்போது, இந்த மலையே ஒரு சிவலிங்கம் போலத் தோன்றுவதாகப் பக்தர்கள் சொல்கிறார்கள்.",
+      "en": "That is why devotees say that, seen from afar, the hill itself looks like a Shiva lingam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_shiva_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "முருகனுக்கு ஆறு படை வீடுகள். திருப்பரங்குன்றம், திருச்செந்தூர், பழனி, சுவாமிமலை, திருத்தணி, பழமுதிர்சோலை.",
+      "en": "Murugan has six abodes. Thiruparankundram, Thiruchendur, Palani, Swamimalai, Thiruthani, Pazhamudircholai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_six_abodes_map.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l11",
+      "text": "இந்த ஆறு தலங்களையும் வரிசையாகப் பாடும் மிகப் பழமையான நூல், சங்க இலக்கியமான திருமுருகாற்றுப்படை.",
+      "en": "The oldest work that sings of all six in order is the Sangam poem, Thirumurugatruppadai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_poem_scroll.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l12",
+      "text": "அந்தப் பாடலில், முதல் வீடாக வருவது… இந்தத் திருப்பரங்குன்றம்தான்.",
+      "en": "And in that poem, the first abode is… this Thiruparankundram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l13",
+      "text": "அந்தப் பாடல் பிறந்ததற்குப் பின்னால், ஒரு திகிலான கதை இருக்கிறது. அதைப் பின்னால் சொல்கிறேன். முதலில்… இந்த மலைக்குள் நுழைவோம்!",
+      "en": "Behind the birth of that poem is a chilling story. I'll tell it later. First… let's go inside this hill!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_poem_scroll.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c2",
+      "text": "அங்கம் இரண்டு. மலையைக் குடைந்த கோயில்.",
+      "chapter": "மலையைக் குடைந்த கோயில்",
+      "quote": {
+        "text": "மலையைக் குடைந்த கோயில்"
+      },
+      "en": "Chapter 2: A temple carved out of the hill",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/thiruparankundram/flow/tpl_saravana_poigai.jpg",
+        "motion": "still",
+        "label": "அங்கம் 2"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l14",
+      "text": "மலையின் அடிவாரத்தில் ஒரு புனிதக் குளம். சரவணப் பொய்கை. முருகனின் பிறப்போடு இணைந்த பெயர் அது.",
+      "en": "At the foot of the hill is a sacred tank. Saravana Poigai. A name tied to Murugan's birth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_saravana_poigai.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l15",
+      "text": "கந்த புராணம் சொல்கிறது. சிவபெருமானின் நெற்றிக் கண்ணிலிருந்து எழுந்த ஆறு தீப்பொறிகள், சரவணப் பொய்கையில் ஆறு தாமரைகளில் வந்து விழுந்தன.",
+      "en": "The Kanda Puranam says six sparks rose from Lord Shiva's third eye, and fell onto six lotuses in the Saravana Poigai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_six_sparks.jpg",
+        "darken": 0.0
+      },
+      "tag": "புராணம்"
+    },
+    {
+      "id": "l16",
+      "text": "ஒவ்வொரு தாமரையிலும்… ஒரு குழந்தை!",
+      "en": "On each lotus… a baby!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_six_sparks.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l17",
+      "text": "அந்த ஆறு குழந்தைகளையும், கார்த்திகைப் பெண்கள் அறுவர் பாலூட்டி வளர்த்தார்கள். அதனால்தான் முருகனுக்கு, கார்த்திகேயன் என்ற பெயர்.",
+      "en": "Six Karthigai maidens nursed and raised those six babies. That is why Murugan is called Karthikeya.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_karthigai_maidens.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l18",
+      "text": "பார்வதி தேவி வந்து அந்த ஆறு குழந்தைகளையும் ஒன்றாக அணைத்தபோது, ஆறு முகங்களோடு ஒரே உருவமானார். ஆறுமுகன்!",
+      "en": "When Goddess Parvati came and embraced all six together, they became one form with six faces. Arumugan!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_arumugan.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l19",
+      "text": "அந்தக் கதையின் நினைவாக, இங்கே மலையடிவாரத்தில் இருக்கிறது இந்தச் சரவணப் பொய்கை.",
+      "en": "In memory of that story, here at the foot of the hill, is this Saravana Poigai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_saravana_poigai.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "அதன் அருகே, வண்ணமயமான ராஜகோபுரம் நம்மை வரவேற்கிறது.",
+      "en": "Beside it, a colourful Rajagopuram welcomes us.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "உள்ளே நுழைந்தால், படிகள்… மண்டபங்கள்… மீண்டும் படிகள். நாம் மெல்ல மெல்ல மலைக்குள்ளேயே ஏறிச் செல்கிறோம்.",
+      "en": "Step inside, and it's steps… halls… and more steps. Slowly, we climb into the hill itself.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_steps_halls.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l22",
+      "text": "கடைசியில்… கருவறை. ஆனால் இது கட்டப்பட்ட கருவறை அல்ல.",
+      "en": "At last… the sanctum. But this sanctum was not built.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_rock_cave.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l23",
+      "text": "மலையையே குடைந்து செதுக்கப்பட்ட… ஒரு குடைவரைக் கோயில்!",
+      "en": "It was carved out of the hill itself… a rock-cut cave temple!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_rock_cave.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "இந்தக் குடைவரை பாண்டியர் காலத்தைச் சேர்ந்தது. இங்கே எட்டாம் நூற்றாண்டு பாண்டியர் கல்வெட்டுகள் இருப்பதாக வரலாற்றாசிரியர்கள் குறிப்பிடுகிறார்கள்.",
+      "en": "This cave temple dates from the Pandya period. Historians note that 8th-century Pandya inscriptions are found here.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_sculptors.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l25",
+      "text": "உளியும் சுத்தியும் மட்டுமே கொண்டு, உயிருள்ள பாறைக்குள் தெய்வங்களை உருவாக்கிய அந்தச் சிற்பிகளை நினைத்துப் பாருங்கள்.",
+      "en": "Imagine the sculptors who, with only a chisel and a hammer, brought gods out of the living rock.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_sculptors.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l26",
+      "text": "இந்தக் குடைவரைக்குள் ஒன்றல்ல… ஐந்து தெய்வங்கள். முருகன், துர்க்கை, கற்பக விநாயகர், சிவபெருமான், பெருமாள்.",
+      "en": "Inside this cave there is not one… but five deities. Murugan, Durga, Karpaga Vinayagar, Lord Shiva and Perumal.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_five_shrines.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l27",
+      "text": "இன்னொரு அபூர்வம். இங்கே சிவனும் பெருமாளும் ஒருவரை ஒருவர் நோக்கியபடி எழுந்தருளியிருப்பதாகச் சொல்லப்படுகிறது.",
+      "en": "Another rarity. Here, it is said, Shiva and Perumal stand facing each other.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_five_shrines.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l28",
+      "text": "இந்தத் தெய்வங்கள் பாறையோடு ஒன்றானவை. அவற்றைத் தனியாக எடுக்கவோ, நகர்த்தவோ முடியாது.",
+      "en": "These deities are one with the rock. They cannot be taken out or moved.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_rock_cave.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "அப்படியென்றால்… முருகனுக்கு அபிஷேகம் எப்படி நடக்கும்?",
+      "en": "Then… how is abhishekam done for Murugan?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_vel.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "இங்கே அபிஷேகம் நடப்பது… முருகனின் வேலுக்கு! பால், தேன், பன்னீர்… எல்லாம் அந்த வேலுக்கே, என்கிறது கோயில் மரபு.",
+      "en": "Here, the abhishekam goes to Murugan's Vel! Milk, honey, rose water… all of it to the Vel, says temple tradition.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_vel_abhishekam.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l31",
+      "text": "வேல் என்பது வெறும் ஆயுதம் அல்ல. அது ஞானத்தின் அடையாளம். கூர்மையான முனை… கூர்மையான அறிவு. அகன்ற இலை… பரந்த பார்வை. நீண்ட தண்டு… ஆழமான தேடல்.",
+      "en": "The Vel is not just a weapon. It is a symbol of wisdom. A sharp tip… a sharp mind. A broad blade… a broad vision. A long shaft… a deep search.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_vel.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l32",
+      "text": "கருவறையில் முருகன் எப்படி இருக்கிறார் தெரியுமா? நின்ற கோலத்தில் அல்ல… அமர்ந்த கோலத்தில். அருகே… தெய்வானை.",
+      "en": "Do you know how Murugan appears in the sanctum? Not standing… but seated. And beside him… Deivanai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_murugan_seated.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l33",
+      "text": "ஏன்? அதைப் புரிந்துகொள்ள, ஒரு பெரும் போருக்குப் பிறகு நடந்த ஒரு திருமணத்துக்குச் செல்ல வேண்டும்.",
+      "en": "Why? To understand that, we have to go to a wedding that followed a great war.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_battle.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c3",
+      "text": "அங்கம் மூன்று. போருக்குப் பின் ஒரு திருமணம்.",
+      "chapter": "போருக்குப் பின் ஒரு திருமணம்",
+      "quote": {
+        "text": "போருக்குப் பின் ஒரு திருமணம்"
+      },
+      "en": "Chapter 3: A wedding after the war",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/thiruparankundram/flow/tpl_soorapadman.jpg",
+        "motion": "still",
+        "label": "அங்கம் 3"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l34",
+      "text": "சூரபத்மன். தேவர்களைச் சிறைப்படுத்தி, மூன்று உலகங்களையும் நடுங்க வைத்த அசுரன்.",
+      "en": "Soorapadman. The demon who imprisoned the devas and made all three worlds tremble.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_soorapadman.jpg",
+        "darken": 0.0
+      },
+      "tag": "புராணம்"
+    },
+    {
+      "id": "l35",
+      "text": "அவனை வெல்லவே, சிவபெருமானின் நெற்றிக் கண்ணிலிருந்து எழுந்த தீப்பொறிகளிலிருந்து முருகன் தோன்றினார் என்கிறது கந்த புராணம்.",
+      "en": "The Kanda Puranam says Murugan was born from the sparks of Shiva's third eye precisely to defeat him.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_soorapadman.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l36",
+      "text": "திருச்செந்தூர் கடற்கரையில் நடந்த பெரும் போரில், முருகன் தன் வேலால் சூரபத்மனை வென்றார்.",
+      "en": "In the great battle on the shore at Thiruchendur, Murugan defeated Soorapadman with his Vel.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_battle.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l37",
+      "text": "வீழ்ந்த சூரன், மயிலாகவும் சேவலாகவும் மாறினான். மயில் முருகனின் வாகனமானது. சேவல், அவருடைய கொடியில் இடம் பெற்றது.",
+      "en": "The fallen demon turned into a peacock and a rooster. The peacock became Murugan's mount. The rooster took its place on his flag.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_peacock_rooster.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l38",
+      "text": "தேவர்களை மீட்ட முருகனுக்கு நன்றிக் கடனாக, தேவேந்திரன் தன் மகள் தெய்வானையை மணம் முடித்துக் கொடுத்தான்.",
+      "en": "In gratitude to Murugan for saving the devas, Indra, king of the devas, gave him his daughter Deivanai in marriage.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_indra_gratitude.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l39",
+      "text": "அந்தத் திருமணம் நடந்த இடம்… இந்தத் திருப்பரங்குன்றம் என்கிறது புராணம்.",
+      "en": "And the place of that wedding… was this Thiruparankundram, says the Purana.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_wedding.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l40",
+      "text": "அதனால்தான், ஆறு படை வீடுகளில், இங்கே முருகன் மணக்கோலத்தில் அமர்ந்திருப்பதாகப் போற்றப்படுகிறது.",
+      "en": "That is why, of the six abodes, Murugan is revered here as seated in his wedding posture.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_murugan_seated.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l41",
+      "text": "முருகனோடு இருக்கும் இருவருக்கும் ஒரு தத்துவப் பொருள் சொல்லப்படுகிறது. வள்ளி… இச்சா சக்தி, விருப்பத்தின் ஆற்றல். தெய்வானை… கிரியா சக்தி, செயலின் ஆற்றல்.",
+      "en": "The two consorts of Murugan are given a philosophical meaning. Valli… Iccha Shakti, the power of desire. Deivanai… Kriya Shakti, the power of action.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_three_shaktis.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l42",
+      "text": "முருகனின் கையில் இருக்கும் வேல்… ஞான சக்தி. விருப்பம், செயல், ஞானம்… மூன்றும் சேரும் இடம்தான் முருகன்!",
+      "en": "And the Vel in Murugan's hand… Jnana Shakti, wisdom. Desire, action, wisdom… Murugan is where all three meet!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_three_shaktis.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l43",
+      "text": "ஒவ்வொரு ஆண்டும் பங்குனி உத்திரத் திருவிழாவில், அந்தத் திருமணம் இங்கே மீண்டும் நடக்கிறது.",
+      "en": "Every year, at the Panguni Uthiram festival, that wedding is celebrated here again.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_panguni_festival.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l44",
+      "text": "இதில் இன்னொரு அழகான மரபு உண்டு. மதுரை சித்திரைத் திருவிழாவில், மீனாட்சி சுந்தரேஸ்வரர் திருக்கல்யாணம் நடக்கும்போது, திருப்பரங்குன்றத்து முருகன் மதுரைக்கு எழுந்தருளுவதாகச் சொல்லப்படுகிறது!",
+      "en": "There is another beautiful tradition. During Madurai's Chithirai festival, at the wedding of Meenakshi and Sundareswarar, it is said that Thiruparankundram's Murugan travels to Madurai!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_madurai_procession.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l45",
+      "text": "தன் அப்பா அம்மாவின் திருமணத்துக்கே… ஒவ்வொரு ஆண்டும் மகன் சென்று வருகிறார்!",
+      "en": "Every year… the son goes to his own parents' wedding!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_madurai_procession.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l46",
+      "text": "இன்றும், தமிழ்நாட்டில் அதிகத் திருமணங்கள் நடக்கும் கோயில்களில் ஒன்றாகத் திருப்பரங்குன்றம் சொல்லப்படுகிறது.",
+      "en": "Even today, Thiruparankundram is said to be one of the temples in Tamil Nadu where the most weddings take place.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_couple_lamps.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l47",
+      "text": "திருமணத் தடை நீங்க வேண்டி, இங்கே வேண்டிக்கொள்ளும் பக்தர்கள் ஏராளம்.",
+      "en": "Countless devotees come here to pray for obstacles to their marriage to be removed.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_couple_lamps.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l48",
+      "text": "ஆனால் இந்த மலையோடு இணைந்த மிகத் திகிலான கதை… ஒரு திருமணம் அல்ல. ஒரு சிறை!",
+      "en": "But the most chilling story linked to this hill… is not a wedding. It is a prison!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_demon_cave.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c4",
+      "text": "அங்கம் நான்கு. ஆயிரம் உயிர்களைக் காத்த கவிதை.",
+      "chapter": "ஆயிரம் உயிர்களைக் காத்த கவிதை",
+      "quote": {
+        "text": "ஆயிரம் உயிர்களைக் காத்த கவிதை"
+      },
+      "en": "Chapter 4: The poem that saved a thousand lives",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/thiruparankundram/flow/tpl_nakkeerar.jpg",
+        "motion": "still",
+        "label": "அங்கம் 4"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l49",
+      "text": "சங்கப் புலவர் நக்கீரர்.",
+      "en": "The Sangam poet Nakkeerar.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_nakkeerar.jpg",
+        "darken": 0.0
+      },
+      "tag": "புராணம்"
+    },
+    {
+      "id": "l50",
+      "text": "மதுரைப் புலவர் சங்கத்தில், இறைவனின் பாடலிலேயே குற்றம் கண்டு, \"நெற்றிக் கண் திறப்பினும் குற்றம் குற்றமே\" என்று துணிந்து சொன்னவர் என்று போற்றப்படுபவர்.",
+      "en": "Revered as the one who, in the poets' assembly of Madurai, found a fault in a verse by God himself, and boldly said, \"Even if you open your third eye, a fault is still a fault.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_nakkeerar.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l51",
+      "text": "ஒருநாள், திருப்பரங்குன்றத்தின் அருகே ஒரு குளக்கரையில், நக்கீரர் சிவபூஜை செய்துகொண்டிருந்தார்.",
+      "en": "One day, near Thiruparankundram, Nakkeerar was performing Shiva puja on the bank of a pond.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_pond_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l52",
+      "text": "அப்போது ஒரு அதிசயம். மரத்திலிருந்து விழுந்த ஒரு இலை… பாதி நீரில், பாதி கரையில். நீரில் விழுந்த பாதி மீனாகவும், கரையில் விழுந்த பாதி பறவையாகவும் மாறியது!",
+      "en": "Then, a wonder. A leaf fell from a tree… half in the water, half on the bank. The half in the water became a fish, and the half on the bank became a bird!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_pond_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l53",
+      "text": "அந்தக் காட்சியில் அவர் மனம் சிதறியது. பூஜை தடைப்பட்டது.",
+      "en": "The sight broke his concentration. His puja was interrupted.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_pond_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l54",
+      "text": "அந்த நொடியில்… ஒரு பூதம் அவரைப் பிடித்து, ஒரு குகைக்குள் அடைத்தது.",
+      "en": "At that very moment… a demon seized him, and shut him inside a cave.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_demon_cave.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l55",
+      "text": "அந்தக் குகைக்குள் ஏற்கனவே தொள்ளாயிரத்துத் தொண்ணூற்றொன்பது பேர்! வழிபாட்டில் கவனம் தவறியவர்கள்.",
+      "en": "Inside the cave were already nine hundred and ninety-nine people! All who had lost focus in their worship.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_demon_cave.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l56",
+      "text": "ஆயிரம் பேர் சேர்ந்ததும், அனைவரையும் உண்ணக் காத்திருந்தது அந்தப் பூதம். நக்கீரர்… ஆயிரமாவது ஆள்!",
+      "en": "Once there were a thousand, the demon would devour them all. And Nakkeerar… was the thousandth!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_demon_cave.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l57",
+      "text": "மரண பயத்தில் நடுங்கிய மற்றவர்களுக்கு, நக்கீரர் ஒரே வழியைச் சொன்னார். முருகனை நினைத்துப் பாடுவோம்!",
+      "en": "To the others, trembling with fear of death, Nakkeerar offered one way out. Let us sing to Murugan!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_nakkeerar.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l58",
+      "text": "அந்த இருட்டுக் குகைக்குள் பிறந்த பாடல்தான்… திருமுருகாற்றுப்படை என்கிறது மரபு.",
+      "en": "The song born inside that dark cave, tradition says, was the Thirumurugatruppadai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_poem_scroll.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l59",
+      "text": "பாடல் முடிந்ததும், முருகனின் வேல் பாய்ந்து வந்து, பாறையைப் பிளந்து, ஆயிரம் பேரையும் விடுவித்தது!",
+      "en": "As the song ended, Murugan's Vel flew in, split the rock apart, and set all thousand free!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_vel_splits_rock.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l60",
+      "text": "வேல் பாய்ந்த இடத்தில் ஒரு நீரூற்று பொங்கியதாகவும், அதுவே இந்த மலையின் புனித தீர்த்தங்களில் ஒன்று என்றும் சொல்லப்படுகிறது.",
+      "en": "It is said that a spring burst out where the Vel struck, and that it is one of the sacred waters of this hill.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_spring.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l61",
+      "text": "ஆற்றுப்படை என்றால்… வழிகாட்டும் பாடல். துன்பத்தில் இருப்பவர்களை முருகனிடம் வழிநடத்தும் பாடல்.",
+      "en": "Aatruppadai means… a song that shows the way. A song that guides those who suffer, to Murugan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_poem_scroll.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l62",
+      "text": "இன்றும், துன்ப நேரங்களில் பக்தர்கள் பாராயணம் செய்யும் பாடல்களில், திருமுருகாற்றுப்படை முக்கியமானது.",
+      "en": "Even today, Thirumurugatruppadai is one of the songs devotees recite in times of trouble.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_poem_scroll.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c5",
+      "text": "அங்கம் ஐந்து. ஆறு வீடுகள், ஆறு சக்கரங்கள்.",
+      "chapter": "ஆறு வீடுகள், ஆறு சக்கரங்கள்",
+      "quote": {
+        "text": "ஆறு வீடுகள், ஆறு சக்கரங்கள்"
+      },
+      "en": "Chapter 5: Six abodes, six chakras",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/thiruparankundram/flow/tpl_arumugan.jpg",
+        "motion": "still",
+        "label": "அங்கம் 5"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l63",
+      "text": "ஆறு முகங்கள். ஆறு படை வீடுகள். இந்த ஆறு என்ற எண்ணுக்குள் இன்னொரு ரகசியம் இருப்பதாக, ஆன்மீக மரபு சொல்கிறது.",
+      "en": "Six faces. Six abodes. Spiritual tradition says another secret is hidden in this number six.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_arumugan.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l64",
+      "text": "யோக நூல்கள், மனித உடலுக்குள் ஆறு ஆதார சக்கரங்கள் இருப்பதாகச் சொல்கின்றன. முதுகுத் தண்டின் அடியிலிருந்து, புருவ மத்தி வரை.",
+      "en": "The yoga texts say there are six chakras within the human body. From the base of the spine, up to the space between the eyebrows.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_chakras.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l65",
+      "text": "சில ஆன்மீக மரபுகள், முருகனின் ஆறு படை வீடுகளை, இந்த ஆறு சக்கரங்களோடு இணைத்துப் பார்க்கின்றன.",
+      "en": "Some spiritual traditions link Murugan's six abodes to these six chakras.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_chakras.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l66",
+      "text": "அந்த வரிசையில், திருப்பரங்குன்றம்… மூலாதாரம். அதாவது, அடித்தளம். எல்லாம் தொடங்கும் வேர்.",
+      "en": "In that order, Thiruparankundram is… Muladhara. The foundation. The root where everything begins.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_muladhara.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l67",
+      "text": "திருச்செந்தூர்… சுவாதிஷ்டானம். பழனி… மணிப்பூரகம். சுவாமிமலை… அனாகதம். திருத்தணி… விசுத்தி. பழமுதிர்சோலை… ஆக்ஞா.",
+      "en": "Thiruchendur… Swadhishthana. Palani… Manipura. Swamimalai… Anahata. Thiruthani… Vishuddhi. Pazhamudircholai… Ajna.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_chakras.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l68",
+      "text": "இதன் பொருள் என்ன? ஆறு படை வீடுகளுக்குச் செல்லும் பயணம், வெறும் ஊர் விட்டு ஊர் செல்லும் பயணம் அல்ல. அது, உள்ளே… அடியிலிருந்து உச்சி நோக்கிச் செல்லும் ஒரு ஆன்மீகப் பயணம் என்று இந்த மரபு சொல்கிறது.",
+      "en": "What does it mean? This tradition says the journey to the six abodes is not just a journey from town to town. It is a spiritual journey within… from the root to the crown.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_muladhara.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l69",
+      "text": "அந்தப் பயணத்தின் முதல் படி… அடித்தளம்… இந்தத் திருப்பரங்குன்றம்.",
+      "en": "The first step of that journey… the foundation… is this Thiruparankundram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l70",
+      "text": "உறுதியான அடித்தளம் இல்லாமல், எந்த உயரமும் நிலைக்காது. அதனால்தான், முதல் வீட்டில் முருகன் அமைதியாக, உறுதியாக அமர்ந்திருக்கிறார் என்று பக்தர்கள் விளக்குகிறார்கள்.",
+      "en": "Without a firm foundation, no height can last. That is why, devotees explain, in the first abode Murugan sits calm and steady.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_murugan_seated.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l71",
+      "text": "இந்த மலை எவ்வளவு பழமையானது தெரியுமா?",
+      "en": "Do you know how old this hill's story is?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_ancient_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c6",
+      "text": "அங்கம் ஆறு. இரண்டாயிரம் ஆண்டுகளின் சாட்சி.",
+      "chapter": "இரண்டாயிரம் ஆண்டுகளின் சாட்சி",
+      "quote": {
+        "text": "இரண்டாயிரம் ஆண்டுகளின் சாட்சி"
+      },
+      "en": "Chapter 6: A witness of two thousand years",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/thiruparankundram/flow/tpl_ancient_hill.jpg",
+        "motion": "still",
+        "label": "அங்கம் 6"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l72",
+      "text": "இந்த மலையின் புனிதம்… மிக மிகப் பழமையானது.",
+      "en": "The sanctity of this hill is very, very old.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_ancient_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l73",
+      "text": "சங்க இலக்கியமான பரிபாடலில், திருப்பரங்குன்றத்து முருகனைப் போற்றும் பாடல்கள் உள்ளன. மதுரை மக்கள் திருவிழாக் கோலத்தில் இந்த மலைக்குச் சென்ற காட்சிகளும் அதில் வருகின்றன.",
+      "en": "The Sangam work Paripadal has songs praising Thiruparankundram's Murugan. It even describes the people of Madurai going to this hill in festive procession.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_paripadal.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l74",
+      "text": "இந்த மலையின் பாறைகளில், சமண முனிவர்களின் கற்படுக்கைகளும், பழந்தமிழ் பிராமி எழுத்துகளும் காணப்படுவதாகத் தொல்லியல் ஆய்வாளர்கள் குறிப்பிடுகிறார்கள்.",
+      "en": "On the rocks of this hill, archaeologists note, there are stone beds of Jain monks and ancient Tamil-Brahmi inscriptions.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_tamil_brahmi.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l75",
+      "text": "காலங்காலமாக, பல தலைமுறைகளின் நம்பிக்கைக்குச் சாட்சியாக நிற்கும் மலை இது.",
+      "en": "For ages, this hill has stood as a witness to the faith of many generations.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_tamil_brahmi.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l76",
+      "text": "பின்னர் பாண்டியர்கள் குடைவரையை வடித்தார்கள். நாயக்கர் காலத்தில் மண்டபங்களும் கோபுரமும் விரிவடைந்தன.",
+      "en": "Later, the Pandyas carved the cave temple. In the Nayak period, the halls and the tower grew.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_sculptors.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l77",
+      "text": "இப்போது ஒரு உண்மைச் சோதனை. \"உலகின் மிகப் பழமையான முருகன் கோயில் இதுதான்\" என்று சமூக வலைதளங்களில் ஒரு செய்தி பரவுகிறது.",
+      "en": "Now, a myth-check. A message on social media says, \"This is the oldest Murugan temple in the world.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_myth_check.jpg",
+        "darken": 0.0
+      },
+      "tag": "உண்மைச் சோதனை"
+    },
+    {
+      "id": "l78",
+      "text": "உண்மை என்ன? இந்த மலையின் புனிதத்தைச் சங்க இலக்கியங்கள் பாடுகின்றன. அது உண்மை.",
+      "en": "What is the truth? Sangam literature does sing of this hill's sanctity. That is true.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_myth_check.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l79",
+      "text": "ஆனால், \"உலகிலேயே மிகப் பழமையானது\" என்று உறுதியாகச் சொல்லப் போதுமான சான்றுகள் இல்லை. சங்க இலக்கியங்கள் போற்றும் வேறு முருகன் தலங்களும் உண்டு.",
+      "en": "But there is not enough evidence to say for sure that it is \"the oldest in the world\". Sangam literature praises other Murugan shrines too.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_myth_check.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l80",
+      "text": "அதனால் சரியான வார்த்தை இதுதான். சங்க காலம் முதல் போற்றப்படும், மிகப் பழமையான முருகன் தலங்களில் ஒன்று… திருப்பரங்குன்றம்.",
+      "en": "So the right words are these. One of the oldest Murugan shrines, praised since the Sangam age… Thiruparankundram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "c7",
+      "text": "அங்கம் ஏழு. நிறைவு.",
+      "chapter": "நிறைவு",
+      "quote": {
+        "text": "நிறைவு"
+      },
+      "en": "Chapter 7: Closing",
+      "visual": {
+        "kind": "chapter",
+        "bg": "output/thiruparankundram-short/flow/tp_peacock.jpg",
+        "motion": "still",
+        "label": "அங்கம் 7"
+      },
+      "pause_after": 0.4
+    },
+    {
+      "id": "l81",
+      "text": "ஒரு மலை. ஒரு குடைவரை. ஒரு வேல். ஒரு திருமணம். ஒரு கவிதை.",
+      "en": "A hill. A rock-cut cave. A Vel. A wedding. A poem.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_peacock.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l82",
+      "text": "ஆறு படை வீடுகளின் பயணம்… இங்கே, முதல் வீட்டில் தொடங்குகிறது.",
+      "en": "The journey of the six abodes… begins here, at the first.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_hill.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l83",
+      "text": "போர் முடிந்த பிறகு, அமைதியாக அமர்ந்திருக்கும் முருகன். வெற்றிக்குப் பிறகு வர வேண்டியது… அன்பும் அமைதியும்தான் என்று சொல்வது போல.",
+      "en": "Murugan, seated in peace after the war. As if to say that what must follow victory… is love and peace.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_murugan_seated.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l84",
+      "text": "அடுத்த படை வீட்டில் சந்திப்போம். தந்தைக்கே பாடம் சொன்ன மகனின் கதை… சுவாமிமலை!",
+      "en": "See you at the next abode. The story of the son who taught his own father… Swamimalai!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram/flow/tpl_six_abodes_map.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l85",
+      "text": "நீங்கள் திருப்பரங்குன்றம் சென்றிருக்கிறீர்களா? உங்கள் திருமணம் அங்கே நடந்ததா? கமெண்ட்டில் சொல்லுங்கள்.",
+      "en": "Have you been to Thiruparankundram? Did your wedding take place there? Tell us in the comments.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_couple_lamps.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l86",
+      "text": "வெற்றிவேல் முருகனுக்கு… அரோகரா!",
+      "en": "Vetrivel Muruganukku… Arogara!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_vel.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l87",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "pause_after": 2.5,
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      }
+    }
+  ]
+}

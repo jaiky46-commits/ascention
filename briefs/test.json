@@ -1,0 +1,36 @@
+{
+  "slug": "test",
+  "title": "சோதனை: அமைதியின் வழி",
+  "description": "ஒஸோ வஸனம் கற்பிப்பதை அடியாக வய்த ஸோதனை தோர்வு. (Test brief -- smoke test, not for upload.)",
+  "source": "Test content, not a real teaching (pipeline smoke test).",
+  "tags": ["ஓஷோ", "தமிழ் ஆன்மீகம்", "மன விழிப்பு"],
+  "voice": "ta-IN-ValluvarNeural",
+  "thumbnail": {
+    "image": "assets/images/placeholder_portrait.jpg",
+    "text": "அமைதியை கண்டறி",
+    "kicker": "மன விழிப்புணர்வு"
+  },
+  "cues": [
+    {
+      "id": "c01",
+      "text": "மன விழிப்புணர்வுவிற்கு வரவேற்கிறோம்.",
+      "visual": {"kind": "chapter", "bg": "assets/images/placeholder_bg.jpg", "label": "அத்தியாயம் 1"}
+    },
+    {
+      "id": "c02",
+      "text": "அமைதி என்பது வெறியிடத்தில் இல்லை. அது மனதின் உள்ளே இருக்கிறது.",
+      "visual": {"kind": "portrait", "src": "assets/images/placeholder_portrait.jpg", "motion": "zoom_in"}
+    },
+    {
+      "id": "c03",
+      "text": "உன் மனதை அமைதியாக வைத்தால், உலகமே அமைதியாகும்.",
+      "quote": {"text": "உன் மனதை அமைதியாக வைத்தால், உலகமே அமைதியாகும்."},
+      "visual": {"kind": "quote", "bg": "assets/images/placeholder_bg.jpg", "label": "ஒஸோ"}
+    },
+    {
+      "id": "c04",
+      "text": "வணக்கம். அடுத்த வீடியோவில் வீண்டும் காண்போம்.",
+      "visual": {"kind": "bg", "src": "assets/images/placeholder_bg.jpg", "motion": "zoom_out"}
+    }
+  ]
+}

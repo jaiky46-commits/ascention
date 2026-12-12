@@ -1,0 +1,228 @@
+{
+  "slug": "kakabhushundi-short-3",
+  "title": "ஒரு சித்தருக்குப் பதினேழு சமாதிகளா?! காகபுஜண்டர் | Kagapujandar Siddhar #Shorts",
+  "description": "பதினெட்டுச் சித்தர்களில் ஒருவரான காகபுஜண்டருக்கு, பல இடங்களில் சமாதி என்கிறார்கள். ஏன்? விடை, இணைக்கப்பட்ட முழு வீடியோவில்.\nWhy do so many places claim Kagapujandar's samadhi? The answer is in the linked full video.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Ramcharitmanas, Yoga Vasishtha, Tamil Siddhar tradition (Wikipedia Kakabhushundi, Kaagapujandar); told as legend; the answer is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "kakabhushundi",
+    "kakabhusundi",
+    "kagapujandar",
+    "kagabujandar siddhar",
+    "18 siddhars",
+    "siddhar tamil",
+    "ramcharitmanas",
+    "yoga vasistha",
+    "lord rama",
+    "garuda",
+    "tamil spiritual",
+    "temple stories tamil",
+    "tamil legends",
+    "tamil shorts",
+    "காகபுசுண்டி",
+    "காகபுஜண்டர்",
+    "jeeva samadhi",
+    "thenponparappi",
+    "nadi astrology",
+    "shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Ascention/kakabhushundi-crow-sage/flow/kb_23.jpg",
+    "text": "17 சமாதிகளா?!",
+    "kicker": "",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "தமிழ்நாட்டில், ஒரு சித்தர் இருக்கிறார். பெயர், காகபுஜண்டர்.",
+      "en": "In Tamil Nadu there is a siddhar named Kagapujandar.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_23.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "பதினெட்டுச் சித்தர்களில் ஒருவர்.",
+      "en": "One of the eighteen Siddhars.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_23.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அவருக்கு, எங்கே சமாதி?",
+      "en": "Where is his samadhi?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_23.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "எங்கே சமாதி?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "கள்ளக்குறிச்சி மாவட்டம், தென்பொன்பரப்பியில், ஒரு சிவாலயத்தில் என்கிறார்கள்.",
+      "en": "Some say in a Shiva temple at Thenponparappi, Kallakurichi district.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_22.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "சென்னை கொரட்டூரில், இன்னொன்று என்கிறார்கள்.",
+      "en": "Others say another at Koratur, Chennai.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_22.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "திருவண்ணாமலையில், ஒரு காக ஆசிரமம்.",
+      "en": "At Thiruvannamalai, a crow ashram.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_24.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "ஒரு தமிழ்க் கட்டுரை சொல்கிறது, பதினேழுக்கும் மேற்பட்ட இடங்கள்!",
+      "en": "One Tamil article lists more than seventeen places!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_24.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "17 இடங்கள்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "ஒருவருக்கு, எப்படிப் பல சமாதிகள்?",
+      "en": "How can one person have so many samadhis?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_21.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "இதற்கு, ஒரு விசித்திரமான காரணம் இருக்கிறது.",
+      "en": "There is a strange reason for this.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_20.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "அந்தக் காரணத்தில்தான், இந்தக் கதையின் முழு ரகசியமும் இருக்கிறது.",
+      "en": "In that reason lies the whole secret of this story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_21.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "என்ன காரணம்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "அதை, இணைக்கப்பட்ட முழு வீடியோவில் சொல்கிறேன்.",
+      "en": "I tell it in the linked full video.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_21.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "முழு வீடியோவில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s11",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_21.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s12",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_25.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

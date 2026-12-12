@@ -1,0 +1,168 @@
+{
+  "slug": "pinnani-tesla-world-teaser-2",
+  "title": "கார் பறக்குமா? டெஸ்லாவின் புதிய கனவு… உண்மையா?! 🚗 | Tesla #Shorts",
+  "description": "இன்று கார்கள் சாலையில் ஓடுகின்றன. நாளை வானிலும் பறந்தால்? டெஸ்லாவின் புதிய ரோட்ஸ்டர் தொடர்பான காட்சிகளில் ராக்கெட்டுகளை நினைவுபடுத்தும் தொழில்நுட்பம், மின்னல் வேகம், பறக்கும் கார் கற்பனை. இது உண்மையாகுமா, வெறும் மேடைக் காட்சியா? விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில். (பறக்கும் கார் படங்கள் கருத்துரு விளக்கப் படங்கள் மட்டுமே.)\nCars drive on roads today; what if they flew? Tesla's recent Roadster visuals hint at rocket-inspired tech, huge speed and a flying-car idea. Is it real, or just a stage show? The answer is in the linked full video (tap the link above the title). The flying-car pictures are concept illustrations, not real footage.",
+  "format": "short",
+  "voice": "ta-MY-KaniNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "+0Hz",
+  "voice_fx": "highpass=f=70,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "tesla",
+    "tesla tamil",
+    "tesla roadster",
+    "tesla flying car",
+    "flying car tamil",
+    "elon musk tamil",
+    "tesla story tamil",
+    "tesla case study tamil",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "டெஸ்லா",
+    "பறக்கும் கார்",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep05-tesla/flow/C01.png",
+    "text": "உண்மையா?!",
+    "bias_x": 0.56,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு கார் பறக்க முடியுமா?",
+      "en": "Can a car fly?",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep05-tesla/flow/C01.png",
+        "motion": "still",
+        "scale": 1.0,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "கார் பறக்க முடியுமா?!"
+      },
+      "tag": "Illustration - concept, not real footage",
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "இன்று நாம் சாலைகளில் கார்கள் ஓடுவதைப் பார்க்கிறோம். நாளை அவை வானிலும் பறந்தால்?",
+      "en": "Today we see cars running on roads. What if tomorrow they flew in the sky too?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C01.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "tag": "Illustration - concept, not real footage",
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "டெஸ்லாவின் புதிய ரோட்ஸ்டர் தொடர்பான காட்சிகளில், ராக்கெட்டுகளை நினைவுபடுத்தும் தொழில்நுட்பம். மின்னல் வேகம்.",
+      "en": "In the recent Tesla Roadster visuals: technology that recalls space rockets. Lightning speed.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C02.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "tag": "Illustration - not real footage",
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "ஒரு மேடை. ஒரு அறிமுகம். அந்தக் காட்சிகள் நம்மை ஆச்சரியப்பட வைக்கின்றன.",
+      "en": "A stage. A reveal. Those scenes make us wonder.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C03.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "ஆனால் இது உண்மையாகுமா? அல்லது வெறும் மேடைக் காட்சியா?",
+      "en": "But will this become real? Or is it just a stage show?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C16.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "இரண்டாயிரத்து எட்டில், நிதி நெருக்கடி. கார் தயாரிப்பிலும் சிக்கல்.",
+      "en": "In 2008, a financial crisis, and trouble making cars.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C17.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "அந்த நிறுவனம் இவ்வளவு தூரம் எப்படி வந்தது? இந்த பறக்கும் கனவு நிஜமாகுமா?",
+      "en": "How did that company come this far? Will this flying dream come true?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C04.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C24.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep05-tesla/flow/C24.png",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "uppiliappan-short-3",
+  "title": "ஒரே கருவறையில் பெருமாளும் தாயாரும்… ஏன்? 🙏 உப்பிலியப்பன் கோவில் அதிசயம் #Shorts",
+  "description": "பெரும்பாலான பெருமாள் கோயில்களில் தாயாருக்குத் தனி சன்னதி. ஆனால் இங்கே… இல்லை! 🙏",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Uppiliappan / Oppiliappan Temple (Thiruvinnagar) tradition: Markandeya, Bhumi Devi, the old man, salt-free naivedyam; narrated as temple tradition.",
+  "tags": [
+    "உப்பிலியப்பன் கோவில்",
+    "ஒப்பிலியப்பன்",
+    "திருவிண்ணகர்",
+    "உப்பு இல்லாத நைவேத்யம்",
+    "பெருமாள்",
+    "கும்பகோணம்",
+    "Uppiliappan Temple",
+    "Oppiliappan",
+    "Kumbakonam temples",
+    "Perumal",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons; dawn / ashram / bell / flame scenes are AI-generated art; non-temple images labelled."
+  ],
+  "thumbnail": {
+    "image": "output/Photos of Uppiliappan/01_temple/01_004_Uppiliappan_koil3.jpg",
+    "text": "தனி சன்னதி இல்லை!",
+    "kicker": "உப்பிலியப்பன் கோவில்",
+    "bias_x": 0.5,
+    "bias_y": 0.25
+  },
+  "cues": [
+    {
+      "id": "u00",
+      "text": "இந்தக் கோயிலில் தாயாருக்கு… தனி கருவறையே இல்லை!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_004_Uppiliappan_koil3.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "தனி கருவறை இல்லை?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u01",
+      "text": "பெரும்பாலான பெருமாள் கோயில்களில், தாயாருக்குத் தனி சன்னதி இருக்கும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_shrine_lamps.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "ANOTHER VISHNU TEMPLE",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u02",
+      "text": "ஆனால் உப்பிலியப்பன் கோயிலில்… பூமிதேவி தாயார், பெருமாளுடன் ஒரே கருவறையில்.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_y": 0.2
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u03",
+      "text": "ஏன்? அதற்கு ஒரு திருமணக் கதை இருக்கிறது.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_002_Pillared_hall_at_the_Oppiliappan_temple_in_Thirunageswaram.jpg",
+        "motion": "still",
+        "scale": 3.0
+      },
+      "quote": {
+        "text": "ஏன்?"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u04",
+      "text": "மார்க்கண்டேயர் வளர்த்த மகள், பூமிதேவி. துளசி செடியின் அடியில் கிடைத்தவள் என்கிறது மரபு.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_dewdrop_macro.png",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u05",
+      "text": "அவளை மணக்க, பெருமாளே ஒரு வயதான மனிதராக வந்தார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u06",
+      "text": "திருமணத்திற்குப் பிறகு, அவளுடன் இங்கேயே எழுந்தருளினார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_lakshmi_narayan.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_y": 0.3
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.15
+    },
+    {
+      "id": "u07",
+      "text": "அதனால்தான்… தனி கருவறை அல்ல. ஒரே கருவறை.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "ஒரே கருவறை."
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u08",
+      "text": "உங்கள் ஊர் பெருமாள் கோயிலில், தாயாருக்குத் தனி சன்னதி இருக்கிறதா? கமெண்ட்டில் சொல்லுங்கள்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_005_Uppiliappan_koil1.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "உங்கள் ஊரில்?"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "u09",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Photos of Uppiliappan/01_temple/01_003_Uppiliappan_koil2.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

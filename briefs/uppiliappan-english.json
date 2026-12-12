@@ -1,0 +1,545 @@
+{
+  "slug": "uppiliappan-english",
+  "title": "Uppiliappan: the Lord without salt (English narration)",
+  "description": "",
+  "music": "none",
+  "cues": [
+    {
+      "id": "l001",
+      "text": "A Perumal temple…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l002",
+      "text": "Every day, the sacred offering is prepared here.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l003",
+      "text": "Rice… kuzhambu… vegetables… sweets…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l004",
+      "text": "But…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l005",
+      "text": "One thing is missing.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l006",
+      "text": "Salt!",
+      "pause_after": 1.0
+    },
+    {
+      "id": "l007",
+      "text": "For generations, the offering made to the Lord of this temple… has been made without salt!",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l008",
+      "text": "But that is not the only surprise.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l009",
+      "text": "Here, the Goddess who is with Perumal… has no separate sanctum of her own.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l010",
+      "text": "She and the Lord… share the same sanctum!",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l011",
+      "text": "Why?",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l012",
+      "text": "Both these mysteries… are linked to one single story.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l013",
+      "text": "A sage… a little girl… an old man… and… a wedding!",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l014",
+      "text": "But that old man… who was he really?",
+      "pause_after": 1.2
+    },
+    {
+      "id": "l015",
+      "text": "Uppiliappan Temple. The Lord without salt… why?",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l016",
+      "text": "Near Kumbakonam lies… Thiruvinnagar.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l017",
+      "text": "Today devotees call it the Uppiliappan temple, and it is revered as one of the hundred and eight Vaishnava Divya Desams.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l018",
+      "text": "But to understand this temple… we must go beyond its stones, and into its story.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l019",
+      "text": "Because every strange tradition here… has a story behind it.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l020",
+      "text": "And at the heart of that story… is the sage Markandeya.",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l021",
+      "text": "Long, long ago… the sage Markandeya was performing intense penance to the Lord.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l022",
+      "text": "What was his wish?",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l023",
+      "text": "That Mahalakshmi herself… would be born as his daughter.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l024",
+      "text": "And that he could give that daughter… in marriage to Narayana himself.",
+      "pause_after": 1.0
+    },
+    {
+      "id": "l025",
+      "text": "One day… in the middle of that penance… a miracle.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l026",
+      "text": "Beneath a tulasi plant… a tiny baby girl!",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l027",
+      "text": "The sage lifted the child into his arms. He knew at once that she was no ordinary child.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l028",
+      "text": "He named her Bhoomidevi, and raised her as his very own daughter.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l029",
+      "text": "Days passed. Years passed.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l030",
+      "text": "The child grew up… and reached the age of marriage.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l031",
+      "text": "But the sage's wish never changed. In his heart there was only one thought…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l032",
+      "text": "The one who marries my daughter… must be Narayana.",
+      "pause_after": 1.4,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-4%",
+      "pitch": "+5Hz"
+    },
+    {
+      "id": "l033",
+      "text": "But… one day… at the door of Markandeya's ashram… an old man arrived.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l034",
+      "text": "A staff in his hand. A slow walk. An aged face.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l035",
+      "text": "But… in his eyes… there was something mysterious.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l036",
+      "text": "He looked at the sage.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l037",
+      "text": "O sage… I wish to marry your daughter.",
+      "pause_after": 1.2,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-18%",
+      "pitch": "-16Hz"
+    },
+    {
+      "id": "l038",
+      "text": "Markandeya was shaken.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l039",
+      "text": "What? My daughter? She is still so young!",
+      "pause_after": 0.2,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-4%",
+      "pitch": "+5Hz"
+    },
+    {
+      "id": "l040",
+      "text": "The old man stood there calmly. The sage went on…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l041",
+      "text": "She knows nothing of family life. She cannot even cook properly!",
+      "pause_after": 0.2,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-4%",
+      "pitch": "+5Hz"
+    },
+    {
+      "id": "l042",
+      "text": "She doesn't even know how much salt to put in the food!",
+      "pause_after": 1.0,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-4%",
+      "pitch": "+5Hz"
+    },
+    {
+      "id": "l043",
+      "text": "The old man… smiled a little.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l044",
+      "text": "Is that so? Even if she cooks without salt… I will eat it, and find it delicious.",
+      "pause_after": 1.4,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-18%",
+      "pitch": "-16Hz"
+    },
+    {
+      "id": "l045",
+      "text": "Markandeya could not understand.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l046",
+      "text": "Who was this old man? And why was he so determined… to marry his daughter?",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l047",
+      "text": "The sage tried to send him away. But… the old man would not leave.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l048",
+      "text": "At last… Markandeya closed his eyes. In his heart, only one name…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l049",
+      "text": "Narayana…",
+      "pause_after": 1.2,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-4%",
+      "pitch": "+5Hz"
+    },
+    {
+      "id": "l050",
+      "text": "He opened his eyes. But… the old man was gone.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l051",
+      "text": "There stood… the conch! The discus! Lakshmi! And… in his radiant divine form… Sriman Narayana!",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l052",
+      "text": "Markandeya understood everything.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l053",
+      "text": "The son-in-law he had prayed for… had come to his own door… as an old man!",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l054",
+      "text": "Markandeya was overjoyed. His prayer had been answered.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l055",
+      "text": "Bhoomidevi… married the Lord.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l056",
+      "text": "After the wedding, the Lord chose to stay right here.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l057",
+      "text": "That is why, even today, Bhoomidevi Thayar stands together with the Lord in this sacred shrine.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l058",
+      "text": "Not in a separate sanctum. In the same sanctum.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l059",
+      "text": "A wedding story… has become a temple tradition.",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l060",
+      "text": "But… the most delicious part of this story is still to come.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l061",
+      "text": "One thing Markandeya said to the old man…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l062",
+      "text": "My daughter doesn't even know how to add salt properly.",
+      "pause_after": 0.2,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-4%",
+      "pitch": "+5Hz"
+    },
+    {
+      "id": "l063",
+      "text": "And the old man replied…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l064",
+      "text": "Even if she cooks without salt… I will eat it.",
+      "pause_after": 0.2,
+      "voice": "en-IN-PrabhatNeural",
+      "rate": "-18%",
+      "pitch": "-16Hz"
+    },
+    {
+      "id": "l065",
+      "text": "Once he was revealed to be the Lord… those words became a tradition.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l066",
+      "text": "Temple tradition says that, even today at Uppiliappan, no salt is added to the offerings made to the Lord.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l067",
+      "text": "This is… Uppiliappan!",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l068",
+      "text": "The name is explained both as Uppu-illa Appan, the Lord without salt… and as Oppilla Appan, the Lord without equal.",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l069",
+      "text": "But here's a small science question… can food taste good without salt?",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l070",
+      "text": "Salt is not the only taste our tongue can sense.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l071",
+      "text": "Sweet… sour… bitter… umami…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l072",
+      "text": "And the aroma of spices, the fragrance of roasting, the texture of food… all of these together make us feel that food is tasty.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l073",
+      "text": "So food without salt does not mean food without taste.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l074",
+      "text": "But what matters here is not the science.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l075",
+      "text": "It is that an old promise… is still alive today as a kitchen tradition.",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l076",
+      "text": "Now… another question.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l077",
+      "text": "In many Vaishnava temples, the Lord has one shrine, and the Goddess has a separate shrine.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l078",
+      "text": "But here? Bhoomidevi Thayar… is in the same sanctum as the Lord.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l079",
+      "text": "Why? The temple's tradition answers… with that wedding story.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l080",
+      "text": "Because Bhoomidevi is enshrined here as the Lord's own consort, she is not kept apart. We see her together with him.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l081",
+      "text": "See how a legend lives on… even in the very layout of a temple.",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l082",
+      "text": "But… when you visit Uppiliappan, you will notice another living being. The temple elephant.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l083",
+      "text": "A huge body. Big ears. Eyes that win your heart at first sight.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l084",
+      "text": "But… have you noticed how it sometimes sways back and forth?",
+      "pause_after": 1.0
+    },
+    {
+      "id": "l085",
+      "text": "What is that? Devotion? Habit? Or… is there science behind it?",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l086",
+      "text": "Elephants are highly intelligent, social animals.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l087",
+      "text": "In some elephants kept in captivity, studies have recorded repetitive behaviour, such as swaying back and forth.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l088",
+      "text": "Many factors, like their surroundings, how much they can move, social contact and daily routine, can affect an elephant's behaviour.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l089",
+      "text": "But why one particular elephant sways at one particular moment… no one can say for sure from a video alone.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l090",
+      "text": "So… let us see faith as faith, and science as science.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l091",
+      "text": "Trying to understand both… that is true curiosity.",
+      "pause_after": 1.4
+    },
+    {
+      "id": "l092",
+      "text": "We entered this temple with one question. Why is there no salt here?",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l093",
+      "text": "But… behind that question…",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l094",
+      "text": "there was a sage's penance. There was a child's story. There was an old man. There was a wedding. There was a promise.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l095",
+      "text": "That promise… still lives on today as a kitchen tradition.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l096",
+      "text": "And because of the same story, temple tradition says Bhoomidevi Thayar stays with the Lord in the same sanctum.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l097",
+      "text": "A temple is not just stone. Not just a tower. Not just an idol.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l098",
+      "text": "It is a place where the story one generation told… the next generation lives.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l099",
+      "text": "That is why, at Uppiliappan, the promise behind the saltless offering… is greater than the offering itself.",
+      "pause_after": 3.2
+    },
+    {
+      "id": "l100",
+      "text": "The next time you visit the Uppiliappan temple, just think about one question.",
+      "pause_after": 0.2
+    },
+    {
+      "id": "l101",
+      "text": "If that old man had never come to the door that day… would there be salt in this temple today?",
+      "pause_after": 1.7
+    },
+    {
+      "id": "l102",
+      "text": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "pause_after": 2.9
+    }
+  ]
+}

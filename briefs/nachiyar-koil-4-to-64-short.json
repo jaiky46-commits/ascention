@@ -1,0 +1,163 @@
+{
+  "slug": "nachiyar-koil-4-to-64-short",
+  "title": "4 பேர் தூக்கிய கருடன் 64 பேர் ஆனது எப்படி? 😱 நாச்சியார் கோயில் கல் கருடன் #Shorts",
+  "description": "நான்கு பேர் தூக்கிய கல் கருடன்… வாசலுக்கு வந்தால் அறுபத்து நான்கு பேர்! 😱",
+  "format": "short",
+  "source": "Nachiyar Koil (Thirunaraiyur Nambi Temple) near Kumbakonam; legends and devotees' beliefs presented as tradition (labelled on screen). Same sources as the 15-min Kal Garudan video.",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாச்சியார் கோயில்",
+    "கல் கருடன்",
+    "புரட்டாசி",
+    "புரட்டாசி மாதம்",
+    "பெருமாள்",
+    "கருடன்",
+    "Nachiyar Koil",
+    "Kal Garudan",
+    "Puratasi",
+    "Purattasi Saturday",
+    "Perumal temple",
+    "Kumbakonam temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Temple photos: taken at Nachiyar Koil, supplied by the channel. Other photos via Wikimedia Commons; non-temple images are labelled on screen.",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(13).jpg",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nachiyarkovil-4.jpg",
+    "Artly2001 -- CC BY 3.0 -- https://commons.wikimedia.org/wiki/File:Garuda_Sculpture_Patteeshwarar_temple_4CE-6CE.jpg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/nk_nk4.jpg",
+    "text": "4 பேர்… 64 பேர்?!",
+    "kicker": "நாச்சியார் கோயில் கல் கருடன்",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "a01",
+      "text": "நான்கு பேர் தூக்கிய சிலை… வாசலுக்கு வந்தால், அறுபத்து நான்கு பேர்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_nk4.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "4 பேர்… 64 பேர்?!"
+      }
+    },
+    {
+      "id": "a02",
+      "text": "கும்பகோணம் அருகே, நாச்சியார் கோயிலின் கல் கருடன்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_patteeswaram.jpg",
+        "darken": 0.05,
+        "bias_y": 0.3
+      },
+      "tag": "ILLUSTRATIVE · CHOLA GARUDA"
+    },
+    {
+      "id": "a03",
+      "text": "கருவறையிலிருந்து புறப்படும்போது, நான்கு பேர் போதும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/kg_u_13.jpg",
+        "darken": 0.05
+      },
+      "tag": "KAL GARUDA SEVAI"
+    },
+    {
+      "id": "a04",
+      "text": "முதல் வாசல்… எட்டு பேர்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/kg_u_12.jpg",
+        "motion": "still",
+        "scale": 5.0,
+        "label": "BEARERS"
+      },
+      "quote": {
+        "text": "8"
+      }
+    },
+    {
+      "id": "a05",
+      "text": "அடுத்த வாசல்… பதினாறு!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/kg_u_34.jpg",
+        "motion": "still",
+        "scale": 5.0,
+        "label": "BEARERS"
+      },
+      "quote": {
+        "text": "16"
+      }
+    },
+    {
+      "id": "a06",
+      "text": "முப்பத்திரண்டு!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/kg_u_40.jpg",
+        "motion": "still",
+        "scale": 5.0,
+        "label": "BEARERS"
+      },
+      "quote": {
+        "text": "32"
+      }
+    },
+    {
+      "id": "a07",
+      "text": "அறுபத்து நான்கு!!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_nk4.jpg",
+        "motion": "still",
+        "scale": 5.0,
+        "label": "BEARERS"
+      },
+      "quote": {
+        "text": "64"
+      }
+    },
+    {
+      "id": "a08",
+      "text": "திரும்பி வரும்போது, அப்படியே தலைகீழ் – மீண்டும் நான்கு பேர் என்கிறார்கள் பக்தர்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_nk4.jpg",
+        "darken": 0.05,
+        "bias_x": 0.5
+      },
+      "tag": "FESTIVAL AT NACHIYAR KOIL"
+    },
+    {
+      "id": "a09",
+      "text": "இது அதிசயமா, பக்தியின் சக்தியா? கமெண்ட்டில் சொல்லுங்கள்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_g_patteeswaram.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "அதிசயமா? பக்தியா?"
+      }
+    },
+    {
+      "id": "a10",
+      "text": "முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் இங்கேயே!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_nk13.jpg",
+        "darken": 0.05,
+        "bias_y": 0.15,
+        "motion": "zoom_out"
+      }
+    }
+  ]
+}

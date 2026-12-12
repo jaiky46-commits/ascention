@@ -1,0 +1,138 @@
+{
+  "slug": "nachiyar-koil-puratasi-short",
+  "title": "புரட்டாசியில் தரிசிக்க வேண்டிய அதிசயக் கோயில்! 🙏 நாச்சியார் கோயில் | Puratasi Special #Shorts",
+  "description": "புரட்டாசி – பெருமாளுக்கு உகந்த மாதம். இந்த மாதம் தரிசிக்க ஒரு அதிசயக் கோயில்! 🙏",
+  "format": "short",
+  "source": "Nachiyar Koil (Thirunaraiyur Nambi Temple) near Kumbakonam; legends and devotees' beliefs presented as tradition (labelled on screen). Same sources as the 15-min Kal Garudan video.",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாச்சியார் கோயில்",
+    "கல் கருடன்",
+    "புரட்டாசி",
+    "புரட்டாசி மாதம்",
+    "பெருமாள்",
+    "கருடன்",
+    "Nachiyar Koil",
+    "Kal Garudan",
+    "Puratasi",
+    "Purattasi Saturday",
+    "Perumal temple",
+    "Kumbakonam temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Temple photos: taken at Nachiyar Koil, supplied by the channel. Other photos via Wikimedia Commons; non-temple images are labelled on screen.",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(12).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(13).jpg",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nachiyarkovil-4.jpg",
+    "ravidreams -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Kuththu_Vilakku.jpeg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/nk_nk13.jpg",
+    "text": "புரட்டாசி சிறப்பு!",
+    "kicker": "நாச்சியார் கோயில் – கும்பகோணம்",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "e01",
+      "text": "புரட்டாசி மாதம் – பெருமாளுக்கு உகந்த மாதம். இந்த மாதம் தரிசிக்க, ஒரு அதிசயக் கோயில்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_nk13.jpg",
+        "motion": "still",
+        "scale": 2.0,
+        "label": "PURATASI SPECIAL"
+      },
+      "quote": {
+        "text": "புரட்டாசி சிறப்பு"
+      }
+    },
+    {
+      "id": "e02",
+      "text": "கும்பகோணம் அருகே, நாச்சியார் கோயில். நூற்றெட்டு திவ்ய தேசங்களில் ஒன்று.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_nk13.jpg",
+        "darken": 0.05,
+        "bias_y": 0.1
+      }
+    },
+    {
+      "id": "e03",
+      "text": "உயர்ந்த மேடையில் கருவறை – சோழ மன்னன் கோச்செங்கணான் கட்டிய மாடக்கோயில் என்கிறது மரபு.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/kg_u_13.jpg",
+        "darken": 0.05
+      },
+      "tag": "TEMPLE TRADITION"
+    },
+    {
+      "id": "e04",
+      "text": "இங்கே தாயாருக்கே முதலிடம். அதனால்தான் இது, நாச்சியார் கோயில்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/kg_u_46.jpg",
+        "darken": 0.05
+      },
+      "tag": "TEMPLE TRADITION"
+    },
+    {
+      "id": "e05",
+      "text": "இங்குள்ள கல் கருடனைத் தூக்க, திருவிழாவில் நான்கு பேரிலிருந்து அறுபத்து நான்கு பேர் வரை தேவைப்படுவதாகச் சொல்கிறார்கள் பக்தர்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_nk4.jpg",
+        "darken": 0.05,
+        "bias_x": 0.5
+      },
+      "tag": "FESTIVAL AT NACHIYAR KOIL"
+    },
+    {
+      "id": "e06",
+      "text": "திருமணத் தடை நீங்கவும், நாக தோஷம் நீங்கவும், பக்தர்கள் இங்கே வேண்டுகிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/kg_u_03.jpg",
+        "darken": 0.05
+      },
+      "tag": "DEVOTEES' BELIEF"
+    },
+    {
+      "id": "e07",
+      "text": "தரிசனம் முடிந்ததும், புகழ்பெற்ற நாச்சியார்கோயில் குத்துவிளக்கையும் பாருங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_l_lamp1.jpg",
+        "darken": 0.05,
+        "bias_x": 0.4
+      },
+      "tag": "IMAGE ILLUSTRATIVE"
+    },
+    {
+      "id": "e08",
+      "text": "இந்தப் புரட்டாசியில் செல்ல நினைப்பவர்கள், கமெண்ட்டில் கோவிந்தா என்று சொல்லுங்கள்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_nk4.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "இந்தப் புரட்டாசியில்… நாச்சியார் கோயில்!"
+      }
+    },
+    {
+      "id": "e09",
+      "text": "முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் இங்கேயே!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_nk12.jpg",
+        "darken": 0.05,
+        "motion": "zoom_out"
+      }
+    }
+  ]
+}

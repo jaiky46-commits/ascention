@@ -1,0 +1,85 @@
+- [Ascension channel project](ascension-channel-project.md) — Tamil temple YouTube channel "Ascension – The Sacred Journey"; read C:\Users\Radhika\Mana_Vizhippunarvu\start.md to resume
+- [User setup & preferences](user-radhika-windows-no-gpu.md) — Windows, no GPU, wants Claude to do the work, Kumar storyteller Tamil voice
+- [Ascension video standard](ascension-video-standard.md) — user-approved look/voice/length for new videos (Kumar storyteller, steady zoom, ~60s Shorts)
+- [No misleading content](feedback-no-misleading-content.md) — tags/titles/descriptions only cover what the script covers; no Sorga Vasal-style keyword bait
+- [Subtitle languages](project-subtitle-languages.md) — EVERY video and Short gets .en.srt + .ta.srt (user 2026-10-06); English only, no dub, no hi/kn/te
+- [Subtitle sync](feedback-subtitle-sync.md) — no lag: captions timed from Kumar's word timings (since 2026-10-03)
+- [Murugan series facts](project-murugan-series-facts.md) — punugu anointing (Thiruparankundram) to use in Murugan Shorts; list in SERIES_NOTES.md
+- [Narration audio prefs](feedback-narration-audio.md) — Nathamuni: Pallavi voice, no SFX, light music only, voice QA before video
+- [Upload standard](project-upload-standard.md) — use for EVERY video/Short: 3-zone thumbnail, Tamil hook + English title, 2.4-3k description, 25-27 tags, question pinned comment (UPLOAD_STANDARD.md)
+- [Visual style reference](project-visual-style-reference.md) — hyper-real golden-hour Flow art (Ragasiya Ulagam ref); PHOTOS ONLY since 2026-10-06 (user cannot make Flow clips)
+- [Narration length 22 min](feedback-narration-22min.md) — every long narration ~22 min (~1,650-1,700 words at Pallavi pace); add sourced insights, not filler
+- [Files location](project-files-location.md) — new projects go to D:\Claude Project\<Series>\<slug> (repo output/<slug> = junction); Gita series set up
+- [HyperFrames inserts](project-hyperframes.md) — 13 templates in tools/hf_inserts.py; 9 inserts in Srirangam; Nayanmars Ep1 written; no Remotion; never alongside a long render
+- [Pinnani channel](project-case-study-channel.md) — 2nd channel "Pinnani – பின்னணி": Tamil business case studies, voice Surya (edge-tts ta-MY, +4%), 2 docs + 2 Shorts/week; D:\Claude Project\Pinnani
+- [Shorts = teasers](feedback-shorts-teaser.md) — Shorts/covers never reveal the answer; question + clues + cliffhanger → long video; cover style like thiruparankundram-short
+- [CORE: thumbnail formula](project-thumbnail-formula.md) — every cover = vivid sacred close-up in action + 2-4 word "?!" contradiction hook (ref thiruparankundram-short); never reveal; Shorts CTA = "linked video" only
+- [Ayyappan series](project-ayyappan-series.md) — 18 eps for Sabarimala 2026-27; Ep1 by 1 Nov, Ep2 by 8 Nov; tools/ayyappan_series.py; D:\Claude Project\Ayyappan
+- [Perumal series](project-perumal-series.md) — Ep1 Srirangam kept at 26.6 min (user's choice); tools/perumal_series.py; D:\Claude Project\Perumal
+- [STATUS 2026-10-07](project-status-2026-10-07.md) — what's upload-ready, what waits on the user (Ayyappan/Nayanmar photos+review), next stories, session lessons
+- [Meditation 108](project-meditation-108.md) — Shiva 108 meditation: male Kumar +63%, 3-min hook + moving mala; tools/sm108_*
+- [Explainer channel + agent crew](project-explainer-channel-agents.md) — 3rd channel, Kurzgesagt-style 16-min Tamil explainers, photoreal Flow stills; 10 role agents in ~/.claude/agents
+- [Unsolved Universe channel](project-unsolved-universe-channel.md) — 3rd channel, English cartoon explainers, "What we don't know yet"; Ep1 approved; pipeline/rules for Ep2-3
+- [Flow automation OK](feedback-no-flow-automation.md) — user overrode old refusal 2026-10-21; Flow Connector (flow-auto + flow-generate skill) installed; free 40 img/30 vid per day
+- [Riddle script structure](feedback-script-riddle-structure.md) — Kanchi Varadaraja script: riddle hook early, reveal secret at end (2026-10-16)
+- [Ascension master prompt](project-ascension-master-prompt.md) — 11-phase documentary prompt for EVERY video; 2 Shorts per long video (not 5); all files in output\Ascention (2026-10-16)
+- [Agent models](feedback-agent-models.md) — per-agent Opus/Sonnet split; VFX = Sonnet only unless user says Opus
+- [Render config rule](feedback-render-config.md) — never render docs with config.json; run.py now picks config from the brief (2026-10-16)
+- [Subscriber analysis 16 Oct](project-subscriber-analysis-2026-10-16.md) — what drove 212 subs: numbered listicle long video + ?! Shorts; recent longs flopped
+- [Nathamuni teaser Short](project-nathamuni-teaser-short.md) — built 16 Oct, cover hook 4000 பாடல்கள் இல்லை?!, upload manual
+- [Intro after 2 min](feedback-intro-after-2min.md) — long videos: no bumper at start, channel intro after ~2 min; intense first 2 min
+- [Thanjavur 3D Blender](project-thanjavur-3d-blender.md) — Blender installed, procedural block-by-block temple script, test frame OK; elephant/ramp + final render pending
+- [Safe file patching](feedback-safe-file-patching.md) — never open() a source file with "w" to patch it; backup, validate, write .new then os.replace (w1_shorts.py wiped 2026-10-17, rebuilt from .pyc)
+- [Temple narration craft](project-temple-narration-craft.md) — 28-move story guide + Temple Fact Grid; narration/script agents read it (2026-10-17)
+- [No repeat images](feedback-no-repeat-images.md) — one unique image per cue; render stops on shortfall; strong first image (2026-10-18)
+- [Resume, don't rebuild](feedback-resume-dont-rebuild.md) — after a pause continue from saved parts, never redo finished work (2026-10-18)
+- [Tirupati v2 status](project-tirupati-v2-paused.md) — render DONE 2026-10-18 (50 unique pictures, 19:44); awaiting her review, then thumbnail/metadata/Shorts
+- [YT growth agents](project-yt-growth-agents.md) — 5 yt-* agents + YOUTUBE_PLAYBOOK.md from the Jake Trinda talk; packaging agent on Opus (2026-10-19)
+- [Always give an ETA](feedback-always-give-eta.md) — clock-time ETA + basis for every task/agent/render (2026-10-19)
+- [Warn trade-offs upfront](feedback-warn-tradeoffs-upfront.md) — count pictures vs scenes and state the cost before rendering (2026-10-18)
+- [Chakrapani video](project-chakrapani-video.md) — Kumbakonam long + 2 Shorts; voice approved 19 Oct, waiting on animation + Commons photos before render
+- [Stick Around channel](project-stick-around-channel.md) — 4th channel, English stick-man explainers like Zenn; 'Stick Gets a Job' concept; Flow prompts written 2026-10-20
+- [Temple light clip](project-temple-light-clip.md) — 48 s light-trail clip before the intro in every Ascension temple long video; Tirupati v4 (2026-10-21)
+- [Retry render on low memory](feedback-retry-render-low-memory.md) � if reaped for memory, wait and retry automatically; check Get-Date for ETAs (2026-10-22)
+- [Shorts full packaging](feedback-shorts-full-packaging.md) — every Short ships with a full UPLOAD_PACK.txt (titles, 2.4-3k desc, 25-27 tags, pinned question) (2026-10-22)
+- [Pinnani Money-Trail format](project-pinnani-money-trail-format.md) — Pinnani-only narration style from jewellery transcript; Ep7 Apple 15 min (2026-10-23)
+- [Photo motion: parallax + 3D](project-photo-motion-3d-parallax.md) — parallax live in all configs 2026-10-27; MoGe-2/Blender 3D moves pending install approval
+- [Flow prompt rules](feedback-flow-prompts-rules.md) — start every prompt with "No watermark"; max 25 Flow images; add real idol photos + HF (2026-10-27)
+- [3 Shorts for Pathala video](feedback-shorts-3-per-long.md) — 3 Shorts, full packaging, no Tirupati link, Kumar voice (2026-10-27)
+- [Render cache by path](feedback-render-cache-by-path.md) — swapping a photo in place re-uses old segments; delete that cue's segments, verify a frame (2026-10-28)
+- [Shorts reuse long images](feedback-shorts-reuse-long-images.md) — Unsolved Universe Shorts use the long video Flow images cropped 9:16, no separate Flow prompts (2026-10-28)
+- [edge-tts 403 fix](project-edge-tts-403.md) — tts_venv edge-tts 7.2.8 gets 403; use 7.3.1 via PYTHONPATH (2026-10-28)
+- [Stick Neolithic war ep](project-stick-neolithic-war.md) — narration + 50 Flow prompts done 2026-10-28; images/voice/render next
+- [Stick million-view plan](project-stick-million-view-plan.md) — ancient-humans cluster; kids/fire/elders packaged, 30 pics each, Remotion allowed (2026-10-28)
+- [Parthasarathy 2-part video](project-parthasarathy-two-parts.md) — Triplicane temple Part 1+2 narration/Flow/Shorts written 2026-10-30; voice, packaging, render pending
+- [Pinnani Ep8 Britannia](project-pinnani-ep08-britannia.md) — 15 min; new rules: 50 Flow imgs, more HF, suspense thumb, 4 Shorts, intro first (2026-10-30)
+- [Padmanabhaswamy 2-part](project-padmanabhaswamy-two-parts.md) — vault B mystery, 30 stills + 3 clips/part, 3 Shorts/part; all text done 2026-10-31, images/voice/render pending
+- [Shorts narration shape](feedback-shorts-narration-engaging.md) — hook+quote+ஆனால் turn+teases; ref Parthasarathy shorts, guide in Perumal\SHORTS_NARRATION_STANDARD.md (2026-11-02)
+- [Next 3 topics](project-next-three-topics-2026-11-02.md) — Sarangapani chariot poem, six-month doorways, Kumbakonam 5 Divya Desams; order 2,1,3 (2026-11-02)
+- [Tamil text shaping](feedback-tamil-text-shaping.md) — Pillow has no raqm: broken Tamil in covers; use tools/tk_cover.py; LOOK at images before saying fine (2026-11-04)
+- [Thirukkadaiyur Shorts](project-thirukkadaiyur-shorts.md) — 4 male-voice Shorts + thumbnail + packs built 2026-11-04; ref-video edit style measured (160 hard-cut shots/10 min)
+- [Nov 2026 batch](project-ascension-nov-batch-2026-11-05.md) — Puri cancelled; Palani 2 parts written; Thiruvannamalai 5 parts planned; Omni MALE voice only, ~23x slower than real time
+- [10 Shorts batch 2026-11-06](project-ten-shorts-batch-2026-11-06.md) — 1 Short per temple video; Shorts 1-2 live, 3-5 scripted; tools/a10_data.py; resume steps
+- [Viral Short Thanjavur sand](project-viral-short-thanjavur-sand.md) — 500K attempt 2026-11-09, Blender cutaway + HF, Opus VFX; folder on D:
+- [Viral Short Thiruvannamalai](project-viral-short-thiruvannamalai.md) — 2nd 500K attempt 2026-11-09, 8 lingams Blender map; formula in Thanjavur VIRAL_ANALYSIS.md
+- [Cartoon story Shorts](project-cartoon-story-shorts.md) — full-story 2D cartoon Shorts (Palani 13, Soorasamharam 14); recipe + gotchas (slug needs "-short-", Flow collages) (2026-11-09)
+- [Knowledge Stream reference](project-knowledge-stream-reference.md) — new English mythology channel "Ink of the Gods", 1M goal; Ep1 Chiranjeevis files in D:Claude ProjectMythic (2026-11-15)
+- [4 new viral Shorts 2026-11-15](project-viral-4-new-2026-11-15.md) — Ramappa, Pakshi Theertham, Ellora Kailasa, Konark; plan in viral-4-new folder; awaiting go + voice
+- [Yali + Vimana 2-part series](project-yali-vimana-series.md) — narration drafts written 2026-11-15, awaiting review before voice
+- [Ayyappan daily 41](project-ayyappan-daily41.md) — 41 days x (5-min long + Short), Thanjavur Flow style, ~40 pics/ep; Days 1-3 written + prompts (2026-11-18)
+- [Thanjavur 20-min video](project-thanjavur-big-temple-20min.md) — narration+Shorts+Flow+packs done 2026-11-24, voice queued, covers/render pending
+- [Deepam row 2026](project-deepam-row-2026.md) — Thiruparankundram lamp court row: 10-min long + 3 Shorts, Omni voice queued 25 Nov, mural Flow sheet 66 stills
+- [Bogar 7000 series](project-bogar-7000-series.md) — 70 Tamil videos from Siddha text, Kumar voice; v03 redone 2026-12-03 as real photos+maps+cards+8 Flow clips (scripts in Bogar_v03\work\scripts); QUEUE.md on D:
+- [Hidden Lord series + Ep1 Nakkeerar](project-nakkeerar-video.md) — 7-season Shiva-disguise series; Ep1 text+prompts done on C:; D: full, Flow+voice pending (2026-11-29)
+- [The Wrong Answer channel](project-wrong-answer-channel.md) — 4th channel, Veritasium-style English science; plan + 10 ideas in D:\Claude Project\The Wrong Answer (2026-11-30)
+- [Sabarimala routes](project-sabarimala-routes.md) — 3-routes Short (ElevenLabs, Opus map) + 10-min long; waiting on user's audio (2026-12-02)
+- [Engaging long narration](feedback-engaging-long-narration.md) — rare sourced facts first, numbered secrets, map then real-footage documentary; plan before narrating (2026-12-02)
+- [Sabarimala stories A+B](project-sabarimala-stories.md) — 30 DIFFERENT stories: A = 10 new modern stories/10 min, B = 20 path stories/20 min; both voiced 4 Dec; waiting on Flow (G01-15+GA, F01-23+CB)
+- [18 padi song video](project-padinettu-padi-song.md) — Ayyappan 18-steps song: ElevenLabs + Flow stills + Commons footage, build_video.py renderer (2026-12-04)
+- [Sabarimala paths 7 videos](project-sabarimala-paths-7.md) — doc JsZWSS98; V4/V5 Kumar voice only (not V1) via narrate_md.py 2026-12-05 (no render); Omni V1 queue; anime+mural Flow, Blender maps
+- [Saranam At Dawn song](project-saranam-at-dawn-song.md) — 6:04 Ayyappan song video: real footage + 8 Flow clips + 27 stills; plan in saranam-at-dawn (2026-12-04)
+- [Ayyappan Yatra song](project-ayyappan-yatra-song.md) — next song video (6:14), Flow image prompts only, folder ayyappan-yatra-song (2026-12-05)
+- [Annadhana Prabhuve song](project-annadhana-prabhuve-song.md) — original lyrics + ElevenLabs prompt 2026-12-05 (traditional chant line only); waiting on user's song
+- [Sabarimala price Short: Omni voice](feedback-sabarimala-price-omni-voice.md) — Omni male not Kumar; 8 follow-up 45-min episodes; verify 1976 prices before voice (2026-12-07)
+- [Omni voice QC](feedback-omni-voice-qc.md) — QC only Omni male/female before video; no QC for Kumar (2026-12-08)
+- [Sabari Shorts V2+V4](project-sabari-shorts-v2v4.md) — 4 Shorts rendered 2026-12-11 in shorts_v2v4\UPLOAD; ledger word times are absolute

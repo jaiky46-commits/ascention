@@ -1,0 +1,163 @@
+{
+  "slug": "pinnani-ambassador-tn-teaser",
+  "title": "இந்தியாவின் ராஜா கார்… கடைசி அத்தியாயம் தமிழ்நாட்டில்?! 🤯 | Ambassador #Shorts",
+  "description": "ஐம்பத்தாறு வருஷம் இந்திய ரோடுகளை ஆண்ட ஒரு கார். அதோட கதை ஆரம்பிச்சது கொல்கத்தா பக்கத்துல. ஆனா அந்த கதையோட கடைசி அத்தியாயம் நடந்தது நம்ம தமிழ்நாட்டுல. எப்படி? விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nA car that ruled India's roads for 56 years. Its story began near Kolkata, but its last chapter played out in Tamil Nadu. How? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "ambassador car",
+    "ambassador car history tamil",
+    "hindustan motors",
+    "hindustan ambassador",
+    "king of indian roads",
+    "indian car history",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "அம்பாசிடர்",
+    "அம்பாசிடர் கார்",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A24.jpg",
+    "text": "தமிழ்நாட்டில்?!",
+    "bias_x": 0.35,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "இந்தியாவோட ராஜா கார். அதோட கதையோட கடைசி அத்தியாயம்… நம்ம தமிழ்நாட்டுலயா?",
+      "en": "India's king of cars. And the last chapter of its story… in our own Tamil Nadu?",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A24.jpg",
+        "motion": "still",
+        "scale": 1.1,
+        "bias_x": 0.35
+      },
+      "quote": {
+        "text": "கடைசி அத்தியாயம் தமிழ்நாட்டில்?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "ஒரு காலத்துல, இந்தியாவுல கார்னா, ஒரே ஒரு கார் தான்.",
+      "en": "Once, in India, 'car' meant just one car.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A02.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.4
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "பிரதமர் போனாலும், டாக்ஸி ஓடினாலும், கல்யாண ஊர்வலம் போனாலும், அதே வெள்ளை கார். அம்பாசிடர்.",
+      "en": "Prime ministers, taxis, wedding processions: the same white car. Ambassador.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A03.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "அதோட கதை ஆரம்பிச்சது, தமிழ்நாட்டுல இல்லை. ரொம்ப தூரத்துல, கொல்கத்தா பக்கத்துல, ஹூக்ளி நதிக்கரையில ஒரு பெரிய தொழிற்சாலையில.",
+      "en": "Its story did not begin in Tamil Nadu. It began far away, near Kolkata, in a huge factory on the banks of the Hooghly.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A06.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.35
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "ஐம்பத்தாறு வருஷம், இந்திய ரோடுகளை ஆண்டது.",
+      "en": "For fifty-six years, it ruled India's roads.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A10.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "ஆனா அந்த கதையோட கடைசி பக்கம் எழுதப்பட்டது, அங்க இல்லை. நம்ம தமிழ்நாட்டுல.",
+      "en": "But the last page of that story was not written there. It was written in our Tamil Nadu.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A24.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.35
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "எப்படி? யாரால? அந்த ராஜா கார் கதைக்கும், தமிழ்நாட்டுக்கும், என்ன சம்பந்தம்?",
+      "en": "How? By whom? What does the king of cars have to do with Tamil Nadu?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A22.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A25.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep01-ambassador/flow/A17.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

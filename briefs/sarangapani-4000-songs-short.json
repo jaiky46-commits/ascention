@@ -1,0 +1,140 @@
+{
+  "slug": "sarangapani-4000-songs-short",
+  "title": "11 பாடல்கள் கேட்டு, 4000 பாடல்களை மீட்ட மகான்! 🙏 சாரங்கபாணி கோயில் கதை #Shorts",
+  "description": "நாதமுனிகள் சாரங்கபாணி கோயிலில் கேட்ட 'ஆராவமுதே' – நாலாயிர திவ்யப் பிரபந்தம் மீட்கப்பட்ட கதை.",
+  "source": "Sri Sarangapani Temple, Kumbakonam (Divya Desam) -- history, architecture and festival details as commonly documented (e.g. Wikipedia 'Sarangapani Temple', 'Nathamuni', 'Nalayira Divya Prabandham'; Tamil Nadu HR&CE temple information). Legends (Hema Rishi and Komalavalli, Vishnu's descent in a chariot, the devotee's last rites) and the Guruparampara account of Nathamuni are narrated as legend/tradition; uncertain details hedged. Visiting hours: verify locally.",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாதமுனிகள்",
+    "நாலாயிர திவ்யப் பிரபந்தம்",
+    "ஆராவமுதே",
+    "நம்மாழ்வார்",
+    "சாரங்கபாணி கோயில்",
+    "ஆழ்வார்கள்",
+    "கும்பகோணம்",
+    "Nathamuni",
+    "Divya Prabandham",
+    "Sarangapani Temple",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo (CC BY-SA 4.0 / 3.0, CC BY 2.0, CC0, public domain).",
+    "Chandramohan latha -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_temple.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(18).jpg",
+    "Amirtha Sree M.S -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Vishnu_temple.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Temple_Kumbhakonam_ttkcvrvb122k23iph_(84).jpg",
+    "Ilya Mauter -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Sarangapani_Vishnu_temple_Kumbakonam.JPG",
+    "Sharvarism -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Colourful_Gopuram_of_Sri_Sarangapani_Temple.jpg",
+    "Legend / sky / nature scenes are AI-generated illustrative art, not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/sp_gopuram_night.jpg",
+    "text": "4000 பாடல்கள் மீட்பு!",
+    "kicker": "நாதமுனிகள் கதை",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "n00",
+      "text": "பதினொரு பாடல்களைக் கேட்டு, காணாமல் போன நாலாயிரம் பாடல்களை மீட்ட ஒரு மகான்!",
+      "quote": {
+        "text": "11 பாடல்கள் கேட்டு 4000 பாடல்கள் மீட்பு!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_gopuram_night.jpg"
+      }
+    },
+    {
+      "id": "n01",
+      "text": "கும்பகோணம், சாரங்கபாணி கோயில். ஒரு நாள், நாதமுனிகள், இங்கே சில பக்தர்கள் பாடுவதைக் கேட்டார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_hall_devotees.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "n02",
+      "text": "அவர்கள் பாடியது, ஆராவமுதே என்று தொடங்கும், நம்மாழ்வாரின் பாசுரங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_front_view.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "n03",
+      "text": "கடைசிப் பாசுரத்தில், ஒரு வரி. ஆயிரத்துள் இப்பத்தும். ஆயிரம் பாடல்களில், இந்தப் பத்து!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_relief_a.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "n04",
+      "text": "அப்படியென்றால், மீதிப் பாடல்கள் எங்கே?",
+      "quote": {
+        "text": "அப்படியென்றால், மீதிப் பாடல்கள் எங்கே?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_gopuram_night.jpg"
+      }
+    },
+    {
+      "id": "n05",
+      "text": "அந்தக் கேள்வி, அவரை நம்மாழ்வார் அவதரித்த திருக்குருகூருக்கு அழைத்துச் சென்றது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_starfield_ridge.png",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "n06",
+      "text": "அங்கே, ஆழ்ந்த தியானத்தில், நாலாயிரம் பாசுரங்களும் அவருக்குக் கிடைத்தன என்கிறது மரபு.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "n07",
+      "text": "அவையே இன்று, நாலாயிர திவ்யப் பிரபந்தம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/sp_gopuram_golden.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "n08",
+      "text": "எல்லாம் தொடங்கியது, இந்தக் கோயிலில். முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. சப்ஸ்கிரைப் செய்யுங்கள்.",
+      "quote": {
+        "text": "எல்லாம் தொடங்கியது இந்தக் கோயிலில்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/sp_gopuram_colour_detail.jpg"
+      }
+    }
+  ],
+  "format": "short"
+}

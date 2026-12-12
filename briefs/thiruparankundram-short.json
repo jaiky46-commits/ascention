@@ -1,0 +1,246 @@
+{
+  "slug": "thiruparankundram-short",
+  "title": "முருகனுக்கு அபிஷேகம் இல்லை?! 😮 திருப்பரங்குன்றம் | Arupadai Veedu 1/6 #Shorts",
+  "description": "ஆறுபடை வீடுகளில் முதல் வீடு: திருப்பரங்குன்றம். மலையைக் குடைந்த குகைக் கோயில், வேலுக்கு அபிஷேகம் என்ற கோயில் மரபு, தெய்வானை திருமணம்.\nThe first of Murugan's six abodes: Thiruparankundram. A cave temple cut into the hill, the tradition of bathing the Vel, and the wedding of Murugan and Deivanai.\nArupadai Veedu 1/6 · Every Tuesday: Murugan. Next: Swamimalai.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Thiruparankundram Murugan temple: Pandya-era rock-cut cave (8th-century inscriptions); Vel abhishekam and wedding posture as temple tradition; Deivanai wedding per Kanda Puranam.",
+  "tags": [
+    "திருப்பரங்குன்றம்",
+    "ஆறுபடை வீடு",
+    "முருகன் கோயில்",
+    "தெய்வானை திருமணம்",
+    "குடைவரைக் கோயில்",
+    "Thiruparankundram",
+    "Arupadai Veedu",
+    "Murugan temple",
+    "Madurai temples",
+    "rock cut temple",
+    "Tamil temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/thiruparankundram-short/flow/tp_vel_abhishekam.jpg",
+    "text": "அபிஷேகம் இல்லை?!",
+    "kicker": "படை வீடு 1/6",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "முருகனுக்கு… அபிஷேகம் இல்லை?!",
+      "en": "No abhishekam… for Murugan?!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_vel_abhishekam.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "முருகனுக்கு அபிஷேகம் இல்லை?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "முருகனின் முதல் படை வீடு, திருப்பரங்குன்றம்.",
+      "en": "Murugan's first abode, Thiruparankundram.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_hill.jpg",
+        "motion": "still",
+        "scale": 2.2
+      },
+      "quote": {
+        "text": "படை வீடு 1/6"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "இந்தக் கோயில் கட்டப்படவில்லை. மலையையே குடைந்து செதுக்கப்பட்டது!",
+      "en": "This temple was not built. It was carved out of the hill itself!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_rock_cave.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "ஆயிரத்து இருநூறு ஆண்டுகள் பழமையான, பாண்டியர் குடைவரை.",
+      "en": "A Pandya rock-cut cave, about 1,200 years old.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_sculptors.jpg",
+        "motion": "still",
+        "scale": 1.4,
+        "label": "வரலாறு"
+      },
+      "quote": {
+        "text": "1,200 ஆண்டுகள்"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "கருவறைத் தெய்வங்கள், பாறையோடு ஒன்றானவை.",
+      "en": "The deities in the sanctum are one with the rock.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_rock_cave.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "அப்படியென்றால், அபிஷேகம் யாருக்கு?",
+      "en": "Then who receives the abhishekam?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_vel.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "அபிஷேகம் யாருக்கு?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "முருகனின் வேலுக்கு! என்கிறது கோயில் மரபு.",
+      "en": "Murugan's Vel! says temple tradition.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_vel_abhishekam.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "ஆனால் இங்கே முருகன், போர்க்கோலத்தில் இல்லை.",
+      "en": "But here, Murugan is not dressed for war.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_battle.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "சூரனை வென்ற பிறகு, தெய்வானையை இங்கேதான் மணந்தார்.",
+      "en": "After defeating Soorapadman, he married Deivanai right here.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_wedding.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "புராணம்",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "அதனால் இங்கே, மணக்கோல முருகன்!",
+      "en": "That's why here, Murugan sits as a bridegroom!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_wedding.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "மணக்கோல முருகன்"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "திருமண வேண்டுதலோடு பக்தர்கள் வரும் தலம் இது.",
+      "en": "Devotees come here to pray for marriage.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/thiruparankundram-short/flow/tp_couple_lamps.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s11",
+      "text": "நீங்கள் திருப்பரங்குன்றம் சென்றிருக்கிறீர்களா?",
+      "en": "Have you been to Thiruparankundram?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_gopuram.jpg",
+        "motion": "still",
+        "scale": 1.0
+      },
+      "quote": {
+        "text": "நீங்கள் சென்றதுண்டா?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s12",
+      "text": "அடுத்த செவ்வாய், தந்தைக்கே பாடம் சொன்ன மகன்.",
+      "en": "Next Tuesday: the son who taught his own father.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_peacock.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "அடுத்த செவ்வாய்: சுவாமிமலை"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s13",
+      "text": "ஆனால் முதலில்… ஏன் முருகனுக்கு அபிஷேகம் இல்லை?",
+      "en": "But first… why no abhishekam for Murugan?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_vel_abhishekam.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "அபிஷேகம் இல்லை?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s14",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/thiruparankundram-short/flow/tp_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

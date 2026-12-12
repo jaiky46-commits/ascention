@@ -1,0 +1,191 @@
+{
+  "slug": "pinnani-britannia-rupees",
+  "title": "பார்லே-ஜி தோத்ததா?! கல்லாவுல விழற ரூபாய் யாருக்கு | Britannia vs Parle-G #Shorts",
+  "description": "இந்தியாவுலயே அதிகம் தெரிஞ்ச பிஸ்கட் பார்லே-ஜி. ஆனா வருமானத்தைப் பாருங்க... பார்லே-ஜி தோத்ததா?\nParle-G is the best known biscuit in India, yet in FY25 revenue Britannia is ahead of Parle. How can both be true? A Tamil business short from Pinnani.\n\nஇரண்டாயிரத்து இருபத்தைந்தாம் நிதியாண்டில், பிரிட்டானியா வருமானம் பார்லேவை விட அதிகம். இது நிறுவனங்கள் தாக்கல் செய்த கணக்கு; பத்திரிகைகளில் வெளியானது. ஆனால் இது \"யார் பிஸ்கட் நல்லா இருக்கு\" என்ற போட்டி இல்லை.\n\nமறுபக்கம், பார்லே-ஜி இரண்டாயிரத்துப் பதினொன்றில் உலகத்தில் அதிகம் விற்கும் பிஸ்கட் பிராண்ட் என்று நீல்சன் சொன்னதாகச் சொல்லப்படுது. நாங்க அசல் அறிக்கையைப் பார்க்கல; அதனால் இது \"சொல்லப்படுது\" என்ற அளவில்தான்.\n\nஒரு பக்கம் எல்லாருக்கும் தெரிஞ்ச பேரு. இன்னொரு பக்கம் அதிகமா கல்லாவுல விழற ரூபாய். எங்க கருத்துப்படி, இரண்டு நிறுவனமும் விக்கறது அதே கோதுமையும் சர்க்கரையும்தான். அப்புறம் இரண்டும் எப்படிச் சாத்தியம்? பிரிட்டானியாவுக்கு இருக்கிற அந்த ஒண்ணு, பார்லேவுக்கு இல்லையா?\n\nஇந்தக் கேள்விக்கான முழு கணக்கு, கீழே இணைக்கப்பட்டிருக்கும் முழு வீடியோவில் இருக்கு. அங்கே எண்களுக்கான மூலங்களும், உறுதியில்லாத இடங்கள் எவை என்பதும் தெளிவா சொல்லியிருக்கோம்.\n\nஇந்த Short-ல் என்ன இருக்கு:\n- பார்லே-ஜி எவ்வளவு பிரபலம்\n- FY25 வருமானத்தில் யார் முன்னாடி (நிறுவன அறிக்கை, பத்திரிகை வழி)\n- நீல்சன் கூற்று (சொல்லப்படுது)\n- எல்லாருக்கும் தெரிஞ்ச பேரு vs கல்லாவுல விழற ரூபாய்\n\nவிடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில் (linked video). லிங்கைத் தொட்டு இப்போதே பாருங்க.\n👉 பின்னணி சேனலை சப்ஸ்கிரைப் பண்ணுங்க. பிடிச்சிருந்தா லைக் பண்ணி, உங்க பதிலை கமெண்ட்ல சொல்லுங்க.",
+  "format": "short",
+  "voice": "ta-MY-SuryaNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "-3Hz",
+  "voice_fx": "highpass=f=70,bass=g=3:f=130,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "pinnani",
+    "பின்னணி",
+    "pinnani tamil",
+    "shorts",
+    "tamil shorts",
+    "britannia vs parle g",
+    "parle g vs britannia",
+    "parle g",
+    "parle-g",
+    "britannia",
+    "britannia industries",
+    "parle products",
+    "biscuit company revenue",
+    "fy25 revenue",
+    "biggest biscuit company india",
+    "indian biscuit industry",
+    "biscuit business tamil",
+    "parle g story tamil",
+    "britannia story tamil",
+    "fmcg india",
+    "business case study tamil",
+    "case study tamil",
+    "tamil business shorts",
+    "tamil business stories",
+    "biscuit market india",
+    "பார்லே ஜி",
+    "பிரிட்டானியா"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep08-britannia/flow/T2.jpg",
+    "text": "?!",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "இந்தியாவுலயே அதிகம் தெரிஞ்ச பிஸ்கட் எது? பார்லே-ஜி. சந்தேகமே இல்ல.",
+      "en": "Which is the best-known biscuit in India? Parle-G. No doubt about it.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep08-britannia/flow/T2.jpg",
+        "motion": "still",
+        "scale": 0.85,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "பார்லே-ஜி தோத்ததா?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "ஆனா நிறுவனங்களோட வருமானத்தைப் பாருங்க.",
+      "en": "But look at the companies' revenue.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B26.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "இரண்டாயிரத்து இருபத்தைந்து நிதியாண்டுல, பிரிட்டானியா வருமானம் பார்லேவை விட அதிகம். இது நிறுவனங்கள் தாக்கல் செஞ்ச கணக்கு, பத்திரிகைகள்ல வந்தது.",
+      "en": "In financial year 2025, Britannia's revenue is higher than Parle's. These are the companies' filed accounts, reported in the press.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B14.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "பார்லே உலகத்துலயே அதிகம் விற்கற பிஸ்கட் பிராண்டுன்னு, இரண்டாயிரத்துப் பதினொன்னுல நீல்சன் சொன்னதா சொல்லப்படுது.",
+      "en": "Parle-G is said to have been named the world's best-selling biscuit brand by Nielsen in 2011.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B17.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "ஆனா இதுல ஒரு முரண் இருக்கு. ஒரு பக்கம் எல்லாருக்கும் தெரிஞ்ச பேரு.",
+      "en": "But there is a contradiction here. On one side, the name everyone knows.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B11.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "இன்னொரு பக்கம் அதிகமா கல்லாவுல விழற ரூபாய்.",
+      "en": "On the other side, the rupees that fall most into the till.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B09.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "எங்க கருத்துப்படி, ரெண்டு நிறுவனமும் விக்கறது அதே கோதுமையும் சர்க்கரையும்தான். அப்புறம் ரெண்டும் எப்படிச் சாத்தியம்?",
+      "en": "In our view, both companies sell the same wheat and sugar. So how are both possible?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B12.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "பிரிட்டானியாவுக்கு இருக்கிற அந்த ஒண்ணு, பார்லேவுக்கு இல்லையா?",
+      "en": "Does Parle lack that one thing Britannia has?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B07.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். லிங்கைத் தொட்டு இப்போதே பாருங்க.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep08-britannia/flow/B20.jpg",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s09",
+      "text": "பின்னணி சேனலை சப்ஸ்கிரைப் பண்ணுங்க.",
+      "en": "Subscribe to the Pinnani channel.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep08-britannia/flow/B03.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "slug": "puratasi-short-2-illustrated",
+  "title": "புரட்டாசி சிறப்புக்கு 4 பழங்கால காரணங்கள் 🔱 #Shorts",
+  "description": "புரட்டாசி சிறப்புக்கு 4 பழங்கால காரணங்கள் 🔱 #Shorts",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "User's Puratasi script (2026-10-01). Beliefs and legends (Venkatesa's Puratasi Thiruvonam avatar, Kanni/Budha, Saturday & Shani, Mahalaya Paksha, Thondaiman and the potter Bhima, Kubera's loan) are worded as belief.",
+  "tags": [
+    "புரட்டாசி",
+    "புரட்டாசி சனிக்கிழமை",
+    "பெருமாள்",
+    "வெங்கடேசர்",
+    "திருப்பதி",
+    "கோவிந்தா",
+    "மாவிளக்கு",
+    "தளிகை",
+    "புரட்டாசி விரதம்",
+    "Purattasi",
+    "Puratasi",
+    "Purattasi Saturday",
+    "Perumal",
+    "Venkateswara",
+    "Tirupati"
+  ],
+  "photo_credits": [
+    "All illustrations drawn for this channel (original artwork, no external images)."
+  ],
+  "thumbnail": {
+    "image": "output/Puratasi illustrations/drawn/hills_sunrise_v.png",
+    "text": "4 காரணங்கள்!",
+    "kicker": "புரட்டாசி ஏன் சிறப்பு?",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "புரட்டாசி புனிதமானதற்கு ஒரு காரணம் அல்ல, நான்கு காரணங்கள்.",
+      "quote": {
+        "text": "4 பழங்கால காரணங்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/hills_sunrise_v.png",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s01",
+      "text": "ஒன்று: வெங்கடேச பெருமாள் இம்மாதம் அவதரித்தார். அதனால்தான் திருமலை பிரம்மோற்சவம் இப்போது நடக்கிறது.",
+      "quote": {
+        "text": "1"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/procession_v.png",
+        "motion": "still",
+        "label": "REASON 1",
+        "scale": 4.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s02",
+      "text": "இரண்டு: சூரியன் கன்னி ராசியில் நுழைகிறார். அதன் அதிபதி புதன், புதனின் அதிதேவதை விஷ்ணு.",
+      "quote": {
+        "text": "2"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/kanni_stars_v.png",
+        "motion": "still",
+        "label": "REASON 2",
+        "scale": 4.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s03",
+      "text": "மூன்று: சனிக்கிழமை சனி பகவானுக்கு உரியது. புரட்டாசி சனிக்கிழமைகளில் பெருமாளை வணங்கினால் சனியின் தொல்லை குறையும்.",
+      "quote": {
+        "text": "3"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/shani_lamp_v.png",
+        "motion": "still",
+        "label": "REASON 3",
+        "scale": 4.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s04",
+      "text": "நான்கு: முன்னோர்களை நினைவுகூரும் மகாளய பட்சம் இம்மாதத்தில் வருகிறது.",
+      "quote": {
+        "text": "4"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/crow_offering_v.png",
+        "motion": "still",
+        "label": "REASON 4",
+        "scale": 4.0
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s05",
+      "text": "குயவனும் அரசனும் கதையுடன் முழு வீடியோவைப் பாருங்கள். லிங்க் கீழே. கோவிந்தா கோவிந்தா.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/drawn/gold_vs_clay_v.png",
+        "darken": 0.0
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/hills_sunrise_v.png",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

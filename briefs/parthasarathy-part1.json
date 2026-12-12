@@ -1,0 +1,951 @@
+{
+  "slug": "parthasarathy-part1",
+  "config": "config_doc.json",
+  "title": "மீசை வைத்த பெருமாள்! திருவல்லிக்கேணி பார்த்தசாரதி - பாகம் 1 | Parthasarathy Temple Triplicane Part 1",
+  "description": "",
+  "start_bumper": false,
+  "mid_intro": {
+    "after_cue": "c028",
+    "src": "assets/brand/ascension_temple_intro.mp4"
+  },
+  "music_credit": "Original tanpura-style drone made for this channel.",
+  "source": "Parthasarathy Temple (Triplicane) sthala puranam and temple tradition, as written in NARRATION.md; legend and tradition parts are labelled in the script. Pictures are artist's imagination (Google Flow), not photographs.",
+  "tags": [
+    "Parthasarathy Temple",
+    "Triplicane",
+    "Thiruvallikeni",
+    "Venkatakrishnan",
+    "ascension the sacred journey"
+  ],
+  "image_policy": "24 Flow stills + 2 cleaned Veo clips, one unique picture per slot; all labelled artist's imagination",
+  "thumbnail": {
+    "image": "output/parthasarathy-part1/flow_clean/pt1_01_moustache_face.jpg",
+    "text": "மீசை வைத்த பெருமாள்?!"
+  },
+  "cues": [
+    {
+      "id": "c000",
+      "text": "நூற்று எட்டு திவ்ய தேசங்கள். நூற்று எட்டு பெருமாள் கோயில்கள்.",
+      "en": "One hundred and eight Divya Desams. One hundred and eight Perumal temples.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c000.mp4",
+        "darken": 0.0,
+        "v": "f9c76e6507"
+      }
+    },
+    {
+      "id": "c001",
+      "text": "இவற்றில், ஒரே ஒரு கோயிலில் மட்டும்... பெருமாளுக்கு மீசை இருக்கிறது!",
+      "en": "Among them, in just one temple... the Perumal has a moustache!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c001.mp4",
+        "darken": 0.0,
+        "v": "762f6b4daf"
+      }
+    },
+    {
+      "id": "c002",
+      "text": "ஆமாம். மீசை வைத்த பெருமாள்!",
+      "en": "Yes. A Perumal with a moustache!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c002.mp4",
+        "darken": 0.0,
+        "v": "8ea8452108"
+      }
+    },
+    {
+      "id": "c003",
+      "text": "எங்கே தெரியுமா? சென்னை, திருவல்லிக்கேணியில்.",
+      "en": "Do you know where? In Triplicane, Chennai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c003.mp4",
+        "darken": 0.0,
+        "v": "8d461131bc"
+      }
+    },
+    {
+      "id": "c004",
+      "text": "இன்னொரு விந்தை. உலகைக் காக்கும் இறைவன் கையில், சுதர்சன சக்கரமே இல்லை! ஆயுதம் இல்லாமல் நிற்கிறார்.",
+      "en": "Another wonder. In the hand of the Lord who protects the world, there is no Sudarshana discus! He stands without a weapon.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c004.mp4",
+        "darken": 0.0,
+        "v": "d0aba1bf1b"
+      }
+    },
+    {
+      "id": "c005",
+      "text": "அதைவிட விந்தை... இந்தக் கோயிலின் உற்சவர் முகத்தில், சின்னச் சின்னத் தழும்புகள். அவை யாருடைய அம்புகள் விட்ட அடையாளம் என்று கோயில் மரபு சொல்கிறது?",
+      "en": "A greater wonder... on the face of this temple's festival image, there are small scars. Whose arrows left those marks, according to temple tradition?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c005.mp4",
+        "darken": 0.0,
+        "v": "775b04b1b9"
+      }
+    },
+    {
+      "id": "c006",
+      "text": "இந்த இரண்டு பாகங்களில், மூன்று கேள்விகளுக்கு விடை காண்போம்.",
+      "en": "Across these two parts, we will find the answers to three questions.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c006.mp4",
+        "darken": 0.0,
+        "v": "2f601538ef"
+      }
+    },
+    {
+      "id": "c007",
+      "text": "பெருமாளுக்கு மீசை ஏன்?",
+      "en": "Why does the Perumal have a moustache?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c007.mp4",
+        "darken": 0.0,
+        "v": "b6307b3c95"
+      }
+    },
+    {
+      "id": "c008",
+      "text": "அவர் முகத்தில் தழும்பு எப்படி வந்தது?",
+      "en": "How did the scars come to be on his face?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c008.mp4",
+        "darken": 0.0,
+        "v": "ca069ea0e3"
+      }
+    },
+    {
+      "id": "c009",
+      "text": "ஒரே கோயிலுக்குள் ஐந்து பெருமாள் ஏன்?",
+      "en": "Why are there five Perumals inside one temple?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c009.mp4",
+        "darken": 0.0,
+        "v": "a3bf39c6e6"
+      }
+    },
+    {
+      "id": "c010",
+      "text": "இது தல புராணமும் கோயில் மரபும் சொல்லும் கதை. நம்பிக்கையோடு கேட்போம். முதல் பாகத்தில், மீசையின் ரகசியத்தை உடைப்போம்.",
+      "en": "This is the story told by the sthala puranam and temple tradition. Let us listen with faith. In this first part, we will uncover the secret of the moustache.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c010.mp4",
+        "darken": 0.0,
+        "v": "93629679fb"
+      }
+    },
+    {
+      "id": "c011",
+      "text": "குருக்ஷேத்திரப் போர். இரண்டு பக்கமும் கடல் போன்ற படைகள்.",
+      "en": "Kurukshetra, the war. Armies like oceans on both sides.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c011.mp4",
+        "darken": 0.0,
+        "v": "8ce7474821"
+      }
+    },
+    {
+      "id": "c012",
+      "text": "போர் தொடங்கும் முன், கிருஷ்ணன் ஒரு சபதம் செய்தார். \"நான் இந்தப் போரில் ஆயுதம் ஏந்த மாட்டேன். அர்ஜுனனின் தேரை மட்டும் ஓட்டுவேன்.\"",
+      "en": "Before the war began, Krishna made a vow. \"I will not take up a weapon in this war. I will only drive Arjuna's chariot.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c012.mp4",
+        "darken": 0.0,
+        "v": "021634a593"
+      }
+    },
+    {
+      "id": "c013",
+      "text": "அதனால்தான் அவர் பெயர், பார்த்தசாரதி. பார்த்தன் என்றால் அர்ஜுனன். சாரதி என்றால் தேரோட்டி. அர்ஜுனனின் தேரோட்டி!",
+      "en": "That is why he is called Parthasarathy. Partha means Arjuna. Sarathi means charioteer. Arjuna's charioteer!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c013.mp4",
+        "darken": 0.0,
+        "v": "a755a2f2e7"
+      }
+    },
+    {
+      "id": "c014",
+      "text": "ஆனால் ஏன் இந்தச் சபதம்? மகாபாரதத்தில் ஒரு காட்சி இருக்கிறது. போருக்கு முன்பு, துரியோதனனும் அர்ஜுனனும் ஒரே நேரத்தில் கண்ணனிடம் உதவி கேட்டு வந்தார்கள்.",
+      "en": "But why this vow? There is a scene in the Mahabharata. Before the war, Duryodhana and Arjuna came to Krishna at the same time to ask for his help.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c014.mp4",
+        "darken": 0.0,
+        "v": "9e012e6946"
+      }
+    },
+    {
+      "id": "c015",
+      "text": "கண்ணன் சொன்னார்: \"ஒரு பக்கம், என் பெரும் படை. இன்னொரு பக்கம், ஆயுதம் ஏந்தாத நான் மட்டும். எது வேண்டும்?\"",
+      "en": "Krishna said: \"On one side, my great army. On the other, only me, without a weapon. Which do you want?\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c015.mp4",
+        "darken": 0.0,
+        "v": "c4d28bef39"
+      }
+    },
+    {
+      "id": "c016",
+      "text": "துரியோதனன் படையை எடுத்துக்கொண்டான். அர்ஜுனன் கண்ணனை மட்டும் கேட்டான்!",
+      "en": "Duryodhana took the army. Arjuna asked for Krishna alone!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c016.mp4",
+        "darken": 0.0,
+        "v": "07e95a5bfb"
+      }
+    },
+    {
+      "id": "c017",
+      "text": "ஆயுதமில்லாத ஒருவரைத் தேர்ந்தெடுத்த அந்தத் தேர்வுதான், இந்தக் கோயிலின் ஒவ்வொரு சிலையிலும் நிற்கிறது.",
+      "en": "That choice, choosing the one without a weapon, stands in every image in this temple.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c017.mp4",
+        "darken": 0.0,
+        "v": "b1fec0e6d0"
+      }
+    },
+    {
+      "id": "c018",
+      "text": "ஆனால், எதிரே நின்றவர் சாதாரண வீரர் அல்ல. பீஷ்மர்! பிதாமகர்! யாராலும் வெல்ல முடியாதவர்.",
+      "en": "But the one who stood across was no ordinary warrior. Bhishma! The grandsire! The one nobody could defeat.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c018.mp4",
+        "darken": 0.0,
+        "v": "a9eb71b9de"
+      }
+    },
+    {
+      "id": "c019",
+      "text": "அவர் ஒரு சபதம் எடுத்திருந்தார். \"கண்ணன் சொன்ன வார்த்தையை நான் உடைப்பேன். அவரை ஆயுதம் ஏந்த வைப்பேன்!\"",
+      "en": "He had taken a vow: \"I will make Krishna break his word. I will make him take up a weapon!\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c019.mp4",
+        "darken": 0.0,
+        "v": "e8902761d0"
+      }
+    },
+    {
+      "id": "c020",
+      "text": "எவ்வளவு பெரிய பக்தி பாருங்கள். தன் இறைவனையே சவாலுக்கு அழைத்த பக்தர்!",
+      "en": "See what devotion that was. A devotee who challenged his own Lord!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c020.mp4",
+        "darken": 0.0,
+        "v": "d42a6c8493"
+      }
+    },
+    {
+      "id": "c021",
+      "text": "ஆனால் கண்ணன் தன் சபதத்தைக் காத்துக்கொண்டே, அந்தப் பக்தனையும் எப்படிக் காத்தார்? அடுத்து கேளுங்கள்.",
+      "en": "But how did Krishna keep his vow, and yet protect that devotee too? Listen on.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c021.mp4",
+        "darken": 0.0,
+        "v": "77a08e47fe"
+      }
+    },
+    {
+      "id": "c022",
+      "text": "பீஷ்மரின் அம்புகள் மழை போலப் பாய்ந்தன. அர்ஜுனனின் தேரைச் சூழ்ந்தன.",
+      "en": "Bhishma's arrows poured down like rain. They closed in around Arjuna's chariot.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c022.mp4",
+        "darken": 0.0,
+        "v": "ff492de011"
+      }
+    },
+    {
+      "id": "c023",
+      "text": "அப்போது கிருஷ்ணன் என்ன செய்தார்?",
+      "en": "And what did Krishna do then?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c023.mp4",
+        "darken": 0.0,
+        "v": "ff2b72e860"
+      }
+    },
+    {
+      "id": "c024",
+      "text": "தன் பக்தனுக்கு முன்னால்... தன்னையே நிறுத்தினார்! அம்புகளைத் தானே தாங்கினார்!",
+      "en": "In front of his devotee... he placed himself! He took the arrows upon himself!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c024.mp4",
+        "darken": 0.0,
+        "v": "71a0ac66cd"
+      }
+    },
+    {
+      "id": "c025",
+      "text": "மகாபாரதம் இன்னொன்றும் சொல்கிறது. பீஷ்மரின் அம்புகள் அவ்வளவு கொடுமையாக இருந்த ஒரு நாள், கண்ணன் தேரிலிருந்து குதித்து, ஒரு தேர்ச் சக்கரத்தையே தூக்கிக்கொண்டு ஓடினார். அர்ஜுனன் அவர் காலில் விழுந்து தடுத்தான்.",
+      "en": "The Mahabharata tells one more thing. On a day when Bhishma's arrows were that fierce, Krishna leapt down from the chariot and ran with a chariot wheel in his hands. Arjuna fell at his feet and stopped him.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c025.mp4",
+        "darken": 0.0,
+        "v": "3a441271e5"
+      }
+    },
+    {
+      "id": "c026",
+      "text": "அந்தப் போர்க்களக் காட்சியில் எங்கே ஆயுதம்? எங்கே சபதம்? ஆனால் திருவல்லிக்கேணியின் தேரோட்டி, ஒரு சபதத்தை மட்டும் இறுதிவரை காக்கிறார்: தன் பக்தனுக்கு முன்னால் நிற்பது.",
+      "en": "In that scene on the battlefield, where is the weapon? Where is the vow? Yet the charioteer of Triplicane keeps one vow to the very end: to stand in front of his devotee.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c026.mp4",
+        "darken": 0.0,
+        "v": "4aaabefc19"
+      }
+    },
+    {
+      "id": "c027",
+      "text": "திருவல்லிக்கேணி உற்சவரின் முகத்தில் இருக்கும் சின்னத் தழும்புகளை, பீஷ்மரின் அம்புகள் விட்ட அடையாளம் என்று பக்தர்கள் இன்றும் நம்புகிறார்கள்.",
+      "en": "Devotees believe, even today, that the small scars on the face of the Triplicane festival image are the marks of Bhishma's arrows.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c027.mp4",
+        "darken": 0.0,
+        "v": "2a511bded2"
+      }
+    },
+    {
+      "id": "c028",
+      "text": "ஒரு கணம் யோசித்துப் பாருங்கள். தன் அடியவனுக்காக, காயத்தையே ஏற்ற இறைவன்!",
+      "en": "Think for a moment. A God who took a wound for his servant!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c028.mp4",
+        "darken": 0.0,
+        "v": "83e9c49b40"
+      }
+    },
+    {
+      "id": "c029",
+      "text": "இப்போது மூலவரைப் பாருங்கள். வெங்கடகிருஷ்ணன். ஒன்பது அடி உயரம் என்று சொல்கிறார்கள்.",
+      "en": "Now look at the main deity. Venkatakrishnan. They say he is nine feet tall.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c029.mp4",
+        "darken": 0.0,
+        "v": "71a4d5bcbf"
+      }
+    },
+    {
+      "id": "c030",
+      "text": "ஒரு கையில் பாஞ்சஜன்யம் என்னும் சங்கு. போரின் தொடக்கத்தை அறிவிக்கும் சங்கு.",
+      "en": "In one hand, a conch called Panchajanya. The conch that announces the start of battle.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c030.mp4",
+        "darken": 0.0,
+        "v": "e79d65bf7b"
+      }
+    },
+    {
+      "id": "c031",
+      "text": "சக்கரம் எங்கே? இல்லை! ஏனென்றால் சபதம் செய்தவர், ஆயுதம் ஏந்த மாட்டார்.",
+      "en": "Where is the discus? There is none! Because the one who made the vow will not take up a weapon.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c031.mp4",
+        "darken": 0.0,
+        "v": "27e2a22da7"
+      }
+    },
+    {
+      "id": "c032",
+      "text": "இன்னொரு கை, கீழே தன் திருவடியைச் சுட்டிக் காட்டுகிறது.",
+      "en": "The other hand points down to his sacred feet.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c032.mp4",
+        "darken": 0.0,
+        "v": "1b0fde2fd1"
+      }
+    },
+    {
+      "id": "c033",
+      "text": "குருக்ஷேத்திரத்தில் அர்ஜுனன் வில்லைக் கீழே போட்டான். \"என்னால் முடியாது\" என்று உடைந்து அமர்ந்தான். அந்த நொடியில்தான் கீதை பிறந்தது.",
+      "en": "At Kurukshetra, Arjuna threw down his bow. \"I cannot do this,\" he said, and sat down broken. In that very moment the Gita was born.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c033.mp4",
+        "darken": 0.0,
+        "v": "cd9bbf88fd"
+      }
+    },
+    {
+      "id": "c034",
+      "text": "கடைசியில் கண்ணன் சொன்ன வரி இது: \"எல்லாவற்றையும் விட்டுவிட்டு, என்னை மட்டும் சரணடை. நான் உன்னைக் காப்பேன். பயப்படாதே.\"",
+      "en": "The last line Krishna spoke is this: \"Give up everything, and surrender to me alone. I will protect you. Do not fear.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c034.mp4",
+        "darken": 0.0,
+        "v": "8f4e982baf"
+      }
+    },
+    {
+      "id": "c035",
+      "text": "அந்த வரியைத்தான் கீழ்நோக்கிய அந்தக் கை, சொல் இல்லாமல் சொல்கிறது.",
+      "en": "That downward-pointing hand speaks that line, without a word.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c035.mp4",
+        "darken": 0.0,
+        "v": "5ad5cf5b42"
+      }
+    },
+    {
+      "id": "c036",
+      "text": "\"என் பாதத்தைப் பற்றிக்கொள். உனக்குப் பயமே வேண்டாம்.\" பகவத் கீதையின் கடைசி உபதேசம், சரம ஸ்லோகம், இதுதான் என்று சொல்வார்கள்.",
+      "en": "\"Hold my feet. You have nothing to fear.\" This, they say, is the last teaching of the Bhagavad Gita, the Charama Shloka.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c036.mp4",
+        "darken": 0.0,
+        "v": "5610c44e51"
+      }
+    },
+    {
+      "id": "c037",
+      "text": "அப்படியானால், மீசை?",
+      "en": "Then, what about the moustache?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c037.mp4",
+        "darken": 0.0,
+        "v": "b8009d9c5c"
+      }
+    },
+    {
+      "id": "c038",
+      "text": "அது ஒரு க்ஷத்திரிய வீரனின் கம்பீரம். போர்க்களத்தில் தேர் ஓட்டும் ஒருவனின் துணிவு, அறிவு, மரியாதை. அதனால்தான் அவர் முகத்தில் மீசை! வேறு எந்தத் திவ்ய தேசத்திலும் காணாத ஒரு தோற்றம்.",
+      "en": "It is the dignity of a Kshatriya warrior. The courage, the wisdom and the honour of one who drives a chariot on the battlefield. That is why his face has a moustache! A look you will not see in any other Divya Desam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c038.mp4",
+        "darken": 0.0,
+        "v": "bcbe54df2d"
+      }
+    },
+    {
+      "id": "c039",
+      "text": "மீசை இருக்கிறது, ஆனால் ஆயுதம் இல்லை. போர்க்களத்தில் இருந்தார், ஆனால் போர் செய்யவில்லை. இந்த ஒரே தோற்றம், அந்தப் பெரும் கதையையே சொல்கிறது.",
+      "en": "The moustache is there, but no weapon. He was on the battlefield, but did not fight. This one image tells that whole great story.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c039.mp4",
+        "darken": 0.0,
+        "v": "deba94b295"
+      }
+    },
+    {
+      "id": "c040",
+      "text": "இந்தக் கோயிலில் இன்னொரு சிறப்பும் இருக்கிறது. கிருஷ்ணன் தனியாக இல்லை. அவருடன் ருக்மிணி, அண்ணன் பலராமன், மகன் பிரத்யும்னன், பேரன் அநிருத்தன், படைத்தளபதி சாத்யகி. முழுக் குடும்பமும் ஒரே சந்நிதியில்!",
+      "en": "This temple has one more distinction. Krishna is not alone. With him are Rukmini, his elder brother Balarama, his son Pradyumna, his grandson Aniruddha, and the commander Satyaki. The whole family in one shrine!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c040.mp4",
+        "darken": 0.0,
+        "v": "56fd763fd9"
+      }
+    },
+    {
+      "id": "c041",
+      "text": "இந்தக் கோயில் எப்படி உருவானது? அதன் தல புராணம் இதுதான்.",
+      "en": "How did this temple come to be? Here is its sthala puranam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c041.mp4",
+        "darken": 0.0,
+        "v": "967a602cad"
+      }
+    },
+    {
+      "id": "c042",
+      "text": "அந்தக் காலத்தில், இந்த இடம் ஒரு பெரிய துளசிக் காடு. பிருந்தாரண்யம். நடுவே ஒரு குளம். அதில் நிறைய அல்லி மலர்கள்.",
+      "en": "In those days this place was a great forest of tulasi. Brindaranyam. In the middle, a pond, with many water lilies.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c042.mp4",
+        "darken": 0.0,
+        "v": "e7c43f8398"
+      }
+    },
+    {
+      "id": "c043",
+      "text": "தமிழில் அல்லிக்கேணி. அதுவே பின்னாளில் திருவல்லிக்கேணி ஆனது. அந்தக் குளத்தின் பெயர், கைரவிணி. கைரவம் என்றால் அல்லி மலர்.",
+      "en": "In Tamil, Allikeni. That later became Tiruvallikeni. The pond was named Kairavini. Kairavam means water lily.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c043.mp4",
+        "darken": 0.0,
+        "v": "31f00538a6"
+      }
+    },
+    {
+      "id": "c044",
+      "text": "அப்போது சுமதி என்ற ஒரு சோழ மன்னன். அவனுக்கு ஒரே ஆசை. போர்க்களத்தில் அர்ஜுனனுக்குத் தேர் ஓட்டிய கண்ணனை, அந்தக் கோலத்திலேயே பார்க்க வேண்டும்!",
+      "en": "Then there was a Chola king named Sumati. He had one wish: to see Krishna, who drove Arjuna's chariot, in that very form!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c044.mp4",
+        "darken": 0.0,
+        "v": "4061794b64"
+      }
+    },
+    {
+      "id": "c045",
+      "text": "அவன் திருமலையில் கடும் தவம் செய்தான். ஒருநாள், ஸ்ரீநிவாசப் பெருமாள் அவன் கனவில் வந்தார்.",
+      "en": "He performed severe penance at Tirumala. One day, Srinivasa Perumal appeared in his dream.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c045.mp4",
+        "darken": 0.0,
+        "v": "9b4eb287d8"
+      }
+    },
+    {
+      "id": "c046",
+      "text": "\"சுமதி! சென்னை அல்லிக்கேணிக் காட்டுக்குப் போ. அங்கே, கைரவிணி குளக்கரையில், உன் வேண்டுதல் காத்திருக்கிறது.\"",
+      "en": "\"Sumati! Go to the Allikeni forest in Chennai. There, on the bank of the Kairavini pond, your prayer is waiting for you.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c046.mp4",
+        "darken": 0.0,
+        "v": "1e40ba55ce"
+      }
+    },
+    {
+      "id": "c047",
+      "text": "அங்கே ஏற்கனவே ஒருவர் காத்திருந்தார். அத்ரி முனிவர்! அவரிடம் வியாச முனிவரே ஒரு விக்கிரகத்தைக் கொடுத்திருந்தார். போர்க்களத்தின் அதே கோலம்!",
+      "en": "Someone was already waiting there. The sage Atri! Sage Vyasa himself had given him an idol. The very same form from the battlefield!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c047.mp4",
+        "darken": 0.0,
+        "v": "aaee7c5e78"
+      }
+    },
+    {
+      "id": "c048",
+      "text": "மன்னனும் முனிவரும் ஒரே இடத்தில் சந்தித்தார்கள். அங்கே, அந்தத் தேரோட்டியின் சிலை நிறுவப்பட்டது.",
+      "en": "The king and the sage met at the same place. There, the idol of the charioteer was installed.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c048.mp4",
+        "darken": 0.0,
+        "v": "467e48cbdc"
+      }
+    },
+    {
+      "id": "c049",
+      "text": "திருமலை வேங்கடவனை வேண்டித் தவம் செய்த மன்னனுக்குக் கிடைத்த கண்ணன் என்பதால்தான், இந்தக் கண்ணனுக்கு வேங்கடகிருஷ்ணன் என்ற பெயர் என்று சொல்கிறார்கள்.",
+      "en": "Because this Krishna was granted to a king who prayed to Lord Venkateswara at Tirumala, they say this Krishna is named Venkatakrishnan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c049.mp4",
+        "darken": 0.0,
+        "v": "f00a55164f"
+      }
+    },
+    {
+      "id": "c050",
+      "text": "ஒரு மன்னனின் கனவு. ஒரு முனிவரின் காத்திருப்பு. இரண்டும் ஒரே குளக்கரையில் நிறைவேறியது!",
+      "en": "A king's dream. A sage's waiting. Both fulfilled on the same pond bank!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c050.mp4",
+        "darken": 0.0,
+        "v": "a84cb147e5"
+      }
+    },
+    {
+      "id": "c051",
+      "text": "இது தல புராணம். இனி வரலாற்றைப் பார்ப்போம்.",
+      "en": "This is the sthala puranam. Now, let us look at history.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c051.mp4",
+        "darken": 0.0,
+        "v": "3b0eb74e2d"
+      }
+    },
+    {
+      "id": "c052",
+      "text": "இந்தக் கோயில் எட்டாம் நூற்றாண்டில் பல்லவர்களால் கட்டப்பட்டதாகச் சொல்கிறார்கள். சென்னை என்ற நகரம் பிறப்பதற்கு முன்பே இருந்த கோயில் இது! இன்றும் சென்னையின் மிகப் பழமையான கட்டடங்களில் ஒன்று.",
+      "en": "They say this temple was built by the Pallavas in the eighth century. A temple that stood before the city of Chennai was born! Even today it is among Chennai's oldest buildings.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c052.mp4",
+        "darken": 0.0,
+        "v": "3b76fb1c27"
+      }
+    },
+    {
+      "id": "c053",
+      "text": "பிறகு சோழர்கள் விரிவாக்கினார்கள். அதன் பிறகு, விஜயநகரப் பேரரசு தூண் மண்டபங்களையும் கோபுரங்களையும் எழுப்பியது.",
+      "en": "Then the Cholas expanded it. After that, the Vijayanagara Empire raised the pillared halls and the gopurams.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c053.mp4",
+        "darken": 0.0,
+        "v": "ef5b46bceb"
+      }
+    },
+    {
+      "id": "c054",
+      "text": "அதற்கும் முன்பே, ஆழ்வார்கள் இந்தத் திருத்தலத்தைப் பாடிவிட்டார்கள். பேயாழ்வார். திருமழிசையாழ்வார். திருமங்கையாழ்வார். மூவர்!",
+      "en": "Even before that, the Alvars had sung of this sacred place. Peyalvar. Thirumazhisai Alvar. Thirumangai Alvar. Three of them!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c054.mp4",
+        "darken": 0.0,
+        "v": "29f81d0bb6"
+      }
+    },
+    {
+      "id": "c055",
+      "text": "திருமங்கையாழ்வாரின் பாசுரங்களில், போர்க்களத்தில் தேர் ஓட்டிய கண்ணன், இந்தத் திருவல்லிக்கேணியில் நிற்கும் காட்சி வருகிறது.",
+      "en": "In Thirumangai Alvar's pasurams, we see Krishna, who drove the chariot on the battlefield, standing here in Tiruvallikeni.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c055.mp4",
+        "darken": 0.0,
+        "v": "5499693f32"
+      }
+    },
+    {
+      "id": "c056",
+      "text": "இந்தப் பாசுரங்கள், நாலாயிரத் திவ்ய பிரபந்தத்தில் இடம்பெற்றவை. அதனால்தான் இது நூற்று எட்டு திவ்ய தேசங்களில் ஒன்று.",
+      "en": "These pasurams are included in the Nalayira Divya Prabandham. That is why this is one of the 108 Divya Desams.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c056.mp4",
+        "darken": 0.0,
+        "v": "d8669f345b"
+      }
+    },
+    {
+      "id": "c057",
+      "text": "ஆயிரத்து முந்நூறு ஆண்டுகளுக்கு முன்பே, பாடல்களில் வாழ்ந்தவர் இவர்!",
+      "en": "Thirteen hundred years ago, he was already living in songs!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c057.mp4",
+        "darken": 0.0,
+        "v": "1c56d13a83"
+      }
+    },
+    {
+      "id": "c058",
+      "text": "இங்கே இன்னொரு நம்பிக்கையும் உண்டு. உற்சவருக்குத் திருமஞ்சனம் நடக்கும்போது, அவரது திருமேனி சிறிது நேரம் பொன்னிறமாகத் தோன்றும் என்று அர்ச்சகர்கள் சொல்கிறார்கள். இதை நாம் நம்பிக்கையாகவே கேட்போம்.",
+      "en": "There is one more belief here. During the thirumanjanam for the festival image, the priests say his form appears golden for a short while. Let us hear this as a belief.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c058.mp4",
+        "darken": 0.0,
+        "v": "7540a4e275"
+      }
+    },
+    {
+      "id": "c059",
+      "text": "இந்தக் கோயிலுக்கு அருகிலேயே ஒரு வீடு. அங்கே வாழ்ந்தவர், மகாகவி சுப்பிரமணிய பாரதி.",
+      "en": "A house stood very near this temple. The one who lived there was the great poet Subramania Bharati.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c059.mp4",
+        "darken": 0.0,
+        "v": "9235c8d3a2"
+      }
+    },
+    {
+      "id": "c060",
+      "text": "தினமும் கோயில் யானைக்குப் பழமும் தேங்காயும் கொடுப்பது அவர் வழக்கம். கல்யாணி என்று அந்த யானைக்குப் பெயர்.",
+      "en": "It was his habit to give fruit and coconut to the temple elephant every day. The elephant's name was Kalyani.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c060.mp4",
+        "darken": 0.0,
+        "v": "b855d71941"
+      }
+    },
+    {
+      "id": "c061",
+      "text": "ஆயிரத்துத் தொள்ளாயிரத்து இருபத்தொன்றாம் ஆண்டு. ஒரு நாள் காலை. அந்த யானை மதம் கொண்டிருந்தது. பாரதியைத் தள்ளிவிட்டது.",
+      "en": "The year was nineteen twenty-one. One morning. The elephant was in musth. It pushed Bharati down.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c061.mp4",
+        "darken": 0.0,
+        "v": "917e2cd317"
+      }
+    },
+    {
+      "id": "c062",
+      "text": "அவர் உயிர் பிழைத்தார். ஆனால் உடல்நலம் மீளவே இல்லை. சில மாதங்களில், இளம் வயதிலேயே மறைந்தார்.",
+      "en": "He survived. But his health never recovered. Within a few months, he passed away, at a young age.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c062.mp4",
+        "darken": 0.0,
+        "v": "2b8b2bbd39"
+      }
+    },
+    {
+      "id": "c063",
+      "text": "பாடல்களால் தேசத்தை எழுப்பியவர், இந்தத் தெருக்களில்தான் நடந்தார்.",
+      "en": "The man who woke a nation with his songs had walked these very streets.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c063.mp4",
+        "darken": 0.0,
+        "v": "46a997a8f6"
+      }
+    },
+    {
+      "id": "c064",
+      "text": "அவரது இறுதி ஊர்வலத்தில், விரல்விட்டு எண்ணக்கூடிய சிலரே வந்தார்கள் என்று சொல்வார்கள். இன்று அதே தெருவில், அவர் பெயர் தேசமெங்கும் ஒலிக்கிறது.",
+      "en": "They say only a handful of people came to his funeral procession. Today, on that same street, his name rings across the country.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c064.mp4",
+        "darken": 0.0,
+        "v": "36fe33cc28"
+      }
+    },
+    {
+      "id": "c065",
+      "text": "இன்னொரு பெயர். சுவாமி விவேகானந்தர். சிகாகோ உலகச் சமய மாநாட்டுக்குப் போவதற்கு முன்பு, இந்தக் கோயிலுக்கு வந்து வணங்கினார் என்று கோயில் குறிப்புகள் சொல்கின்றன.",
+      "en": "Another name. Swami Vivekananda. Temple records say he came and worshipped at this temple before going to the Parliament of the World's Religions in Chicago.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c065.mp4",
+        "darken": 0.0,
+        "v": "ddc7457060"
+      }
+    },
+    {
+      "id": "c066",
+      "text": "அமெரிக்காவிலிருந்து அவர் எழுதிய கடிதத்தில், \"திருவல்லிக்கேணி பார்த்தசாரதியை வணங்குங்கள். ஏழைகளை உயர்த்த உறுதி எடுங்கள்\" என்று எழுதியதாகவும் சொல்கிறார்கள். அந்த வரிகள் கோயில் சுவரிலும் பொறிக்கப்பட்டிருக்கின்றன.",
+      "en": "They also say that in a letter he wrote from America he said, \"Worship Parthasarathy of Triplicane. Resolve to uplift the poor.\" Those lines are also said to be inscribed on the temple wall.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c066.mp4",
+        "darken": 0.0,
+        "v": "b875a28884"
+      }
+    },
+    {
+      "id": "c067",
+      "text": "இன்று நீங்கள் திருவல்லிக்கேணிக்குப் போனால், மெரினா கடற்கரையிலிருந்து நடந்தே போய்விடலாம். கோயிலின் முன்னால் கைரவிணி குளம். உள்ளே நுழைந்ததும், உங்களை முதலில் வரவேற்பது, அந்த மீசை வைத்த முகம்.",
+      "en": "If you go to Triplicane today, you can walk there from Marina Beach. In front of the temple, the Kairavini pond. And as you step inside, the first thing to welcome you is that moustached face.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c067.mp4",
+        "darken": 0.0,
+        "v": "d16ecf9970"
+      }
+    },
+    {
+      "id": "c068",
+      "text": "அங்கே நின்று, அந்த உற்சவரின் முகத்தை உற்றுப் பாருங்கள். அந்தத் தழும்புகள் சொல்லும் கதை, இனி உங்களுக்குத் தெரியும்.",
+      "en": "Stand there and look closely at the face of the festival image. The story those scars tell, you now know.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c068.mp4",
+        "darken": 0.0,
+        "v": "5ae9e8ec7a"
+      }
+    },
+    {
+      "id": "c069",
+      "text": "இதுவரை நாம் பார்த்தது, ஒரே ஒரு சந்நிதி. தேரோட்டியின் சந்நிதி.",
+      "en": "What we have seen so far is only one shrine. The charioteer's shrine.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c069.mp4",
+        "darken": 0.0,
+        "v": "669d65b744"
+      }
+    },
+    {
+      "id": "c070",
+      "text": "ஆனால் இந்தக் கோயிலின் ரகசியம் இத்துடன் முடியவில்லை!",
+      "en": "But the secret of this temple does not end here!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c070.mp4",
+        "darken": 0.0,
+        "v": "a46d65215e"
+      }
+    },
+    {
+      "id": "c071",
+      "text": "மேற்குப் பக்கம் போனால், ஒரு சந்நிதியில் வெளியே தொங்கும் வெண்கல மணிகளுக்கு... நாக்கே இல்லை! அடிக்கவே முடியாத மணிகள். ஏன்?",
+      "en": "Go to the west side, and at one shrine, the bronze bells hanging outside have no clapper! Bells that cannot be rung. Why?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c071.mp4",
+        "darken": 0.0,
+        "v": "e317898fd4"
+      }
+    },
+    {
+      "id": "c072",
+      "text": "இன்னொரு சந்நிதியில், கருடன் மேல் அமர்ந்த பெருமாள், அடுத்த நொடியே பறக்கத் தயாராக இருக்கிறார்! யாருக்காக?",
+      "en": "At another shrine, the Perumal seated on Garuda is ready to fly at the very next moment! For whom?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c072.mp4",
+        "darken": 0.0,
+        "v": "19bf985a3e"
+      }
+    },
+    {
+      "id": "c073",
+      "text": "மூன்றாவது சந்நிதியில், ராமன் தனியாக இல்லை. அவருடன் மூன்று சகோதரர்களும்!",
+      "en": "At the third shrine, Rama is not alone. With him, his three brothers!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c073.mp4",
+        "darken": 0.0,
+        "v": "06e1294550"
+      }
+    },
+    {
+      "id": "c074",
+      "text": "அந்த மூன்று ரகசியங்களும், இரண்டாம் பாகத்தில்.",
+      "en": "Those three secrets, in the second part.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c074.mp4",
+        "darken": 0.0,
+        "v": "7699c294db"
+      }
+    },
+    {
+      "id": "c075",
+      "text": "மீசை வைத்த பெருமாளின் கதையைக் கேட்டீர்கள். இனி, அவர் வீட்டின் மற்ற கதவுகளைத் திறப்போம்.",
+      "en": "You have heard the story of the moustached Perumal. Now, let us open the other doors of his house.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c075.mp4",
+        "darken": 0.0,
+        "v": "932069beba"
+      }
+    },
+    {
+      "id": "c076",
+      "text": "இணைக்கப்பட்ட இரண்டாம் பாகத்தில் சந்திப்போம்!",
+      "en": "We will meet in the linked second part!",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "clip",
+        "src": "output/parthasarathy-part1/slots/pieces/c076.mp4",
+        "darken": 0.0,
+        "v": "ea1f4e8a7f"
+      }
+    }
+  ]
+}

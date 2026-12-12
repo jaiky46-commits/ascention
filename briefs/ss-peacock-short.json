@@ -1,0 +1,140 @@
+{
+  "slug": "ss-peacock-short",
+  "title": "மயிலும் சேவலும் உண்மையில் யார்? 😮 கந்த சஷ்டி ரகசியம் | Skanda Sashti #Shorts",
+  "description": "முருகனின் மயிலும், கொடியில் உள்ள சேவலும் உண்மையில் யார்? கந்த புராணத்தின் சூரசம்ஹாரக் கதை.\nWho are Murugan's peacock and rooster? The Soorasamharam story from the Kanda Puranam.\nFull story: the Skanda Sashti video.",
+  "format": "short",
+  "music": "music/ss-peacock-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Kanda Puranam (Kachiyappa Sivachariyar): Surapadman as the mango tree, the peacock and the rooster.",
+  "tags": [
+    "கந்த சஷ்டி",
+    "சூரசம்ஹாரம்",
+    "முருகன்",
+    "திருச்செந்தூர்",
+    "skanda sashti",
+    "kanda sashti",
+    "soorasamharam",
+    "lord murugan",
+    "thiruchendur",
+    "murugan story tamil",
+    "tamil devotional",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/skanda-sashti/flow/ss_f17_peacock_rooster.jpg",
+    "text": "மயிலும் சேவலும் யார்?",
+    "kicker": "கந்த சஷ்டி",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "முருகனின் மயிலும் சேவலும்",
+      "center": "உண்மையில் யார்?",
+      "bottom": "கந்த சஷ்டி ரகசியம்"
+    }
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "முருகனின் மயிலும், கொடியில் உள்ள சேவலும்… உண்மையில் யார் தெரியுமா?",
+      "en": "Murugan's peacock, and the rooster on his banner… do you know who they really are?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f17_peacock_rooster.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "மயிலும் சேவலும் யார்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "கந்த புராணத்தின்படி, அசுரன் சூரபத்மன், ஆறு நாள் போரின் முடிவில், கடலின் நடுவே ஒரு மாமரமாக மாறி நின்றான்.",
+      "en": "According to the Kanda Puranam, at the end of a six-day war the asura Surapadman stood in the sea as a great mango tree.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f14b_battle.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "முருகப்பெருமான் வேலை எறிந்தார். மரம் இரண்டாகப் பிளந்தது.",
+      "en": "Lord Murugan hurled his Vel, and the tree split in two.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f14b_battle.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "ஒரு பாதி மயிலாக மாறியது. மறு பாதி சேவலாக மாறியது!",
+      "en": "One half became a peacock. The other half became a rooster!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f17_peacock_rooster.jpg",
+        "motion": "still",
+        "scale": 1.1
+      },
+      "quote": {
+        "text": "ஒரு பாதி மயில், மறு பாதி சேவல்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "மயிலை வாகனமாக்கினார். சேவலைக் கொடியாக்கினார். அசுரனை அழிக்கவில்லை. அவனுடைய ஆணவத்தை மட்டும் அழித்தார்.",
+      "en": "He made the peacock his mount and the rooster his banner. He did not destroy the asura, only his arrogance.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f15_murugan_peacock.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "அந்தப் போர்தான், ஒவ்வொரு கந்த சஷ்டியிலும், திருச்செந்தூரில் நடக்கும் சூரசம்ஹாரம். முழுக் கதை நம் சேனலில்.",
+      "en": "That battle is the Soorasamharam held at Thiruchendur every Skanda Sashti. The full story is on our channel.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f19_soorasamharam.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f25_temple_sunset.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

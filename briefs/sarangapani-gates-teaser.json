@@ -1,0 +1,144 @@
+{
+  "slug": "sarangapani-gates-teaser",
+  "title": "6 மாதம் திறக்கும், 6 மாதம் பூட்டு?! 😱 கும்பகோணம் கோயில் வாசல் மர்மம் | Kumbakonam Temple #Shorts",
+  "description": "கும்பகோணத்தில் ஒரு திவ்ய தேசம். அங்கே ஒரு வாசல் ஆறு மாதம் திறந்திருக்கும், அடுத்த ஆறு மாதம் பூட்டியிருக்கும். இதைத் தீர்மானிப்பது யார்? ஒரு மாவீரர் அம்புப் படுக்கையில் காத்திருந்தது ஏன்? விடை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nA Divya Desam in Kumbakonam where one gate stays open for six months and locked for the next six. Who decides it? Why did a great warrior wait on a bed of arrows? The answer is in the linked video (tap the link above the title).",
+  "format": "short",
+  "music": "music/sarangapani-gates-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sri Sarangapani temple, Kumbakonam: the two gates each open about six months (told in the long video); Bhishma's wait on the bed of arrows from the Mahabharata.",
+  "tags": [
+    "கும்பகோணம் கோயில்",
+    "திவ்ய தேசம்",
+    "கோயில் ரகசியம்",
+    "கோயில் வாசல்",
+    "சாரங்கபாணி",
+    "kumbakonam temple",
+    "divya desam",
+    "temple mystery",
+    "temple secrets",
+    "sarangapani temple",
+    "tamil temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Completed/sarangapani-gates/flow/locked_gate.jpg",
+    "text": "6 மாதம் பூட்டு?!",
+    "kicker": "கும்பகோணம் கோயில் மர்மம்",
+    "bias_x": 0.35,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு கோயில் வாசல்… ஆறு மாதம் திறந்திருக்கும். அடுத்த ஆறு மாதம்… பூட்டு!",
+      "en": "A temple gate… open for six months. For the next six months… locked!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/locked_gate.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "6 மாதம் பூட்டு?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "அதே கோயிலில், இன்னொரு வாசலும் இருக்கிறது. ஆனால் இரண்டையும், ஒரே நாளில் யாராலும் கடக்க முடியாது.",
+      "en": "The same temple has another gate too. But no one can pass through both on the same day.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/two_gates.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "இந்தக் கோயில், கும்பகோணத்தில் இருக்கிறது. நூற்றியெட்டு திவ்ய தேசங்களில் ஒன்று.",
+      "en": "This temple is in Kumbakonam, one of the hundred and eight Divya Desams.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "இந்த வாசல்களைத் தீர்மானிப்பது ஒரு மனிதர் அல்ல. வானத்தில் நடக்கும் ஒன்று.",
+      "en": "What decides these gates is not a person. It is something that happens in the sky.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/ancient_astronomer.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "இதே ரகசியத்துக்காக, மகாபாரதத்தின் ஒரு மாவீரர், அம்புப் படுக்கையில் பல நாட்கள் காத்திருந்தார். யார் அவர்? எதற்காக?",
+      "en": "For this very secret, a great warrior of the Mahabharata waited for days on a bed of arrows. Who was he? Why?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/bhishma_arrows.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "மகாபாரதம்",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இன்னொரு அதிசயம். இந்தக் கோயிலின் கருவறையே… ஒரு தேர்! ஏன்?",
+      "en": "One more wonder: the sanctum of this temple is itself… a chariot! Why?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/chariot_sanctum.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "இந்த இரண்டு வாசல்களுக்குப் பின்னால் மறைந்திருக்கும் ரகசியத்தைச் சொல்லும் முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video that reveals the secret behind these two gates: We have linked it just below this video. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/locked_gate.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

@@ -1,0 +1,2024 @@
+{
+ "slug": "kapaleeswarar-poompavai",
+ "config": "config_doc.json",
+ "title": "கபாலீஸ்வரர் கோயில் ரகசியம்: சாம்பல் கலயம் | Kapaleeswarar Temple Mylapore: The Pot of Ashes",
+ "description": "",
+ "source": "Tamil Shaiva tradition: Sambandar's Poompavai Pathigam (Tevaram) and Mylapore temple legends; legends are labelled 'tradition' (marabu) in the narration.",
+ "tags": [
+  "Kapaleeswarar",
+  "Mylapore",
+  "Poompavai",
+  "Thirugnanasambandar",
+  "Nayanmars",
+  "Arubathumoovar"
+ ],
+ "photo_credits": [
+  "AI-generated Thanjavur-style paintings (Google Flow)."
+ ],
+ "voice_fx": "anull",
+ "music": "none.wav",
+ "start_bumper": false,
+ "mid_intro": {
+  "after_cue": "k013",
+  "src": "assets/brand/ascension_bumper.mp4"
+ },
+ "thumbnail": {
+  "image": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Clay_pot_cracking_open_c80464cc_2K.png",
+  "text": "கலயத்தில் என்ன?!"
+ },
+ "cues": [
+  {
+   "id": "k001",
+   "text": "மயிலாப்பூர். அதிகாலை. சங்கு முழங்குகிறது. மணிகள் ஒலிக்கின்றன.",
+   "en": "Mylapore. Dawn. The conch sounds. The bells ring.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c001.wav",
+   "sentences": [
+    {
+     "text": "மயிலாப்பூர்.",
+     "offset_s": 0.0,
+     "duration_s": 0.86
+    },
+    {
+     "text": "அதிகாலை.",
+     "offset_s": 1.38,
+     "duration_s": 0.61
+    },
+    {
+     "text": "சங்கு முழங்குகிறது.",
+     "offset_s": 2.53,
+     "duration_s": 1.18
+    },
+    {
+     "text": "மணிகள் ஒலிக்கின்றன.",
+     "offset_s": 4.12,
+     "duration_s": 1.29
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Kapaleeswarar_temple_glowing_at_…_fea0fb1c_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k002",
+   "text": "உயர்ந்த கோபுரத்தின் கீழே, ஆயிரக்கணக்கான மக்கள் வெறுங்காலுடன் ஒரு குளத்தைச் சுற்றி நடக்கிறார்கள். ஆயிரம் ஆண்டுகளுக்கும் மேலாக நடந்துகொண்டிருக்கும் அதே நடை.",
+   "en": "Beneath the tall gopuram, thousands of people walk barefoot around a temple tank. The same walk, repeated for over a thousand years.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c002.wav",
+   "sentences": [
+    {
+     "text": "உயர்ந்த கோபுரத்தின் கீழே, ஆயிரக்கணக்கான மக்கள் வெறுங்காலுடன் ஒரு குளத்தைச் சுற்றி நடக்கிறார்கள்.",
+     "offset_s": 0.21,
+     "duration_s": 6.32
+    },
+    {
+     "text": "ஆயிரம் ஆண்டுகளுக்கும் மேலாக நடந்துகொண்டிருக்கும் அதே நடை.",
+     "offset_s": 7.09,
+     "duration_s": 3.63
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_walking_around_sacred_tank_e70b1026_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k003",
+   "text": "ஆனால் இந்தக் கோயிலுக்குள் ஒரு ரகசியம் இருக்கிறது. ஒரு பெயரின் ரகசியம்… ஒரு மயிலின் ரகசியம்… ஒரு மண்டை ஓட்டின் ரகசியம்… இறந்துபோன ஒரு பெண்ணை, ஒரே ஒரு பாடல் உயிர்ப்பித்த ரகசியம். இந்தக் கதை தொடங்குவது… ஒரு சாம்பல் கலயத்தில்.",
+   "en": "But this temple holds a secret. A secret about a name. A secret about a peacock. A secret about a skull. A secret about a dead girl, brought back by one song. This story begins. In a pot of ashes.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c003.wav",
+   "sentences": [
+    {
+     "text": "ஆனால் இந்தக் கோயிலுக்குள் ஒரு ரகசியம் இருக்கிறது.",
+     "offset_s": 0.27,
+     "duration_s": 2.95
+    },
+    {
+     "text": "ஒரு பெயரின் ரகசியம்…",
+     "offset_s": 3.59,
+     "duration_s": 1.28
+    },
+    {
+     "text": "ஒரு மயிலின் ரகசியம்…",
+     "offset_s": 5.26,
+     "duration_s": 1.25
+    },
+    {
+     "text": "ஒரு மண்டை ஓட்டின் ரகசியம்…",
+     "offset_s": 6.92,
+     "duration_s": 1.63
+    },
+    {
+     "text": "இறந்துபோன ஒரு பெண்ணை, ஒரே ஒரு பாடல் உயிர்ப்பித்த ரகசியம்.",
+     "offset_s": 8.95,
+     "duration_s": 3.79
+    },
+    {
+     "text": "இந்தக் கதை தொடங்குவது…",
+     "offset_s": 13.29,
+     "duration_s": 1.25
+    },
+    {
+     "text": "ஒரு சாம்பல் கலயத்தில்.",
+     "offset_s": 15.18,
+     "duration_s": 1.37
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Clay_pot_glowing_with_light_a593ff0d_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k004",
+   "text": "முதலில், இறைவனின் பெயர். ஏன் கபாலீஸ்வரர்? கபாலம் என்றால் மண்டை ஓடு. பிரம்மனுக்கு ஐந்து தலைகள் இருந்தன. படைப்புத் தொழில் செய்த அவனுக்கு, தானும் சிவனுக்குச் சமம் என்ற ஆணவம் வந்தது.",
+   "en": "First, the name of the Lord. Why Kapaleeswarar? Kapalam means skull. Brahma had five heads. The creator grew proud, believing he was equal to Shiva himself.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c004.wav",
+   "sentences": [
+    {
+     "text": "முதலில், இறைவனின் பெயர்.",
+     "offset_s": 0.295,
+     "duration_s": 1.8
+    },
+    {
+     "text": "ஏன் கபாலீஸ்வரர்?",
+     "offset_s": 2.765,
+     "duration_s": 1.1
+    },
+    {
+     "text": "கபாலம் என்றால் மண்டை ஓடு.",
+     "offset_s": 4.565,
+     "duration_s": 1.94
+    },
+    {
+     "text": "பிரம்மனுக்கு ஐந்து தலைகள் இருந்தன.",
+     "offset_s": 7.095,
+     "duration_s": 2.1
+    },
+    {
+     "text": "படைப்புத் தொழில் செய்த அவனுக்கு, தானும் சிவனுக்குச் சமம் என்ற ஆணவம் வந்தது.",
+     "offset_s": 9.845,
+     "duration_s": 5.1
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Brahma_on_lotus_e6270f2e_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k005",
+   "text": "அப்போது சிவபெருமான், பிரம்மனின் ஐந்தாவது தலையைக் கிள்ளி எறிந்தார்.",
+   "en": "So Shiva plucked off Brahma's fifth head.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c005.wav",
+   "sentences": [
+    {
+     "text": "அப்போது சிவபெருமான், பிரம்மனின் ஐந்தாவது தலையைக் கிள்ளி எறிந்தார்.",
+     "offset_s": 0.28,
+     "duration_s": 4.2
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Shiva_raising_hand_efe977d2_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k006",
+   "text": "ஆனால் அந்த மண்டை ஓடு, அவர் கையை விட்டு நீங்கவில்லை. அதுவே அவர் பிச்சைப் பாத்திரமாயிற்று. உலகங்களின் தலைவன், கையில் அந்தச் சுமையுடன் அலைந்தார்.",
+   "en": "But the skull would not leave his hand. It became his begging bowl. The Lord of the worlds wandered, carrying that burden.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c006.wav",
+   "sentences": [
+    {
+     "text": "ஆனால் அந்த மண்டை ஓடு, அவர் கையை விட்டு நீங்கவில்லை.",
+     "offset_s": 0.27,
+     "duration_s": 3.5
+    },
+    {
+     "text": "அதுவே அவர் பிச்சைப் பாத்திரமாயிற்று.",
+     "offset_s": 4.34,
+     "duration_s": 2.02
+    },
+    {
+     "text": "உலகங்களின் தலைவன், கையில் அந்தச் சுமையுடன் அலைந்தார்.",
+     "offset_s": 6.96,
+     "duration_s": 3.41
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Shiva_walking_seashore_76feaeae_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k007",
+   "text": "அந்தச் சுமை இறங்கிய இடம் இதுவே என்பது மரபு. அங்கே அவர் கபாலீஸ்வரர் ஆனார்.",
+   "en": "Tradition says this is where the burden finally fell. And there he became Kapaleeswarar.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c007.wav",
+   "sentences": [
+    {
+     "text": "அந்தச் சுமை இறங்கிய இடம் இதுவே என்பது மரபு.",
+     "offset_s": 0.245,
+     "duration_s": 2.84
+    },
+    {
+     "text": "அங்கே அவர் கபாலீஸ்வரர் ஆனார்.",
+     "offset_s": 3.615,
+     "duration_s": 2.04
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Shrine_with_Shiva_lingam_seashore_6a5bbb67_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k008",
+   "text": "ஆணவம் எவ்வளவு பெரியதாக இருந்தாலும், இறைவன் முன் தலை வணங்கியே ஆக வேண்டும். இதுவே இந்தக் கோயிலின் முதல் பாடம்.",
+   "en": "No matter how great the pride, one must bow before the Lord. This is the first lesson of this temple.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c008.wav",
+   "sentences": [
+    {
+     "text": "ஆணவம் எவ்வளவு பெரியதாக இருந்தாலும், இறைவன் முன் தலை வணங்கியே ஆக வேண்டும்.",
+     "offset_s": 0.27,
+     "duration_s": 5.12
+    },
+    {
+     "text": "இதுவே இந்தக் கோயிலின் முதல் பாடம்.",
+     "offset_s": 5.8,
+     "duration_s": 2.07
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\King_bowing_before_Shiva_lingam_eeac9a6f_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k009",
+   "text": "அடுத்த கேள்வி. ஏன் மயிலாப்பூர்? ஒருமுறை உமையம்மை, சிவபெருமானின் கோபத்துக்கு ஆளாகி, மயிலாகப் பிறக்கச் சாபம் பெற்றாள். அவள் இந்தக் கடற்கரைக்கு வந்தாள்.",
+   "en": "Next question. Why Mylapore? Once, Parvati displeased Shiva and was cursed to be born as a peahen. She came to this seashore.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c009.wav",
+   "sentences": [
+    {
+     "text": "அடுத்த கேள்வி.",
+     "offset_s": 0.295,
+     "duration_s": 0.74
+    },
+    {
+     "text": "ஏன் மயிலாப்பூர்?",
+     "offset_s": 1.605,
+     "duration_s": 0.9
+    },
+    {
+     "text": "ஒருமுறை உமையம்மை, சிவபெருமானின் கோபத்துக்கு ஆளாகி, மயிலாகப் பிறக்கச் சாபம் பெற்றாள்.",
+     "offset_s": 3.025,
+     "duration_s": 6.06
+    },
+    {
+     "text": "அவள் இந்தக் கடற்கரைக்கு வந்தாள்.",
+     "offset_s": 9.565,
+     "duration_s": 1.74
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Peahen_facing_Shiva_lingam_98b9e751_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k010",
+   "text": "புன்னை மரத்தடியில் இருந்த சிவலிங்கத்தின் முன், மயில் வடிவில் தோகை விரித்து ஆடினாள். கூவினாள். தவம் இருந்தாள்.",
+   "en": "Under a punnai tree, before a Shiva lingam, she spread her feathers and danced. She cried out. She prayed.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c010.wav",
+   "sentences": [
+    {
+     "text": "புன்னை மரத்தடியில் இருந்த சிவலிங்கத்தின் முன், மயில் வடிவில் தோகை விரித்து ஆடினாள்.",
+     "offset_s": 0.305,
+     "duration_s": 4.97
+    },
+    {
+     "text": "கூவினாள்.",
+     "offset_s": 5.725,
+     "duration_s": 0.52
+    },
+    {
+     "text": "தவம் இருந்தாள்.",
+     "offset_s": 6.805,
+     "duration_s": 0.77
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Peahen_dancing_before_Shiva_lingam_0672693c_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k011",
+   "text": "இறைவன் மனமிரங்கி, அவளை மீண்டும் ஏற்றுக்கொண்டார். மயில் வழிபட்ட ஊர், மயிலை. அதுவே மயிலாப்பூர்.",
+   "en": "The Lord relented and took her back. The town where the peacock worshipped became Mayilai. That is Mylapore.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c011.wav",
+   "sentences": [
+    {
+     "text": "இறைவன் மனமிரங்கி, அவளை மீண்டும் ஏற்றுக்கொண்டார்.",
+     "offset_s": 0.31,
+     "duration_s": 3.07
+    },
+    {
+     "text": "மயில் வழிபட்ட ஊர், மயிலை.",
+     "offset_s": 3.88,
+     "duration_s": 2.05
+    },
+    {
+     "text": "அதுவே மயிலாப்பூர்.",
+     "offset_s": 6.45,
+     "duration_s": 1.12
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Shiva_welcoming_Parvati_under_tree_562a000a_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k012",
+   "text": "இன்றும் கருவறையின் அருகே, மயில் வடிவில் அம்மை லிங்கத்தை வணங்கும் சிற்பத்தைக் காணலாம்.",
+   "en": "Even today, near the sanctum, you can see a carving of the mother worshipping the lingam as a peahen.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c012.wav",
+   "sentences": [
+    {
+     "text": "இன்றும் கருவறையின் அருகே, மயில் வடிவில் அம்மை லிங்கத்தை வணங்கும் சிற்பத்தைக் காணலாம்.",
+     "offset_s": 0.255,
+     "duration_s": 5.36
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Peahen_worshipping_Shiva_lingam_da877a5c_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k013",
+   "text": "அப்படியானால், தந்தையின் கோயிலில் முருகனுக்கு ஏன் தனிச் சன்னதி? சூரபதுமனை அழிக்கச் செல்வதற்கு முன், முருகன் இங்கே வந்து சிவபெருமானை வழிபட்டார் என்பது மரபு.",
+   "en": "Then why does the father's temple have a shrine for Murugan? Tradition says that before going to war with the demon Surapadman, Murugan came here and worshipped Shiva.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c013.wav",
+   "sentences": [
+    {
+     "text": "அப்படியானால், தந்தையின் கோயிலில் முருகனுக்கு ஏன் தனிச் சன்னதி?",
+     "offset_s": 0.235,
+     "duration_s": 3.85
+    },
+    {
+     "text": "சூரபதுமனை அழிக்கச் செல்வதற்கு முன், முருகன் இங்கே வந்து சிவபெருமானை வழிபட்டார் என்பது மரபு.",
+     "offset_s": 4.575,
+     "duration_s": 6.11
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Murugan_worshipping_Shiva_l…_a3260a17_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k014",
+   "text": "அன்னை பார்வதியிடம் வேலைப் பெற்றதும் இங்கேதான் என்று சொல்வார்கள். தந்தையின் அருளையும் தாயின் சக்தியையும் ஒருசேரப் பெற்ற இடம் இது.",
+   "en": "They say it was here that he received the Vel from his mother Parvati. The place where he received the grace of his father and the power of his mother.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c014.wav",
+   "sentences": [
+    {
+     "text": "அன்னை பார்வதியிடம் வேலைப் பெற்றதும் இங்கேதான் என்று சொல்வார்கள்.",
+     "offset_s": 0.345,
+     "duration_s": 3.71
+    },
+    {
+     "text": "தந்தையின் அருளையும் தாயின் சக்தியையும் ஒருசேரப் பெற்ற இடம் இது.",
+     "offset_s": 4.815,
+     "duration_s": 4.02
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Parvati_giving_Vel_to_Murugan_11ee6584_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k015",
+   "text": "பல நூற்றாண்டுகள் கழித்து, வாழ்க்கையில் தோற்றுப்போன அருணகிரிநாதரை முருகன் காப்பாற்றினான். அவர் பாடிய திருப்புகழில் சில பாடல்கள் இந்த மயிலை முருகனைப் போற்றுபவை.",
+   "en": "Centuries later, the poet Arunagirinathar, a broken man, was saved by Murugan. Some of the Thiruppugazh hymns he sang praise this Murugan of Mylapore.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c015.wav",
+   "sentences": [
+    {
+     "text": "பல நூற்றாண்டுகள் கழித்து, வாழ்க்கையில் தோற்றுப்போன அருணகிரிநாதரை முருகன் காப்பாற்றினான்.",
+     "offset_s": 0.365,
+     "duration_s": 5.83
+    },
+    {
+     "text": "அவர் பாடிய திருப்புகழில் சில பாடல்கள் இந்த மயிலை முருகனைப் போற்றுபவை.",
+     "offset_s": 6.835,
+     "duration_s": 4.35
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Poet_singing_before_Lord_Murugan_38a0f55c_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k016",
+   "text": "தந்தை… தாய்… மகன்… மூவரும் ஒரே கூரையின் கீழ்.",
+   "en": "Father. Mother. Son. All three under one roof.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c016.wav",
+   "sentences": [
+    {
+     "text": "தந்தை…",
+     "offset_s": 0.34,
+     "duration_s": 0.42
+    },
+    {
+     "text": "தாய்…",
+     "offset_s": 1.31,
+     "duration_s": 0.31
+    },
+    {
+     "text": "மகன்…",
+     "offset_s": 2.1,
+     "duration_s": 0.46
+    },
+    {
+     "text": "மூவரும் ஒரே கூரையின் கீழ்.",
+     "offset_s": 3.23,
+     "duration_s": 1.81
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Thanjavur_painting_of_shrines_fa…_bcfc4783_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k017",
+   "text": "ஆனால் இந்தக் கோயிலின் உயிர்நாடி… ஒரு தந்தையின் துயரக் கதை. ஏழாம் நூற்றாண்டு. மயிலை ஒரு பரபரப்பான துறைமுக நகரம். அங்கே சிவநேசச் செட்டியார் என்ற பெரும் வணிகர் வாழ்ந்தார். செல்வமும் புகழும் மிக்கவர். அதற்கெல்லாம் மேலாக, தீவிர சிவபக்தர்.",
+   "en": "But the heart of this temple is... a story of a father's grief. The seventh century. Mylapore is a busy port town. There lived a great merchant named Sivanesa Chettiar. Rich and respected. And above all, a devoted follower of Shiva.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c017.wav",
+   "sentences": [
+    {
+     "text": "ஆனால் இந்தக் கோயிலின் உயிர்நாடி…",
+     "offset_s": 0.27,
+     "duration_s": 2.07
+    },
+    {
+     "text": "ஒரு தந்தையின் துயரக் கதை.",
+     "offset_s": 2.81,
+     "duration_s": 1.56
+    },
+    {
+     "text": "ஏழாம் நூற்றாண்டு.",
+     "offset_s": 4.9,
+     "duration_s": 1.07
+    },
+    {
+     "text": "மயிலை ஒரு பரபரப்பான துறைமுக நகரம்.",
+     "offset_s": 6.46,
+     "duration_s": 2.33
+    },
+    {
+     "text": "அங்கே சிவநேசச் செட்டியார் என்ற பெரும் வணிகர் வாழ்ந்தார்.",
+     "offset_s": 9.29,
+     "duration_s": 3.51
+    },
+    {
+     "text": "செல்வமும் புகழும் மிக்கவர்.",
+     "offset_s": 13.27,
+     "duration_s": 1.62
+    },
+    {
+     "text": "அதற்கெல்லாம் மேலாக, தீவிர சிவபக்தர்.",
+     "offset_s": 15.36,
+     "duration_s": 2.73
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Merchants_trading_in_ancient_Myl…_6b8277a1_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k018",
+   "text": "அவருக்கு ஒரே மகள். பெயர் பூம்பாவை. பூவைப் போல மென்மையானவள்.",
+   "en": "He had one daughter. Her name was Poompavai. Gentle as a flower.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c018.wav",
+   "sentences": [
+    {
+     "text": "அவருக்கு ஒரே மகள்.",
+     "offset_s": 0.24,
+     "duration_s": 1.2
+    },
+    {
+     "text": "பெயர் பூம்பாவை.",
+     "offset_s": 2.03,
+     "duration_s": 1.03
+    },
+    {
+     "text": "பூவைப் போல மென்மையானவள்.",
+     "offset_s": 3.67,
+     "duration_s": 1.46
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Girl_holding_blossom_basket_d44ab53f_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k019",
+   "text": "அப்போது தமிழ்நாட்டில் ஒரு குழந்தைத் துறவி தோன்றியிருந்தார். உமையம்மையின் கையால் ஞானப்பால் உண்டவர். திருஞானசம்பந்தர். சிறுவயதிலேயே அவர் பாடல்கள் அரசர்களைக் கண்ணீர் விட வைத்தன. கற்களையும் கேட்க வைத்தன.",
+   "en": "At that time, a child saint had appeared in the Tamil land. He had drunk the milk of wisdom from the hand of Parvati herself. Thirugnanasambandar. Even as a child, his songs brought kings to tears. They made even stones listen.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c019.wav",
+   "sentences": [
+    {
+     "text": "அப்போது தமிழ்நாட்டில் ஒரு குழந்தைத் துறவி தோன்றியிருந்தார்.",
+     "offset_s": 0.24,
+     "duration_s": 3.18
+    },
+    {
+     "text": "உமையம்மையின் கையால் ஞானப்பால் உண்டவர்.",
+     "offset_s": 4.07,
+     "duration_s": 2.35
+    },
+    {
+     "text": "திருஞானசம்பந்தர்.",
+     "offset_s": 6.94,
+     "duration_s": 1.02
+    },
+    {
+     "text": "சிறுவயதிலேயே அவர் பாடல்கள் அரசர்களைக் கண்ணீர் விட வைத்தன.",
+     "offset_s": 8.55,
+     "duration_s": 3.63
+    },
+    {
+     "text": "கற்களையும் கேட்க வைத்தன.",
+     "offset_s": 12.89,
+     "duration_s": 1.42
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Child_saint_holding_golden_cymbals_8becf722_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k020",
+   "text": "சிவநேசர் தன் மனதில் ஒரு சபதம் செய்திருந்தார். என் மகளை மணக்கத் தகுந்தவர் ஞானசம்பந்தரே. வேறு எவருமில்லை. ஆண்டுகள் ஓடின. பூம்பாவை வளர்ந்தாள். அமைதியானவள். பக்தியில் ஊறியவள். அவள் மனதிலும் அந்தக் காத்திருப்பு இருந்தது.",
+   "en": "Sivanesar had made a vow in his heart. Only Sambandar is worthy to marry my daughter. No one else. Years passed. Poompavai grew up. Quiet. Steeped in devotion. In her heart too, that waiting remained.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c020.wav",
+   "sentences": [
+    {
+     "text": "சிவநேசர் தன் மனதில் ஒரு சபதம் செய்திருந்தார்.",
+     "offset_s": 0.28,
+     "duration_s": 2.65
+    },
+    {
+     "text": "என் மகளை மணக்கத் தகுந்தவர் ஞானசம்பந்தரே.",
+     "offset_s": 3.56,
+     "duration_s": 2.67
+    },
+    {
+     "text": "வேறு எவருமில்லை.",
+     "offset_s": 6.74,
+     "duration_s": 0.9
+    },
+    {
+     "text": "ஆண்டுகள் ஓடின.",
+     "offset_s": 8.15,
+     "duration_s": 0.94
+    },
+    {
+     "text": "பூம்பாவை வளர்ந்தாள்.",
+     "offset_s": 9.63,
+     "duration_s": 1.16
+    },
+    {
+     "text": "அமைதியானவள்.",
+     "offset_s": 11.27,
+     "duration_s": 0.77
+    },
+    {
+     "text": "பக்தியில் ஊறியவள்.",
+     "offset_s": 12.46,
+     "duration_s": 1.18
+    },
+    {
+     "text": "அவள் மனதிலும் அந்தக் காத்திருப்பு இருந்தது.",
+     "offset_s": 14.08,
+     "duration_s": 2.27
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Merchant_praying_before_lamp_7557cee8_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k021",
+   "text": "ஒருநாள் மாலை, இறைவனுக்குப் பூப்பறிக்க, அவள் மலர்த்தோட்டத்துக்குச் சென்றாள். இலைகளுக்கிடையே ஒளிந்திருந்தது… ஒரு பாம்பு. ஒரே ஒரு தீண்டல்.",
+   "en": "One evening she went into the flower garden to pick blossoms for the Lord. Hidden among the leaves was... a snake. One single bite.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c021.wav",
+   "sentences": [
+    {
+     "text": "ஒருநாள் மாலை, இறைவனுக்குப் பூப்பறிக்க, அவள் மலர்த்தோட்டத்துக்குச் சென்றாள்.",
+     "offset_s": 0.33,
+     "duration_s": 4.71
+    },
+    {
+     "text": "இலைகளுக்கிடையே ஒளிந்திருந்தது…",
+     "offset_s": 5.64,
+     "duration_s": 1.6
+    },
+    {
+     "text": "ஒரு பாம்பு.",
+     "offset_s": 7.77,
+     "duration_s": 0.72
+    },
+    {
+     "text": "ஒரே ஒரு தீண்டல்.",
+     "offset_s": 9.12,
+     "duration_s": 0.94
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Snake_hidden_in_garden_1c4d3981_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k022",
+   "text": "தந்தை ஓடி வருவதற்குள், விஷம் தன் வேலையை முடித்துவிட்டது. பூம்பாவை… இல்லாமல் போனாள். அவர் மௌனத்தை நினைத்துப் பாருங்கள். எல்லோரும் சொன்னார்கள். போகட்டும் விடு. இறுதிச் சடங்குகளைச் செய். ஆற்றில் கரைத்துவிடு.",
+   "en": "Before her father could run to her, the poison had done its work. Poompavai... was gone. Imagine his silence. Everyone said... Let her go. Perform the last rites. Release her to the river.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c022.wav",
+   "sentences": [
+    {
+     "text": "தந்தை ஓடி வருவதற்குள், விஷம் தன் வேலையை முடித்துவிட்டது.",
+     "offset_s": 0.275,
+     "duration_s": 3.57
+    },
+    {
+     "text": "பூம்பாவை…",
+     "offset_s": 4.455,
+     "duration_s": 0.63
+    },
+    {
+     "text": "இல்லாமல் போனாள்.",
+     "offset_s": 5.725,
+     "duration_s": 0.96
+    },
+    {
+     "text": "அவர் மௌனத்தை நினைத்துப் பாருங்கள்.",
+     "offset_s": 7.375,
+     "duration_s": 1.74
+    },
+    {
+     "text": "எல்லோரும் சொன்னார்கள்.",
+     "offset_s": 9.485,
+     "duration_s": 1.05
+    },
+    {
+     "text": "போகட்டும் விடு.",
+     "offset_s": 11.195,
+     "duration_s": 0.77
+    },
+    {
+     "text": "இறுதிச் சடங்குகளைச் செய்.",
+     "offset_s": 12.415,
+     "duration_s": 1.45
+    },
+    {
+     "text": "ஆற்றில் கரைத்துவிடு.",
+     "offset_s": 14.295,
+     "duration_s": 1.16
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Father_kneeling_in_garden_grieving_0020a4de_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k023",
+   "text": "ஆனால் சிவநேசர் மறுத்தார். சபதம் செய்த மனிதன், மரணத்துக்காகக் கூட அதை விட்டுக்கொடுக்க முடியாது. அவர் மகளின் உடலை எரித்தார். எலும்புகளையும் சாம்பலையும் ஒரு மண் கலயத்தில் சேகரித்தார். அதை மூடினார்.",
+   "en": "But Sivanesar refused. A man who has made a vow cannot give it up, not even for death. He cremated his daughter's body. He gathered the bones and ashes into a clay pot. He sealed it.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c023.wav",
+   "sentences": [
+    {
+     "text": "ஆனால் சிவநேசர் மறுத்தார்.",
+     "offset_s": 0.3,
+     "duration_s": 1.9
+    },
+    {
+     "text": "சபதம் செய்த மனிதன், மரணத்துக்காகக் கூட அதை விட்டுக்கொடுக்க முடியாது.",
+     "offset_s": 2.71,
+     "duration_s": 4.42
+    },
+    {
+     "text": "அவர் மகளின் உடலை எரித்தார்.",
+     "offset_s": 7.69,
+     "duration_s": 1.74
+    },
+    {
+     "text": "எலும்புகளையும் சாம்பலையும் ஒரு மண் கலயத்தில் சேகரித்தார்.",
+     "offset_s": 9.9,
+     "duration_s": 3.33
+    },
+    {
+     "text": "அதை மூடினார்.",
+     "offset_s": 13.72,
+     "duration_s": 0.79
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Sivanesar_placing_ashes_into_pot_d3016f6a_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k024",
+   "text": "தன் வீட்டின் ஓர் அறையில் வைத்தார். ஒவ்வொரு நாளும் காத்திருந்தார். எதற்காக? அவருக்கே தெரியாது. ஒரு அதிசயத்துக்காக இருக்கலாம். அல்லது அந்த ஞானக் குழந்தைக்காக. ஆண்டுகள் கடந்தன. அந்தக் கலயம் இருட்டில் அமர்ந்திருந்தது.",
+   "en": "He kept it in a room of his house. Every day, he waited. For what? He did not know. Perhaps for a miracle. Or for that child of wisdom. Years went by. The pot sat in the dark.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c024.wav",
+   "sentences": [
+    {
+     "text": "தன் வீட்டின் ஓர் அறையில் வைத்தார்.",
+     "offset_s": 0.325,
+     "duration_s": 1.84
+    },
+    {
+     "text": "ஒவ்வொரு நாளும் காத்திருந்தார்.",
+     "offset_s": 2.685,
+     "duration_s": 1.72
+    },
+    {
+     "text": "எதற்காக?",
+     "offset_s": 4.785,
+     "duration_s": 0.67
+    },
+    {
+     "text": "அவருக்கே தெரியாது.",
+     "offset_s": 5.945,
+     "duration_s": 1.04
+    },
+    {
+     "text": "ஒரு அதிசயத்துக்காக இருக்கலாம்.",
+     "offset_s": 7.425,
+     "duration_s": 1.79
+    },
+    {
+     "text": "அல்லது அந்த ஞானக் குழந்தைக்காக.",
+     "offset_s": 9.625,
+     "duration_s": 1.88
+    },
+    {
+     "text": "ஆண்டுகள் கடந்தன.",
+     "offset_s": 11.975,
+     "duration_s": 0.98
+    },
+    {
+     "text": "அந்தக் கலயம் இருட்டில் அமர்ந்திருந்தது.",
+     "offset_s": 13.375,
+     "duration_s": 2.14
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Clay_pot_in_dark_room_64df275f_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k025",
+   "text": "பின்னர் ஒருநாள், மயிலை நகரமெங்கும் ஒரு செய்தி காட்டுத்தீ போலப் பரவியது. ஞானசம்பந்தர் வருகிறார்.",
+   "en": "Then one day, news spread through Mylapore like wildfire. Sambandar is coming.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c025.wav",
+   "sentences": [
+    {
+     "text": "பின்னர் ஒருநாள், மயிலை நகரமெங்கும் ஒரு செய்தி காட்டுத்தீ போலப் பரவியது.",
+     "offset_s": 0.28,
+     "duration_s": 4.51
+    },
+    {
+     "text": "ஞானசம்பந்தர் வருகிறார்.",
+     "offset_s": 5.15,
+     "duration_s": 1.47
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Townspeople_rushing_through_Myla…_a9b87eab_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k026",
+   "text": "சிறுவன்தான். பல்லக்கில் வருகிறான். சுற்றிலும் ஆயிரக்கணக்கான சிவனடியார்கள். வீதிகளெங்கும் தேவாரப் பாடல்களின் ஒலி.",
+   "en": "Only a boy. Arriving in a palanquin. Thousands of devotees all around him. The streets rang with the sound of hymns.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c026.wav",
+   "sentences": [
+    {
+     "text": "சிறுவன்தான்.",
+     "offset_s": 0.21,
+     "duration_s": 0.67
+    },
+    {
+     "text": "பல்லக்கில் வருகிறான்.",
+     "offset_s": 1.3,
+     "duration_s": 1.07
+    },
+    {
+     "text": "சுற்றிலும் ஆயிரக்கணக்கான சிவனடியார்கள்.",
+     "offset_s": 2.76,
+     "duration_s": 2.56
+    },
+    {
+     "text": "வீதிகளெங்கும் தேவாரப் பாடல்களின் ஒலி.",
+     "offset_s": 5.71,
+     "duration_s": 2.3
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Child-saint_carried_in_decorated…_629d1bdd_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k027",
+   "text": "சிவநேசர் ஓடினார். அவர் காலில் விழுந்து கதறினார். எல்லாவற்றையும் சொன்னார். சபதத்தை. மகளை. பாம்பை. கலயத்தை. சம்பந்தர் சிறிது நேரம் மௌனமாக இருந்தார். பிறகு மெல்லச் சொன்னார். அதைக் கோயிலுக்குக் கொண்டு வாருங்கள்.",
+   "en": "Sivanesar ran. He fell at the boy's feet and wept. He told him everything. The vow. The daughter. The snake. The pot. Sambandar was silent for a while. Then he said, softly... Bring it to the temple.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c027.wav",
+   "sentences": [
+    {
+     "text": "சிவநேசர் ஓடினார்.",
+     "offset_s": 0.31,
+     "duration_s": 1.14
+    },
+    {
+     "text": "அவர் காலில் விழுந்து கதறினார்.",
+     "offset_s": 1.99,
+     "duration_s": 1.68
+    },
+    {
+     "text": "எல்லாவற்றையும் சொன்னார்.",
+     "offset_s": 4.24,
+     "duration_s": 1.37
+    },
+    {
+     "text": "சபதத்தை.",
+     "offset_s": 6.13,
+     "duration_s": 0.75
+    },
+    {
+     "text": "மகளை.",
+     "offset_s": 7.46,
+     "duration_s": 0.47
+    },
+    {
+     "text": "பாம்பை.",
+     "offset_s": 8.51,
+     "duration_s": 0.5
+    },
+    {
+     "text": "கலயத்தை.",
+     "offset_s": 9.54,
+     "duration_s": 0.65
+    },
+    {
+     "text": "சம்பந்தர் சிறிது நேரம் மௌனமாக இருந்தார்.",
+     "offset_s": 10.73,
+     "duration_s": 2.51
+    },
+    {
+     "text": "பிறகு மெல்லச் சொன்னார்.",
+     "offset_s": 13.7,
+     "duration_s": 1.01
+    },
+    {
+     "text": "அதைக் கோயிலுக்குக் கொண்டு வாருங்கள்.",
+     "offset_s": 15.23,
+     "duration_s": 1.67
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Sivanesar_weeping_before_saint_7e52d07d_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k028",
+   "text": "கபாலீஸ்வரர் கோயில் முற்றத்தில், அந்தச் சாம்பல் கலயத்தைக் கொண்டு வந்தார்கள். ஆயிரக்கணக்கானோர் கூடியிருந்தனர். காற்றில் தூபம்… அச்சம்… எதிர்பார்ப்பு.",
+   "en": "They brought the pot of ashes into the courtyard of the Kapaleeswarar temple. Thousands had gathered. Incense in the air... fear... anticipation.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c028.wav",
+   "sentences": [
+    {
+     "text": "கபாலீஸ்வரர் கோயில் முற்றத்தில், அந்தச் சாம்பல் கலயத்தைக் கொண்டு வந்தார்கள்.",
+     "offset_s": 0.245,
+     "duration_s": 4.2
+    },
+    {
+     "text": "ஆயிரக்கணக்கானோர் கூடியிருந்தனர்.",
+     "offset_s": 5.095,
+     "duration_s": 1.86
+    },
+    {
+     "text": "காற்றில் தூபம்…",
+     "offset_s": 7.575,
+     "duration_s": 1.0
+    },
+    {
+     "text": "அச்சம்…",
+     "offset_s": 9.235,
+     "duration_s": 0.47
+    },
+    {
+     "text": "எதிர்பார்ப்பு.",
+     "offset_s": 10.235,
+     "duration_s": 0.71
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_carrying_clay_pot_in_1d3c7532_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k029",
+   "text": "கலயத்தை இறைவன் சன்னதிக்கு முன் வைத்தார்கள். சம்பந்தர் அதன் முன் நின்றார். இறந்த பெண்ணின் சாம்பலுக்கு முன்… கபாலீஸ்வரருக்கு முன்…",
+   "en": "They placed the pot before the sanctum. Sambandar stood before it. Before the ashes of a dead girl... before Kapaleeswarar...",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c029.wav",
+   "sentences": [
+    {
+     "text": "கலயத்தை இறைவன் சன்னதிக்கு முன் வைத்தார்கள்.",
+     "offset_s": 0.245,
+     "duration_s": 2.71
+    },
+    {
+     "text": "சம்பந்தர் அதன் முன் நின்றார்.",
+     "offset_s": 3.545,
+     "duration_s": 1.57
+    },
+    {
+     "text": "இறந்த பெண்ணின் சாம்பலுக்கு முன்…",
+     "offset_s": 5.575,
+     "duration_s": 1.81
+    },
+    {
+     "text": "கபாலீஸ்வரருக்கு முன்…",
+     "offset_s": 8.205,
+     "duration_s": 1.36
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Saint_blessing_Poompavai_in_pain…_8858e323_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k030",
+   "text": "அவர் பாடத் தொடங்கினார். மட்டிட்ட புன்னையங் கானல் மடமயிலைக் கட்டிட்ட வனத்துள்ளே கபாலீச்சரம் அமர்ந்தான்… மயிலையில், புன்னை மரங்கள் மணக்கும் இடத்தில், கடல் அலைகள் மோதும் இடத்தில், கபாலீச்சரத்தில் அமர்ந்த இறைவனின் பெருமையைக் காணாமல்… பூம்பாவாய்… நீ போவது முறையோ?",
+   "en": "he began to sing. Where the punnai groves are fragrant, in Mylapore, in the temple of Kapalee. In Mylapore, where the punnai trees are fragrant and the sea breaks on the shore, without seeing the glory of the Lord of Kapaleecharam... Poompavai... will you go?",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c030.wav",
+   "sentences": [
+    {
+     "text": "அவர் பாடத் தொடங்கினார்.",
+     "offset_s": 0.265,
+     "duration_s": 1.22
+    },
+    {
+     "text": "மட்டிட்ட புன்னையங் கானல் மடமயிலைக் கட்டிட்ட வனத்துள்ளே கபாலீச்சரம் அமர்ந்தான்…",
+     "offset_s": 1.855,
+     "duration_s": 4.8
+    },
+    {
+     "text": "மயிலையில், புன்னை மரங்கள் மணக்கும் இடத்தில், கடல் அலைகள் மோதும் இடத்தில், கபாலீச்சரத்தில் அமர்ந்த இறைவனின் பெருமையைக் காணாமல்…",
+     "offset_s": 7.255,
+     "duration_s": 8.72
+    },
+    {
+     "text": "பூம்பாவாய்…",
+     "offset_s": 16.895,
+     "duration_s": 0.62
+    },
+    {
+     "text": "நீ போவது முறையோ?",
+     "offset_s": 18.285,
+     "duration_s": 1.03
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Saint_singing_with_gold_relief_de17f3df_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k031",
+   "text": "பின்னர், ஒவ்வொரு பாடலிலும், அவர் திருவிழாக்களின் பெயர்களைச் சொல்லிச் சொல்லி அழைத்தார். ஐப்பசி ஓணத் திருவிழா, தீபங்கள் ஒளிரும் நாள்… அதைக் காணாமல் போவாயோ பூம்பாவாய்?",
+   "en": "Then, in each verse, he called out the names of the festivals. The Aippasi Onam festival, the day the lamps shine... will you go without seeing it, Poompavai?",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c031.wav",
+   "sentences": [
+    {
+     "text": "பின்னர், ஒவ்வொரு பாடலிலும், அவர் திருவிழாக்களின் பெயர்களைச் சொல்லிச் சொல்லி அழைத்தார்.",
+     "offset_s": 0.28,
+     "duration_s": 5.01
+    },
+    {
+     "text": "ஐப்பசி ஓணத் திருவிழா, தீபங்கள் ஒளிரும் நாள்…",
+     "offset_s": 5.85,
+     "duration_s": 3.29
+    },
+    {
+     "text": "அதைக் காணாமல் போவாயோ பூம்பாவாய்?",
+     "offset_s": 9.79,
+     "duration_s": 2.0
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_observing_Aippasi_festi…_0f21593b_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k032",
+   "text": "பங்குனி உத்திரம், இறைவனுக்குத் திருமணம் நடக்கும் நாள்… அதைக் காணாமல் போவாயோ பூம்பாவாய்?",
+   "en": "Panguni Uthiram, the day the Lord is wed... will you go without seeing it, Poompavai?",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c032.wav",
+   "sentences": [
+    {
+     "text": "பங்குனி உத்திரம், இறைவனுக்குத் திருமணம் நடக்கும் நாள்…",
+     "offset_s": 0.425,
+     "duration_s": 3.31
+    },
+    {
+     "text": "அதைக் காணாமல் போவாயோ பூம்பாவாய்?",
+     "offset_s": 4.175,
+     "duration_s": 2.1
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Divine_wedding_painting_style_867c635c_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k033",
+   "text": "ஆருத்ரா தரிசனம், இறைவன் ஆடும் நாள்… அதைக் காணாமல் போவாயோ பூம்பாவாய்? ஒவ்வொரு பாடலும் ஒரு குரல். இருளுக்குள் நீளும் ஒரு கை.",
+   "en": "Arudra Darshan, the day the Lord dances... will you go without seeing it, Poompavai? Each verse was a voice. A hand reaching into the dark.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c033.wav",
+   "sentences": [
+    {
+     "text": "ஆருத்ரா தரிசனம், இறைவன் ஆடும் நாள்…",
+     "offset_s": 0.265,
+     "duration_s": 2.84
+    },
+    {
+     "text": "அதைக் காணாமல் போவாயோ பூம்பாவாய்?",
+     "offset_s": 3.595,
+     "duration_s": 2.08
+    },
+    {
+     "text": "ஒவ்வொரு பாடலும் ஒரு குரல்.",
+     "offset_s": 6.345,
+     "duration_s": 1.57
+    },
+    {
+     "text": "இருளுக்குள் நீளும் ஒரு கை.",
+     "offset_s": 8.545,
+     "duration_s": 1.64
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Lord_Nataraja_performing_cosmic_…_6ab86766_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k034",
+   "text": "அந்தத் திருவிழாக்களில், தமிழ் மண்ணின் மிக அழகான ஒன்று உண்டு. அறுபத்துமூவர் திருவிழா. அவர்கள் யார் தெரியுமா? நாயன்மார்கள். சிவபெருமானை நேசித்த அறுபத்துமூன்று பக்தர்கள். ஒரு குயவர். ஒரு சலவைத் தொழிலாளி. ஒரு வேடன். ஒரு அரசன்.",
+   "en": "Among those festivals there is one of the most beautiful in the Tamil land. The Arubathumoovar festival. Do you know who they were? The Nayanmars. Sixty-three devotees who loved Lord Shiva. A potter. A washerman. A hunter. A king.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c034.wav",
+   "sentences": [
+    {
+     "text": "அந்தத் திருவிழாக்களில், தமிழ் மண்ணின் மிக அழகான ஒன்று உண்டு.",
+     "offset_s": 0.335,
+     "duration_s": 3.5
+    },
+    {
+     "text": "அறுபத்துமூவர் திருவிழா.",
+     "offset_s": 4.345,
+     "duration_s": 1.33
+    },
+    {
+     "text": "அவர்கள் யார் தெரியுமா?",
+     "offset_s": 6.295,
+     "duration_s": 1.16
+    },
+    {
+     "text": "நாயன்மார்கள்.",
+     "offset_s": 8.135,
+     "duration_s": 0.87
+    },
+    {
+     "text": "சிவபெருமானை நேசித்த அறுபத்துமூன்று பக்தர்கள்.",
+     "offset_s": 9.515,
+     "duration_s": 2.97
+    },
+    {
+     "text": "ஒரு குயவர்.",
+     "offset_s": 13.005,
+     "duration_s": 0.68
+    },
+    {
+     "text": "ஒரு சலவைத் தொழிலாளி.",
+     "offset_s": 14.145,
+     "duration_s": 1.21
+    },
+    {
+     "text": "ஒரு வேடன்.",
+     "offset_s": 15.855,
+     "duration_s": 0.6
+    },
+    {
+     "text": "ஒரு அரசன்.",
+     "offset_s": 16.995,
+     "duration_s": 0.78
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_in_festival_procession_968eaa9a_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k035",
+   "text": "இறைவனிடம் தன் அழகையெல்லாம் எடுத்துக்கொள்ளச் சொல்லி வேண்டிய ஒரு பெண். தன் குழந்தையையே இறைவனுக்கு உணவாகத் தந்த ஒரு தந்தை. எல்லாச் சாதிகளிலிருந்தும், எல்லாத் தொழில்களிலிருந்தும் வந்த, நம்ப முடியாத அன்பின் அறுபத்துமூன்று வாழ்க்கைகள். அவர்கள் தெய்வங்கள் அல்ல. மனிதர்கள். ஆனால் இறைவனை முழுமையாக நேசித்ததால், உலகம் அவர்களை என்றும் நினைவில் வைத்திருக்கிறது.",
+   "en": "A woman who asked the Lord to take away all her beauty. A father who gave his own child as food to the Lord. Sixty-three lives of unbelievable love, from every caste and every trade. They were not gods. They were human beings. But because they loved the Lord completely, the world remembers them forever.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c035.wav",
+   "sentences": [
+    {
+     "text": "இறைவனிடம் தன் அழகையெல்லாம் எடுத்துக்கொள்ளச் சொல்லி வேண்டிய ஒரு பெண்.",
+     "offset_s": 0.275,
+     "duration_s": 3.99
+    },
+    {
+     "text": "தன் குழந்தையையே இறைவனுக்கு உணவாகத் தந்த ஒரு தந்தை.",
+     "offset_s": 4.855,
+     "duration_s": 3.54
+    },
+    {
+     "text": "எல்லாச் சாதிகளிலிருந்தும், எல்லாத் தொழில்களிலிருந்தும் வந்த, நம்ப முடியாத அன்பின் அறுபத்துமூன்று வாழ்க்கைகள்.",
+     "offset_s": 8.915,
+     "duration_s": 6.67
+    },
+    {
+     "text": "அவர்கள் தெய்வங்கள் அல்ல.",
+     "offset_s": 16.095,
+     "duration_s": 1.43
+    },
+    {
+     "text": "மனிதர்கள்.",
+     "offset_s": 17.995,
+     "duration_s": 0.6
+    },
+    {
+     "text": "ஆனால் இறைவனை முழுமையாக நேசித்ததால், உலகம் அவர்களை என்றும் நினைவில் வைத்திருக்கிறது.",
+     "offset_s": 19.135,
+     "duration_s": 5.65
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Sixty-three_Nayanmars_in_paintin…_159c9872_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k036",
+   "text": "ஒவ்வொரு ஆண்டும் பங்குனி மாதத்தில், இந்தக் கோயிலில், அந்த அறுபத்துமூவரின் திருவுருவங்கள் வீதிக்கு எழுந்தருளுகின்றன. மாடவீதிகளில் இறைவனுக்குப் பின்னால், பக்தர்கள் வரிசையாகச் செல்கிறார்கள்.",
+   "en": "Every year in the month of Panguni, the images of the sixty-three come out into the streets of this temple. Behind the Lord, along the Mada streets, devotees walk in procession.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c036.wav",
+   "sentences": [
+    {
+     "text": "ஒவ்வொரு ஆண்டும் பங்குனி மாதத்தில், இந்தக் கோயிலில், அந்த அறுபத்துமூவரின் திருவுருவங்கள் வீதிக்கு எழுந்தருளுகின்றன.",
+     "offset_s": 0.245,
+     "duration_s": 7.17
+    },
+    {
+     "text": "மாடவீதிகளில் இறைவனுக்குப் பின்னால், பக்தர்கள் வரிசையாகச் செல்கிறார்கள்.",
+     "offset_s": 7.845,
+     "duration_s": 4.48
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_carrying_bronze_idols_f…_4e8e73fe_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k037",
+   "text": "அந்த ஊர்வலம் எதைச் சொல்கிறது தெரியுமா? உலகங்களை ஆளும் இறைவன் வீதியில் நடக்கிறார். அவருக்குப் பின்னால் அவரை நேசித்தவர்கள் நடக்கிறார்கள். ஏழையும் பணக்காரரும் தோளோடு தோள். இறைவன் கண்களில், ஒரே ஒரு சாதிதான் உண்டு. பக்தி.",
+   "en": "Do you know what that procession says? The Lord who rules the worlds walks in the street. Those who loved him walk behind him. Rich and poor, shoulder to shoulder. In the eyes of the Lord, there is only one caste. Devotion.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c037.wav",
+   "sentences": [
+    {
+     "text": "அந்த ஊர்வலம் எதைச் சொல்கிறது தெரியுமா?",
+     "offset_s": 0.235,
+     "duration_s": 2.27
+    },
+    {
+     "text": "உலகங்களை ஆளும் இறைவன் வீதியில் நடக்கிறார்.",
+     "offset_s": 2.975,
+     "duration_s": 2.93
+    },
+    {
+     "text": "அவருக்குப் பின்னால் அவரை நேசித்தவர்கள் நடக்கிறார்கள்.",
+     "offset_s": 6.385,
+     "duration_s": 2.98
+    },
+    {
+     "text": "ஏழையும் பணக்காரரும் தோளோடு தோள்.",
+     "offset_s": 9.745,
+     "duration_s": 2.48
+    },
+    {
+     "text": "இறைவன் கண்களில், ஒரே ஒரு சாதிதான் உண்டு.",
+     "offset_s": 12.775,
+     "duration_s": 2.66
+    },
+    {
+     "text": "பக்தி.",
+     "offset_s": 15.905,
+     "duration_s": 0.18
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_in_Thanjavur_painting_s…_a25e3ea1_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k038",
+   "text": "சம்பந்தர் இறந்த பெண்ணிடம் நினைவூட்டினார். பூம்பாவாய்… அறுபத்துமூவர் வரும் அந்த ஊர்வலத்தைக் காணாமல் போவாயோ? எட்டுப் பாடல்கள். ஒன்பது. கூட்டம் மூச்சு விடவில்லை.",
+   "en": "Sambandar reminded the dead girl. Poompavai... will you go without seeing the procession of the sixty-three? Eight verses. Nine. The crowd did not breathe.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c038.wav",
+   "sentences": [
+    {
+     "text": "சம்பந்தர் இறந்த பெண்ணிடம் நினைவூட்டினார்.",
+     "offset_s": 0.405,
+     "duration_s": 2.5
+    },
+    {
+     "text": "பூம்பாவாய்…",
+     "offset_s": 3.415,
+     "duration_s": 0.7
+    },
+    {
+     "text": "அறுபத்துமூவர் வரும் அந்த ஊர்வலத்தைக் காணாமல் போவாயோ?",
+     "offset_s": 4.815,
+     "duration_s": 3.43
+    },
+    {
+     "text": "எட்டுப் பாடல்கள்.",
+     "offset_s": 8.875,
+     "duration_s": 0.99
+    },
+    {
+     "text": "ஒன்பது.",
+     "offset_s": 10.385,
+     "duration_s": 0.43
+    },
+    {
+     "text": "கூட்டம் மூச்சு விடவில்லை.",
+     "offset_s": 11.385,
+     "duration_s": 1.44
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_watching_young_saint_e7520dee_2K (1).png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k039",
+   "text": "சம்பந்தரின் குரல் உயர்ந்தது. அது ஒரு சிறுவனின் குரல் அல்ல. உலகத்தின் விளிம்பில் நின்று, இருளை நோக்கி முழங்கும் ஒரு மனிதனின் குரல். பின்னர்… பத்தாவது பாடல். கேட்காமல், அறிவிக்கும் பாடல். இந்தப் பத்துப் பாடல்களையும் பாடுபவர்கள், கேட்பவர்கள், எல்லாத் துன்பங்களிலிருந்தும் விடுபடுவார்கள்.",
+   "en": "Sambandar's voice rose. It was no longer a boy's voice. It was the voice of a man standing at the edge of the world, thundering into the dark. Then... the tenth verse. A verse that does not ask but declares. Those who sing or hear these ten verses will be freed from every sorrow.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c039.wav",
+   "sentences": [
+    {
+     "text": "சம்பந்தரின் குரல் உயர்ந்தது.",
+     "offset_s": 0.26,
+     "duration_s": 1.71
+    },
+    {
+     "text": "அது ஒரு சிறுவனின் குரல் அல்ல.",
+     "offset_s": 2.47,
+     "duration_s": 1.55
+    },
+    {
+     "text": "உலகத்தின் விளிம்பில் நின்று, இருளை நோக்கி முழங்கும் ஒரு மனிதனின் குரல்.",
+     "offset_s": 4.51,
+     "duration_s": 4.4
+    },
+    {
+     "text": "பின்னர்…",
+     "offset_s": 9.5,
+     "duration_s": 0.34
+    },
+    {
+     "text": "பத்தாவது பாடல்.",
+     "offset_s": 10.46,
+     "duration_s": 0.88
+    },
+    {
+     "text": "கேட்காமல், அறிவிக்கும் பாடல்.",
+     "offset_s": 11.88,
+     "duration_s": 1.8
+    },
+    {
+     "text": "இந்தப் பத்துப் பாடல்களையும் பாடுபவர்கள், கேட்பவர்கள், எல்லாத் துன்பங்களிலிருந்தும் விடுபடுவார்கள்.",
+     "offset_s": 14.28,
+     "duration_s": 5.86
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Saint_singing_with_gold_relief_de17f3df_2K (1).png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k040",
+   "text": "அப்போது… அந்தக் கலயம்… வெடித்தது. இடி இடித்தது போன்ற ஓசை. மண் பிளந்தது. சாம்பலிலிருந்து… எலும்புகளிலிருந்து… பல ஆண்டுகளின் புழுதியிலிருந்து…",
+   "en": "Then... the pot... burst. A sound like thunder. The clay split. From the ashes... from the bones... from the dust of years...",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c040.wav",
+   "sentences": [
+    {
+     "text": "அப்போது…",
+     "offset_s": 0.235,
+     "duration_s": 0.53
+    },
+    {
+     "text": "அந்தக் கலயம்…",
+     "offset_s": 1.345,
+     "duration_s": 0.78
+    },
+    {
+     "text": "வெடித்தது.",
+     "offset_s": 2.615,
+     "duration_s": 0.59
+    },
+    {
+     "text": "இடி இடித்தது போன்ற ஓசை.",
+     "offset_s": 3.755,
+     "duration_s": 1.59
+    },
+    {
+     "text": "மண் பிளந்தது.",
+     "offset_s": 5.795,
+     "duration_s": 1.01
+    },
+    {
+     "text": "சாம்பலிலிருந்து…",
+     "offset_s": 7.255,
+     "duration_s": 1.05
+    },
+    {
+     "text": "எலும்புகளிலிருந்து…",
+     "offset_s": 8.665,
+     "duration_s": 1.13
+    },
+    {
+     "text": "பல ஆண்டுகளின் புழுதியிலிருந்து…",
+     "offset_s": 10.205,
+     "duration_s": 1.96
+    }
+   ],
+   "visual": {
+    "kind": "clip",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Girl_rises_from_clay_pot_136ccd33.mp4",
+    "darken": 0.0
+   }
+  },
+  {
+   "id": "k041",
+   "text": "ஒரு ஒளி. ஒரு பெண் எழுந்து நின்றாள். குழந்தையல்ல. பதினாறு வயது இளம்பெண். ஒளி வீசும் முகத்துடன். தூக்கத்திலிருந்து விழித்தவளைப் போல. பூம்பாவை. உயிரோடு.",
+   "en": "a light. A girl rose and stood. Not a child. A young woman of sixteen. Her face radiant. As if waking from sleep. Poompavai. Alive.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c041.wav",
+   "sentences": [
+    {
+     "text": "ஒரு ஒளி.",
+     "offset_s": 0.185,
+     "duration_s": 0.55
+    },
+    {
+     "text": "ஒரு பெண் எழுந்து நின்றாள்.",
+     "offset_s": 1.245,
+     "duration_s": 1.47
+    },
+    {
+     "text": "குழந்தையல்ல.",
+     "offset_s": 3.195,
+     "duration_s": 0.66
+    },
+    {
+     "text": "பதினாறு வயது இளம்பெண்.",
+     "offset_s": 4.325,
+     "duration_s": 1.34
+    },
+    {
+     "text": "ஒளி வீசும் முகத்துடன்.",
+     "offset_s": 6.105,
+     "duration_s": 1.25
+    },
+    {
+     "text": "தூக்கத்திலிருந்து விழித்தவளைப் போல.",
+     "offset_s": 7.845,
+     "duration_s": 1.9
+    },
+    {
+     "text": "பூம்பாவை.",
+     "offset_s": 10.245,
+     "duration_s": 0.58
+    },
+    {
+     "text": "உயிரோடு.",
+     "offset_s": 11.315,
+     "duration_s": 0.54
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Girl_rising_from_pot_b9230179_2K (1).png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k042",
+   "text": "கூட்டம் கதறியது. சிவநேசர், சம்பந்தர் காலடியில் சரிந்து அழுதார். கோயில் மணிகள் தாமாகவே ஒலித்தன என்பார்கள். வானம் அதிரும்படி ஒரே முழக்கம்… அரகர!",
+   "en": "The crowd cried out. Sivanesar collapsed at Sambandar's feet, weeping. They say the temple bells rang by themselves. One roar that shook the sky... Arahara!",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c042.wav",
+   "sentences": [
+    {
+     "text": "கூட்டம் கதறியது.",
+     "offset_s": 0.26,
+     "duration_s": 1.15
+    },
+    {
+     "text": "சிவநேசர், சம்பந்தர் காலடியில் சரிந்து அழுதார்.",
+     "offset_s": 1.89,
+     "duration_s": 3.12
+    },
+    {
+     "text": "கோயில் மணிகள் தாமாகவே ஒலித்தன என்பார்கள்.",
+     "offset_s": 5.49,
+     "duration_s": 2.71
+    },
+    {
+     "text": "வானம் அதிரும்படி ஒரே முழக்கம்…",
+     "offset_s": 8.65,
+     "duration_s": 2.23
+    },
+    {
+     "text": "அரகர!",
+     "offset_s": 11.35,
+     "duration_s": 0.63
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Crowd_celebrating_with_raised_hands_a1e73fb9_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k043",
+   "text": "ஆண்டுக்கணக்காகக் காத்திருந்த தந்தைக்கு, மகள் திரும்பக் கிடைத்தாள்.",
+   "en": "The father who had waited for years had his daughter back.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c043.wav",
+   "sentences": [
+    {
+     "text": "ஆண்டுக்கணக்காகக் காத்திருந்த தந்தைக்கு, மகள் திரும்பக் கிடைத்தாள்.",
+     "offset_s": 0.245,
+     "duration_s": 3.91
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Father_weeping_at_saint_feet_9ca34ff8_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k044",
+   "text": "ஆனால் சிவநேசருக்குத் தன் சபதம் நினைவுக்கு வந்தது. நடுங்கும் கைகளைக் கூப்பி, சொன்னார். சுவாமி, என் மகள் உங்களுக்கே உரியவள். அவளை மணந்துகொள்ளுங்கள்.",
+   "en": "But Sivanesar remembered his vow. With trembling hands joined, he said... Swami, my daughter belongs to you. Please marry her.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c044.wav",
+   "sentences": [
+    {
+     "text": "ஆனால் சிவநேசருக்குத் தன் சபதம் நினைவுக்கு வந்தது.",
+     "offset_s": 0.245,
+     "duration_s": 3.09
+    },
+    {
+     "text": "நடுங்கும் கைகளைக் கூப்பி, சொன்னார்.",
+     "offset_s": 3.775,
+     "duration_s": 2.05
+    },
+    {
+     "text": "சுவாமி, என் மகள் உங்களுக்கே உரியவள்.",
+     "offset_s": 6.345,
+     "duration_s": 2.93
+    },
+    {
+     "text": "அவளை மணந்துகொள்ளுங்கள்.",
+     "offset_s": 9.825,
+     "duration_s": 1.11
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Sivanesar_offering_daughter's_hand_f17e067d_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k045",
+   "text": "சம்பந்தர் தலையசைத்தார். அவள் இறந்தாள். இறைவன் அருளால், என் பாடலால் அவளை மீட்டேன். என் குரலிலிருந்து மீண்டும் பிறந்தவள் அவள். அவளை நான் எப்படி மணப்பேன்? இனி அவள் என் மகள்.",
+   "en": "Sambandar shook his head. She died. By the Lord's grace, I brought her back with my song. She was born again from my voice. How can I marry her? From now on she is my daughter.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c045.wav",
+   "sentences": [
+    {
+     "text": "சம்பந்தர் தலையசைத்தார்.",
+     "offset_s": 0.295,
+     "duration_s": 1.48
+    },
+    {
+     "text": "அவள் இறந்தாள்.",
+     "offset_s": 2.385,
+     "duration_s": 0.99
+    },
+    {
+     "text": "இறைவன் அருளால், என் பாடலால் அவளை மீட்டேன்.",
+     "offset_s": 3.925,
+     "duration_s": 2.98
+    },
+    {
+     "text": "என் குரலிலிருந்து மீண்டும் பிறந்தவள் அவள்.",
+     "offset_s": 7.425,
+     "duration_s": 2.35
+    },
+    {
+     "text": "அவளை நான் எப்படி மணப்பேன்?",
+     "offset_s": 10.335,
+     "duration_s": 2.33
+    },
+    {
+     "text": "இனி அவள் என் மகள்.",
+     "offset_s": 12.885,
+     "duration_s": 0.94
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Saint_Sambandar_singing_with_cym…_ee626ea1_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k046",
+   "text": "பூம்பாவை வணங்கினாள். அழவில்லை. வாதிடவில்லை. தொண்டு வாழ்க்கையைத் தேர்ந்தெடுத்தாள்.",
+   "en": "Poompavai bowed. She did not weep. She did not argue. She chose a life of service.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c046.wav",
+   "sentences": [
+    {
+     "text": "பூம்பாவை வணங்கினாள்.",
+     "offset_s": 0.255,
+     "duration_s": 1.16
+    },
+    {
+     "text": "அழவில்லை.",
+     "offset_s": 1.915,
+     "duration_s": 0.51
+    },
+    {
+     "text": "வாதிடவில்லை.",
+     "offset_s": 2.855,
+     "duration_s": 0.75
+    },
+    {
+     "text": "தொண்டு வாழ்க்கையைத் தேர்ந்தெடுத்தாள்.",
+     "offset_s": 4.125,
+     "duration_s": 1.68
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Poompavai_bowing_in_prayer_9ba22552_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k047",
+   "text": "திருமணம் செய்துகொள்ளாமல், கபாலீஸ்வரர் கோயிலில் பூத்தொண்டு செய்து, தன் இறுதிநாள் வரை இறைவனுக்கே வாழ்ந்தாள். பாம்பு தீண்டி இறந்து, மீண்டும் உயிர்பெற்று, இரண்டாவது வாழ்க்கையை முழுவதுமாக இறைவனுக்கே அர்ப்பணித்த பெண்.",
+   "en": "She never married, and served the Kapaleeswarar temple with flowers until her last day, living only for the Lord. The girl who died of a snakebite, lived again, and gave her second life entirely to the Lord.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c047.wav",
+   "sentences": [
+    {
+     "text": "திருமணம் செய்துகொள்ளாமல், கபாலீஸ்வரர் கோயிலில் பூத்தொண்டு செய்து, தன் இறுதிநாள் வரை இறைவனுக்கே வாழ்ந்தாள்.",
+     "offset_s": 0.24,
+     "duration_s": 3.81
+    },
+    {
+     "text": "பாம்பு தீண்டி இறந்து, மீண்டும் உயிர்பெற்று, இரண்டாவது வாழ்க்கையை முழுவதுமாக இறைவனுக்கே அர்ப்பணித்த பெண்.",
+     "offset_s": 4.35,
+     "duration_s": 5.44
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Poompavai_tending_garlands_in_te…_61c026e4_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k048",
+   "text": "இன்று நீங்கள் கபாலீஸ்வரர் கோயிலுக்குள் நுழைந்தால், கவனமாகப் பாருங்கள். இன்று காணும் கோயில் முதல் கோயில் அல்ல. முதலில் கடற்கரையோரம் இருந்ததாக மரபு சொல்கிறது. பதினாறாம் நூற்றாண்டில், அந்நியர் ஆட்சியின் கலக்கமான ஆண்டுகளில், அது அழிந்துபோனது. மக்கள் கல்லுக்குக் கல், உள்நாட்டில் அதை மீண்டும் எழுப்பினார்கள். ஆயிரக்கணக்கான கதைகளைச் சுமக்கும் கோபுரத்துடன் இன்றைய கோயில் அப்படி உருவானது.",
+   "en": "If you enter the Kapaleeswarar temple today, look carefully. The temple you see today is not the first temple. Tradition says it was first by the seashore. In the sixteenth century, in the troubled years of foreign rule, it was lost. The people rebuilt it inland, stone by stone. And so the temple of today arose, with a tower carrying thousands of stories.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c048.wav",
+   "sentences": [
+    {
+     "text": "இன்று நீங்கள் கபாலீஸ்வரர் கோயிலுக்குள் நுழைந்தால், கவனமாகப் பாருங்கள்.",
+     "offset_s": 0.13,
+     "duration_s": 1.18
+    },
+    {
+     "text": "இன்று காணும் கோயில் முதல் கோயில் அல்ல.",
+     "offset_s": 1.83,
+     "duration_s": 2.33
+    },
+    {
+     "text": "முதலில் கடற்கரையோரம் இருந்ததாக மரபு சொல்கிறது.",
+     "offset_s": 4.67,
+     "duration_s": 2.95
+    },
+    {
+     "text": "பதினாறாம் நூற்றாண்டில், அந்நியர் ஆட்சியின் கலக்கமான ஆண்டுகளில், அது அழிந்துபோனது.",
+     "offset_s": 8.14,
+     "duration_s": 5.16
+    },
+    {
+     "text": "மக்கள் கல்லுக்குக் கல், உள்நாட்டில் அதை மீண்டும் எழுப்பினார்கள்.",
+     "offset_s": 13.83,
+     "duration_s": 3.9
+    },
+    {
+     "text": "ஆயிரக்கணக்கான கதைகளைச் சுமக்கும் கோபுரத்துடன் இன்றைய கோயில் அப்படி உருவானது.",
+     "offset_s": 18.23,
+     "duration_s": 5.86
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_rebuilding_temple_inland_34ecf1e1_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k049",
+   "text": "ஆனால் இறைவன் அதே இறைவன். குளம் அதே குளம். மயில் இன்றும் வழிபடுகிறது. மகன் இன்றும் வேலேந்தி நிற்கிறான். திருவிழா மாதத்தில், அறுபத்துமூவர் இன்றும் வீதியில் நடக்கிறார்கள்.",
+   "en": "But the Lord is the same Lord. The tank is the same tank. The peahen still worships. The son still stands with his spear. In the festival month, the sixty-three still walk the street.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c049.wav",
+   "sentences": [
+    {
+     "text": "ஆனால் இறைவன் அதே இறைவன்.",
+     "offset_s": 0.165,
+     "duration_s": 1.51
+    },
+    {
+     "text": "குளம் அதே குளம்.",
+     "offset_s": 2.195,
+     "duration_s": 1.25
+    },
+    {
+     "text": "மயில் இன்றும் வழிபடுகிறது.",
+     "offset_s": 3.925,
+     "duration_s": 1.87
+    },
+    {
+     "text": "மகன் இன்றும் வேலேந்தி நிற்கிறான்.",
+     "offset_s": 6.265,
+     "duration_s": 2.29
+    },
+    {
+     "text": "திருவிழா மாதத்தில், அறுபத்துமூவர் இன்றும் வீதியில் நடக்கிறார்கள்.",
+     "offset_s": 9.095,
+     "duration_s": 3.9
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Kapaleeswarar_temple_gopuram_at_…_4aaf00b2_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "k050",
+   "text": "இந்தக் கதை ஏன் இன்றும் நம்மை உலுக்குகிறது? ஏனென்றால், பக்தி மரணத்தை விடவும் வலிமையானது என்று இது சொல்கிறது. விட்டுக்கொடுக்க மறுத்த ஒரு தந்தை. ஆயிரம் ஆண்டுகளின் சக்தியோடு பாடிய ஒரு சிறுவன். தனக்குக் கிடைத்த வாழ்க்கையை மீண்டும் இறைவனுக்கே திருப்பித் தந்த ஒரு பெண். ஆணவம் உடைந்தது. மயில் மன்னிக்கப்பட்டாள். மகன் ஆயுதம் பெற்றான். பெண் மீண்டும் எழுந்தாள். இந்தக் கோயிலின் ஒவ்வொரு கல்லும், அருளின் ஒரு கதை.",
+   "en": "Why does this story still shake us? Because it says that devotion is stronger than death. A father who refused to let go. A boy who sang with the power of a thousand years. A girl who gave the life she received back to the Lord. Pride was broken. The peahen was forgiven. The son received his weapon. The girl rose again. Every stone of this temple is a story of grace.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c050.wav",
+   "sentences": [
+    {
+     "text": "இந்தக் கதை ஏன் இன்றும் நம்மை உலுக்குகிறது?",
+     "offset_s": 0.27,
+     "duration_s": 2.66
+    },
+    {
+     "text": "ஏனென்றால், பக்தி மரணத்தை விடவும் வலிமையானது என்று இது சொல்கிறது.",
+     "offset_s": 3.47,
+     "duration_s": 4.89
+    },
+    {
+     "text": "விட்டுக்கொடுக்க மறுத்த ஒரு தந்தை.",
+     "offset_s": 8.9,
+     "duration_s": 1.88
+    },
+    {
+     "text": "ஆயிரம் ஆண்டுகளின் சக்தியோடு பாடிய ஒரு சிறுவன்.",
+     "offset_s": 11.34,
+     "duration_s": 2.95
+    },
+    {
+     "text": "தனக்குக் கிடைத்த வாழ்க்கையை மீண்டும் இறைவனுக்கே திருப்பித் தந்த ஒரு பெண்.",
+     "offset_s": 14.8,
+     "duration_s": 4.17
+    },
+    {
+     "text": "ஆணவம் உடைந்தது.",
+     "offset_s": 19.48,
+     "duration_s": 1.13
+    },
+    {
+     "text": "மயில் மன்னிக்கப்பட்டாள்.",
+     "offset_s": 21.06,
+     "duration_s": 1.57
+    },
+    {
+     "text": "மகன் ஆயுதம் பெற்றான்.",
+     "offset_s": 23.12,
+     "duration_s": 1.61
+    },
+    {
+     "text": "பெண் மீண்டும் எழுந்தாள்.",
+     "offset_s": 25.23,
+     "duration_s": 1.56
+    },
+    {
+     "text": "இந்தக் கோயிலின் ஒவ்வொரு கல்லும், அருளின் ஒரு கதை.",
+     "offset_s": 27.31,
+     "duration_s": 3.18
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Peahen_and_Murugan_near_lingam_98bae3a7_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "k051",
+   "text": "எப்போதாவது, காலை வெளிச்சத்தில், மணி ஒலிக்க, கற்பூர வாசம் காற்றில் மிதக்க, கபாலீஸ்வரர் முன் நின்றால்… அந்தப் பத்துப் பாடல்களை நினைத்துக்கொள்ளுங்கள். வெடித்த அந்தக் கலயத்தை நினைத்துக்கொள்ளுங்கள். பிறகு உங்களையே கேட்டுக்கொள்ளுங்கள்… உங்கள் வாழ்க்கையில், சாம்பலுக்குள் புதைந்து, யாராவது பாடி எழுப்பக் காத்திருப்பது… எது? ஓம் நமசிவாய.",
+   "en": "Someday, in the morning light, with the bells ringing and the scent of camphor in the air, if you stand before Kapaleeswarar... remember those ten verses. Remember that pot that burst. Then ask yourself... in your own life, buried in ashes, waiting for someone to sing it back to life... what is it? Om Namah Shivaya.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\cues\\c051.wav",
+   "sentences": [
+    {
+     "text": "எப்போதாவது, காலை வெளிச்சத்தில், மணி ஒலிக்க, கற்பூர வாசம் காற்றில் மிதக்க, கபாலீஸ்வரர் முன் நின்றால்…",
+     "offset_s": 0.285,
+     "duration_s": 5.83
+    },
+    {
+     "text": "அந்தப் பத்துப் பாடல்களை நினைத்துக்கொள்ளுங்கள்.",
+     "offset_s": 6.505,
+     "duration_s": 4.36
+    },
+    {
+     "text": "வெடித்த அந்தக் கலயத்தை நினைத்துக்கொள்ளுங்கள்.",
+     "offset_s": 11.325,
+     "duration_s": 2.31
+    },
+    {
+     "text": "பிறகு உங்களையே கேட்டுக்கொள்ளுங்கள்…",
+     "offset_s": 14.155,
+     "duration_s": 1.98
+    },
+    {
+     "text": "உங்கள் வாழ்க்கையில், சாம்பலுக்குள் புதைந்து, யாராவது பாடி எழுப்பக் காத்திருப்பது…",
+     "offset_s": 16.675,
+     "duration_s": 5.34
+    },
+    {
+     "text": "எது?",
+     "offset_s": 22.645,
+     "duration_s": 0.26
+    },
+    {
+     "text": "ஓம் நமசிவாய.",
+     "offset_s": 23.525,
+     "duration_s": 1.68
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotee_releasing_golden_light_03da583f_2K (1).png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  }
+ ]
+}

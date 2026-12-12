@@ -1,0 +1,33 @@
+{
+  "slug": "vbt-ch03-short",
+  "title": "எண்ணங்களுக்கு இடையே நில் | விக்யான பைரவ தந்திரம் Shorts",
+  "description": "இரண்டு எண்ணங்களுக்கு இடையே இருக்கும் இடைவெளியை கவனிக்கும் வழிமுறை -- 60 வினாடிகளில். முழு வீடியோ: பாகம் 3.",
+  "source": "Osho's 'Vigyan Bhairav Tantra / The Book of the Secrets' discourse -- condensed from this channel's own vbt-ch03 narration (itself a paraphrase/adaptation, not a translation).",
+  "format": "short",
+  "tags": ["ஓஷோ", "விக்யான பைரவ தந்திரம்", "Shorts", "எண்ண தியானம்", "gap between thoughts", "மன விழிப்பு"],
+  "music": "music/spiritual_pad.mp3",
+  "music_credit": "Original ambient pad, generated for this channel -- no external source.",
+  "photo_credits": [
+    "Osho 1972 59 (tilak) -- Jayendra Lashkari, via Wikimedia Commons, CC BY-SA 4.0",
+    "All non-Osho background/atmosphere scenes -- AI-generated (FLUX.1-dev, run locally), no real identifiable people depicted"
+  ],
+  "thumbnail": {
+    "image": "assets/images/osho_tilak_1972.png",
+    "text": "எண்ணங்களுக்கு இடையே நில்!",
+    "kicker": "மன விழிப்புணர்வு"
+  },
+  "cues": [
+    {"id": "c00", "text": "ஒரு எண்ணம் முடிகிறது. இன்னொன்று தொடங்குவதற்கு முன், அந்த வெளியில் நில்.",
+     "visual": {"kind": "chapter", "bg": "assets/images/gen_water_ripple.png"}},
+    {"id": "c01", "text": "ஒரு எண்ணம் முடிகிறது. இன்னொரு எண்ணம் தொடங்குகிறது. அந்த இரண்டுக்கும் இடையே, ஒரு சிறிய வெளி இருக்கிறது.",
+     "visual": {"kind": "portrait", "src": "assets/images/osho_tilak_1972.png"}},
+    {"id": "c02", "text": "எண்ணங்களுக்கு இடையே, மனம் தன் இயல்பு நிலைக்கு திரும்புகிறது.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_dewdrop_macro.png"}},
+    {"id": "c03", "text": "ஒரு எண்ணம் வரட்டும், போகட்டும். அது போன பின், அடுத்த எண்ணம் வரும் முன், அந்த சிறிய கணத்தை கவனி.",
+     "visual": {"kind": "bg", "src": "assets/images/gen_meditation_circle.png"}},
+    {"id": "c04", "text": "ஆகாயத்தை பார்த்ததுண்டா, மேகங்கள் இல்லாத ஒரு நாளில்? வெறும் விரிந்த வெளி, எல்லையற்றது.",
+     "visual": {"kind": "bg", "src": "assets/images/gen_starfield_ridge.png"}},
+    {"id": "c05", "text": "முழு வீடியோ கீழே -- இப்போது பாருங்கள்.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_lotus_pond_dawn.png"}}
+  ]
+}

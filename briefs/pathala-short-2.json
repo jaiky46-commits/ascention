@@ -1,0 +1,230 @@
+{
+  "slug": "pathala-short-2",
+  "title": "உதை வாங்கிய இறைவன்?! வைகுண்டம் வெறுமையானது | Sarangapani Temple Kumbakonam #Shorts",
+  "description": "ஒரு முனிவர் இறைவனை உதைத்தார். பிறகு வைகுண்டமே வெறுமையானது. சாரங்கபாணி கோயில் தலபுராணம். விடை, இணைக்கப்பட்ட முழு வீடியோவில்.\nA sage kicked the Lord and Vaikuntha fell empty. The answer is in the linked full video.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Temple tradition (Dinamalar, TN Temples Project); told as legend; the answer is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "sarangapani temple",
+    "sarangapani temple kumbakonam",
+    "pathala srinivasan",
+    "kumbakonam",
+    "kumbakonam temples",
+    "lord vishnu",
+    "lord vishnu temple tamil",
+    "perumal temple",
+    "divya desam",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "temple stories tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "tamil shorts",
+    "சாரங்கபாணி",
+    "கும்பகோணம்",
+    "bhrigu maharishi",
+    "goddess lakshmi",
+    "komalavalli",
+    "shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_04.jpg",
+    "text": "உதை வாங்கிய இறைவன்?!",
+    "kicker": "",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "வைகுண்டத்தில் ஒரு நாள்... ஒரு முனிவர், இறைவனின் மார்பில் உதைத்தார்!",
+      "en": "One day in Vaikuntha... a sage kicked the Lord on his chest!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_04.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "உலகை ஆளும் இறைவனை!",
+      "en": "The Lord who rules the world!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_04.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "உதைத்தார்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "எல்லோரும் உறைந்து நின்றார்கள்.",
+      "en": "Everyone stood frozen.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_03.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "ஆனால் விஷ்ணு? அவர் கோபப்படவில்லை. புன்னகைத்தார்.",
+      "en": "But Vishnu? He did not get angry. He smiled.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_04.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "அதைவிட ஆச்சரியம்.",
+      "en": "What came next was even more astonishing.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_03.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "அதைவிட ஆச்சரியம்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "அந்த உதையால், ஒருவருக்கு மட்டும் மனம் உடைந்தது.",
+      "en": "Because of that kick, one person's heart broke.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_05.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "அவள் யாரிடமும் சொல்லாமல், வைகுண்டத்தை விட்டுப் புறப்பட்டாள்!",
+      "en": "Telling no one, she left Vaikuntha!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_06.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "சிம்மாசனம் வெறுமையானது.",
+      "en": "The throne stood empty.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_07.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "அவள் எங்கே போனாள்? அவளை மீட்க, இறைவன் எடுத்த பயணம் என்ன?",
+      "en": "Where did she go? What journey did the Lord take to win her back?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_07.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "அவள் எங்கே போனாள்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "உதைத்தவரும், உதை வாங்கியவரும், பிறகு ஒரு விசித்திர உறவில் இணைந்தார்கள்.",
+      "en": "The one who kicked and the one who was kicked later joined in a strange bond.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_08.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "அந்த உறவு என்ன? விடை, இணைக்கப்பட்ட முழு வீடியோவில்!",
+      "en": "What was that bond? The answer is in the linked full video!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_08.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "அந்த உறவு என்ன?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s11",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_04.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s12",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/sarangapani-pathala-srinivasan/flow/ps_25.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

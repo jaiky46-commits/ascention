@@ -1,0 +1,27 @@
+"""Pronunciation spot-check samples for the Tirupati narration: each tricky word spoken by the project's Pallavi settings,
+written to output/Ascention/tirupati/pronunciation_check/. (A machine cannot judge Tamil pronunciation by ear: these are
+for the user's listening; the word list is what the narration actually uses.)"""
+import asyncio
+import os
+
+import edge_tts
+
+OUT = "output/Ascention/tirupati/pronunciation_check"
+WORDS = [
+    ("svetha", "ஸ்வேத வராகர்"), ("bhrigu", "பிருகு முனிவர்"), ("annangaracharya", "அண்ணங்கராசாரியார்"),
+    ("jarugandi", "ஜருகண்டி, ஜருகண்டி"), ("hathiram", "ஹாத்திராம் பாவாஜி"), ("thayam", "தாயம் ஆடினார்"),
+    ("alarmel", "அலர்மேல் மங்கை"), ("year_1517", "கி.பி. ஆயிரத்து ஐந்நூற்றுப் பதினேழில்"),
+    ("year_966", "கி.பி. தொள்ளாயிரத்து அறுபத்தாறில்"), ("year_1922", "ஆயிரத்துத் தொள்ளாயிரத்து இருபத்திரண்டில்"),
+    ("year_1417", "கி.பி. ஆயிரத்து நானூற்றுப் பதினேழில்"),
+]
+
+
+async def main():
+    os.makedirs(OUT, exist_ok=True)
+    for name, text in WORDS:
+        await edge_tts.Communicate(text, "ta-IN-PallaviNeural", rate="-6%", pitch="+0Hz").save(f"{OUT}/{name}.mp3")
+    open(f"{OUT}/words.txt", "w", encoding="utf-8").write("\n".join(f"{n}: {t}" for n, t in WORDS) + "\n")
+
+
+asyncio.run(main())
+print("ok", len(WORDS))

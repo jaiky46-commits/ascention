@@ -1,0 +1,6 @@
+# Python 3.12. .venv/bin/python -m pip install -r requirements.txt
+certifi>=2024.2
+pillow>=10.2
+edge-tts>=6.1
+numpy>=1.26
+opencv-python-headless

@@ -1,0 +1,145 @@
+{
+  "slug": "shiva-meditation-short",
+  "title": "1 நிமிட சிவ தியானம் 🕉️ கண்களை மூடி கேளுங்கள் | மன அமைதி #Shorts",
+  "description": "ஒரு நிமிடம் – உங்களுக்காக மட்டும். கும்பேஸ்வரர் கோயிலின் அமைதியான மண்டபத்தில் ஒரு சிறு சிவ தியானம்.",
+  "source": "Guided breathing / japa meditation written for this channel; set imaginatively in the Adi Kumbeswarar Temple, Kumbakonam. Not medical advice.",
+  "format": "short",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-20%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "சிவ தியானம்",
+    "தியானம்",
+    "மன அமைதி",
+    "ஓம் நமசிவாய",
+    "guided meditation tamil",
+    "tamil meditation",
+    "shiva meditation",
+    "breathing exercise",
+    "stress relief",
+    "Kumbeswarar",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(144).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(151).jpg",
+    "Sky / nature / lamp scenes are AI-generated illustrative art (FLUX.1-dev), not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/gen_breath_dawn.png",
+    "text": "1 நிமிட சிவ தியானம்",
+    "kicker": "ஓம் நமசிவாய",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "m00",
+      "text": "ஒரு நிமிடம். உங்களுக்காக மட்டும். மன அமைதிக்கு, ஒரு சிறு தியானம்.",
+      "quote": {
+        "text": "1 நிமிட சிவ தியானம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_lotus_pond_dawn.png"
+      },
+      "en": "One minute. Just for you. A short meditation for peace of mind."
+    },
+    {
+      "id": "m01",
+      "text": "நிமிர்ந்து அமருங்கள். தோள்களைத் தளர்த்துங்கள். கண்களை மெதுவாக மூடுங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_lotus_pond_dawn.png",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      },
+      "en": "Sit up straight. Relax your shoulders. Gently close your eyes."
+    },
+    {
+      "id": "m02",
+      "text": "மெதுவாக, ஒரு ஆழ்ந்த மூச்சை உள்ளே இழுங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_breath_dawn.png",
+        "darken": 0.1,
+        "bias_x": 0.5
+      },
+      "en": "Slowly, draw in one deep breath."
+    },
+    {
+      "id": "m03",
+      "text": "மெதுவாக, வெளியே விடுங்கள். எல்லாக் கவலைகளும், அந்த மூச்சோடு வெளியேறட்டும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_water_ripple.png",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      },
+      "en": "Slowly, let it out. Let every worry leave with that breath."
+    },
+    {
+      "id": "m04",
+      "text": "இப்போது, கும்பேஸ்வரர் கோயிலின் அமைதியான மண்டபத்தில், அமர்ந்திருப்பதாக நினைத்துக்கொள்ளுங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_corridor_ceiling.jpg",
+        "darken": 0.1,
+        "bias_y": 0.3
+      },
+      "en": "Now, imagine you are seated in the quiet mandapam of the Kumbeswarar Temple."
+    },
+    {
+      "id": "m05",
+      "text": "தூரத்தில், ஒரு மணி ஒலி. சுற்றிலும், மெல்லிய நாதம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_temple_bell.png",
+        "darken": 0.1,
+        "bias_x": 0.8,
+        "motion": "zoom_out"
+      },
+      "en": "In the distance, the sound of a bell. All around, a soft hum."
+    },
+    {
+      "id": "m06",
+      "text": "மனதுக்குள், மெதுவாகச் சொல்லுங்கள். ஓம் நமசிவாய. ஓம் நமசிவாய. ஓம் நமசிவாய.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.1,
+        "bias_x": 0.5
+      },
+      "en": "Within your mind, say it slowly. Om Namah Shivaya. Om Namah Shivaya. Om Namah Shivaya."
+    },
+    {
+      "id": "m07",
+      "text": "உங்கள் மனம், ஒரு அமுதக் குடம். அமைதி, அதற்குள்ளேயே இருக்கிறது.",
+      "quote": {
+        "text": "அமைதி உங்கள் உள்ளேயே இருக்கிறது"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_lotus_pond_dawn.png"
+      },
+      "en": "Your mind is a pot of nectar. Peace is already inside it."
+    },
+    {
+      "id": "m08",
+      "text": "இந்தக் கோயிலுக்குள் முழுப் பயணம், பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. தினமும் அமைதிக்கு, சப்ஸ்கிரைப் செய்யுங்கள்.",
+      "quote": {
+        "text": "முழுப் பயணம்: 15 நிமிட வீடியோ, லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_pillared_hall.jpg"
+      },
+      "en": "The full journey inside this temple is in the 15-minute video. The link is below. Subscribe for daily peace."
+    }
+  ]
+}

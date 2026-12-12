@@ -1,0 +1,3963 @@
+{
+  "slug": "padmanabhaswamy-part1",
+  "config": "config_doc.json",
+  "title": "பத்மநாபசுவாமி கோயில் B அறை ஏன் திறக்கப்படவில்லை? 😱 | Padmanabhaswamy Vault Mystery Part 1",
+  "description": "",
+  "start_bumper": false,
+  "music_credit": "Original tanpura-style drone made for this channel.",
+  "source": "News reports, Supreme Court orders (2011) and temple tradition, as written in NARRATION.md; reports and tradition are labelled as such in the script. Pictures are artist's imagination (Google Flow), not photographs.",
+  "tags": [
+    "Padmanabhaswamy Temple",
+    "Thiruvananthapuram",
+    "Vault B",
+    "temple treasure",
+    "ascension the sacred journey"
+  ],
+  "image_policy": "27 Flow stills + 3 cleaned Veo clips, one unique picture per slot; all labelled artist's imagination",
+  "thumbnail": {
+    "image": "output/padmanabhaswamy-part1/flow_clean/pm1_26_cobra_relief.jpg",
+    "text": "பூட்டே இல்லாத கதவு?!"
+  },
+  "cues": [
+    {
+      "id": "c000",
+      "text": "இந்தக் கதவின் பின்னால் என்ன இருக்கிறது? பல நூற்றாண்டுகளாக மூடியிருக்கும் கதவு. நீதிமன்றமே தொடத் தயங்கிய கதவு. இன்றுவரை, யாருக்கும் தெரியாது. இரவின் அமைதியில், இருட்டு கூட மூச்சை அடக்கிக் கொண்டது போல் இருக்கிறது.",
+      "en": "What is behind this door? A door that has stayed shut for centuries. A door even the court hesitated to touch. To this day, nobody knows. In the silence of the night, even the darkness seems to hold its breath.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c000.mp4",
+        "darken": 0.0,
+        "v": "3f3352dd3c"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c000.g1.wav",
+      "sentences": [
+        {
+          "text": "இந்தக் கதவின் பின்னால் என்ன இருக்கிறது? பல நூற்றாண்டுகளாக மூடியிருக்கும் கதவு. நீதிமன்றமே தொடத் தயங்கிய கதவு. இன்றுவரை, யாருக்கும் தெரியாது. இரவின் அமைதியில், இருட்டு கூட மூச்சை அடக்கிக் கொண்டது போல் இருக்கிறது.",
+          "offset_s": 0.12,
+          "duration_s": 12.92
+        }
+      ],
+      "words": [
+        {
+          "text": "இந்தக்",
+          "offset_s": 0.12,
+          "duration_s": 0.244
+        },
+        {
+          "text": "கதவின்",
+          "offset_s": 0.364,
+          "duration_s": 0.244
+        },
+        {
+          "text": "பின்னால்",
+          "offset_s": 0.609,
+          "duration_s": 0.244
+        },
+        {
+          "text": "என்ன",
+          "offset_s": 0.853,
+          "duration_s": 0.183
+        },
+        {
+          "text": "இருக்கிறது?",
+          "offset_s": 1.036,
+          "duration_s": 0.794
+        },
+        {
+          "text": "பல",
+          "offset_s": 2.54,
+          "duration_s": 0.149
+        },
+        {
+          "text": "நூற்றாண்டுகளாக",
+          "offset_s": 2.689,
+          "duration_s": 0.596
+        },
+        {
+          "text": "மூடியிருக்கும்",
+          "offset_s": 3.284,
+          "duration_s": 0.521
+        },
+        {
+          "text": "கதவு.",
+          "offset_s": 3.806,
+          "duration_s": 0.744
+        },
+        {
+          "text": "நீதிமன்றமே",
+          "offset_s": 4.98,
+          "duration_s": 0.468
+        },
+        {
+          "text": "தொடத்",
+          "offset_s": 5.448,
+          "duration_s": 0.234
+        },
+        {
+          "text": "தயங்கிய",
+          "offset_s": 5.681,
+          "duration_s": 0.39
+        },
+        {
+          "text": "கதவு.",
+          "offset_s": 6.071,
+          "duration_s": 0.779
+        },
+        {
+          "text": "இன்றுவரை,",
+          "offset_s": 7.24,
+          "duration_s": 0.55
+        },
+        {
+          "text": "யாருக்கும்",
+          "offset_s": 7.79,
+          "duration_s": 0.344
+        },
+        {
+          "text": "தெரியாது.",
+          "offset_s": 8.134,
+          "duration_s": 0.756
+        },
+        {
+          "text": "இரவின்",
+          "offset_s": 9.45,
+          "duration_s": 0.29
+        },
+        {
+          "text": "அமைதியில்,",
+          "offset_s": 9.74,
+          "duration_s": 0.58
+        },
+        {
+          "text": "இருட்டு",
+          "offset_s": 10.64,
+          "duration_s": 0.291
+        },
+        {
+          "text": "கூட",
+          "offset_s": 10.931,
+          "duration_s": 0.145
+        },
+        {
+          "text": "மூச்சை",
+          "offset_s": 11.076,
+          "duration_s": 0.218
+        },
+        {
+          "text": "அடக்கிக்",
+          "offset_s": 11.295,
+          "duration_s": 0.364
+        },
+        {
+          "text": "கொண்டது",
+          "offset_s": 11.658,
+          "duration_s": 0.291
+        },
+        {
+          "text": "போல்",
+          "offset_s": 11.949,
+          "duration_s": 0.145
+        },
+        {
+          "text": "இருக்கிறது.",
+          "offset_s": 12.095,
+          "duration_s": 0.945
+        }
+      ]
+    },
+    {
+      "id": "c001",
+      "text": "திருவனந்தபுரம். ஸ்ரீ பத்மநாபசுவாமி கோயில். அனந்தன் என்னும் நாகத்தின் மேல், இறைவன் யோக நித்திரையில் சயனிக்கும் புனித தலம். இந்த ஊருக்கே, அவர் பெயர்தான். கோயிலின் ஏழு அடுக்குக் கோபுரம், பல மைல் தூரத்திலிருந்தே கண்ணுக்குத் தெரியும்.",
+      "en": "Thiruvananthapuram. The Sree Padmanabhaswamy Temple, where the Lord sleeps in yoga-nidra upon the serpent Ananta. The city is named after him. The seven-tier gopuram is visible from miles away.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c001.mp4",
+        "darken": 0.0,
+        "v": "15600af782"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c001.g1.wav",
+      "sentences": [
+        {
+          "text": "திருவனந்தபுரம். ஸ்ரீ பத்மநாபசுவாமி கோயில். அனந்தன் என்னும் நாகத்தின் மேல், இறைவன் யோக நித்திரையில் சயனிக்கும் புனித தலம். இந்த ஊருக்கே, அவர் பெயர்தான். கோயிலின் ஏழு அடுக்குக் கோபுரம், பல மைல் தூரத்திலிருந்தே கண்ணுக்குத் தெரியும்.",
+          "offset_s": 0.12,
+          "duration_s": 13.98
+        }
+      ],
+      "words": [
+        {
+          "text": "திருவனந்தபுரம்.",
+          "offset_s": 0.12,
+          "duration_s": 0.71
+        },
+        {
+          "text": "ஸ்ரீ",
+          "offset_s": 1.06,
+          "duration_s": 0.162
+        },
+        {
+          "text": "பத்மநாபசுவாமி",
+          "offset_s": 1.222,
+          "duration_s": 0.648
+        },
+        {
+          "text": "கோயில்.",
+          "offset_s": 1.87,
+          "duration_s": 0.81
+        },
+        {
+          "text": "அனந்தன்",
+          "offset_s": 3.26,
+          "duration_s": 0.376
+        },
+        {
+          "text": "என்னும்",
+          "offset_s": 3.636,
+          "duration_s": 0.301
+        },
+        {
+          "text": "நாகத்தின்",
+          "offset_s": 3.937,
+          "duration_s": 0.376
+        },
+        {
+          "text": "மேல்,",
+          "offset_s": 4.314,
+          "duration_s": 0.376
+        },
+        {
+          "text": "இறைவன்",
+          "offset_s": 5.08,
+          "duration_s": 0.314
+        },
+        {
+          "text": "யோக",
+          "offset_s": 5.394,
+          "duration_s": 0.157
+        },
+        {
+          "text": "நித்திரையில்",
+          "offset_s": 5.55,
+          "duration_s": 0.47
+        },
+        {
+          "text": "சயனிக்கும்",
+          "offset_s": 6.021,
+          "duration_s": 0.47
+        },
+        {
+          "text": "புனித",
+          "offset_s": 6.491,
+          "duration_s": 0.235
+        },
+        {
+          "text": "தலம்.",
+          "offset_s": 6.726,
+          "duration_s": 0.784
+        },
+        {
+          "text": "இந்த",
+          "offset_s": 7.93,
+          "duration_s": 0.225
+        },
+        {
+          "text": "ஊருக்கே,",
+          "offset_s": 8.155,
+          "duration_s": 0.525
+        },
+        {
+          "text": "அவர்",
+          "offset_s": 8.81,
+          "duration_s": 0.154
+        },
+        {
+          "text": "பெயர்தான்.",
+          "offset_s": 8.964,
+          "duration_s": 0.616
+        },
+        {
+          "text": "கோயிலின்",
+          "offset_s": 10.02,
+          "duration_s": 0.378
+        },
+        {
+          "text": "ஏழு",
+          "offset_s": 10.398,
+          "duration_s": 0.189
+        },
+        {
+          "text": "அடுக்குக்",
+          "offset_s": 10.587,
+          "duration_s": 0.472
+        },
+        {
+          "text": "கோபுரம்,",
+          "offset_s": 11.059,
+          "duration_s": 0.661
+        },
+        {
+          "text": "பல",
+          "offset_s": 12.1,
+          "duration_s": 0.138
+        },
+        {
+          "text": "மைல்",
+          "offset_s": 12.238,
+          "duration_s": 0.138
+        },
+        {
+          "text": "தூரத்திலிருந்தே",
+          "offset_s": 12.376,
+          "duration_s": 0.552
+        },
+        {
+          "text": "கண்ணுக்குத்",
+          "offset_s": 12.928,
+          "duration_s": 0.414
+        },
+        {
+          "text": "தெரியும்.",
+          "offset_s": 13.341,
+          "duration_s": 0.759
+        }
+      ]
+    },
+    {
+      "id": "c002",
+      "text": "இந்தக் கோயிலின் அடியில், ஆறு ரகசிய அறைகள் இருக்கின்றன. அவற்றில் சிலவற்றைத் திறந்தபோது, உலகமே வாயைப் பிளந்தது. தொலைக்காட்சிகள் அங்கேயே முகாமிட்டன. இத்தனை நூற்றாண்டுகளாக, இந்த அறைகளைப் பற்றி கதைகள் மட்டுமே உலவின.",
+      "en": "Beneath this temple lie six secret chambers. When some of them were opened, the whole world stared in amazement. Television crews camped outside. For centuries, only stories had circulated about these chambers.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c002.mp4",
+        "darken": 0.0,
+        "v": "4274224a57"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c002.g1.wav",
+      "sentences": [
+        {
+          "text": "இந்தக் கோயிலின் அடியில், ஆறு ரகசிய அறைகள் இருக்கின்றன. அவற்றில் சிலவற்றைத் திறந்தபோது, உலகமே வாயைப் பிளந்தது. தொலைக்காட்சிகள் அங்கேயே முகாமிட்டன. இத்தனை நூற்றாண்டுகளாக, இந்த அறைகளைப் பற்றி கதைகள் மட்டுமே உலவின.",
+          "offset_s": 0.12,
+          "duration_s": 13.31
+        }
+      ],
+      "words": [
+        {
+          "text": "இந்தக்",
+          "offset_s": 0.12,
+          "duration_s": 0.315
+        },
+        {
+          "text": "கோயிலின்",
+          "offset_s": 0.435,
+          "duration_s": 0.315
+        },
+        {
+          "text": "அடியில்,",
+          "offset_s": 0.749,
+          "duration_s": 0.551
+        },
+        {
+          "text": "ஆறு",
+          "offset_s": 1.43,
+          "duration_s": 0.149
+        },
+        {
+          "text": "ரகசிய",
+          "offset_s": 1.579,
+          "duration_s": 0.298
+        },
+        {
+          "text": "அறைகள்",
+          "offset_s": 1.878,
+          "duration_s": 0.298
+        },
+        {
+          "text": "இருக்கின்றன.",
+          "offset_s": 2.176,
+          "duration_s": 1.044
+        },
+        {
+          "text": "அவற்றில்",
+          "offset_s": 3.71,
+          "duration_s": 0.39
+        },
+        {
+          "text": "சிலவற்றைத்",
+          "offset_s": 4.1,
+          "duration_s": 0.468
+        },
+        {
+          "text": "திறந்தபோது,",
+          "offset_s": 4.568,
+          "duration_s": 0.702
+        },
+        {
+          "text": "உலகமே",
+          "offset_s": 5.36,
+          "duration_s": 0.267
+        },
+        {
+          "text": "வாயைப்",
+          "offset_s": 5.627,
+          "duration_s": 0.201
+        },
+        {
+          "text": "பிளந்தது.",
+          "offset_s": 5.828,
+          "duration_s": 0.802
+        },
+        {
+          "text": "தொலைக்காட்சிகள்",
+          "offset_s": 7.24,
+          "duration_s": 0.611
+        },
+        {
+          "text": "அங்கேயே",
+          "offset_s": 7.851,
+          "duration_s": 0.306
+        },
+        {
+          "text": "முகாமிட்டன.",
+          "offset_s": 8.157,
+          "duration_s": 0.993
+        },
+        {
+          "text": "இத்தனை",
+          "offset_s": 9.66,
+          "duration_s": 0.336
+        },
+        {
+          "text": "நூற்றாண்டுகளாக,",
+          "offset_s": 9.996,
+          "duration_s": 0.924
+        },
+        {
+          "text": "இந்த",
+          "offset_s": 11.22,
+          "duration_s": 0.221
+        },
+        {
+          "text": "அறைகளைப்",
+          "offset_s": 11.441,
+          "duration_s": 0.368
+        },
+        {
+          "text": "பற்றி",
+          "offset_s": 11.809,
+          "duration_s": 0.221
+        },
+        {
+          "text": "கதைகள்",
+          "offset_s": 12.03,
+          "duration_s": 0.295
+        },
+        {
+          "text": "மட்டுமே",
+          "offset_s": 12.325,
+          "duration_s": 0.295
+        },
+        {
+          "text": "உலவின.",
+          "offset_s": 12.62,
+          "duration_s": 0.81
+        }
+      ]
+    },
+    {
+      "id": "c003",
+      "text": "ஆனால், ஒரே ஒரு அறையின் கதவை மட்டும், யாராலும் திறக்க முடியவில்லை. அது ஏன்? அதன் பின்னால் இருப்பது என்ன? இந்த இரண்டு பாகங்களில் தேடுவோம். இறுதிவரை பாருங்கள்.",
+      "en": "But one chamber's door, only one, no one could open. Why? What is behind it? We will search for it in these two parts. Watch till the end.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c003.mp4",
+        "darken": 0.0,
+        "v": "a270389b0d"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c003.g1.wav",
+      "sentences": [
+        {
+          "text": "ஆனால், ஒரே ஒரு அறையின் கதவை மட்டும், யாராலும் திறக்க முடியவில்லை. அது ஏன்? அதன் பின்னால் இருப்பது என்ன? இந்த இரண்டு பாகங்களில் தேடுவோம். இறுதிவரை பாருங்கள்.",
+          "offset_s": 0.12,
+          "duration_s": 9.45
+        }
+      ],
+      "words": [
+        {
+          "text": "ஆனால்,",
+          "offset_s": 0.12,
+          "duration_s": 0.33
+        },
+        {
+          "text": "ஒரே",
+          "offset_s": 0.78,
+          "duration_s": 0.18
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 0.96,
+          "duration_s": 0.18
+        },
+        {
+          "text": "அறையின்",
+          "offset_s": 1.14,
+          "duration_s": 0.36
+        },
+        {
+          "text": "கதவை",
+          "offset_s": 1.5,
+          "duration_s": 0.27
+        },
+        {
+          "text": "மட்டும்,",
+          "offset_s": 1.77,
+          "duration_s": 0.63
+        },
+        {
+          "text": "யாராலும்",
+          "offset_s": 2.63,
+          "duration_s": 0.272
+        },
+        {
+          "text": "திறக்க",
+          "offset_s": 2.902,
+          "duration_s": 0.272
+        },
+        {
+          "text": "முடியவில்லை.",
+          "offset_s": 3.175,
+          "duration_s": 0.885
+        },
+        {
+          "text": "அது",
+          "offset_s": 4.24,
+          "duration_s": 0.076
+        },
+        {
+          "text": "ஏன்?",
+          "offset_s": 4.316,
+          "duration_s": 0.344
+        },
+        {
+          "text": "அதன்",
+          "offset_s": 5.12,
+          "duration_s": 0.183
+        },
+        {
+          "text": "பின்னால்",
+          "offset_s": 5.303,
+          "duration_s": 0.244
+        },
+        {
+          "text": "இருப்பது",
+          "offset_s": 5.546,
+          "duration_s": 0.305
+        },
+        {
+          "text": "என்ன?",
+          "offset_s": 5.851,
+          "duration_s": 0.609
+        },
+        {
+          "text": "இந்த",
+          "offset_s": 6.84,
+          "duration_s": 0.196
+        },
+        {
+          "text": "இரண்டு",
+          "offset_s": 7.036,
+          "duration_s": 0.262
+        },
+        {
+          "text": "பாகங்களில்",
+          "offset_s": 7.298,
+          "duration_s": 0.393
+        },
+        {
+          "text": "தேடுவோம்.",
+          "offset_s": 7.69,
+          "duration_s": 0.72
+        },
+        {
+          "text": "இறுதிவரை",
+          "offset_s": 8.6,
+          "duration_s": 0.285
+        },
+        {
+          "text": "பாருங்கள்.",
+          "offset_s": 8.885,
+          "duration_s": 0.685
+        }
+      ]
+    },
+    {
+      "id": "c004",
+      "text": "கதை தொடங்கியது, ஒரு வழக்கில். இறைவனின் செல்வத்தை, யார் எப்படி நிர்வகிக்கிறார்கள் என்ற கேள்வி, நீதிமன்றத்தில் எழுந்தது. சிலர் சந்தேகம் எழுப்பினார்கள். அந்தச் சொத்துக்களுக்கு என்ன பாதுகாப்பு என்ற கேள்வியும், அங்கே முக்கியமாக இருந்தது.",
+      "en": "The story began with a court case. The question of who manages the Lord's wealth, and how, was raised in court. Some people raised doubts. The safety of that wealth was a key concern.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c004.mp4",
+        "darken": 0.0,
+        "v": "890ca335e5"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c004.g1.wav",
+      "sentences": [
+        {
+          "text": "கதை தொடங்கியது, ஒரு வழக்கில். இறைவனின் செல்வத்தை, யார் எப்படி நிர்வகிக்கிறார்கள் என்ற கேள்வி, நீதிமன்றத்தில் எழுந்தது. சிலர் சந்தேகம் எழுப்பினார்கள். அந்தச் சொத்துக்களுக்கு என்ன பாதுகாப்பு என்ற கேள்வியும், அங்கே முக்கியமாக இருந்தது.",
+          "offset_s": 0.12,
+          "duration_s": 14.33
+        }
+      ],
+      "words": [
+        {
+          "text": "கதை",
+          "offset_s": 0.12,
+          "duration_s": 0.144
+        },
+        {
+          "text": "தொடங்கியது,",
+          "offset_s": 0.264,
+          "duration_s": 0.646
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 1.25,
+          "duration_s": 0.099
+        },
+        {
+          "text": "வழக்கில்.",
+          "offset_s": 1.349,
+          "duration_s": 0.591
+        },
+        {
+          "text": "இறைவனின்",
+          "offset_s": 2.21,
+          "duration_s": 0.408
+        },
+        {
+          "text": "செல்வத்தை,",
+          "offset_s": 2.618,
+          "duration_s": 0.652
+        },
+        {
+          "text": "யார்",
+          "offset_s": 3.62,
+          "duration_s": 0.148
+        },
+        {
+          "text": "எப்படி",
+          "offset_s": 3.768,
+          "duration_s": 0.296
+        },
+        {
+          "text": "நிர்வகிக்கிறார்கள்",
+          "offset_s": 4.064,
+          "duration_s": 0.74
+        },
+        {
+          "text": "என்ற",
+          "offset_s": 4.804,
+          "duration_s": 0.222
+        },
+        {
+          "text": "கேள்வி,",
+          "offset_s": 5.026,
+          "duration_s": 0.444
+        },
+        {
+          "text": "நீதிமன்றத்தில்",
+          "offset_s": 5.57,
+          "duration_s": 0.812
+        },
+        {
+          "text": "எழுந்தது.",
+          "offset_s": 6.382,
+          "duration_s": 1.218
+        },
+        {
+          "text": "சிலர்",
+          "offset_s": 8.03,
+          "duration_s": 0.173
+        },
+        {
+          "text": "சந்தேகம்",
+          "offset_s": 8.203,
+          "duration_s": 0.289
+        },
+        {
+          "text": "எழுப்பினார்கள்.",
+          "offset_s": 8.493,
+          "duration_s": 0.867
+        },
+        {
+          "text": "அந்தச்",
+          "offset_s": 9.62,
+          "duration_s": 0.406
+        },
+        {
+          "text": "சொத்துக்களுக்கு",
+          "offset_s": 10.026,
+          "duration_s": 0.813
+        },
+        {
+          "text": "என்ன",
+          "offset_s": 10.839,
+          "duration_s": 0.305
+        },
+        {
+          "text": "பாதுகாப்பு",
+          "offset_s": 11.144,
+          "duration_s": 0.508
+        },
+        {
+          "text": "என்ற",
+          "offset_s": 11.652,
+          "duration_s": 0.305
+        },
+        {
+          "text": "கேள்வியும்,",
+          "offset_s": 11.957,
+          "duration_s": 0.813
+        },
+        {
+          "text": "அங்கே",
+          "offset_s": 13.08,
+          "duration_s": 0.196
+        },
+        {
+          "text": "முக்கியமாக",
+          "offset_s": 13.276,
+          "duration_s": 0.391
+        },
+        {
+          "text": "இருந்தது.",
+          "offset_s": 13.667,
+          "duration_s": 0.783
+        }
+      ]
+    },
+    {
+      "id": "c005",
+      "text": "கேரள உயர்நீதிமன்றம், கோயிலின் பொறுப்பை அரசே ஏற்க வேண்டும் என்று கூறியது. திருவிதாங்கூர் அரச குடும்பம் இதை எதிர்த்து, உச்சநீதிமன்றத்தின் கதவைத் தட்டியது.",
+      "en": "The Kerala High Court said the state should take over the temple. The Travancore royal family opposed this and knocked on the door of the Supreme Court.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c005.mp4",
+        "darken": 0.0,
+        "v": "696f91106f"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c005.g1.wav",
+      "sentences": [
+        {
+          "text": "கேரள உயர்நீதிமன்றம், கோயிலின் பொறுப்பை அரசே ஏற்க வேண்டும் என்று கூறியது. திருவிதாங்கூர் அரச குடும்பம் இதை எதிர்த்து, உச்சநீதிமன்றத்தின் கதவைத் தட்டியது.",
+          "offset_s": 0.12,
+          "duration_s": 9.31
+        }
+      ],
+      "words": [
+        {
+          "text": "கேரள",
+          "offset_s": 0.12,
+          "duration_s": 0.26
+        },
+        {
+          "text": "உயர்நீதிமன்றம்,",
+          "offset_s": 0.38,
+          "duration_s": 1.04
+        },
+        {
+          "text": "கோயிலின்",
+          "offset_s": 1.88,
+          "duration_s": 0.32
+        },
+        {
+          "text": "பொறுப்பை",
+          "offset_s": 2.2,
+          "duration_s": 0.32
+        },
+        {
+          "text": "அரசே",
+          "offset_s": 2.52,
+          "duration_s": 0.24
+        },
+        {
+          "text": "ஏற்க",
+          "offset_s": 2.76,
+          "duration_s": 0.24
+        },
+        {
+          "text": "வேண்டும்",
+          "offset_s": 3.0,
+          "duration_s": 0.32
+        },
+        {
+          "text": "என்று",
+          "offset_s": 3.32,
+          "duration_s": 0.24
+        },
+        {
+          "text": "கூறியது.",
+          "offset_s": 3.56,
+          "duration_s": 0.88
+        },
+        {
+          "text": "திருவிதாங்கூர்",
+          "offset_s": 5.12,
+          "duration_s": 0.577
+        },
+        {
+          "text": "அரச",
+          "offset_s": 5.697,
+          "duration_s": 0.247
+        },
+        {
+          "text": "குடும்பம்",
+          "offset_s": 5.944,
+          "duration_s": 0.412
+        },
+        {
+          "text": "இதை",
+          "offset_s": 6.356,
+          "duration_s": 0.165
+        },
+        {
+          "text": "எதிர்த்து,",
+          "offset_s": 6.521,
+          "duration_s": 0.659
+        },
+        {
+          "text": "உச்சநீதிமன்றத்தின்",
+          "offset_s": 7.57,
+          "duration_s": 0.758
+        },
+        {
+          "text": "கதவைத்",
+          "offset_s": 8.328,
+          "duration_s": 0.276
+        },
+        {
+          "text": "தட்டியது.",
+          "offset_s": 8.603,
+          "duration_s": 0.827
+        }
+      ]
+    },
+    {
+      "id": "c006",
+      "text": "2011ஆம் ஆண்டு, உச்சநீதிமன்றம் ஒரு விசித்திரமான உத்தரவைப் போட்டது: “இந்தக் கோயிலின் ரகசிய அறைகளில் என்னென்ன இருக்கிறது? முதலில், பட்டியல் எடுங்கள்.”",
+      "en": "In 2011, the Supreme Court gave an unusual order: \"Make a list of what is inside this temple's secret chambers.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c006.mp4",
+        "darken": 0.0,
+        "v": "f91d414615"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c006.g1.wav",
+      "sentences": [
+        {
+          "text": "2011ஆம் ஆண்டு, உச்சநீதிமன்றம் ஒரு விசித்திரமான உத்தரவைப் போட்டது: “இந்தக் கோயிலின் ரகசிய அறைகளில் என்னென்ன இருக்கிறது? முதலில், பட்டியல் எடுங்கள்.”",
+          "offset_s": 0.12,
+          "duration_s": 10.26
+        }
+      ],
+      "words": [
+        {
+          "text": "2011ஆம்",
+          "offset_s": 0.12,
+          "duration_s": 0.77
+        },
+        {
+          "text": "ஆண்டு,",
+          "offset_s": 0.89,
+          "duration_s": 0.77
+        },
+        {
+          "text": "உச்சநீதிமன்றம்",
+          "offset_s": 2.03,
+          "duration_s": 0.813
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 2.843,
+          "duration_s": 0.181
+        },
+        {
+          "text": "விசித்திரமான",
+          "offset_s": 3.023,
+          "duration_s": 0.632
+        },
+        {
+          "text": "உத்தரவைப்",
+          "offset_s": 3.655,
+          "duration_s": 0.542
+        },
+        {
+          "text": "போட்டது:",
+          "offset_s": 4.197,
+          "duration_s": 0.993
+        },
+        {
+          "text": "“இந்தக்",
+          "offset_s": 5.66,
+          "duration_s": 0.314
+        },
+        {
+          "text": "கோயிலின்",
+          "offset_s": 5.974,
+          "duration_s": 0.314
+        },
+        {
+          "text": "ரகசிய",
+          "offset_s": 6.289,
+          "duration_s": 0.314
+        },
+        {
+          "text": "அறைகளில்",
+          "offset_s": 6.603,
+          "duration_s": 0.393
+        },
+        {
+          "text": "என்னென்ன",
+          "offset_s": 6.996,
+          "duration_s": 0.393
+        },
+        {
+          "text": "இருக்கிறது?",
+          "offset_s": 7.389,
+          "duration_s": 1.021
+        },
+        {
+          "text": "முதலில்,",
+          "offset_s": 8.9,
+          "duration_s": 0.43
+        },
+        {
+          "text": "பட்டியல்",
+          "offset_s": 9.57,
+          "duration_s": 0.405
+        },
+        {
+          "text": "எடுங்கள்.”",
+          "offset_s": 9.975,
+          "duration_s": 0.405
+        }
+      ]
+    },
+    {
+      "id": "c007",
+      "text": "ஏழு பேர் கொண்ட குழு அமைந்தது. கோயிலைச் சுற்றி, இரும்புக் காவல் வளையம் போடப்பட்டது. உள்ளே என்ன நடக்கிறது என்று, ஊரே மூச்சை அடக்கிக் காத்திருந்தது. காவலர்கள் இரவும் பகலும், கோயிலைச் சுற்றி நின்றார்கள்.",
+      "en": "A seven-member team was formed. An iron ring of security was thrown around the temple. Day and night, guards stood around it. The whole town waited, holding its breath, to learn what was happening inside.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c007.mp4",
+        "darken": 0.0,
+        "v": "777a349f40"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c007.g1.wav",
+      "sentences": [
+        {
+          "text": "ஏழு பேர் கொண்ட குழு அமைந்தது. கோயிலைச் சுற்றி, இரும்புக் காவல் வளையம் போடப்பட்டது. உள்ளே என்ன நடக்கிறது என்று, ஊரே மூச்சை அடக்கிக் காத்திருந்தது. காவலர்கள் இரவும் பகலும், கோயிலைச் சுற்றி நின்றார்கள்.",
+          "offset_s": 0.12,
+          "duration_s": 11.95
+        }
+      ],
+      "words": [
+        {
+          "text": "ஏழு",
+          "offset_s": 0.12,
+          "duration_s": 0.164
+        },
+        {
+          "text": "பேர்",
+          "offset_s": 0.284,
+          "duration_s": 0.164
+        },
+        {
+          "text": "கொண்ட",
+          "offset_s": 0.448,
+          "duration_s": 0.246
+        },
+        {
+          "text": "குழு",
+          "offset_s": 0.693,
+          "duration_s": 0.164
+        },
+        {
+          "text": "அமைந்தது.",
+          "offset_s": 0.857,
+          "duration_s": 0.983
+        },
+        {
+          "text": "கோயிலைச்",
+          "offset_s": 2.25,
+          "duration_s": 0.288
+        },
+        {
+          "text": "சுற்றி,",
+          "offset_s": 2.538,
+          "duration_s": 0.432
+        },
+        {
+          "text": "இரும்புக்",
+          "offset_s": 3.28,
+          "duration_s": 0.298
+        },
+        {
+          "text": "காவல்",
+          "offset_s": 3.578,
+          "duration_s": 0.179
+        },
+        {
+          "text": "வளையம்",
+          "offset_s": 3.757,
+          "duration_s": 0.238
+        },
+        {
+          "text": "போடப்பட்டது.",
+          "offset_s": 3.995,
+          "duration_s": 0.835
+        },
+        {
+          "text": "உள்ளே",
+          "offset_s": 5.28,
+          "duration_s": 0.257
+        },
+        {
+          "text": "என்ன",
+          "offset_s": 5.537,
+          "duration_s": 0.257
+        },
+        {
+          "text": "நடக்கிறது",
+          "offset_s": 5.793,
+          "duration_s": 0.513
+        },
+        {
+          "text": "என்று,",
+          "offset_s": 6.307,
+          "duration_s": 0.513
+        },
+        {
+          "text": "ஊரே",
+          "offset_s": 7.11,
+          "duration_s": 0.141
+        },
+        {
+          "text": "மூச்சை",
+          "offset_s": 7.251,
+          "duration_s": 0.211
+        },
+        {
+          "text": "அடக்கிக்",
+          "offset_s": 7.462,
+          "duration_s": 0.352
+        },
+        {
+          "text": "காத்திருந்தது.",
+          "offset_s": 7.814,
+          "duration_s": 0.986
+        },
+        {
+          "text": "காவலர்கள்",
+          "offset_s": 9.34,
+          "duration_s": 0.443
+        },
+        {
+          "text": "இரவும்",
+          "offset_s": 9.783,
+          "duration_s": 0.295
+        },
+        {
+          "text": "பகலும்,",
+          "offset_s": 10.078,
+          "duration_s": 0.516
+        },
+        {
+          "text": "கோயிலைச்",
+          "offset_s": 10.594,
+          "duration_s": 0.295
+        },
+        {
+          "text": "சுற்றி",
+          "offset_s": 10.889,
+          "duration_s": 0.221
+        },
+        {
+          "text": "நின்றார்கள்.",
+          "offset_s": 11.111,
+          "duration_s": 0.959
+        }
+      ]
+    },
+    {
+      "id": "c008",
+      "text": "கோயிலின் அடித்தளத்தில் ஆறு அறைகள். அவற்றுக்குப் பெயர், A முதல் F வரை. நூற்றாண்டுகளாக, அரசர்கள் சேர்த்து வைத்தவை எல்லாம், இங்கேதான் தூங்கிக் கொண்டிருந்தன. அந்தக் கதவுகளுக்குப் பின்னால் என்ன இருக்கிறது என்று, எவருக்கும் முழுமையாகத் தெரியாது.",
+      "en": "Under the temple, six chambers, named A to F. What the kings gathered over centuries lay sleeping here. Nobody fully knew what lay behind those doors.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c008.mp4",
+        "darken": 0.0,
+        "v": "d77c0d4600"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c008.g1.wav",
+      "sentences": [
+        {
+          "text": "கோயிலின் அடித்தளத்தில் ஆறு அறைகள். அவற்றுக்குப் பெயர், A முதல் F வரை. நூற்றாண்டுகளாக, அரசர்கள் சேர்த்து வைத்தவை எல்லாம், இங்கேதான் தூங்கிக் கொண்டிருந்தன. அந்தக் கதவுகளுக்குப் பின்னால் என்ன இருக்கிறது என்று, எவருக்கும் முழுமையாகத் தெரியாது.",
+          "offset_s": 0.12,
+          "duration_s": 14.8
+        }
+      ],
+      "words": [
+        {
+          "text": "கோயிலின்",
+          "offset_s": 0.12,
+          "duration_s": 0.302
+        },
+        {
+          "text": "அடித்தளத்தில்",
+          "offset_s": 0.422,
+          "duration_s": 0.605
+        },
+        {
+          "text": "ஆறு",
+          "offset_s": 1.027,
+          "duration_s": 0.151
+        },
+        {
+          "text": "அறைகள்.",
+          "offset_s": 1.178,
+          "duration_s": 0.832
+        },
+        {
+          "text": "அவற்றுக்குப்",
+          "offset_s": 2.38,
+          "duration_s": 0.431
+        },
+        {
+          "text": "பெயர்,",
+          "offset_s": 2.811,
+          "duration_s": 0.369
+        },
+        {
+          "text": "A",
+          "offset_s": 3.51,
+          "duration_s": 0.079
+        },
+        {
+          "text": "முதல்",
+          "offset_s": 3.589,
+          "duration_s": 0.238
+        },
+        {
+          "text": "F",
+          "offset_s": 3.827,
+          "duration_s": 0.079
+        },
+        {
+          "text": "வரை.",
+          "offset_s": 3.906,
+          "duration_s": 0.714
+        },
+        {
+          "text": "நூற்றாண்டுகளாக,",
+          "offset_s": 4.78,
+          "duration_s": 1.03
+        },
+        {
+          "text": "அரசர்கள்",
+          "offset_s": 6.13,
+          "duration_s": 0.511
+        },
+        {
+          "text": "சேர்த்து",
+          "offset_s": 6.641,
+          "duration_s": 0.341
+        },
+        {
+          "text": "வைத்தவை",
+          "offset_s": 6.982,
+          "duration_s": 0.341
+        },
+        {
+          "text": "எல்லாம்,",
+          "offset_s": 7.323,
+          "duration_s": 0.597
+        },
+        {
+          "text": "இங்கேதான்",
+          "offset_s": 8.3,
+          "duration_s": 0.324
+        },
+        {
+          "text": "தூங்கிக்",
+          "offset_s": 8.624,
+          "duration_s": 0.259
+        },
+        {
+          "text": "கொண்டிருந்தன.",
+          "offset_s": 8.883,
+          "duration_s": 0.907
+        },
+        {
+          "text": "அந்தக்",
+          "offset_s": 10.37,
+          "duration_s": 0.231
+        },
+        {
+          "text": "கதவுகளுக்குப்",
+          "offset_s": 10.601,
+          "duration_s": 0.462
+        },
+        {
+          "text": "பின்னால்",
+          "offset_s": 11.063,
+          "duration_s": 0.231
+        },
+        {
+          "text": "என்ன",
+          "offset_s": 11.294,
+          "duration_s": 0.173
+        },
+        {
+          "text": "இருக்கிறது",
+          "offset_s": 11.467,
+          "duration_s": 0.346
+        },
+        {
+          "text": "என்று,",
+          "offset_s": 11.814,
+          "duration_s": 0.346
+        },
+        {
+          "text": "எவருக்கும்",
+          "offset_s": 12.26,
+          "duration_s": 0.694
+        },
+        {
+          "text": "முழுமையாகத்",
+          "offset_s": 12.954,
+          "duration_s": 0.694
+        },
+        {
+          "text": "தெரியாது.",
+          "offset_s": 13.648,
+          "duration_s": 1.272
+        }
+      ]
+    },
+    {
+      "id": "c009",
+      "text": "சில அறைகள், திருவிழாக் காலங்களில் ஆபரணங்களை எடுப்பதற்காக, அவ்வப்போது திறக்கப்பட்டவை. ஆனால் A அறை, நூறு ஆண்டுகளுக்கும் மேலாகத் திறக்கப்படவில்லை என்று செய்திகள் சொல்கின்றன. அந்தக் கதவைத் திறந்தபோது, தூசியும் பழைய காற்றும் முகத்தில் அறைந்தன.",
+      "en": "Some chambers had been opened now and then, to take out ornaments for festivals. But chamber A, reports say, had not been opened for more than a hundred years. When the door opened, dust and stale air struck their faces.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c009.mp4",
+        "darken": 0.0,
+        "v": "94fa6d84ec"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c009.g1.wav",
+      "sentences": [
+        {
+          "text": "சில அறைகள், திருவிழாக் காலங்களில் ஆபரணங்களை எடுப்பதற்காக, அவ்வப்போது திறக்கப்பட்டவை. ஆனால் A அறை, நூறு ஆண்டுகளுக்கும் மேலாகத் திறக்கப்படவில்லை என்று செய்திகள் சொல்கின்றன. அந்தக் கதவைத் திறந்தபோது, தூசியும் பழைய காற்றும் முகத்தில் அறைந்தன.",
+          "offset_s": 0.12,
+          "duration_s": 15.15
+        }
+      ],
+      "words": [
+        {
+          "text": "சில",
+          "offset_s": 0.12,
+          "duration_s": 0.149
+        },
+        {
+          "text": "அறைகள்,",
+          "offset_s": 0.269,
+          "duration_s": 0.521
+        },
+        {
+          "text": "திருவிழாக்",
+          "offset_s": 1.15,
+          "duration_s": 0.433
+        },
+        {
+          "text": "காலங்களில்",
+          "offset_s": 1.583,
+          "duration_s": 0.519
+        },
+        {
+          "text": "ஆபரணங்களை",
+          "offset_s": 2.102,
+          "duration_s": 0.606
+        },
+        {
+          "text": "எடுப்பதற்காக,",
+          "offset_s": 2.708,
+          "duration_s": 0.952
+        },
+        {
+          "text": "அவ்வப்போது",
+          "offset_s": 3.96,
+          "duration_s": 0.573
+        },
+        {
+          "text": "திறக்கப்பட்டவை.",
+          "offset_s": 4.533,
+          "duration_s": 1.527
+        },
+        {
+          "text": "ஆனால்",
+          "offset_s": 6.16,
+          "duration_s": 0.2
+        },
+        {
+          "text": "A",
+          "offset_s": 6.36,
+          "duration_s": 0.067
+        },
+        {
+          "text": "அறை,",
+          "offset_s": 6.427,
+          "duration_s": 0.333
+        },
+        {
+          "text": "நூறு",
+          "offset_s": 7.15,
+          "duration_s": 0.172
+        },
+        {
+          "text": "ஆண்டுகளுக்கும்",
+          "offset_s": 7.322,
+          "duration_s": 0.688
+        },
+        {
+          "text": "மேலாகத்",
+          "offset_s": 8.01,
+          "duration_s": 0.344
+        },
+        {
+          "text": "திறக்கப்படவில்லை",
+          "offset_s": 8.354,
+          "duration_s": 0.86
+        },
+        {
+          "text": "என்று",
+          "offset_s": 9.214,
+          "duration_s": 0.258
+        },
+        {
+          "text": "செய்திகள்",
+          "offset_s": 9.472,
+          "duration_s": 0.43
+        },
+        {
+          "text": "சொல்கின்றன.",
+          "offset_s": 9.902,
+          "duration_s": 1.118
+        },
+        {
+          "text": "அந்தக்",
+          "offset_s": 11.73,
+          "duration_s": 0.296
+        },
+        {
+          "text": "கதவைத்",
+          "offset_s": 12.026,
+          "duration_s": 0.296
+        },
+        {
+          "text": "திறந்தபோது,",
+          "offset_s": 12.323,
+          "duration_s": 0.667
+        },
+        {
+          "text": "தூசியும்",
+          "offset_s": 13.33,
+          "duration_s": 0.277
+        },
+        {
+          "text": "பழைய",
+          "offset_s": 13.607,
+          "duration_s": 0.208
+        },
+        {
+          "text": "காற்றும்",
+          "offset_s": 13.815,
+          "duration_s": 0.277
+        },
+        {
+          "text": "முகத்தில்",
+          "offset_s": 14.092,
+          "duration_s": 0.346
+        },
+        {
+          "text": "அறைந்தன.",
+          "offset_s": 14.439,
+          "duration_s": 0.831
+        }
+      ]
+    },
+    {
+      "id": "c010",
+      "text": "ஜூன் மாதம், 2011. குழு படிகளில் இறங்கியது. கையில் விளக்குகள். எதிரே கனத்த இருட்டு. காற்றில் பழைய நூற்றாண்டுகளின் வாசனை. ஒவ்வொரு அடியும் எதிரொலித்தது.",
+      "en": "June 2011. The team went down the steps with lamps in hand. Thick darkness ahead. In the air, the smell of old centuries. Every step echoed.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c010.mp4",
+        "darken": 0.0,
+        "v": "fc1dc23914"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c010.g1.wav",
+      "sentences": [
+        {
+          "text": "ஜூன் மாதம், 2011. குழு படிகளில் இறங்கியது. கையில் விளக்குகள். எதிரே கனத்த இருட்டு. காற்றில் பழைய நூற்றாண்டுகளின் வாசனை. ஒவ்வொரு அடியும் எதிரொலித்தது.",
+          "offset_s": 0.12,
+          "duration_s": 10.11
+        }
+      ],
+      "words": [
+        {
+          "text": "ஜூன்",
+          "offset_s": 0.12,
+          "duration_s": 0.212
+        },
+        {
+          "text": "மாதம்,",
+          "offset_s": 0.332,
+          "duration_s": 0.635
+        },
+        {
+          "text": "2011.",
+          "offset_s": 0.966,
+          "duration_s": 1.164
+        },
+        {
+          "text": "குழு",
+          "offset_s": 2.28,
+          "duration_s": 0.124
+        },
+        {
+          "text": "படிகளில்",
+          "offset_s": 2.404,
+          "duration_s": 0.31
+        },
+        {
+          "text": "இறங்கியது.",
+          "offset_s": 2.714,
+          "duration_s": 0.806
+        },
+        {
+          "text": "கையில்",
+          "offset_s": 4.03,
+          "duration_s": 0.175
+        },
+        {
+          "text": "விளக்குகள்.",
+          "offset_s": 4.205,
+          "duration_s": 0.757
+        },
+        {
+          "text": "எதிரே",
+          "offset_s": 4.962,
+          "duration_s": 0.175
+        },
+        {
+          "text": "கனத்த",
+          "offset_s": 5.136,
+          "duration_s": 0.233
+        },
+        {
+          "text": "இருட்டு.",
+          "offset_s": 5.369,
+          "duration_s": 0.641
+        },
+        {
+          "text": "காற்றில்",
+          "offset_s": 6.27,
+          "duration_s": 0.381
+        },
+        {
+          "text": "பழைய",
+          "offset_s": 6.651,
+          "duration_s": 0.286
+        },
+        {
+          "text": "நூற்றாண்டுகளின்",
+          "offset_s": 6.936,
+          "duration_s": 0.762
+        },
+        {
+          "text": "வாசனை.",
+          "offset_s": 7.698,
+          "duration_s": 0.952
+        },
+        {
+          "text": "ஒவ்வொரு",
+          "offset_s": 8.79,
+          "duration_s": 0.262
+        },
+        {
+          "text": "அடியும்",
+          "offset_s": 9.052,
+          "duration_s": 0.262
+        },
+        {
+          "text": "எதிரொலித்தது.",
+          "offset_s": 9.314,
+          "duration_s": 0.916
+        }
+      ]
+    },
+    {
+      "id": "c011",
+      "text": "பிறகு, ஒரு விளக்கின் வெளிச்சம், தரையில் பட்டது. அந்த வெளிச்சத்தில், ஏதோ ஒன்று மின்னியது. அது, மின்னலைப் போல் கண்களைக் கூசச் செய்தது. ஒரு விநாடி, எல்லோரும் அசையாமல் நின்றார்கள்.",
+      "en": "Then the light of a lamp fell on the floor. Something glittered in it, so brightly it dazzled the eyes like lightning. For a second, everyone stood still.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c011.mp4",
+        "darken": 0.0,
+        "v": "e332dc8e3e"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c011.g1.wav",
+      "sentences": [
+        {
+          "text": "பிறகு, ஒரு விளக்கின் வெளிச்சம், தரையில் பட்டது. அந்த வெளிச்சத்தில், ஏதோ ஒன்று மின்னியது. அது, மின்னலைப் போல் கண்களைக் கூசச் செய்தது. ஒரு விநாடி, எல்லோரும் அசையாமல் நின்றார்கள்.",
+          "offset_s": 0.12,
+          "duration_s": 10.33
+        }
+      ],
+      "words": [
+        {
+          "text": "பிறகு,",
+          "offset_s": 0.12,
+          "duration_s": 0.611
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 0.731,
+          "duration_s": 0.204
+        },
+        {
+          "text": "விளக்கின்",
+          "offset_s": 0.935,
+          "duration_s": 0.51
+        },
+        {
+          "text": "வெளிச்சம்,",
+          "offset_s": 1.445,
+          "duration_s": 0.815
+        },
+        {
+          "text": "தரையில்",
+          "offset_s": 2.61,
+          "duration_s": 0.152
+        },
+        {
+          "text": "பட்டது.",
+          "offset_s": 2.762,
+          "duration_s": 0.418
+        },
+        {
+          "text": "அந்த",
+          "offset_s": 3.27,
+          "duration_s": 0.039
+        },
+        {
+          "text": "வெளிச்சத்தில்,",
+          "offset_s": 3.309,
+          "duration_s": 0.131
+        },
+        {
+          "text": "ஏதோ",
+          "offset_s": 3.71,
+          "duration_s": 0.139
+        },
+        {
+          "text": "ஒன்று",
+          "offset_s": 3.849,
+          "duration_s": 0.208
+        },
+        {
+          "text": "மின்னியது.",
+          "offset_s": 4.057,
+          "duration_s": 0.833
+        },
+        {
+          "text": "அது,",
+          "offset_s": 5.39,
+          "duration_s": 0.361
+        },
+        {
+          "text": "மின்னலைப்",
+          "offset_s": 5.751,
+          "duration_s": 0.361
+        },
+        {
+          "text": "போல்",
+          "offset_s": 6.113,
+          "duration_s": 0.145
+        },
+        {
+          "text": "கண்களைக்",
+          "offset_s": 6.257,
+          "duration_s": 0.361
+        },
+        {
+          "text": "கூசச்",
+          "offset_s": 6.618,
+          "duration_s": 0.217
+        },
+        {
+          "text": "செய்தது.",
+          "offset_s": 6.835,
+          "duration_s": 0.795
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 8.01,
+          "duration_s": 0.152
+        },
+        {
+          "text": "விநாடி,",
+          "offset_s": 8.163,
+          "duration_s": 0.457
+        },
+        {
+          "text": "எல்லோரும்",
+          "offset_s": 8.84,
+          "duration_s": 0.35
+        },
+        {
+          "text": "அசையாமல்",
+          "offset_s": 9.19,
+          "duration_s": 0.35
+        },
+        {
+          "text": "நின்றார்கள்.",
+          "offset_s": 9.54,
+          "duration_s": 0.91
+        }
+      ]
+    },
+    {
+      "id": "c012",
+      "text": "தங்கம்! அறை முழுவதும், தங்கம்! குழுவினர் சில நிமிடங்கள் பேசவே இல்லை. அவர்கள் கண்முன்னே, ஒரு பொன் கடல் விரிந்து கிடந்தது. அத்தகைய காட்சியை, அவர்கள் வாழ்நாளில் கண்டதே இல்லை.",
+      "en": "Gold! The whole chamber, gold! The team did not speak for several minutes. Before their eyes lay a sea of gold. They had never seen such a sight in their lives.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c012.mp4",
+        "darken": 0.0,
+        "v": "c05a8ea178"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c012.g1.wav",
+      "sentences": [
+        {
+          "text": "தங்கம்! அறை முழுவதும், தங்கம்! குழுவினர் சில நிமிடங்கள் பேசவே இல்லை. அவர்கள் கண்முன்னே, ஒரு பொன் கடல் விரிந்து கிடந்தது. அத்தகைய காட்சியை, அவர்கள் வாழ்நாளில் கண்டதே இல்லை.",
+          "offset_s": 0.12,
+          "duration_s": 10.56
+        }
+      ],
+      "words": [
+        {
+          "text": "தங்கம்!",
+          "offset_s": 0.12,
+          "duration_s": 0.32
+        },
+        {
+          "text": "அறை",
+          "offset_s": 0.86,
+          "duration_s": 0.148
+        },
+        {
+          "text": "முழுவதும்,",
+          "offset_s": 1.008,
+          "duration_s": 0.592
+        },
+        {
+          "text": "தங்கம்!",
+          "offset_s": 1.97,
+          "duration_s": 0.725
+        },
+        {
+          "text": "குழுவினர்",
+          "offset_s": 2.695,
+          "duration_s": 0.33
+        },
+        {
+          "text": "சில",
+          "offset_s": 3.025,
+          "duration_s": 0.132
+        },
+        {
+          "text": "நிமிடங்கள்",
+          "offset_s": 3.157,
+          "duration_s": 0.396
+        },
+        {
+          "text": "பேசவே",
+          "offset_s": 3.553,
+          "duration_s": 0.198
+        },
+        {
+          "text": "இல்லை.",
+          "offset_s": 3.751,
+          "duration_s": 0.659
+        },
+        {
+          "text": "அவர்கள்",
+          "offset_s": 4.94,
+          "duration_s": 0.335
+        },
+        {
+          "text": "கண்முன்னே,",
+          "offset_s": 5.275,
+          "duration_s": 0.535
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 5.98,
+          "duration_s": 0.138
+        },
+        {
+          "text": "பொன்",
+          "offset_s": 6.118,
+          "duration_s": 0.138
+        },
+        {
+          "text": "கடல்",
+          "offset_s": 6.257,
+          "duration_s": 0.207
+        },
+        {
+          "text": "விரிந்து",
+          "offset_s": 6.464,
+          "duration_s": 0.277
+        },
+        {
+          "text": "கிடந்தது.",
+          "offset_s": 6.74,
+          "duration_s": 0.83
+        },
+        {
+          "text": "அத்தகைய",
+          "offset_s": 7.79,
+          "duration_s": 0.412
+        },
+        {
+          "text": "காட்சியை,",
+          "offset_s": 8.202,
+          "duration_s": 0.577
+        },
+        {
+          "text": "அவர்கள்",
+          "offset_s": 9.12,
+          "duration_s": 0.325
+        },
+        {
+          "text": "வாழ்நாளில்",
+          "offset_s": 9.445,
+          "duration_s": 0.325
+        },
+        {
+          "text": "கண்டதே",
+          "offset_s": 9.77,
+          "duration_s": 0.26
+        },
+        {
+          "text": "இல்லை.",
+          "offset_s": 10.03,
+          "duration_s": 0.65
+        }
+      ]
+    },
+    {
+      "id": "c013",
+      "text": "பதினெட்டு அடி நீளமுள்ள தங்கச் சங்கிலி. ஐநூறு கிலோ எடையுள்ள தங்க அடுக்கு. மூட்டை மூட்டையாக, பொன் நாணயங்கள். இவை செய்திகளில் வந்த விவரங்கள்.",
+      "en": "An eighteen-foot gold chain. A layer of gold weighing about five hundred kilos. Sacks of gold coins. These are the details reported in the news.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c013.mp4",
+        "darken": 0.0,
+        "v": "af6c906ab7"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c013.g1.wav",
+      "sentences": [
+        {
+          "text": "பதினெட்டு அடி நீளமுள்ள தங்கச் சங்கிலி. ஐநூறு கிலோ எடையுள்ள தங்க அடுக்கு. மூட்டை மூட்டையாக, பொன் நாணயங்கள். இவை செய்திகளில் வந்த விவரங்கள்.",
+          "offset_s": 0.12,
+          "duration_s": 8.31
+        }
+      ],
+      "words": [
+        {
+          "text": "பதினெட்டு",
+          "offset_s": 0.12,
+          "duration_s": 0.363
+        },
+        {
+          "text": "அடி",
+          "offset_s": 0.483,
+          "duration_s": 0.145
+        },
+        {
+          "text": "நீளமுள்ள",
+          "offset_s": 0.628,
+          "duration_s": 0.363
+        },
+        {
+          "text": "தங்கச்",
+          "offset_s": 0.991,
+          "duration_s": 0.29
+        },
+        {
+          "text": "சங்கிலி.",
+          "offset_s": 1.281,
+          "duration_s": 0.799
+        },
+        {
+          "text": "ஐநூறு",
+          "offset_s": 2.53,
+          "duration_s": 0.241
+        },
+        {
+          "text": "கிலோ",
+          "offset_s": 2.771,
+          "duration_s": 0.161
+        },
+        {
+          "text": "எடையுள்ள",
+          "offset_s": 2.931,
+          "duration_s": 0.401
+        },
+        {
+          "text": "தங்க",
+          "offset_s": 3.333,
+          "duration_s": 0.241
+        },
+        {
+          "text": "அடுக்கு.",
+          "offset_s": 3.574,
+          "duration_s": 0.883
+        },
+        {
+          "text": "மூட்டை",
+          "offset_s": 4.457,
+          "duration_s": 0.241
+        },
+        {
+          "text": "மூட்டையாக,",
+          "offset_s": 4.698,
+          "duration_s": 0.642
+        },
+        {
+          "text": "பொன்",
+          "offset_s": 5.79,
+          "duration_s": 0.107
+        },
+        {
+          "text": "நாணயங்கள்.",
+          "offset_s": 5.897,
+          "duration_s": 0.693
+        },
+        {
+          "text": "இவை",
+          "offset_s": 7.03,
+          "duration_s": 0.117
+        },
+        {
+          "text": "செய்திகளில்",
+          "offset_s": 7.147,
+          "duration_s": 0.35
+        },
+        {
+          "text": "வந்த",
+          "offset_s": 7.497,
+          "duration_s": 0.175
+        },
+        {
+          "text": "விவரங்கள்.",
+          "offset_s": 7.672,
+          "duration_s": 0.758
+        }
+      ]
+    },
+    {
+      "id": "c014",
+      "text": "பல நூற்றாண்டுகளின் நாணயங்கள். பல தேசங்களின் நாணயங்கள். சிலவற்றை, இரண்டாயிரம் ஆண்டுகள் பழையவை என்று செய்திகள் கூறுகின்றன. அவை, கேரளக் கடற்கரையின் வணிக வரலாற்றைப் பேசுகின்றன. ஒவ்வொரு நாணயமும், ஒரு வரலாற்றுச் சாட்சி.",
+      "en": "Coins of many centuries. Coins of many nations. Reports say some are two thousand years old. Each coin is a witness to history, speaking of the trade history of the Kerala coast.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c014.mp4",
+        "darken": 0.0,
+        "v": "2a3ef32c06"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c014.g1.wav",
+      "sentences": [
+        {
+          "text": "பல நூற்றாண்டுகளின் நாணயங்கள். பல தேசங்களின் நாணயங்கள். சிலவற்றை, இரண்டாயிரம் ஆண்டுகள் பழையவை என்று செய்திகள் கூறுகின்றன. அவை, கேரளக் கடற்கரையின் வணிக வரலாற்றைப் பேசுகின்றன. ஒவ்வொரு நாணயமும், ஒரு வரலாற்றுச் சாட்சி.",
+          "offset_s": 0.12,
+          "duration_s": 13.48
+        }
+      ],
+      "words": [
+        {
+          "text": "பல",
+          "offset_s": 0.12,
+          "duration_s": 0.13
+        },
+        {
+          "text": "நூற்றாண்டுகளின்",
+          "offset_s": 0.25,
+          "duration_s": 0.518
+        },
+        {
+          "text": "நாணயங்கள்.",
+          "offset_s": 0.768,
+          "duration_s": 0.842
+        },
+        {
+          "text": "பல",
+          "offset_s": 2.04,
+          "duration_s": 0.182
+        },
+        {
+          "text": "தேசங்களின்",
+          "offset_s": 2.222,
+          "duration_s": 0.546
+        },
+        {
+          "text": "நாணயங்கள்.",
+          "offset_s": 2.768,
+          "duration_s": 1.182
+        },
+        {
+          "text": "சிலவற்றை,",
+          "offset_s": 4.24,
+          "duration_s": 0.555
+        },
+        {
+          "text": "இரண்டாயிரம்",
+          "offset_s": 4.795,
+          "duration_s": 0.485
+        },
+        {
+          "text": "ஆண்டுகள்",
+          "offset_s": 5.28,
+          "duration_s": 0.347
+        },
+        {
+          "text": "பழையவை",
+          "offset_s": 5.627,
+          "duration_s": 0.277
+        },
+        {
+          "text": "என்று",
+          "offset_s": 5.904,
+          "duration_s": 0.208
+        },
+        {
+          "text": "செய்திகள்",
+          "offset_s": 6.112,
+          "duration_s": 0.347
+        },
+        {
+          "text": "கூறுகின்றன.",
+          "offset_s": 6.459,
+          "duration_s": 0.901
+        },
+        {
+          "text": "அவை,",
+          "offset_s": 7.97,
+          "duration_s": 0.388
+        },
+        {
+          "text": "கேரளக்",
+          "offset_s": 8.358,
+          "duration_s": 0.311
+        },
+        {
+          "text": "கடற்கரையின்",
+          "offset_s": 8.669,
+          "duration_s": 0.543
+        },
+        {
+          "text": "வணிக",
+          "offset_s": 9.212,
+          "duration_s": 0.233
+        },
+        {
+          "text": "வரலாற்றைப்",
+          "offset_s": 9.445,
+          "duration_s": 0.466
+        },
+        {
+          "text": "பேசுகின்றன.",
+          "offset_s": 9.911,
+          "duration_s": 1.009
+        },
+        {
+          "text": "ஒவ்வொரு",
+          "offset_s": 11.26,
+          "duration_s": 0.323
+        },
+        {
+          "text": "நாணயமும்,",
+          "offset_s": 11.583,
+          "duration_s": 0.647
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 12.45,
+          "duration_s": 0.128
+        },
+        {
+          "text": "வரலாற்றுச்",
+          "offset_s": 12.578,
+          "duration_s": 0.383
+        },
+        {
+          "text": "சாட்சி.",
+          "offset_s": 12.961,
+          "duration_s": 0.639
+        }
+      ]
+    },
+    {
+      "id": "c015",
+      "text": "மாணிக்கங்கள் பதித்த தங்கத் தேங்காய் ஓடு. வைரமும் மரகதமும் பதித்த ஆபரணங்கள். இறைவனுக்கான கிரீடங்கள். எண்ணவே முடியாத அணிகலன்கள். ஒவ்வொன்றும், ஒரு கலைஞனின் பல மாதக் கைவண்ணம்.",
+      "en": "A golden coconut shell set with rubies. Ornaments set with diamonds and emeralds. Crowns for the Lord. Jewels beyond counting. Each one the work of an artist's many months.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c015.mp4",
+        "darken": 0.0,
+        "v": "81b282f94b"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c015.g1.wav",
+      "sentences": [
+        {
+          "text": "மாணிக்கங்கள் பதித்த தங்கத் தேங்காய் ஓடு. வைரமும் மரகதமும் பதித்த ஆபரணங்கள். இறைவனுக்கான கிரீடங்கள். எண்ணவே முடியாத அணிகலன்கள். ஒவ்வொன்றும், ஒரு கலைஞனின் பல மாதக் கைவண்ணம்.",
+          "offset_s": 0.12,
+          "duration_s": 11.16
+        }
+      ],
+      "words": [
+        {
+          "text": "மாணிக்கங்கள்",
+          "offset_s": 0.12,
+          "duration_s": 0.655
+        },
+        {
+          "text": "பதித்த",
+          "offset_s": 0.775,
+          "duration_s": 0.374
+        },
+        {
+          "text": "தங்கத்",
+          "offset_s": 1.149,
+          "duration_s": 0.374
+        },
+        {
+          "text": "தேங்காய்",
+          "offset_s": 1.524,
+          "duration_s": 0.374
+        },
+        {
+          "text": "ஓடு.",
+          "offset_s": 1.898,
+          "duration_s": 0.842
+        },
+        {
+          "text": "வைரமும்",
+          "offset_s": 3.2,
+          "duration_s": 0.241
+        },
+        {
+          "text": "மரகதமும்",
+          "offset_s": 3.441,
+          "duration_s": 0.362
+        },
+        {
+          "text": "பதித்த",
+          "offset_s": 3.804,
+          "duration_s": 0.241
+        },
+        {
+          "text": "ஆபரணங்கள்.",
+          "offset_s": 4.045,
+          "duration_s": 0.845
+        },
+        {
+          "text": "இறைவனுக்கான",
+          "offset_s": 5.44,
+          "duration_s": 0.428
+        },
+        {
+          "text": "கிரீடங்கள்.",
+          "offset_s": 5.868,
+          "duration_s": 0.795
+        },
+        {
+          "text": "எண்ணவே",
+          "offset_s": 6.664,
+          "duration_s": 0.245
+        },
+        {
+          "text": "முடியாத",
+          "offset_s": 6.909,
+          "duration_s": 0.245
+        },
+        {
+          "text": "அணிகலன்கள்.",
+          "offset_s": 7.153,
+          "duration_s": 0.857
+        },
+        {
+          "text": "ஒவ்வொன்றும்,",
+          "offset_s": 8.52,
+          "duration_s": 0.56
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 9.48,
+          "duration_s": 0.15
+        },
+        {
+          "text": "கலைஞனின்",
+          "offset_s": 9.63,
+          "duration_s": 0.375
+        },
+        {
+          "text": "பல",
+          "offset_s": 10.005,
+          "duration_s": 0.15
+        },
+        {
+          "text": "மாதக்",
+          "offset_s": 10.155,
+          "duration_s": 0.225
+        },
+        {
+          "text": "கைவண்ணம்.",
+          "offset_s": 10.38,
+          "duration_s": 0.9
+        }
+      ]
+    },
+    {
+      "id": "c016",
+      "text": "ஒவ்வொரு பொருளும் எடை போடப்பட்டது. படம் எடுக்கப்பட்டது. பதிவு செய்யப்பட்டது. நாட்கள் வாரங்களாகின. கணக்கெடுப்பே ஒரு பெரும் தவம் போல் நீண்டது. எந்தப் பொருளும் விடுபடாமல் இருக்க, குழுவினர் மிகக் கவனமாக வேலை செய்தார்கள்.",
+      "en": "Every item was weighed, photographed and recorded. Days turned into weeks. The inventory itself stretched like a great penance. The team worked with great care so that nothing was missed.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c016.mp4",
+        "darken": 0.0,
+        "v": "37fbbd2e19"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c016.g1.wav",
+      "sentences": [
+        {
+          "text": "ஒவ்வொரு பொருளும் எடை போடப்பட்டது. படம் எடுக்கப்பட்டது. பதிவு செய்யப்பட்டது. நாட்கள் வாரங்களாகின. கணக்கெடுப்பே ஒரு பெரும் தவம் போல் நீண்டது. எந்தப் பொருளும் விடுபடாமல் இருக்க, குழுவினர் மிகக் கவனமாக வேலை செய்தார்கள்.",
+          "offset_s": 0.12,
+          "duration_s": 13.45
+        }
+      ],
+      "words": [
+        {
+          "text": "ஒவ்வொரு",
+          "offset_s": 0.12,
+          "duration_s": 0.275
+        },
+        {
+          "text": "பொருளும்",
+          "offset_s": 0.395,
+          "duration_s": 0.275
+        },
+        {
+          "text": "எடை",
+          "offset_s": 0.67,
+          "duration_s": 0.137
+        },
+        {
+          "text": "போடப்பட்டது.",
+          "offset_s": 0.807,
+          "duration_s": 0.962
+        },
+        {
+          "text": "படம்",
+          "offset_s": 2.25,
+          "duration_s": 0.232
+        },
+        {
+          "text": "எடுக்கப்பட்டது.",
+          "offset_s": 2.482,
+          "duration_s": 1.24
+        },
+        {
+          "text": "பதிவு",
+          "offset_s": 3.722,
+          "duration_s": 0.232
+        },
+        {
+          "text": "செய்யப்பட்டது.",
+          "offset_s": 3.954,
+          "duration_s": 1.162
+        },
+        {
+          "text": "நாட்கள்",
+          "offset_s": 5.116,
+          "duration_s": 0.31
+        },
+        {
+          "text": "வாரங்களாகின.",
+          "offset_s": 5.426,
+          "duration_s": 1.085
+        },
+        {
+          "text": "கணக்கெடுப்பே",
+          "offset_s": 6.511,
+          "duration_s": 0.542
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 7.053,
+          "duration_s": 0.155
+        },
+        {
+          "text": "பெரும்",
+          "offset_s": 7.208,
+          "duration_s": 0.232
+        },
+        {
+          "text": "தவம்",
+          "offset_s": 7.44,
+          "duration_s": 0.232
+        },
+        {
+          "text": "போல்",
+          "offset_s": 7.673,
+          "duration_s": 0.155
+        },
+        {
+          "text": "நீண்டது.",
+          "offset_s": 7.828,
+          "duration_s": 0.852
+        },
+        {
+          "text": "எந்தப்",
+          "offset_s": 9.1,
+          "duration_s": 0.328
+        },
+        {
+          "text": "பொருளும்",
+          "offset_s": 9.428,
+          "duration_s": 0.328
+        },
+        {
+          "text": "விடுபடாமல்",
+          "offset_s": 9.755,
+          "duration_s": 0.491
+        },
+        {
+          "text": "இருக்க,",
+          "offset_s": 10.247,
+          "duration_s": 0.573
+        },
+        {
+          "text": "குழுவினர்",
+          "offset_s": 11.25,
+          "duration_s": 0.414
+        },
+        {
+          "text": "மிகக்",
+          "offset_s": 11.664,
+          "duration_s": 0.249
+        },
+        {
+          "text": "கவனமாக",
+          "offset_s": 11.913,
+          "duration_s": 0.414
+        },
+        {
+          "text": "வேலை",
+          "offset_s": 12.327,
+          "duration_s": 0.166
+        },
+        {
+          "text": "செய்தார்கள்.",
+          "offset_s": 12.493,
+          "duration_s": 1.077
+        }
+      ]
+    },
+    {
+      "id": "c017",
+      "text": "ஊடகங்கள் சொல்லின: மதிப்பு, ஒரு லட்சம் கோடி ரூபாய்க்கும் மேல்! ஆனால் இது அதிகாரப்பூர்வக் கணக்கு அல்ல. உண்மையான மதிப்பு, இன்றும் வெளியாகவில்லை.",
+      "en": "The media said: the value is more than one lakh crore rupees! But this is not an official figure. The real value has still not been published.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c017.mp4",
+        "darken": 0.0,
+        "v": "43779ddd26"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c017.g1.wav",
+      "sentences": [
+        {
+          "text": "ஊடகங்கள் சொல்லின: மதிப்பு, ஒரு லட்சம் கோடி ரூபாய்க்கும் மேல்! ஆனால் இது அதிகாரப்பூர்வக் கணக்கு அல்ல. உண்மையான மதிப்பு, இன்றும் வெளியாகவில்லை.",
+          "offset_s": 0.12,
+          "duration_s": 8.49
+        }
+      ],
+      "words": [
+        {
+          "text": "ஊடகங்கள்",
+          "offset_s": 0.12,
+          "duration_s": 0.462
+        },
+        {
+          "text": "சொல்லின:",
+          "offset_s": 0.582,
+          "duration_s": 0.848
+        },
+        {
+          "text": "மதிப்பு,",
+          "offset_s": 1.52,
+          "duration_s": 0.15
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 2.05,
+          "duration_s": 0.137
+        },
+        {
+          "text": "லட்சம்",
+          "offset_s": 2.187,
+          "duration_s": 0.275
+        },
+        {
+          "text": "கோடி",
+          "offset_s": 2.462,
+          "duration_s": 0.137
+        },
+        {
+          "text": "ரூபாய்க்கும்",
+          "offset_s": 2.6,
+          "duration_s": 0.412
+        },
+        {
+          "text": "மேல்!",
+          "offset_s": 3.012,
+          "duration_s": 0.618
+        },
+        {
+          "text": "ஆனால்",
+          "offset_s": 4.03,
+          "duration_s": 0.229
+        },
+        {
+          "text": "இது",
+          "offset_s": 4.259,
+          "duration_s": 0.153
+        },
+        {
+          "text": "அதிகாரப்பூர்வக்",
+          "offset_s": 4.412,
+          "duration_s": 0.688
+        },
+        {
+          "text": "கணக்கு",
+          "offset_s": 5.1,
+          "duration_s": 0.306
+        },
+        {
+          "text": "அல்ல.",
+          "offset_s": 5.406,
+          "duration_s": 0.764
+        },
+        {
+          "text": "உண்மையான",
+          "offset_s": 6.33,
+          "duration_s": 0.425
+        },
+        {
+          "text": "மதிப்பு,",
+          "offset_s": 6.755,
+          "duration_s": 0.595
+        },
+        {
+          "text": "இன்றும்",
+          "offset_s": 7.6,
+          "duration_s": 0.224
+        },
+        {
+          "text": "வெளியாகவில்லை.",
+          "offset_s": 7.824,
+          "duration_s": 0.786
+        }
+      ]
+    },
+    {
+      "id": "c018",
+      "text": "உலகின் மிகப் பணக்காரக் கோயில்! என்று தலைப்புச் செய்திகள் முழங்கின. உலகம் முழுவதும் இந்தச் செய்தி பரவியது. ஆனால் இந்தச் செல்வம், எப்படிச் சேர்ந்தது? ஆனால் கோயிலோ, இதை ஒருபோதும் காட்சிப் பொருளாக்கவில்லை.",
+      "en": "The richest temple in the world! the headlines roared. The news spread across the world. But how did this wealth come together?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c018.mp4",
+        "darken": 0.0,
+        "v": "e1f346e9f9"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c018.g1.wav",
+      "sentences": [
+        {
+          "text": "உலகின் மிகப் பணக்காரக் கோயில்! என்று தலைப்புச் செய்திகள் முழங்கின. உலகம் முழுவதும் இந்தச் செய்தி பரவியது. ஆனால் இந்தச் செல்வம், எப்படிச் சேர்ந்தது? ஆனால் கோயிலோ, இதை ஒருபோதும் காட்சிப் பொருளாக்கவில்லை.",
+          "offset_s": 0.12,
+          "duration_s": 12.09
+        }
+      ],
+      "words": [
+        {
+          "text": "உலகின்",
+          "offset_s": 0.12,
+          "duration_s": 0.346
+        },
+        {
+          "text": "மிகப்",
+          "offset_s": 0.466,
+          "duration_s": 0.259
+        },
+        {
+          "text": "பணக்காரக்",
+          "offset_s": 0.725,
+          "duration_s": 0.519
+        },
+        {
+          "text": "கோயில்!",
+          "offset_s": 1.244,
+          "duration_s": 0.865
+        },
+        {
+          "text": "என்று",
+          "offset_s": 2.109,
+          "duration_s": 0.259
+        },
+        {
+          "text": "தலைப்புச்",
+          "offset_s": 2.368,
+          "duration_s": 0.432
+        },
+        {
+          "text": "செய்திகள்",
+          "offset_s": 2.8,
+          "duration_s": 0.432
+        },
+        {
+          "text": "முழங்கின.",
+          "offset_s": 3.232,
+          "duration_s": 1.037
+        },
+        {
+          "text": "உலகம்",
+          "offset_s": 4.54,
+          "duration_s": 0.273
+        },
+        {
+          "text": "முழுவதும்",
+          "offset_s": 4.813,
+          "duration_s": 0.341
+        },
+        {
+          "text": "இந்தச்",
+          "offset_s": 5.154,
+          "duration_s": 0.273
+        },
+        {
+          "text": "செய்தி",
+          "offset_s": 5.427,
+          "duration_s": 0.205
+        },
+        {
+          "text": "பரவியது.",
+          "offset_s": 5.631,
+          "duration_s": 0.819
+        },
+        {
+          "text": "ஆனால்",
+          "offset_s": 6.63,
+          "duration_s": 0.152
+        },
+        {
+          "text": "இந்தச்",
+          "offset_s": 6.782,
+          "duration_s": 0.203
+        },
+        {
+          "text": "செல்வம்,",
+          "offset_s": 6.985,
+          "duration_s": 0.355
+        },
+        {
+          "text": "எப்படிச்",
+          "offset_s": 7.47,
+          "duration_s": 0.529
+        },
+        {
+          "text": "சேர்ந்தது?",
+          "offset_s": 7.999,
+          "duration_s": 1.271
+        },
+        {
+          "text": "ஆனால்",
+          "offset_s": 9.39,
+          "duration_s": 0.153
+        },
+        {
+          "text": "கோயிலோ,",
+          "offset_s": 9.543,
+          "duration_s": 0.307
+        },
+        {
+          "text": "இதை",
+          "offset_s": 10.19,
+          "duration_s": 0.155
+        },
+        {
+          "text": "ஒருபோதும்",
+          "offset_s": 10.345,
+          "duration_s": 0.388
+        },
+        {
+          "text": "காட்சிப்",
+          "offset_s": 10.734,
+          "duration_s": 0.311
+        },
+        {
+          "text": "பொருளாக்கவில்லை.",
+          "offset_s": 11.045,
+          "duration_s": 1.165
+        }
+      ]
+    },
+    {
+      "id": "c019",
+      "text": "இது ஒரே நாளில் சேர்ந்த பணம் அல்ல. பல நூற்றாண்டுகளாக, அரசர்களும் மக்களும் இறைவனுக்குச் செலுத்திய காணிக்கைகள். ஒவ்வொரு தலைமுறையும், ஒரு பிடி சேர்த்தது. அதனால் இது வெறும் கருவூலம் அல்ல. தலைமுறைகளின் நம்பிக்கை.",
+      "en": "This is not money gathered in a single day. It is the offerings that kings and people gave to the Lord over centuries. Every generation added a handful. So this is not merely a treasury. It is the faith of generations.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c019.mp4",
+        "darken": 0.0,
+        "v": "462f1465dc"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c019.g1.wav",
+      "sentences": [
+        {
+          "text": "இது ஒரே நாளில் சேர்ந்த பணம் அல்ல. பல நூற்றாண்டுகளாக, அரசர்களும் மக்களும் இறைவனுக்குச் செலுத்திய காணிக்கைகள். ஒவ்வொரு தலைமுறையும், ஒரு பிடி சேர்த்தது. அதனால் இது வெறும் கருவூலம் அல்ல. தலைமுறைகளின் நம்பிக்கை.",
+          "offset_s": 0.12,
+          "duration_s": 12.61
+        }
+      ],
+      "words": [
+        {
+          "text": "இது",
+          "offset_s": 0.12,
+          "duration_s": 0.156
+        },
+        {
+          "text": "ஒரே",
+          "offset_s": 0.276,
+          "duration_s": 0.156
+        },
+        {
+          "text": "நாளில்",
+          "offset_s": 0.432,
+          "duration_s": 0.234
+        },
+        {
+          "text": "சேர்ந்த",
+          "offset_s": 0.665,
+          "duration_s": 0.312
+        },
+        {
+          "text": "பணம்",
+          "offset_s": 0.977,
+          "duration_s": 0.234
+        },
+        {
+          "text": "அல்ல.",
+          "offset_s": 1.211,
+          "duration_s": 0.779
+        },
+        {
+          "text": "பல",
+          "offset_s": 2.28,
+          "duration_s": 0.162
+        },
+        {
+          "text": "நூற்றாண்டுகளாக,",
+          "offset_s": 2.442,
+          "duration_s": 0.888
+        },
+        {
+          "text": "அரசர்களும்",
+          "offset_s": 3.69,
+          "duration_s": 0.511
+        },
+        {
+          "text": "மக்களும்",
+          "offset_s": 4.201,
+          "duration_s": 0.365
+        },
+        {
+          "text": "இறைவனுக்குச்",
+          "offset_s": 4.566,
+          "duration_s": 0.511
+        },
+        {
+          "text": "செலுத்திய",
+          "offset_s": 5.076,
+          "duration_s": 0.365
+        },
+        {
+          "text": "காணிக்கைகள்.",
+          "offset_s": 5.441,
+          "duration_s": 0.949
+        },
+        {
+          "text": "ஒவ்வொரு",
+          "offset_s": 6.88,
+          "duration_s": 0.241
+        },
+        {
+          "text": "தலைமுறையும்,",
+          "offset_s": 7.121,
+          "duration_s": 0.543
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 7.664,
+          "duration_s": 0.121
+        },
+        {
+          "text": "பிடி",
+          "offset_s": 7.785,
+          "duration_s": 0.121
+        },
+        {
+          "text": "சேர்த்தது.",
+          "offset_s": 7.906,
+          "duration_s": 0.724
+        },
+        {
+          "text": "அதனால்",
+          "offset_s": 8.95,
+          "duration_s": 0.313
+        },
+        {
+          "text": "இது",
+          "offset_s": 9.263,
+          "duration_s": 0.157
+        },
+        {
+          "text": "வெறும்",
+          "offset_s": 9.42,
+          "duration_s": 0.235
+        },
+        {
+          "text": "கருவூலம்",
+          "offset_s": 9.655,
+          "duration_s": 0.392
+        },
+        {
+          "text": "அல்ல.",
+          "offset_s": 10.047,
+          "duration_s": 0.783
+        },
+        {
+          "text": "தலைமுறைகளின்",
+          "offset_s": 10.99,
+          "duration_s": 0.641
+        },
+        {
+          "text": "நம்பிக்கை.",
+          "offset_s": 11.631,
+          "duration_s": 1.099
+        }
+      ]
+    },
+    {
+      "id": "c020",
+      "text": "அதனால்தான் அரச குடும்பம் சொன்னது: “இது எங்கள் செல்வம் அல்ல. இது பத்மநாபனின் சொத்து. நாங்கள் வெறும் காவலர்கள்.”",
+      "en": "That is why the royal family said: \"This is not our wealth. It is Padmanabha's property. We are only guardians.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c020.mp4",
+        "darken": 0.0,
+        "v": "65a53c76a4"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c020.g1.wav",
+      "sentences": [
+        {
+          "text": "அதனால்தான் அரச குடும்பம் சொன்னது: “இது எங்கள் செல்வம் அல்ல. இது பத்மநாபனின் சொத்து. நாங்கள் வெறும் காவலர்கள்.”",
+          "offset_s": 0.12,
+          "duration_s": 6.49
+        }
+      ],
+      "words": [
+        {
+          "text": "அதனால்தான்",
+          "offset_s": 0.12,
+          "duration_s": 0.415
+        },
+        {
+          "text": "அரச",
+          "offset_s": 0.535,
+          "duration_s": 0.208
+        },
+        {
+          "text": "குடும்பம்",
+          "offset_s": 0.743,
+          "duration_s": 0.346
+        },
+        {
+          "text": "சொன்னது:",
+          "offset_s": 1.089,
+          "duration_s": 0.761
+        },
+        {
+          "text": "“இது",
+          "offset_s": 2.29,
+          "duration_s": 0.116
+        },
+        {
+          "text": "எங்கள்",
+          "offset_s": 2.406,
+          "duration_s": 0.232
+        },
+        {
+          "text": "செல்வம்",
+          "offset_s": 2.638,
+          "duration_s": 0.232
+        },
+        {
+          "text": "அல்ல.",
+          "offset_s": 2.87,
+          "duration_s": 0.58
+        },
+        {
+          "text": "இது",
+          "offset_s": 3.97,
+          "duration_s": 0.126
+        },
+        {
+          "text": "பத்மநாபனின்",
+          "offset_s": 4.096,
+          "duration_s": 0.442
+        },
+        {
+          "text": "சொத்து.",
+          "offset_s": 4.538,
+          "duration_s": 0.632
+        },
+        {
+          "text": "நாங்கள்",
+          "offset_s": 5.26,
+          "duration_s": 0.415
+        },
+        {
+          "text": "வெறும்",
+          "offset_s": 5.675,
+          "duration_s": 0.312
+        },
+        {
+          "text": "காவலர்கள்.”",
+          "offset_s": 5.987,
+          "duration_s": 0.623
+        }
+      ]
+    },
+    {
+      "id": "c021",
+      "text": "சரி. A அறை திறந்தது. பொன் கடலைக் கண்டார்கள். இனி அடுத்தது, B அறை. ஆனால் அந்த அறைக்குச் செல்லும் பாதை, வேறு மாதிரி இருந்தது. பார்த்துக் கொண்டிருந்த எல்லோரின் மூச்சும் அடங்கியது.",
+      "en": "Very well. Chamber A was opened. They saw a sea of gold. Next, chamber B. But the path to that chamber was different. Everyone watching held their breath.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c021.mp4",
+        "darken": 0.0,
+        "v": "1f076a3c53"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c021.g1.wav",
+      "sentences": [
+        {
+          "text": "சரி. A அறை திறந்தது. பொன் கடலைக் கண்டார்கள். இனி அடுத்தது, B அறை. ஆனால் அந்த அறைக்குச் செல்லும் பாதை, வேறு மாதிரி இருந்தது. பார்த்துக் கொண்டிருந்த எல்லோரின் மூச்சும் அடங்கியது.",
+          "offset_s": 0.12,
+          "duration_s": 10.19
+        }
+      ],
+      "words": [
+        {
+          "text": "சரி.",
+          "offset_s": 0.12,
+          "duration_s": 0.776
+        },
+        {
+          "text": "A",
+          "offset_s": 0.896,
+          "duration_s": 0.086
+        },
+        {
+          "text": "அறை",
+          "offset_s": 0.982,
+          "duration_s": 0.172
+        },
+        {
+          "text": "திறந்தது.",
+          "offset_s": 1.155,
+          "duration_s": 1.035
+        },
+        {
+          "text": "பொன்",
+          "offset_s": 2.69,
+          "duration_s": 0.08
+        },
+        {
+          "text": "கடலைக்",
+          "offset_s": 2.77,
+          "duration_s": 0.16
+        },
+        {
+          "text": "கண்டார்கள்.",
+          "offset_s": 2.93,
+          "duration_s": 0.52
+        },
+        {
+          "text": "இனி",
+          "offset_s": 3.61,
+          "duration_s": 0.094
+        },
+        {
+          "text": "அடுத்தது,",
+          "offset_s": 3.704,
+          "duration_s": 0.376
+        },
+        {
+          "text": "B",
+          "offset_s": 4.5,
+          "duration_s": 0.058
+        },
+        {
+          "text": "அறை.",
+          "offset_s": 4.558,
+          "duration_s": 0.519
+        },
+        {
+          "text": "ஆனால்",
+          "offset_s": 5.077,
+          "duration_s": 0.173
+        },
+        {
+          "text": "அந்த",
+          "offset_s": 5.25,
+          "duration_s": 0.173
+        },
+        {
+          "text": "அறைக்குச்",
+          "offset_s": 5.423,
+          "duration_s": 0.288
+        },
+        {
+          "text": "செல்லும்",
+          "offset_s": 5.711,
+          "duration_s": 0.231
+        },
+        {
+          "text": "பாதை,",
+          "offset_s": 5.942,
+          "duration_s": 0.288
+        },
+        {
+          "text": "வேறு",
+          "offset_s": 6.54,
+          "duration_s": 0.12
+        },
+        {
+          "text": "மாதிரி",
+          "offset_s": 6.66,
+          "duration_s": 0.18
+        },
+        {
+          "text": "இருந்தது.",
+          "offset_s": 6.84,
+          "duration_s": 0.72
+        },
+        {
+          "text": "பார்த்துக்",
+          "offset_s": 8.05,
+          "duration_s": 0.342
+        },
+        {
+          "text": "கொண்டிருந்த",
+          "offset_s": 8.392,
+          "duration_s": 0.411
+        },
+        {
+          "text": "எல்லோரின்",
+          "offset_s": 8.803,
+          "duration_s": 0.342
+        },
+        {
+          "text": "மூச்சும்",
+          "offset_s": 9.146,
+          "duration_s": 0.274
+        },
+        {
+          "text": "அடங்கியது.",
+          "offset_s": 9.42,
+          "duration_s": 0.89
+        }
+      ]
+    },
+    {
+      "id": "c022",
+      "text": "B அறையை நோக்கி, குழு நடந்தது. முதலில் ஒரு இரும்புக் கம்பிக் கதவு. அதைத் திறந்தார்கள். உள்ளே, மேலும் இருட்டு. மேலும் அமைதி. குழுவில் இருந்த ஒவ்வொருவருக்கும், நெஞ்சில் ஏதோ ஒன்று அழுத்தியது.",
+      "en": "The team walked toward chamber B. First, an iron grille door. They opened it. Inside, more darkness. More silence. Everyone could hear their own heartbeat.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c022.mp4",
+        "darken": 0.0,
+        "v": "35cc7543a9"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c022.g1.wav",
+      "sentences": [
+        {
+          "text": "B அறையை நோக்கி, குழு நடந்தது. முதலில் ஒரு இரும்புக் கம்பிக் கதவு. அதைத் திறந்தார்கள். உள்ளே, மேலும் இருட்டு. மேலும் அமைதி. குழுவில் இருந்த ஒவ்வொருவருக்கும், நெஞ்சில் ஏதோ ஒன்று அழுத்தியது.",
+          "offset_s": 0.12,
+          "duration_s": 10.88
+        }
+      ],
+      "words": [
+        {
+          "text": "B",
+          "offset_s": 0.12,
+          "duration_s": 0.105
+        },
+        {
+          "text": "அறையை",
+          "offset_s": 0.225,
+          "duration_s": 0.315
+        },
+        {
+          "text": "நோக்கி,",
+          "offset_s": 0.54,
+          "duration_s": 0.63
+        },
+        {
+          "text": "குழு",
+          "offset_s": 1.3,
+          "duration_s": 0.104
+        },
+        {
+          "text": "நடந்தது.",
+          "offset_s": 1.404,
+          "duration_s": 0.626
+        },
+        {
+          "text": "முதலில்",
+          "offset_s": 2.56,
+          "duration_s": 0.29
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 2.85,
+          "duration_s": 0.145
+        },
+        {
+          "text": "இரும்புக்",
+          "offset_s": 2.994,
+          "duration_s": 0.362
+        },
+        {
+          "text": "கம்பிக்",
+          "offset_s": 3.356,
+          "duration_s": 0.29
+        },
+        {
+          "text": "கதவு.",
+          "offset_s": 3.646,
+          "duration_s": 0.724
+        },
+        {
+          "text": "அதைத்",
+          "offset_s": 4.47,
+          "duration_s": 0.154
+        },
+        {
+          "text": "திறந்தார்கள்.",
+          "offset_s": 4.624,
+          "duration_s": 0.716
+        },
+        {
+          "text": "உள்ளே,",
+          "offset_s": 5.84,
+          "duration_s": 0.357
+        },
+        {
+          "text": "மேலும்",
+          "offset_s": 6.197,
+          "duration_s": 0.178
+        },
+        {
+          "text": "இருட்டு.",
+          "offset_s": 6.376,
+          "duration_s": 0.654
+        },
+        {
+          "text": "மேலும்",
+          "offset_s": 7.36,
+          "duration_s": 0.199
+        },
+        {
+          "text": "அமைதி.",
+          "offset_s": 7.559,
+          "duration_s": 0.662
+        },
+        {
+          "text": "குழுவில்",
+          "offset_s": 8.22,
+          "duration_s": 0.265
+        },
+        {
+          "text": "இருந்த",
+          "offset_s": 8.485,
+          "duration_s": 0.265
+        },
+        {
+          "text": "ஒவ்வொருவருக்கும்,",
+          "offset_s": 8.75,
+          "duration_s": 0.794
+        },
+        {
+          "text": "நெஞ்சில்",
+          "offset_s": 9.544,
+          "duration_s": 0.265
+        },
+        {
+          "text": "ஏதோ",
+          "offset_s": 9.809,
+          "duration_s": 0.132
+        },
+        {
+          "text": "ஒன்று",
+          "offset_s": 9.941,
+          "duration_s": 0.199
+        },
+        {
+          "text": "அழுத்தியது.",
+          "offset_s": 10.14,
+          "duration_s": 0.86
+        }
+      ]
+    },
+    {
+      "id": "c023",
+      "text": "அடுத்து, ஒரு மரக்கதவு. அதையும் திறந்தார்கள். இன்னும் ஒரே ஒரு கதவு. அதன் பின்னால்தான், அந்த அறை. இதயத் துடிப்பு எல்லோருக்கும் கேட்டது. அங்கே காற்றே கனமாக இருந்தது.",
+      "en": "Next, a wooden door. They opened that too. One more door remained, and behind it, that chamber.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c023.mp4",
+        "darken": 0.0,
+        "v": "929d65280d"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c023.g1.wav",
+      "sentences": [
+        {
+          "text": "அடுத்து, ஒரு மரக்கதவு. அதையும் திறந்தார்கள். இன்னும் ஒரே ஒரு கதவு. அதன் பின்னால்தான், அந்த அறை. இதயத் துடிப்பு எல்லோருக்கும் கேட்டது. அங்கே காற்றே கனமாக இருந்தது.",
+          "offset_s": 0.12,
+          "duration_s": 9.99
+        }
+      ],
+      "words": [
+        {
+          "text": "அடுத்து,",
+          "offset_s": 0.12,
+          "duration_s": 0.395
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 0.515,
+          "duration_s": 0.113
+        },
+        {
+          "text": "மரக்கதவு.",
+          "offset_s": 0.627,
+          "duration_s": 0.733
+        },
+        {
+          "text": "அதையும்",
+          "offset_s": 1.67,
+          "duration_s": 0.209
+        },
+        {
+          "text": "திறந்தார்கள்.",
+          "offset_s": 1.879,
+          "duration_s": 0.731
+        },
+        {
+          "text": "இன்னும்",
+          "offset_s": 3.08,
+          "duration_s": 0.262
+        },
+        {
+          "text": "ஒரே",
+          "offset_s": 3.342,
+          "duration_s": 0.131
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 3.473,
+          "duration_s": 0.131
+        },
+        {
+          "text": "கதவு.",
+          "offset_s": 3.604,
+          "duration_s": 0.656
+        },
+        {
+          "text": "அதன்",
+          "offset_s": 4.65,
+          "duration_s": 0.208
+        },
+        {
+          "text": "பின்னால்தான்,",
+          "offset_s": 4.858,
+          "duration_s": 0.622
+        },
+        {
+          "text": "அந்த",
+          "offset_s": 5.87,
+          "duration_s": 0.147
+        },
+        {
+          "text": "அறை.",
+          "offset_s": 6.018,
+          "duration_s": 0.442
+        },
+        {
+          "text": "இதயத்",
+          "offset_s": 6.69,
+          "duration_s": 0.26
+        },
+        {
+          "text": "துடிப்பு",
+          "offset_s": 6.95,
+          "duration_s": 0.26
+        },
+        {
+          "text": "எல்லோருக்கும்",
+          "offset_s": 7.21,
+          "duration_s": 0.455
+        },
+        {
+          "text": "கேட்டது.",
+          "offset_s": 7.665,
+          "duration_s": 0.715
+        },
+        {
+          "text": "அங்கே",
+          "offset_s": 8.6,
+          "duration_s": 0.206
+        },
+        {
+          "text": "காற்றே",
+          "offset_s": 8.806,
+          "duration_s": 0.206
+        },
+        {
+          "text": "கனமாக",
+          "offset_s": 9.012,
+          "duration_s": 0.275
+        },
+        {
+          "text": "இருந்தது.",
+          "offset_s": 9.286,
+          "duration_s": 0.824
+        }
+      ]
+    },
+    {
+      "id": "c024",
+      "text": "அந்த மூன்றாவது கதவு, இரும்பால் ஆனது. கனமானது. குழுவினர் தள்ளினார்கள். இழுத்தார்கள். அது, இம்மியளவும் அசையவே இல்லை. ஒரு கணம், எல்லோரும் ஒருவரை ஒருவர் பார்த்துக் கொண்டார்கள்.",
+      "en": "That third door was made of iron. Heavy. The team pushed. They pulled. It did not budge even a hair.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c024.mp4",
+        "darken": 0.0,
+        "v": "cd33d8d272"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c024.g1.wav",
+      "sentences": [
+        {
+          "text": "அந்த மூன்றாவது கதவு, இரும்பால் ஆனது. கனமானது. குழுவினர் தள்ளினார்கள். இழுத்தார்கள். அது, இம்மியளவும் அசையவே இல்லை. ஒரு கணம், எல்லோரும் ஒருவரை ஒருவர் பார்த்துக் கொண்டார்கள்.",
+          "offset_s": 0.12,
+          "duration_s": 10.46
+        }
+      ],
+      "words": [
+        {
+          "text": "அந்த",
+          "offset_s": 0.12,
+          "duration_s": 0.18
+        },
+        {
+          "text": "மூன்றாவது",
+          "offset_s": 0.3,
+          "duration_s": 0.3
+        },
+        {
+          "text": "கதவு,",
+          "offset_s": 0.6,
+          "duration_s": 0.36
+        },
+        {
+          "text": "இரும்பால்",
+          "offset_s": 0.96,
+          "duration_s": 0.3
+        },
+        {
+          "text": "ஆனது.",
+          "offset_s": 1.26,
+          "duration_s": 0.6
+        },
+        {
+          "text": "கனமானது.",
+          "offset_s": 1.99,
+          "duration_s": 0.774
+        },
+        {
+          "text": "குழுவினர்",
+          "offset_s": 2.764,
+          "duration_s": 0.323
+        },
+        {
+          "text": "தள்ளினார்கள்.",
+          "offset_s": 3.087,
+          "duration_s": 0.903
+        },
+        {
+          "text": "இழுத்தார்கள்.",
+          "offset_s": 4.75,
+          "duration_s": 0.64
+        },
+        {
+          "text": "அது,",
+          "offset_s": 5.76,
+          "duration_s": 0.321
+        },
+        {
+          "text": "இம்மியளவும்",
+          "offset_s": 6.081,
+          "duration_s": 0.45
+        },
+        {
+          "text": "அசையவே",
+          "offset_s": 6.531,
+          "duration_s": 0.257
+        },
+        {
+          "text": "இல்லை.",
+          "offset_s": 6.788,
+          "duration_s": 0.642
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 7.91,
+          "duration_s": 0.137
+        },
+        {
+          "text": "கணம்,",
+          "offset_s": 8.047,
+          "duration_s": 0.411
+        },
+        {
+          "text": "எல்லோரும்",
+          "offset_s": 8.458,
+          "duration_s": 0.342
+        },
+        {
+          "text": "ஒருவரை",
+          "offset_s": 8.8,
+          "duration_s": 0.274
+        },
+        {
+          "text": "ஒருவர்",
+          "offset_s": 9.074,
+          "duration_s": 0.274
+        },
+        {
+          "text": "பார்த்துக்",
+          "offset_s": 9.348,
+          "duration_s": 0.342
+        },
+        {
+          "text": "கொண்டார்கள்.",
+          "offset_s": 9.69,
+          "duration_s": 0.89
+        }
+      ]
+    },
+    {
+      "id": "c025",
+      "text": "அந்தக் கதவில், இரண்டு நாகங்களின் உருவம் இருப்பதாகவும், பூட்டோ, தாழ்ப்பாளோ, திருகாணியோ எதுவும் தெரியவில்லை என்றும் அறிக்கைகள் கூறுகின்றன.",
+      "en": "Reports say two cobras are carved on that door, and that no lock, no latch, no bolt could be seen.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c025.mp4",
+        "darken": 0.0,
+        "v": "ffb1f0879e"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c025.g1.wav",
+      "sentences": [
+        {
+          "text": "அந்தக் கதவில், இரண்டு நாகங்களின் உருவம் இருப்பதாகவும், பூட்டோ, தாழ்ப்பாளோ, திருகாணியோ எதுவும் தெரியவில்லை என்றும் அறிக்கைகள் கூறுகின்றன.",
+          "offset_s": 0.12,
+          "duration_s": 8.14
+        }
+      ],
+      "words": [
+        {
+          "text": "அந்தக்",
+          "offset_s": 0.12,
+          "duration_s": 0.229
+        },
+        {
+          "text": "கதவில்,",
+          "offset_s": 0.349,
+          "duration_s": 0.401
+        },
+        {
+          "text": "இரண்டு",
+          "offset_s": 1.1,
+          "duration_s": 0.339
+        },
+        {
+          "text": "நாகங்களின்",
+          "offset_s": 1.439,
+          "duration_s": 0.509
+        },
+        {
+          "text": "உருவம்",
+          "offset_s": 1.948,
+          "duration_s": 0.339
+        },
+        {
+          "text": "இருப்பதாகவும்,",
+          "offset_s": 2.287,
+          "duration_s": 0.933
+        },
+        {
+          "text": "பூட்டோ,",
+          "offset_s": 3.65,
+          "duration_s": 0.52
+        },
+        {
+          "text": "தாழ்ப்பாளோ,",
+          "offset_s": 4.26,
+          "duration_s": 0.63
+        },
+        {
+          "text": "திருகாணியோ",
+          "offset_s": 5.18,
+          "duration_s": 0.405
+        },
+        {
+          "text": "எதுவும்",
+          "offset_s": 5.585,
+          "duration_s": 0.324
+        },
+        {
+          "text": "தெரியவில்லை",
+          "offset_s": 5.909,
+          "duration_s": 0.486
+        },
+        {
+          "text": "என்றும்",
+          "offset_s": 6.396,
+          "duration_s": 0.324
+        },
+        {
+          "text": "அறிக்கைகள்",
+          "offset_s": 6.72,
+          "duration_s": 0.486
+        },
+        {
+          "text": "கூறுகின்றன.",
+          "offset_s": 7.206,
+          "duration_s": 1.054
+        }
+      ]
+    },
+    {
+      "id": "c026",
+      "text": "பூட்டே தெரியாத கதவை, எப்படி மூடியிருக்கிறார்கள்? யார் மூடினார்கள்? எப்போது? கோயிலின் மரபு ஒரு பதிலைச் சொல்கிறது. அதை அடுத்த பாகத்தில் பார்ப்போம். இந்த ஒரே கேள்விதான், அந்தக் கதவை உலகப் புகழ் பெறச் செய்தது.",
+      "en": "How was a door with no visible lock closed? Who closed it? When? Temple tradition gives one answer. We will see it in the next part. This one question made that door world famous.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c026.mp4",
+        "darken": 0.0,
+        "v": "0672413362"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c026.g1.wav",
+      "sentences": [
+        {
+          "text": "பூட்டே தெரியாத கதவை, எப்படி மூடியிருக்கிறார்கள்? யார் மூடினார்கள்? எப்போது? கோயிலின் மரபு ஒரு பதிலைச் சொல்கிறது. அதை அடுத்த பாகத்தில் பார்ப்போம். இந்த ஒரே கேள்விதான், அந்தக் கதவை உலகப் புகழ் பெறச் செய்தது.",
+          "offset_s": 0.12,
+          "duration_s": 12.19
+        }
+      ],
+      "words": [
+        {
+          "text": "பூட்டே",
+          "offset_s": 0.12,
+          "duration_s": 0.213
+        },
+        {
+          "text": "தெரியாத",
+          "offset_s": 0.333,
+          "duration_s": 0.284
+        },
+        {
+          "text": "கதவை,",
+          "offset_s": 0.616,
+          "duration_s": 0.425
+        },
+        {
+          "text": "எப்படி",
+          "offset_s": 1.041,
+          "duration_s": 0.284
+        },
+        {
+          "text": "மூடியிருக்கிறார்கள்?",
+          "offset_s": 1.325,
+          "duration_s": 1.205
+        },
+        {
+          "text": "யார்",
+          "offset_s": 2.98,
+          "duration_s": 0.168
+        },
+        {
+          "text": "மூடினார்கள்?",
+          "offset_s": 3.148,
+          "duration_s": 1.092
+        },
+        {
+          "text": "எப்போது?",
+          "offset_s": 4.76,
+          "duration_s": 0.574
+        },
+        {
+          "text": "கோயிலின்",
+          "offset_s": 5.334,
+          "duration_s": 0.209
+        },
+        {
+          "text": "மரபு",
+          "offset_s": 5.543,
+          "duration_s": 0.157
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 5.7,
+          "duration_s": 0.104
+        },
+        {
+          "text": "பதிலைச்",
+          "offset_s": 5.804,
+          "duration_s": 0.209
+        },
+        {
+          "text": "சொல்கிறது.",
+          "offset_s": 6.013,
+          "duration_s": 0.627
+        },
+        {
+          "text": "அதை",
+          "offset_s": 7.06,
+          "duration_s": 0.136
+        },
+        {
+          "text": "அடுத்த",
+          "offset_s": 7.196,
+          "duration_s": 0.271
+        },
+        {
+          "text": "பாகத்தில்",
+          "offset_s": 7.467,
+          "duration_s": 0.339
+        },
+        {
+          "text": "பார்ப்போம்.",
+          "offset_s": 7.806,
+          "duration_s": 0.814
+        },
+        {
+          "text": "இந்த",
+          "offset_s": 9.05,
+          "duration_s": 0.235
+        },
+        {
+          "text": "ஒரே",
+          "offset_s": 9.285,
+          "duration_s": 0.157
+        },
+        {
+          "text": "கேள்விதான்,",
+          "offset_s": 9.442,
+          "duration_s": 0.628
+        },
+        {
+          "text": "அந்தக்",
+          "offset_s": 10.36,
+          "duration_s": 0.279
+        },
+        {
+          "text": "கதவை",
+          "offset_s": 10.639,
+          "duration_s": 0.209
+        },
+        {
+          "text": "உலகப்",
+          "offset_s": 10.848,
+          "duration_s": 0.279
+        },
+        {
+          "text": "புகழ்",
+          "offset_s": 11.126,
+          "duration_s": 0.209
+        },
+        {
+          "text": "பெறச்",
+          "offset_s": 11.335,
+          "duration_s": 0.209
+        },
+        {
+          "text": "செய்தது.",
+          "offset_s": 11.544,
+          "duration_s": 0.766
+        }
+      ]
+    },
+    {
+      "id": "c027",
+      "text": "கதவை உடைக்கலாமா என்று, குழு யோசித்தது. ஒரு பூட்டு நிபுணரை அழைக்கத் திட்டமிட்டதாக, செய்திகள் கூறுகின்றன. அதற்குள், அரச குடும்பம் உச்சநீதிமன்றத்தை அணுகியது.",
+      "en": "The team wondered whether to break the door open. News reports say they planned to call a locksmith. Before that, the royal family approached the Supreme Court.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c027.mp4",
+        "darken": 0.0,
+        "v": "af123b469c"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c027.g1.wav",
+      "sentences": [
+        {
+          "text": "கதவை உடைக்கலாமா என்று, குழு யோசித்தது. ஒரு பூட்டு நிபுணரை அழைக்கத் திட்டமிட்டதாக, செய்திகள் கூறுகின்றன. அதற்குள், அரச குடும்பம் உச்சநீதிமன்றத்தை அணுகியது.",
+          "offset_s": 0.12,
+          "duration_s": 9.47
+        }
+      ],
+      "words": [
+        {
+          "text": "கதவை",
+          "offset_s": 0.12,
+          "duration_s": 0.226
+        },
+        {
+          "text": "உடைக்கலாமா",
+          "offset_s": 0.346,
+          "duration_s": 0.451
+        },
+        {
+          "text": "என்று,",
+          "offset_s": 0.797,
+          "duration_s": 0.451
+        },
+        {
+          "text": "குழு",
+          "offset_s": 1.248,
+          "duration_s": 0.15
+        },
+        {
+          "text": "யோசித்தது.",
+          "offset_s": 1.398,
+          "duration_s": 0.902
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 2.73,
+          "duration_s": 0.182
+        },
+        {
+          "text": "பூட்டு",
+          "offset_s": 2.912,
+          "duration_s": 0.272
+        },
+        {
+          "text": "நிபுணரை",
+          "offset_s": 3.184,
+          "duration_s": 0.363
+        },
+        {
+          "text": "அழைக்கத்",
+          "offset_s": 3.547,
+          "duration_s": 0.454
+        },
+        {
+          "text": "திட்டமிட்டதாக,",
+          "offset_s": 4.001,
+          "duration_s": 0.999
+        },
+        {
+          "text": "செய்திகள்",
+          "offset_s": 5.17,
+          "duration_s": 0.303
+        },
+        {
+          "text": "கூறுகின்றன.",
+          "offset_s": 5.473,
+          "duration_s": 0.787
+        },
+        {
+          "text": "அதற்குள்,",
+          "offset_s": 6.73,
+          "duration_s": 0.42
+        },
+        {
+          "text": "அரச",
+          "offset_s": 7.31,
+          "duration_s": 0.228
+        },
+        {
+          "text": "குடும்பம்",
+          "offset_s": 7.538,
+          "duration_s": 0.38
+        },
+        {
+          "text": "உச்சநீதிமன்றத்தை",
+          "offset_s": 7.918,
+          "duration_s": 0.76
+        },
+        {
+          "text": "அணுகியது.",
+          "offset_s": 8.678,
+          "duration_s": 0.912
+        }
+      ]
+    },
+    {
+      "id": "c028",
+      "text": "ஜூலை 8, 2011. நீதிமன்றம் உத்தரவிட்டது: “B அறையைத் திறப்பது, மறு உத்தரவு வரும் வரை நிறுத்தி வைக்கப்படுகிறது.” அந்தக் கதவு, மூடியபடியே நின்றது. அன்றிலிருந்து இன்றுவரை, அந்தக் கதவு திறக்கப்படவில்லை.",
+      "en": "July 8, 2011. The court ordered: \"The opening of chamber B is kept in abeyance until further orders.\" The door stood closed as it was. From that day to this, it has not been opened.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c028.mp4",
+        "darken": 0.0,
+        "v": "89faf5839d"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c028.g1.wav",
+      "sentences": [
+        {
+          "text": "ஜூலை 8, 2011. நீதிமன்றம் உத்தரவிட்டது: “B அறையைத் திறப்பது, மறு உத்தரவு வரும் வரை நிறுத்தி வைக்கப்படுகிறது.” அந்தக் கதவு, மூடியபடியே நின்றது. அன்றிலிருந்து இன்றுவரை, அந்தக் கதவு திறக்கப்படவில்லை.",
+          "offset_s": 0.12,
+          "duration_s": 13.62
+        }
+      ],
+      "words": [
+        {
+          "text": "ஜூலை",
+          "offset_s": 0.12,
+          "duration_s": 0.167
+        },
+        {
+          "text": "8,",
+          "offset_s": 0.287,
+          "duration_s": 0.333
+        },
+        {
+          "text": "2011.",
+          "offset_s": 0.71,
+          "duration_s": 1.59
+        },
+        {
+          "text": "நீதிமன்றம்",
+          "offset_s": 2.58,
+          "duration_s": 0.354
+        },
+        {
+          "text": "உத்தரவிட்டது:",
+          "offset_s": 2.934,
+          "duration_s": 0.886
+        },
+        {
+          "text": "“B",
+          "offset_s": 4.39,
+          "duration_s": 0.076
+        },
+        {
+          "text": "அறையைத்",
+          "offset_s": 4.466,
+          "duration_s": 0.305
+        },
+        {
+          "text": "திறப்பது,",
+          "offset_s": 4.771,
+          "duration_s": 0.609
+        },
+        {
+          "text": "மறு",
+          "offset_s": 5.7,
+          "duration_s": 0.137
+        },
+        {
+          "text": "உத்தரவு",
+          "offset_s": 5.837,
+          "duration_s": 0.341
+        },
+        {
+          "text": "வரும்",
+          "offset_s": 6.178,
+          "duration_s": 0.205
+        },
+        {
+          "text": "வரை",
+          "offset_s": 6.383,
+          "duration_s": 0.137
+        },
+        {
+          "text": "நிறுத்தி",
+          "offset_s": 6.519,
+          "duration_s": 0.273
+        },
+        {
+          "text": "வைக்கப்படுகிறது.”",
+          "offset_s": 6.793,
+          "duration_s": 0.615
+        },
+        {
+          "text": "அந்தக்",
+          "offset_s": 7.407,
+          "duration_s": 0.273
+        },
+        {
+          "text": "கதவு,",
+          "offset_s": 7.68,
+          "duration_s": 0.41
+        },
+        {
+          "text": "மூடியபடியே",
+          "offset_s": 8.51,
+          "duration_s": 0.716
+        },
+        {
+          "text": "நின்றது.",
+          "offset_s": 9.226,
+          "duration_s": 1.314
+        },
+        {
+          "text": "அன்றிலிருந்து",
+          "offset_s": 10.83,
+          "duration_s": 0.509
+        },
+        {
+          "text": "இன்றுவரை,",
+          "offset_s": 11.339,
+          "duration_s": 0.581
+        },
+        {
+          "text": "அந்தக்",
+          "offset_s": 12.26,
+          "duration_s": 0.247
+        },
+        {
+          "text": "கதவு",
+          "offset_s": 12.507,
+          "duration_s": 0.185
+        },
+        {
+          "text": "திறக்கப்படவில்லை.",
+          "offset_s": 12.692,
+          "duration_s": 1.048
+        }
+      ]
+    },
+    {
+      "id": "c029",
+      "text": "அடுத்த பாகத்தில், அந்தக் கதவின் ரகசியத்தைத் தேடுவோம். நாகப்பூட்டு என்றால் என்ன? ஒரு கோயிலுக்காக, விமான நிலையமே மூடப்படுவது ஏன்? அதற்கு முன், உங்கள் யூகம் என்ன? கருத்தில் எழுதுங்கள். பகுதி இரண்டில் சந்திப்போம்.",
+      "en": "In the next part we will search for the secret of that door. What is the serpent lock? Why does an entire airport stop for one temple? Before that, what is your guess? Write in the comments. See you in Part 2.",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "clip",
+        "src": "output/padmanabhaswamy-part1/slots/pieces/c029.mp4",
+        "darken": 0.0,
+        "v": "7402c4991a"
+      },
+      "audio_file": "C:\\Users\\Radhika\\Mana_Vizhippunarvu\\work\\padmanabhaswamy-part1\\omni\\pad\\c029.g1.wav",
+      "sentences": [
+        {
+          "text": "அடுத்த பாகத்தில், அந்தக் கதவின் ரகசியத்தைத் தேடுவோம். நாகப்பூட்டு என்றால் என்ன? ஒரு கோயிலுக்காக, விமான நிலையமே மூடப்படுவது ஏன்? அதற்கு முன், உங்கள் யூகம் என்ன? கருத்தில் எழுதுங்கள். பகுதி இரண்டில் சந்திப்போம்.",
+          "offset_s": 0.12,
+          "duration_s": 12.76
+        }
+      ],
+      "words": [
+        {
+          "text": "அடுத்த",
+          "offset_s": 0.12,
+          "duration_s": 0.287
+        },
+        {
+          "text": "பாகத்தில்,",
+          "offset_s": 0.407,
+          "duration_s": 0.573
+        },
+        {
+          "text": "அந்தக்",
+          "offset_s": 1.31,
+          "duration_s": 0.237
+        },
+        {
+          "text": "கதவின்",
+          "offset_s": 1.547,
+          "duration_s": 0.237
+        },
+        {
+          "text": "ரகசியத்தைத்",
+          "offset_s": 1.784,
+          "duration_s": 0.415
+        },
+        {
+          "text": "தேடுவோம்.",
+          "offset_s": 2.198,
+          "duration_s": 0.652
+        },
+        {
+          "text": "நாகப்பூட்டு",
+          "offset_s": 3.21,
+          "duration_s": 0.497
+        },
+        {
+          "text": "என்றால்",
+          "offset_s": 3.707,
+          "duration_s": 0.332
+        },
+        {
+          "text": "என்ன?",
+          "offset_s": 4.039,
+          "duration_s": 0.829
+        },
+        {
+          "text": "ஒரு",
+          "offset_s": 4.868,
+          "duration_s": 0.166
+        },
+        {
+          "text": "கோயிலுக்காக,",
+          "offset_s": 5.034,
+          "duration_s": 0.746
+        },
+        {
+          "text": "விமான",
+          "offset_s": 6.11,
+          "duration_s": 0.241
+        },
+        {
+          "text": "நிலையமே",
+          "offset_s": 6.351,
+          "duration_s": 0.322
+        },
+        {
+          "text": "மூடப்படுவது",
+          "offset_s": 6.673,
+          "duration_s": 0.563
+        },
+        {
+          "text": "ஏன்?",
+          "offset_s": 7.236,
+          "duration_s": 0.724
+        },
+        {
+          "text": "அதற்கு",
+          "offset_s": 8.46,
+          "duration_s": 0.26
+        },
+        {
+          "text": "முன்,",
+          "offset_s": 8.72,
+          "duration_s": 0.325
+        },
+        {
+          "text": "உங்கள்",
+          "offset_s": 9.045,
+          "duration_s": 0.26
+        },
+        {
+          "text": "யூகம்",
+          "offset_s": 9.305,
+          "duration_s": 0.195
+        },
+        {
+          "text": "என்ன?",
+          "offset_s": 9.5,
+          "duration_s": 0.65
+        },
+        {
+          "text": "கருத்தில்",
+          "offset_s": 10.36,
+          "duration_s": 0.233
+        },
+        {
+          "text": "எழுதுங்கள்.",
+          "offset_s": 10.593,
+          "duration_s": 0.607
+        },
+        {
+          "text": "பகுதி",
+          "offset_s": 11.57,
+          "duration_s": 0.187
+        },
+        {
+          "text": "இரண்டில்",
+          "offset_s": 11.757,
+          "duration_s": 0.312
+        },
+        {
+          "text": "சந்திப்போம்.",
+          "offset_s": 12.069,
+          "duration_s": 0.811
+        }
+      ]
+    }
+  ]
+}

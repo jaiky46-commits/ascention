@@ -1,0 +1,122 @@
+{
+  "slug": "nageswaraswamy-hidden-temple-short",
+  "title": "கும்பகோணத்தில் மறைந்திருக்கும் 1100 ஆண்டு சோழர் கோயில் 🛕 நாகேஸ்வரசுவாமி கோயில் #Shorts",
+  "description": "பரபரப்பான கும்பகோணம் தெருக்களுக்கு நடுவே, ஒன்பதாம் நூற்றாண்டு சோழர் கற்கோயில்.",
+  "source": "Sri Nageswaraswamy Temple (Kudanthai Keezhkottam), Kumbakonam. Documented: built in the 9th century under Aditya Chola I (c. 886 CE commonly cited); inscriptions record Chola, Thanjavur Nayak and Maratha contributions and provisions for teachers and students (Purva Mimamsa); J.C. Harle counts it among the four early extant Chola temples; Nayak-period gopurams; Paadal Petra Sthalam; one of 12 Mahamaham-linked Shiva temples; administered by Tamil Nadu HR&CE. Legends (Adisesha at Kuvivanam, Takshaka/Karkotaka, King Nala) and the sunlight-on-the-deity belief (sources differ: Chithirai vs Panguni) are presented as tradition. Refs: Wikipedia 'Nageswaraswamy Temple' and its sources (Harle 1958; Rajarajan 2008; HR&CE lists).",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாகேஸ்வரசுவாமி கோயில்",
+    "கும்பகோணம்",
+    "சோழர் கோயில்",
+    "Nageswaraswamy Temple",
+    "Kumbakonam",
+    "Chola temples",
+    "Shorts",
+    "ஆதித்த சோழன்",
+    "Chola heritage"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo.",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nageswaran_temple_Kumbakonam11.JPG",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03094.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03104.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03093.jpg",
+    "Jarram4 -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:TEMPLES_OF_KUMBAKONAM.jpg",
+    "Some photos were supplied by the channel (sources to be confirmed)."
+  ],
+  "thumbnail": {
+    "image": "assets/images/ng_vimana.jpg",
+    "text": "1100 ஆண்டு சோழர் கோயில்",
+    "kicker": "கும்பகோணம்",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "s1a",
+      "text": "கும்பகோணத்தின் பரபரப்பான தெருக்களுக்கு நடுவே, ஆயிரம் ஆண்டுகளுக்கும் மேலான ஒரு சோழர் கோயில் மறைந்திருக்கிறது!",
+      "en": "Hidden among Kumbakonam's busy streets is a Chola temple more than a thousand years old!",
+      "quote": {
+        "text": "1100 ஆண்டு சோழர் கோயில்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_u_courtyard_gopuram.jpg"
+      }
+    },
+    {
+      "id": "s1b",
+      "text": "இதுதான், நாகேஸ்வரசுவாமி கோயில்.",
+      "en": "This is the Nageswaraswamy Temple.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_gopuram_front.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s1c",
+      "text": "இந்த உயர்ந்த கோபுரம், பதினாறாம் நூற்றாண்டு நாயக்கர் காலத்தது என்று கருதப்படுகிறது.",
+      "en": "This tall tower is attributed to the sixteenth-century Nayak period.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gopuram_street.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s1d",
+      "text": "ஆனால் அதற்குப் பின்னால், ஒன்பதாம் நூற்றாண்டில், ஆதித்த சோழன் காலத்தில் கட்டப்பட்ட, ஒரு சிறிய கற்கோயில்.",
+      "en": "But behind it stands a small stone temple built in the ninth century, under Aditya Chola.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s1e",
+      "text": "கலை வரலாற்றாசிரியர் ஹார்லே, இதைச் சோழர்களின் தொடக்க காலத்தில் இன்றும் நிற்கும் நான்கு கோயில்களில் ஒன்றாகக் குறிப்பிடுகிறார்.",
+      "en": "Art historian Harle counted it among the four early Chola temples still standing.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_side.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s1f",
+      "text": "அதன் சுவர்களில், மனித உயரச் சிற்பங்கள். ஒரு காலத்தில், இது ஒரு கல்வி மையமாகவும் இருந்ததாகக் கல்வெட்டுகள் சொல்கின்றன.",
+      "en": "Life-size sculptures on its walls. Inscriptions say it was once a centre of learning, too.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_figure_a.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s1g",
+      "text": "முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. இதுபோன்ற பயணங்களுக்கு, அசென்ஷன் சேனலைப் பின்தொடருங்கள்.",
+      "en": "The full story is in the fifteen-minute video, link below. Follow Ascension for more journeys like this.",
+      "quote": {
+        "text": "முழு வீடியோ: லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_gopuram_night.jpg"
+      }
+    }
+  ],
+  "format": "short"
+}

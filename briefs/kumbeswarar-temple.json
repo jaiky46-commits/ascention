@@ -1,0 +1,699 @@
+{
+  "slug": "kumbeswarar-temple",
+  "title": "கும்பகோணம் பிறந்த கதை | ஆதி கும்பேஸ்வரர் கோயில் முழு வரலாறு | அமுதக் கும்பம், மகாமகம்",
+  "description": "கும்பகோணம் ஆதி கும்பேஸ்வரர் கோயிலுக்குள் ஒரு அமைதியான பயணம் -- அமுதக் கும்பத்தின் புராணக் கதை, கும்பகோணம் / குடமூக்கு என்ற பெயரின் பொருள், இறைவன் கும்பேஸ்வரர், அன்னை மங்களாம்பிகை, சோழர் முதல் நாயக்கர் வரை கோயிலின் வரலாறு, பதினொரு நிலை ராஜகோபுரம், தேவாரப் பெருமை, பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை நடக்கும் மகாமகத் திருவிழா, தரிசனக் குறிப்புகள்.",
+  "source": "Adi Kumbeswarar Temple, Kumbakonam (Thanjavur district, Tamil Nadu) -- general temple history, architecture and festival details as commonly documented (e.g. Wikipedia 'Adi Kumbeswarar Temple', 'Mahamaham', 'Kumbakonam'; Tamil Nadu HR&CE temple information), and the traditional sthala purana (Brahma's pot of amrita and the seeds of creation, broken by Shiva as Kirata at the end of the pralaya) as commonly retold. Legends are narrated as legends and uncertain details are hedged; condensed/paraphrased into Tamil for this channel. Visiting hours: verify locally before travelling.",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-20%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "tags": [
+    "ஆதி கும்பேஸ்வரர்",
+    "கும்பகோணம்",
+    "Kumbakonam",
+    "Adi Kumbeswarar Temple",
+    "மகாமகம்",
+    "Mahamaham",
+    "மங்களாம்பிகை",
+    "குடமூக்கு",
+    "தேவாரம்",
+    "சிவன் கோயில்",
+    "தமிழ் ஆன்மீகம்",
+    "கோயில் வரலாறு"
+  ],
+  "photo_credits": [
+    "Temple / Mahamaham photos via Wikimedia Commons (cropped, resized, slow zoom). CC BY-SA licences: https://creativecommons.org/licenses/by-sa/4.0/ , https://creativecommons.org/licenses/by-sa/3.0/",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_01.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_09.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(144).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Mahamaham_tank_panorama_(2).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Mahamaham_tank,_Kumbakonam_ttkcvrvb122k23iph_(27).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_03.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(180).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(149).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_17.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_02.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(48).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_12.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:9_Indian_rivers_sangam,_Mahamaham_tank,_Kumbh_tirtha_site_Kumbhakonam_Tamil_Nadu_3.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_10.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(109).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(116).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_05.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(120).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(151).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(81).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(163).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_07.jpg",
+    "Wiele & Klein -- Public domain -- https://commons.wikimedia.org/wiki/File:Mahamaham_Festival_in_Kumbakonam.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:9_Indian_rivers_sangam,_Mahamaham_tank,_Kumbh_tirtha_site_Kumbhakonam_Tamil_Nadu_2.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Mahamaham_tank,_Kumbakonam_ttkcvrvb122k23iph_(56).jpg",
+    "Wiele & Klein -- Public domain -- https://commons.wikimedia.org/wiki/File:01Mahamakam_Festival_1909.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_11.jpg",
+    "Rsmn -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Float_festival_at_mahamaham_tank.JPG",
+    "Legend scenes (flood, pot, Shiva & Devi, lotus pond, sky) are AI-generated illustrative art (FLUX.1-dev), not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/wm_gopuram_courtyard.jpg",
+    "text": "கும்பகோணம் பிறந்த கதை",
+    "kicker": "ஆதி கும்பேஸ்வரர்"
+  },
+  "cues": [
+    {
+      "id": "c01",
+      "text": "கும்பகோணம். கோயில்களின் நகரம். அந்த நகரத்தின் இதயமாக விளங்குவது, ஆதி கும்பேஸ்வரர் கோயில்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_kumbeswarar_tank_view.jpg"
+      }
+    },
+    {
+      "id": "c02",
+      "text": "இந்த ஊருக்கு ஏன் கும்பகோணம் என்று பெயர்? ஒரு குடத்துக்கும், இந்த நகரத்துக்கும் என்ன தொடர்பு? பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை, லட்சக்கணக்கான மக்கள் இங்கே ஏன் கூடுகிறார்கள்?",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "bias_y": 0.15,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c03",
+      "text": "இன்று, அமைதியாக, மெதுவாக, இந்தப் புனிதத் தலத்துக்குள் ஒரு பயணம் செல்வோம். மனதைத் திறந்து, என்னுடன் வாருங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_corridor_ceiling.jpg",
+        "bias_y": 0.35,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c04",
+      "text": "பகுதி ஒன்று. கோயில்களின் நகரம்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_mm_panorama.jpg"
+      }
+    },
+    {
+      "id": "c05",
+      "text": "தமிழ்நாட்டின் தஞ்சாவூர் மாவட்டத்தில், காவிரி ஆற்றுக்கும் அரசலாற்றுக்கும் இடையே அமைந்திருக்கிறது கும்பகோணம். காவிரி பாயும் இந்த வளமான மண், பல நூற்றாண்டுகளாக பக்தியின் மண்ணாக இருந்து வருகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_tank_wide.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c06",
+      "text": "இந்த நகரத்தில் எங்கு திரும்பினாலும் கோபுரங்கள் தெரியும். சிவன் கோயில்கள், பெருமாள் கோயில்கள், சுற்றிலும் நவக்கிரகத் தலங்கள். அதனால்தான் கும்பகோணத்தை, கோயில் நகரம் என்று அழைக்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_gopuram_courtyard.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c07",
+      "text": "சோழர்களின் காலத்தில் இந்தப் பகுதி ஒரு முக்கிய மையமாக விளங்கியது. அருகிலுள்ள பழையாறை, சோழர்களின் தலைநகரங்களில் ஒன்றாக இருந்ததாக வரலாறு கூறுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_stone_gateway.jpg",
+        "bias_y": 0.4,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c08",
+      "text": "அந்தக் கோயில்களில் எல்லாம் முதன்மையானதாக, ஆதியானதாக போற்றப்படுவது, ஆதி கும்பேஸ்வரர் கோயில். ஆதி என்றால் முதல். இந்த நகரமே இந்தக் கோயிலிலிருந்துதான் தொடங்கியது என்பது நம்பிக்கை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg",
+        "bias_y": 0.25,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c09",
+      "text": "பகுதி இரண்டு. அமுதக் கும்பத்தின் கதை.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/gen_water_ripple.png"
+      }
+    },
+    {
+      "id": "c10",
+      "text": "புராணங்களின்படி, ஒரு யுகம் முடியும் காலத்தில், பெரும் பிரளயம் வந்தது. உலகம் முழுவதும் நீரில் மூழ்கியது. எல்லா உயிர்களும் அந்த வெள்ளத்தில் மறைந்தன.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_wave_pause.png",
+        "darken": 0.15
+      }
+    },
+    {
+      "id": "c11",
+      "text": "அப்போது, படைப்புக் கடவுளான பிரம்மா கலங்கினார். பிரளயம் முடிந்த பிறகு, மீண்டும் உலகைப் படைப்பது எப்படி? படைப்பின் விதைகளை எங்கே பாதுகாப்பது? அவர் கயிலாயம் சென்று, சிவபெருமானை வேண்டினார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_starfield_ridge.png",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c12",
+      "text": "சிவபெருமான் வழி சொன்னார். புனித மண்ணை அமுதத்துடன் கலந்து, ஒரு குடம் செய்ய வேண்டும். அதற்குள் வேதங்களையும், படைப்பின் விதைகளையும் வைக்க வேண்டும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_shiva_devi_dialogue.png",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c13",
+      "text": "குடத்தின் மேல் மாவிலைகள், தேங்காய், தர்ப்பை, பூணூல் என அலங்கரித்து, அதை பிரளய நீரில் மிதக்க விட வேண்டும். குடம் எங்கே தங்குகிறதோ, அங்கிருந்தே படைப்பு மீண்டும் தொடங்கும்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_two_pots_pond.png",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c14",
+      "text": "பிரம்மா அப்படியே செய்தார். அமுதக் கும்பம் பெரும் வெள்ளத்தில் மிதந்து, மிதந்து, தெற்கு நோக்கி நகர்ந்தது. இறுதியில், ஓர் இடத்தில் அமைதியாக வந்து நின்றது. அந்த இடமே இன்றைய கும்பகோணம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_water_ripple.png",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c15",
+      "text": "அப்போது சிவபெருமான், ஒரு வேடனின் வடிவில், கிராதமூர்த்தியாக அங்கே தோன்றினார். வில்லை வளைத்து, ஒரு அம்பை எய்தார். அந்த அம்பு, கும்பத்தைத் தொட்டு உடைத்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_shiva_devi_dialogue.png",
+        "bias_x": 0.65,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c16",
+      "text": "குடம் உடைந்ததும், அதிலிருந்த அமுதம் நாலாபுறமும் பரவியது. அந்த அமுதம் தேங்கிய இடங்களே, இன்றைய மகாமகக் குளமும், பொற்றாமரைக் குளமும் என்று புராணம் சொல்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_lotus_pond_dawn.png",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c17",
+      "text": "குடத்தை அலங்கரித்த மாவிலை, தேங்காய், பூணூல் போன்றவை விழுந்த இடங்களிலும், பின்னாளில் கோயில்கள் எழுந்ததாக நம்பிக்கை உண்டு. இப்படி, ஒரு குடம் உடைந்து, ஒரு நகரமே கோயில்களால் நிறைந்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_dewdrop_macro.png",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c18",
+      "text": "அமுதம் கலந்த அந்த ஈர மண்ணை, சிவபெருமான் சேர்த்து, ஒரு லிங்கமாக வடிவமைத்தார். பின், அந்த லிங்கத்துக்குள்ளேயே தாமே எழுந்தருளினார். அவரே, ஆதி கும்பேஸ்வரர்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_relief_carving.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c19",
+      "text": "உடைந்த குடத்திலிருந்துதான், ஒரு புதிய உலகம் பிறந்தது.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_two_pots_pond.png"
+      }
+    },
+    {
+      "id": "c20",
+      "text": "பகுதி மூன்று. பெயரின் ரகசியம்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_tank_view2.jpg"
+      }
+    },
+    {
+      "id": "c21",
+      "text": "கும்பம் என்றால் குடம். கோணம் என்பதற்கு, மூலை, வளைவு என்று பொருள் கொள்ளப்படுகிறது. குடம் வந்து தங்கிய இந்த மூலை, கும்பகோணம் என்று அழைக்கப்பட்டது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_tank_view2.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c22",
+      "text": "இங்குள்ள சிவலிங்கமும், ஒரு குடத்தின் வடிவத்தை நினைவூட்டுவதாகச் சொல்லப்படுகிறது. அதனால்தான், இறைவன் கும்பேஸ்வரர், அதாவது குடத்தின் ஈசன், என்று அழைக்கப்படுகிறார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_shrine_idols.jpg",
+        "bias_y": 0.4,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c23",
+      "text": "பழைய தமிழ் இலக்கியங்களில், இந்த ஊர் குடமூக்கு என்றும் அழைக்கப்படுகிறது. குடத்தின் மூக்கு, அதாவது குடத்தின் வாய்ப்பகுதி, வந்து தங்கிய இடம் என்பது அதன் பொருள் என்று சொல்வார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_corridor_people.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c24",
+      "text": "ஒரு ஊரின் பெயருக்குள், ஒரு யுகத்தின் கதை ஒளிந்திருக்கிறது.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_tank_steps.jpg"
+      }
+    },
+    {
+      "id": "c25",
+      "text": "பகுதி நான்கு. இறைவனும் இறைவியும்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_alankaram.jpg"
+      }
+    },
+    {
+      "id": "c26",
+      "text": "கோயிலின் மூலவர், ஆதி கும்பேஸ்வரர். அமுதமும் மண்ணும் கலந்து உருவான லிங்கம் என்பதால், இவர் சுயம்புவாக, தானே தோன்றியவராக, போற்றப்படுகிறார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_hall_people.jpg",
+        "bias_y": 0.4,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c27",
+      "text": "இறைவியின் திருப்பெயர், மங்களாம்பிகை. மங்களம் என்றால் நன்மை, சுபம். பக்தர்களுக்கு எல்லா நன்மைகளையும் அருளும் தாயாக இவர் வணங்கப்படுகிறார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_shiva_devi_dialogue.png",
+        "bias_x": 0.85,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c28",
+      "text": "அன்னை மங்களாம்பிகைக்கு, மந்திர பீடேஸ்வரி என்ற பெயரும் வழங்கப்படுகிறது. மந்திரங்களின் சக்தி நிறைந்த பீடமாக, இந்தச் சன்னதி கருதப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_alankaram.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c29",
+      "text": "இறைவனையும் இறைவியையும் தரிசிக்கும் பக்தர்கள், வாழ்வில் மங்களமும் அமைதியும் பெருகும் என்று நம்புகிறார்கள். பலர், தங்கள் குடும்ப நலனுக்காகவும், மன அமைதிக்காகவும், இங்கு வந்து வேண்டிக்கொள்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_carved_pillar.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c30",
+      "text": "பகுதி ஐந்து. கல்லில் எழுதிய வரலாறு.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_gopuram_mandapam.jpg"
+      }
+    },
+    {
+      "id": "c31",
+      "text": "இந்தக் கோயிலின் தொடக்கம், சோழர் காலத்துக்குச் செல்கிறது. சுமார் ஒன்பதாம் நூற்றாண்டிலேயே இங்கு வழிபாடு சிறந்திருந்ததாக, வரலாற்றாசிரியர்கள் கருதுகிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_stone_gateway.jpg",
+        "bias_y": 0.35,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c32",
+      "text": "பின்னர், பதினாறு, பதினேழாம் நூற்றாண்டுகளில், தஞ்சாவூர் நாயக்க மன்னர்களின் காலத்தில், கோயில் பெரிதும் விரிவாக்கப்பட்டது. அவர்களின் அமைச்சர் கோவிந்த தீட்சிதர், கும்பகோணத்தின் பல திருப்பணிகளுக்குக் காரணமாக இருந்ததாகப் போற்றப்படுகிறார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_courtyard_gate.jpg",
+        "bias_y": 0.4,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c33",
+      "text": "கோயிலுக்கு நான்கு கோபுரங்கள் உள்ளன. அவற்றில் மிக உயரமானது, கிழக்கு ராஜகோபுரம். பதினொரு நிலைகளுடன், சுமார் நூற்று இருபத்தெட்டு அடி உயரத்துக்கு, அது வானை நோக்கி எழுந்து நிற்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "bias_y": 0.1,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c34",
+      "text": "கோபுரத்தின் ஒவ்வொரு நிலையிலும், நூற்றுக்கணக்கான சிற்பங்கள். தெய்வங்கள், முனிவர்கள், புராணக் காட்சிகள். வண்ணங்களில் மின்னும் ஒரு கல் புத்தகம் போல, அது காட்சி தருகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg",
+        "bias_y": 0.45,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c35",
+      "text": "கோபுர வாசலைக் கடந்து உள்ளே நுழைந்தால், நீண்ட தூண் மண்டபங்கள் நம்மை வரவேற்கின்றன. மேலே வண்ண ஓவியங்கள் நிறைந்த கூரை. இருபுறமும், வரிசையாகத் தூண்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_pillared_hall.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c36",
+      "text": "இங்குள்ள தூண்களில், நுட்பமான சிற்ப வேலைப்பாடுகள். யாளிகள், தெய்வ உருவங்கள், நடன மங்கையர். ஒவ்வொரு தூணும், ஒரு கலைப் படைப்பு.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_pillar_row.jpg",
+        "bias_y": 0.4,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c37",
+      "text": "இந்தக் கோயிலின் ஒரு மண்டபத்தில், இருபத்தேழு நட்சத்திரங்களும், பன்னிரண்டு ராசிகளும், ஒரே கல்லில் செதுக்கப்பட்டிருப்பதாகச் சொல்லப்படுகிறது. வானத்தின் வரைபடத்தையே கல்லில் வடித்த நம் முன்னோர்களின் திறமை, நம்மை வியக்க வைக்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_carved_pillars.jpg",
+        "bias_y": 0.35,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c38",
+      "text": "பல ஆண்டுகளாக, கோயில் யானையும் பக்தர்களின் செல்லமாக இருந்து வந்திருக்கிறது. யானையிடம் ஆசீர்வாதம் பெறுவதை, குழந்தைகள் முதல் பெரியவர்கள் வரை மகிழ்ச்சியுடன் செய்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_elephant_gopuram.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c39",
+      "text": "ஒவ்வொரு தூணும் ஒரு பிரார்த்தனை. ஒவ்வொரு சிற்பமும் ஒரு தியானம்.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_pillar_row.jpg"
+      }
+    },
+    {
+      "id": "c40",
+      "text": "பகுதி ஆறு. தேவாரம் பாடிய தலம்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_hall_people.jpg"
+      }
+    },
+    {
+      "id": "c41",
+      "text": "ஏழாம் நூற்றாண்டில், தமிழ்நாடு முழுவதும் ஒரு பக்தி அலை எழுந்தது. நாயன்மார்கள் ஊர் ஊராகச் சென்று, சிவனைப் பாடினார்கள். அவர்களின் பாடல்களே, தேவாரம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_corridor_ceiling.jpg",
+        "bias_y": 0.5,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c42",
+      "text": "திருஞானசம்பந்தரும், திருநாவுக்கரசரும், இந்தத் தலத்தின் இறைவனைப் பாடியிருக்கிறார்கள். அதனால், இது பாடல் பெற்ற தலங்களில் ஒன்றாக, சைவ மரபில் தனிப் பெருமை பெறுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_gopuram_mandapam.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c43",
+      "text": "அந்தப் பாடல்களில், இந்த ஊர் திருக்குடமூக்கு என்று போற்றப்படுகிறது. ஆயிரம் ஆண்டுகளுக்கும் மேலாக, அதே பாடல்கள் இன்றும் இந்தக் கோயிலில் ஒலிக்கின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_corridor_people.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c44",
+      "text": "பாடல்கள் மாறவில்லை. பக்தியும் மாறவில்லை.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_corridor_ceiling.jpg"
+      }
+    },
+    {
+      "id": "c45",
+      "text": "பகுதி ஏழு. மகாமகம்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_mm_1909_b.jpg"
+      }
+    },
+    {
+      "id": "c46",
+      "text": "கோயிலிலிருந்து சற்று தொலைவில் இருக்கிறது, புகழ்பெற்ற மகாமகக் குளம். புராணப்படி, உடைந்த கும்பத்தின் அமுதம் தேங்கிய இடங்களில், இதுவும் ஒன்று.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_tank_rivers.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c47",
+      "text": "பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை, மாசி மாதத்தில், குரு பகவான் சிம்ம ராசியில் இருக்கும்போது, மக நட்சத்திரமும் பௌர்ணமியும் சேரும் நாளில், மகாமகத் திருவிழா நடைபெறுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_tank_shrine.jpg",
+        "bias_y": 0.4,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c48",
+      "text": "அந்த நாளில், கங்கை, யமுனை, சரஸ்வதி உள்ளிட்ட ஒன்பது புனித நதிகளும், இந்தக் குளத்தில் வந்து நீராடுவதாக நம்பிக்கை. மக்கள் கழுவிச் சென்ற பாவங்களை, அந்த நதிகள் இங்கே கழுவிக்கொள்கின்றன என்று புராணம் சொல்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_tank_wide.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c49",
+      "text": "அதனால், அந்த நாளில் இங்கு நீராடுவது, பெரும் புண்ணியமாகக் கருதப்படுகிறது. இது, ஆயிரத்துத் தொள்ளாயிரத்து ஒன்பதாம் ஆண்டின் மகாமகம். நூறு ஆண்டுகளுக்கு முன்பே, எவ்வளவு பெரிய கூட்டம் என்று பாருங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_1909_a.jpg",
+        "darken": 0.05,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c50",
+      "text": "இன்றும், ஒவ்வொரு மகாமகத்துக்கும், லட்சக்கணக்கான பக்தர்கள் இந்தச் சிறிய நகரத்தில் கூடுகிறார்கள். தென்னிந்தியாவின் கும்பமேளா என்றும், இதை அழைப்பார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_1909_b.jpg",
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "c51",
+      "text": "மகாமகத்துடன் தொடர்புடைய பன்னிரண்டு சிவன் கோயில்களில், ஆதி கும்பேஸ்வரர் கோயில் முதன்மையானதாகக் கருதப்படுகிறது. திருவிழா நாளில், உற்சவ மூர்த்திகள் குளக்கரைக்கு எழுந்தருளி, தீர்த்தவாரி நடைபெறுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_chariots.jpg",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c52",
+      "text": "கடைசியாக, இரண்டாயிரத்துப் பதினாறாம் ஆண்டு மகாமகம் நடைபெற்றது. அடுத்த மகாமகம், இரண்டாயிரத்து இருபத்தெட்டாம் ஆண்டில் வரும் என்று எதிர்பார்க்கப்படுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_tank_steps.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c53",
+      "text": "மகாமகம் மட்டுமல்ல, ஒவ்வொரு ஆண்டும் மாசி மகம் நாளிலும், இந்தக் குளக்கரை பக்தர்களால் நிறைகிறது. விளக்குகளின் ஒளியில் மின்னும் தெப்பத் திருவிழாக்களும், கும்பகோணத்தின் அழகு.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_float_festival.jpg",
+        "darken": 0.0,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c54",
+      "text": "நதிகள் வந்து நீராடும் குளம். மனிதர்கள் வந்து மனம் தூய்மையாகும் இடம்.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_tank_rivers.jpg"
+      }
+    },
+    {
+      "id": "c55",
+      "text": "பகுதி எட்டு. தரிசனம்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_courtyard_gate.jpg"
+      }
+    },
+    {
+      "id": "c56",
+      "text": "ஆதி கும்பேஸ்வரர் கோயில், கும்பகோணம் நகரின் மையப் பகுதியிலேயே அமைந்திருக்கிறது. தஞ்சாவூரிலிருந்து சுமார் நாற்பது கிலோமீட்டர் தொலைவு. பேருந்து, ரயில் வசதிகள் எளிதாகக் கிடைக்கின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_gopuram_mandapam.jpg",
+        "bias_y": 0.4,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c57",
+      "text": "காலையிலும் மாலையிலும் கோயில் திறந்திருக்கும். தரிசன நேரங்களை, செல்வதற்கு முன் ஒருமுறை உறுதி செய்துகொள்வது நல்லது. அமைதியான தரிசனத்துக்கு, அதிகாலை நேரம் சிறந்தது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_hall_people.jpg",
+        "bias_y": 0.5,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c58",
+      "text": "கும்பகோணம் சென்றால், அருகிலுள்ள சாரங்கபாணி, நாகேஸ்வரர், சக்கரபாணி கோயில்களையும், மகாமகக் குளத்தையும் தரிசிக்கலாம். ஒரே நாளில் பல புனிதத் தலங்களைத் தரிசிக்கும் பாக்கியம், இந்த நகரத்துக்கே உரியது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_panorama.jpg",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c59",
+      "text": "ஆனால், எல்லாவற்றுக்கும் முன்பாக, ஆதி கும்பேஸ்வரரைத் தரிசிப்பதே பலரின் வழக்கம். ஏனெனில், இந்த நகரத்தின் கதை தொடங்கியது, இங்கேதான்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_gopuram_courtyard.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c60",
+      "text": "நிறைவாக, ஒரு சிந்தனை.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/gen_lotus_pond_dawn.png"
+      }
+    },
+    {
+      "id": "c61",
+      "text": "அந்த அமுதக் கும்பத்தை, கொஞ்சம் நம் வாழ்க்கையோடு ஒப்பிட்டுப் பாருங்கள். நம் உடலும் ஒரு குடம்தான். அதற்குள், நம் எண்ணங்களும், கனவுகளும், உயிரின் விதையும் இருக்கின்றன.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_water_ripple.png",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c62",
+      "text": "சில நேரங்களில், வாழ்க்கை ஒரு அம்பைப் போல வந்து, நம் குடத்தை உடைக்கிறது. இழப்பு, தோல்வி, வலி. எல்லாம் முடிந்துவிட்டது போல் தோன்றுகிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_dewdrop_macro.png",
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c63",
+      "text": "ஆனால், கும்பேஸ்வரரின் கதை சொல்வது இதுதான். குடம் உடைந்த இடத்தில்தான், அமுதம் வெளியே வந்தது. உடைந்த இடத்தில்தான், இறைவன் எழுந்தருளினார். உடைந்த இடத்திலிருந்துதான், ஒரு புதிய உலகம் தொடங்கியது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_lotus_pond_dawn.png",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c64",
+      "text": "உடைவது முடிவல்ல. அது ஒரு புதிய படைப்பின் தொடக்கம்.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png"
+      }
+    },
+    {
+      "id": "c65",
+      "text": "அடுத்த முறை கும்பகோணம் செல்லும்போது, அந்த உயர்ந்த கோபுரத்தின் முன் ஒரு நிமிடம் நின்று பாருங்கள். ஆயிரம் ஆண்டுகளின் பக்தி, அமைதியாக உங்களை அழைப்பதை உணர்வீர்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "bias_y": 0.2,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "c65b",
+      "text": "இப்போது, ஒரு கணம் கண்களை மூடுங்கள். மெதுவாக ஒரு மூச்சை உள்ளே இழுத்து, வெளியே விடுங்கள். உங்கள் மனதுக்குள்ளும், ஒரு அமுதக் கும்பம் இருக்கிறது. அதை உணருங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "c66",
+      "text": "ஓம் நமசிவாய. இந்தப் பயணம் பிடித்திருந்தால், சேனலைப் பின்தொடருங்கள். அடுத்த புனிதத் தலத்தில் சந்திப்போம்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_kumbeswarar_pillared_hall.jpg"
+      }
+    }
+  ],
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source."
+}

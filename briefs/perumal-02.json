@@ -1,0 +1,819 @@
+{
+  "slug": "perumal-02",
+  "config": "config_doc.json",
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "title": "காஞ்சி வரதராஜர் கோயிலில் அசல் பெருமாள் எங்கே? 😱 7 ரகசியங்கள் | Kanchipuram Varadaraja Perumal",
+  "description": "",
+  "music": "music/perumal-02_bed.wav",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sri Varadharaja Perumal Temple, Kanchipuram (Divya Desam): temple history, architecture and festival details as commonly documented (Wikipedia; Sri Vaishnava temple sources). Legends and temple traditions are labelled; where sources differ the differences are said aloud.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "Kanchipuram Varadaraja Perumal",
+    "Varadharaja Perumal temple",
+    "Kanchipuram temples",
+    "Kanchi temple",
+    "Athi Varadar",
+    "Athi Varadar 2059",
+    "Anantha Saras",
+    "108 divya desam",
+    "Divya Desam",
+    "lord vishnu temple tamil",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "temple documentary tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "golden lizard kanchipuram",
+    "Perumal temple",
+    "காஞ்சிபுரம் வரதராஜ பெருமாள்",
+    "அத்திவரதர்",
+    "திவ்ய தேசம்",
+    "Thirukachi Nambi",
+    "Ramanujar"
+  ],
+  "photo_credits": [
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2829%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%282%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%289%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%287%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2814%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%288%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2817%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2810%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2825%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2822%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2838%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2815%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2833%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%283%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2821%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%286%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2824%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2835%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%285%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2812%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2811%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2818%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2813%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2820%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2834%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2827%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2830%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2832%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2831%29.jpg",
+    "Lodo from Moscow, Russia -- CC BY-SA 2.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram_%2850065842567%29.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_temple%2C_Kanchipuram_Tamil_Nadu_-_4.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2854%29.jpg",
+    "tshrinivasan -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram_outer_wall.jpeg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%289%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2841%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2848%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2813%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2864%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2821%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2852%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2819%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2849%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%282%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2814%29.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-32-Varadaraja-Perumal-100-Pillar-Mandapam-12L-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-34-Varadaraja-Perumal-100-Pillar-Mandapam-14BL-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-31-Varadaraja-Perumal-100-Pillar-Mandapam-11L-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-36-Varadaraja-Perumal-100-Pillar-Mandapam-16BL-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-33-Varadaraja-Perumal-100-Pillar-Mandapam-13L-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-35-Varadaraja-Perumal-100-Pillar-Mandapam-15BL-3D.jpg",
+    "Jmadhu -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradarajaTemple-Kanchipuram-Tamilnadu-JM28.jpg",
+    "Ravindraboopathi -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AHallway_in_Varadharaja_Perumal_Temple%2C_Kanchipuram%2C_Tamil_Nadu%2C_India_%282008%29.jpg",
+    "tshrinivasan -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple%2C_stone_chain%2C_kanchipuram.jpeg",
+    "tshrinivasan -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple%2C_stone_chain.jpeg",
+    "Jmadhu -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradarajaTemple-Kanchipuram-Tamilnadu-JM35.jpg",
+    "Lodo from Moscow, Russia -- CC BY-SA 2.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram_%2849976396293%29.jpg",
+    "Ravindraboopathi -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3ADetailing_in_outer_wall_of_Varadaraja_perumal_temple_kanchipuram.jpeg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_theertham_Tank_2K22TNKAN_%2816%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_theertham_Tank_2K22TNKAN_%2814%29.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_temple_tank%2C_Kanchipuram_Tamil_Nadu_-_6.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_theertham_Tank_2K22TNKAN_%2815%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_theertham_Tank_2K22TNKAN_%2812%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_theertham_Tank_2K22TNKAN_%281%29.jpg",
+    "BalakrishnanVaradarajan -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AGaruda_Sevai.jpg",
+    "tshrinivasan -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram_mini_hall.jpeg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2853%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%283%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2853%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%284%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2865%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2847%29.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_temple%2C_Kanchipuram_Tamil_Nadu_-_3.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-24-Varadaraja-Perumal-Vahana-Mandapam-4-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-23-Varadaraja-Perumal-Vahana-Mandapam-3-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-22-Varadaraja-Perumal-Vahana-Mandapam-2-3D.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2832%29.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_temple%2C_Kanchipuram_Tamil_Nadu_-_1.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_inside_2K22TNKAN_%2843%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%2831%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram%2C_outside_2K22TNKAN_%286%29.jpg",
+    "Ravindraboopathi -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3ATemple_Side_walls_of_Sanctum_in_Varadaraja_perumal_temple_kanchipuram.jpeg",
+    "Unknown artistUnknown artist -- Public domain -- https://commons.wikimedia.org/wiki/File%3AGajendra_moksham.jpg",
+    "Essarpee1 -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AGajendramoksham_High_Resolution.jpg",
+    "Yakshitha -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AStatue_of_Equality%2C_Telangana%2C_Hyderabad.jpg",
+    "Yakshitha -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AStatue_of_Equality%2C_Telangana%2C_Hyderabad_20.jpg",
+    "Yakshitha -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AStatue_of_Equality%2C_Telangana%2C_Hyderabad_3.jpg",
+    "Yakshitha -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AStatue_of_Equality%2C_Telangana%2C_Hyderabad_6.jpg",
+    "Yakshitha -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AStatue_of_Equality%2C_Telangana%2C_Hyderabad_16.jpg",
+    "Yakshitha -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AStatue_of_Equality%2C_Telangana%2C_Hyderabad_8.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AEkambareswarar_Temple%2C_Kanchipuram_inside_2K22TNKAN_%2818%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AEkambareswarar_Temple%2C_Kanchipuram_inside_2K22TNKAN_%2819%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AEkambareswarar_Temple%2C_Kanchipuram_temple_tank_2K22TNKAN_%285%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AEkambareswarar_Temple%2C_Kanchipuram_ornated_pillars_2K22TNKAN_%2839%29.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AEkambareswarar_Temple%2C_Kanchipuram_ornated_pillars_2K22TNKAN_%2835%29.jpg",
+    "Pinakpani -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3AKanchi_Kailasanathar_Temple_at_Kanchipuram%2C_Tamil_Nadu_01.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AKailasanathar_temple%2C_Kanchipuram_%2815%29.jpg",
+    "Sai Subramanian -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AKailasanathar_Temple._Kanchipuram%2C_TamilNadu.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AKailasanathar_temple%2C_Kanchipuram_%286%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AKailasanathar_temple%2C_Kanchipuram_%2814%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AKailasanathar_temple%2C_Kanchipuram_%284%29.jpg",
+    "Gajendra Moksham painting: public domain / CC BY-SA, via Wikimedia Commons (see credits above).",
+    "Ramanuja visuals: photographs of the Statue of Equality, Hyderabad, via Wikimedia Commons (see credits above).",
+    "Photos are shown only as illustrations of the temple; no photograph of Athi Varadar was available under a free licence."
+  ],
+  "thumbnail": {
+    "image": "output/perumal-02/flow/k_pillar15.jpg",
+    "text": "அசல் பெருமாள் எங்கே?!"
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "இந்தக் கோயிலில் நீங்கள் தினமும் வணங்கும் பெருமாள்... முதலில் வணங்கப்பட்ட பெருமாள் அல்ல! அப்படியானால், உண்மையான முதல் பெருமாள் எங்கே?",
+      "en": "The Perumal you worship every day in this temple... is not the Perumal who was worshipped first! Then where is the real first Perumal?",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "அசல் பெருமாள் எங்கே?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_ext0.jpg",
+        "motion": "still",
+        "scale": 2.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "அவர் ஏன் நாற்பது ஆண்டுகள் மறைந்திருக்கிறார்? இது காஞ்சிபுரம் வரதராஜப் பெருமாள் கோயிலின் மிகப்பெரிய ரகசியம்.",
+      "en": "Why does he stay hidden for forty years? This is the greatest secret of the Kanchipuram Varadaraja Perumal temple.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_sanct0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "ஆயிரம் ஆண்டுகளாகப் பக்தர்கள் கூடும் கோயில், ஆனாலும் பெரும்பாலானோருக்கு இந்த ரகசியம் தெரியாது. விடை, இந்த வீடியோவின் கடைசியில்.",
+      "en": "A temple where devotees have gathered for a thousand years, yet most do not know this secret. The answer comes at the very end of this video.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l03",
+      "text": "வழியில் மூன்று துப்புகள் தருகிறேன். கவனமாகக் கேளுங்கள். உங்கள் யூகத்தை கமெண்டில் எழுதுங்கள்!",
+      "en": "On the way I will give you three clues. Listen carefully. Write your guess in the comments!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_pillar0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l04",
+      "text": "முதலில், திவ்ய தேசம் என்றால் என்ன? பன்னிரண்டு ஆழ்வார்கள், நாலாயிர திவ்யப் பிரபந்தப் பாடல்களால் போற்றிப் பாடிய, பெருமாளின் நூற்றெட்டுத் திருத்தலங்கள்.",
+      "en": "First, what is a Divya Desam? The 108 sacred shrines of Perumal, praised by the twelve Alvars in the four thousand verses of the Divya Prabandham.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/perumal-02/hf/hf_108.mp4",
+        "darken": 0.0,
+        "photo": "output/perumal-02/flow/k_alv0.jpg"
+      }
+    },
+    {
+      "id": "l05",
+      "text": "இவற்றில் நூற்றாறு இந்த பூமியில் உள்ளன. மீதி இரண்டு, திருப்பாற்கடலும் ஸ்ரீவைகுண்டமும், நம் கண்ணுக்குத் தெரியாத உலகங்களில். இன்றும் இந்தத் திருத்தலங்களைத் தேடிச் சென்று தரிசிப்பவர்கள் ஏராளம்.",
+      "en": "106 of them are on this earth. The other two, Thirupparkadal and Sri Vaikuntam, are in worlds our eyes cannot see. Even today, many seek out and worship at these shrines.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "அந்த நூற்றெட்டில் ஒன்று, காஞ்சிபுரம் வரதராஜப் பெருமாள் கோயில். பேயாழ்வார், பூதத்தாழ்வார், திருமங்கையாழ்வார் பாடிய திருத்தலம்!",
+      "en": "One of these 108 is the Kanchipuram Varadaraja Perumal temple, a shrine sung by Peyalvar, Bhoothathalvar and Thirumangai Alvar!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext3.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "ஏழு புனித நகரங்களில் ஒன்றான காஞ்சி, முக்தி தரும் ஊர் என்று போற்றப்படுகிறது. அங்கே, வரங்களை வாரி வழங்கும் பெருமாள் வீற்றிருக்கிறார்.",
+      "en": "Kanchi, one of the seven holy cities, is honoured as the town that grants liberation. There, the Lord who showers boons is enthroned.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_town0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l08",
+      "text": "இந்தக் கோயிலுக்கும் ஆழ்வார்களுக்கும் ஒரு சுவாரஸ்யமான தொடர்பு உண்டு. திருமங்கையாழ்வார், ஒரு காலத்தில் சிற்றரசர். அடியார்களுக்கு அன்னம் அளித்து, தம் செல்வம் முழுவதையும் செலவழித்தார்.",
+      "en": "This temple and the Alvars share an interesting link. Thirumangai Alvar was once a petty chieftain. He fed devotees and spent all his wealth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_alv1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l09",
+      "text": "வரி கட்ட முடியாமல் சிறைப்பட்டார். அப்போது பெருமாள் அரசனின் கனவில் தோன்றி, வேகவதி ஆற்றங்கரையில் புதைந்திருந்த பொன்னைக் காட்டினார் என்பது மரபு. அந்தப் பொன்னால், ஆழ்வார் விடுதலை பெற்றார்!",
+      "en": "Unable to pay the tax, he was imprisoned. Then, tradition says, the Lord appeared in the king's dream and showed the gold buried on the bank of the Vegavati river. With that gold, the Alvar was set free!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_river0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "இந்தக் கோயில் எப்படி உருவானது? புராணம் சொல்கிறது. படைப்புக் கடவுள் பிரம்மா, நான்கு திருக்கரங்களுடன் பெருமாளைக் காண வேண்டும் என்று கடும் தவம் இருந்தார்.",
+      "en": "How did this temple come to be? The Purana tells us. Brahma, the creator, did severe penance to see Perumal with his four sacred arms.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_paint0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l11",
+      "text": "பெருமாள் முதலில் புனித நீராகத் தோன்றினார். பிறகு ஒரு காடாகத் தோன்றினார். பிரம்மா திருப்தி அடையவில்லை.",
+      "en": "First the Lord appeared as sacred water. Then he appeared as a forest. Brahma was not satisfied.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_paint1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l12",
+      "text": "அப்போது ஒரு குரல்: \"நூறு அஸ்வமேத யாகங்கள் செய்தால் என்னைக் காண்பாய்.\" நூறு யாகம் சாத்தியமா? எளிய வழி கேட்டார் பிரம்மா. \"காஞ்சியில் செய்யும் ஒரு அஸ்வமேத யாகம், மற்ற இடங்களில் நூறுக்குச் சமம்,\" என்றார் பெருமாள்.",
+      "en": "Then a voice said: \"Perform a hundred Ashvamedha yagnas and you will see me.\" Is a hundred yagnas even possible? Brahma asked for an easier way. \"One Ashvamedha yagna in Kanchi equals a hundred elsewhere,\" said the Lord.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_paint2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l13",
+      "text": "பிரம்மா யாகம் தொடங்கினார். ஆனால், சரஸ்வதிக்கு அவருடன் மனக்கசப்பு. அவள் வேகவதி என்ற ஆறாக, யாகத்தையே அடித்துச் செல்ல ஓடி வந்தாள்.",
+      "en": "Brahma began the yagna. But Saraswati had a quarrel with him. She came rushing as the river Vegavati, to wash the yagna away.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_river1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l14",
+      "text": "அப்போது, யாகத்தைக் காக்க, பெருமாள் அந்த ஆற்றுக்குக் குறுக்கே படுத்துக்கொண்டார் என்கிறது புராணம்! வெள்ளம் நின்றது. யாகம் நிறைவேறியது.",
+      "en": "Then, to protect the yagna, the Purana says the Lord lay down across the river! The flood stopped. The yagna was completed.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_river2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l15",
+      "text": "அப்போது ஆயிரம் சூரியப் பிரகாசத்துடன், ஒரு அத்தி மரத்திலிருந்து, வரம் தரும் வரதராஜராகப் பெருமாள் தோன்றினார்!",
+      "en": "Then, with the brilliance of a thousand suns, from an athi tree, the Lord appeared as Varadaraja, the giver of boons!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_sanct1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l16",
+      "text": "\"க\" என்றால் பிரம்மா. \"அஞ்சி\" என்றால் வணங்கியது. பிரம்மா வணங்கிய ஊர், காஞ்சி. வரங்களின் அரசன், வரதராஜன்.",
+      "en": "\"Ka\" means Brahma. \"Anchi\" means worshipped. The town where Brahma worshipped: Kanchi. The king of boons: Varadaraja.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext4.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l17",
+      "text": "பிற்காலத்தில், கஜேந்திரன் என்ற யானையும் இங்கே பெருமாளை வணங்கியது என்கிறார்கள். இன்னொரு மரபின்படி, சரஸ்வதியின் சாபத்தால் யானையாக மாறிய இந்திரன், இங்கே பெருமாளை வணங்கிச் சாப விமோசனம் பெற்றான். அதனால்தான் இந்த மலைக்கு ஹஸ்திகிரி, அதாவது யானை மலை என்று பெயர்.",
+      "en": "Later, the elephant Gajendra too is said to have worshipped the Lord here. According to another tradition, Indra, turned into an elephant by Saraswati's curse, worshipped the Lord here and was freed. That is why this hill is called Hastigiri, the elephant hill.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_paint3.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l18",
+      "text": "அத்தியூரான், அருளாளன், ஹஸ்திகிரிநாதன்... பெருமாளுக்கு இங்கே எத்தனையோ பெயர்கள்.",
+      "en": "Athiyuran, Arulalan, Hastigirinathan... the Lord has so many names here.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_sanct2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l19",
+      "text": "அத்தி மரம். இதை நினைவில் வையுங்கள். இதுதான் முதல் துப்பு!",
+      "en": "The athi tree. Remember this. This is the first clue!",
+      "pause_after": 1.0,
+      "quote": {
+        "text": "துப்பு 1 – அத்தி மரம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_ext5.jpg",
+        "motion": "still",
+        "scale": 2.2
+      }
+    },
+    {
+      "id": "l20",
+      "text": "இனி ஏழு அதிசயங்கள்! எங்கே பார்த்தாலும் சிற்பங்கள். ஒவ்வொரு தூணுக்கும் ஒரு கதை. முதல் அதிசயம், கல்லில் ஒரு சங்கிலி.",
+      "en": "Now, the seven wonders! Sculptures everywhere you look. Every pillar has a story. The first wonder: a chain in stone.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_hall0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "இந்தக் கோயில் சுமார் இருபத்து மூன்று ஏக்கர் பரப்பில் பரந்து கிடக்கிறது. முப்பதுக்கும் மேற்பட்ட சன்னதிகள். ஏழு அடுக்கு ராஜகோபுரம்.",
+      "en": "The temple sprawls over about twenty-three acres. More than thirty shrines. A seven-tiered rajagopuram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext6.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l22",
+      "text": "இங்கே உள்ள நூறுகால் மண்டபத்தைப் பாருங்கள். நடுவில் நான்கு தூண்கள், சுற்றிலும் தொண்ணூற்றாறு தூண்கள்.",
+      "en": "Look at the hundred-pillar hall here. Four pillars in the centre, ninety-six pillars around them.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/perumal-02/hf/hf_100.mp4",
+        "darken": 0.0,
+        "photo": "output/perumal-02/flow/k_hall1.jpg"
+      }
+    },
+    {
+      "id": "l23",
+      "text": "பதினான்கு, பதினைந்தாம் நூற்றாண்டுகளில், விஜயநகர மன்னர்கள் கட்டிய இந்த மண்டபத்தில், பாய்ந்து நிற்கும் குதிரைகள், நெருப்பைக் கக்கும் யாளிகள், போர் வீரர்கள், இராமாயணக் காட்சிகள்.",
+      "en": "In the fourteenth and fifteenth centuries, the Vijayanagara kings built this hall, with leaping horses, fire-breathing yalis, warriors and scenes from the Ramayana.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_pillar1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "ஒரு குதிரையின் முன்னங்கால்கள் காற்றில் எழும்பி, பாயத் தயாராக நிற்பதைப் பாருங்கள். இரண்டு தூண்கள்கூட ஒரே மாதிரி இல்லை என்கிறார்கள்!",
+      "en": "See a horse with its forelegs raised in the air, ready to leap. They say no two pillars are alike!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_pillar2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l25",
+      "text": "விளிம்பில் தொங்கும் கற்சங்கிலி, ஒரே கல்லில், இணைப்பே இல்லாமல் செதுக்கப்பட்டது! சிற்பிகள் அதை எப்படிச் செய்தார்கள் என்று இன்றும் வியக்கிறோம்.",
+      "en": "The stone chain hanging at the edge was carved from one single stone, with no joint! Even today we wonder how the sculptors did it.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_chain0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l26",
+      "text": "இந்த மண்டபம், கோயிலின் புனிதக் குளத்தைப் பார்த்தபடி நிற்கிறது. அதன் பெயர், அனந்த சரஸ். இரண்டாவது துப்பு: குளம்!",
+      "en": "This hall faces the temple's sacred tank. Its name is Anantha Saras. The second clue: the tank!",
+      "pause_after": 1.0,
+      "quote": {
+        "text": "துப்பு 2 – குளம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_tank0.jpg",
+        "motion": "still",
+        "scale": 2.4
+      }
+    },
+    {
+      "id": "l27",
+      "text": "இரண்டாவது அதிசயம், கோயில் கூரையில் ஒரு தங்கப் பல்லி, ஒரு வெள்ளிப் பல்லி! அருகில் சூரியனும் சந்திரனும்.",
+      "en": "The second wonder: on the temple ceiling, a golden lizard and a silver lizard! Beside them, the sun and the moon.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_lizard0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l28",
+      "text": "கௌதம முனிவரின் இரு சீடர்கள், புனித நீரில் ஒரு பல்லி விழுந்ததால் சாபம் பெற்றுப் பல்லிகளாக ஆனார்கள் என்கிறது தலபுராணம். வரதராஜர் அவர்களுக்கு விமோசனம் தந்தார். சூரியனும் சந்திரனும் அந்த விமோசனத்துக்குச் சாட்சி என்பார்கள்.",
+      "en": "The Sthala Purana says two disciples of Sage Gautama were cursed to become lizards, because a lizard fell into holy water. Varadaraja freed them. The sun and the moon are said to be witnesses to that liberation.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_lizard1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "இன்றும் பக்தர்கள் தரிசனத்துக்குப் பிறகு அவற்றைத் தொட்டு வணங்குகிறார்கள். பாவம் நீங்கும் என்பது நம்பிக்கை. ஒரு சின்னப் பல்லிக்கும் மோட்சம் தந்த பெருமாள், நமக்குத் தரமாட்டாரா?",
+      "en": "Even today devotees touch them after darshan. It is believed that sins are removed. If the Lord gave liberation even to a little lizard, will he not give it to us?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_lizard2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "இப்போது ஒரு கேள்வி. இதுவரை வந்த துப்புகளில், உங்கள் யூகம் என்ன? கமெண்டில் எழுதுங்கள். வீடியோவின் முடிவில் உங்கள் யூகம் சரியா என்று பார்க்கலாம்!",
+      "en": "Now a question. From the clues so far, what is your guess? Write it in the comments. At the end of the video, we will see if you were right!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l31",
+      "text": "மூன்றாவது அதிசயம், பெருமாளோடு பேசிய பக்தர்! திருக்கச்சி நம்பி. பூவிருந்தவல்லியிலிருந்து தினமும் பூக்கள் கொண்டு வந்து, மாலை தொடுத்து, முதுமையில் ஆலவட்டம் வீசி, பெருமாளுக்குச் சேவை செய்தவர்.",
+      "en": "The third wonder: a devotee who spoke with the Lord! Thirukachi Nambi. He brought flowers every day from Poovirundhavalli, wove garlands, and in his old age served the Lord by fanning him.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_sanct3.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l32",
+      "text": "பெருமாளைப் போற்றி, தேவராஜாஷ்டகம் என்ற எட்டுப் பாடல்களையும் இயற்றினார். அவரோடு பெருமாள் நேரடியாகப் பேசினார் என்பது நம்பிக்கை!",
+      "en": "He also composed eight verses in praise of the Lord, the Devarajashtakam. It is believed that the Lord spoke directly with him!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_sanct4.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l33",
+      "text": "இராமானுஜர் தம் சந்தேகங்களை, நம்பி வழியாகப் பெருமாளிடம் கேட்டார். ஆறு பதில்கள் கிடைத்தன. ஆறு வாசகங்கள் என்று வைணவ மரபு அவற்றைப் போற்றுகிறது.",
+      "en": "Ramanujar put his doubts to the Lord through Nambi. Six answers came. The Vaishnava tradition honours them as the six words.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ram0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l34",
+      "text": "ஆலவட்டம் என்றால் பெரிய விசிறி. அந்த எளிய சேவையே, அவரை இறைவனின் அருகில் கொண்டு சேர்த்தது. ஒரு எளிய பூக்கார பக்தரின் வாயிலாக, இறைவனே ஒரு மகா ஆசாரியருக்கு வழி காட்டினார்!",
+      "en": "\"Alavattam\" means a big fan. That simple service brought him close to God. Through a simple flower-seller devotee, God himself guided a great acharya!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ram1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l35",
+      "text": "நான்காவது அதிசயம், ஒரு வேடுவத் தம்பதி. இராமானுஜருக்கு ஆபத்து சூழ்ந்த நேரம். அவர் அடர்ந்த காட்டில் வழி தவறி, தாகத்தோடும் களைப்போடும் நின்றார்.",
+      "en": "The fourth wonder: a hunter couple. When danger closed around Ramanujar, he lost his way in a dense forest, standing thirsty and weary.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ram2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l36",
+      "text": "எங்கும் இருள். எங்கும் அமைதி. அப்போது, ஒரு வேடனும், வேடுவச்சியும் எதிரே வந்தார்கள்.",
+      "en": "Darkness everywhere. Silence everywhere. Then a hunter and his wife came towards him.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_river3.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l37",
+      "text": "\"பயப்படாதீர்கள். எங்களோடு வாருங்கள்,\" என்று அவரைக் காஞ்சிக்கே அழைத்து வந்தார்கள். போகும் வழியில், சுமார் ஏழு கிலோமீட்டர் தொலைவில் இருந்த ஒரு கிணற்றையும் காட்டினார்கள்.",
+      "en": "\"Do not be afraid. Come with us,\" they said, and brought him all the way to Kanchi. On the way they showed him a well, about seven kilometres away.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_town1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l38",
+      "text": "அவர்கள் யார்? வரதராஜரும் பெருந்தேவித் தாயாரும்தான் என்பது நம்பிக்கை!",
+      "en": "Who were they? Tradition says they were Varadaraja and Perundevi Thayar themselves!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_sanct5.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l39",
+      "text": "அந்தக் கிணற்றின் நீரையே இராமானுஜர் பெருமாளின் திருமஞ்சனத்துக்கு எடுத்தார். பெருந்தேவித் தாயாரின் சன்னதி, இன்றும் இந்தக் கோயிலின் மூன்றாவது பிராகாரத்தில் அமைந்திருக்கிறது.",
+      "en": "Ramanujar drew water from that well for the Lord's sacred bath. Perundevi Thayar's shrine stands to this day in the third prakaram of this temple.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_thayar0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l40",
+      "text": "ஐந்தாவது அதிசயம், ஒரு முதியவருக்காகக் குடை சாய்ந்த பெருமாள். ஆண்டுதோறும் வைகாசி மாதம் பிரம்மோற்சவம். அதில் கருட சேவை, காஞ்சியின் மிகப்பெரிய விழா. பெருமாள் கருடன் மீது வீதி உலா வரும் அந்தக் காட்சியைக் காண, பக்தர்கள் கூடி நிற்பார்கள்.",
+      "en": "The fifth wonder: the Lord who tilted his umbrella for an old man. Every year in the month of Vaikasi, the Brahmotsavam, and in it the Garuda Sevai, Kanchi's greatest festival. Devotees gather to see the Lord ride in procession on Garuda.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_fest0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l41",
+      "text": "சோளிங்கரில் வாழ்ந்த தொட்டாச்சாரியார், முதுமையால் ஐம்பது அறுபது கிலோமீட்டர் பயணம் செய்ய முடியாமல், தொலைவில் நின்று கண்ணீர் விட்டார். \"பெருமாளே, உன்னைக் காண என் கண்கள் ஏங்குகின்றனவே!\" என்று அவர் உருகினார்.",
+      "en": "Doddacharyar, who lived in Sholingur, could not travel fifty or sixty kilometres in his old age, and stood far away in tears. \"O Perumal, my eyes long to see you!\" he cried.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_fest1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l42",
+      "text": "அப்போது, குடைகளால் மறைக்கப்பட்டு வந்த பெருமாள், அவருக்குத் தரிசனம் தந்தார் என்பார்கள். அந்த மரபு இன்றும் தொடர்கிறது! ஒரு முதியவரின் ஏக்கத்துக்காக, இறைவனே குடையைச் சாய்த்தார்!",
+      "en": "Then the Lord, arriving hidden behind umbrellas, gave him darshan, they say. That tradition continues today! For one old man's longing, God himself tilted the umbrella!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_fest2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l43",
+      "text": "ஆறாவது அதிசயம், ஒளிந்து கொண்ட பெருமாள். இந்தக் கோயிலுக்கு ஆயிரம் ஆண்டுகளுக்கும் மேற்பட்ட வரலாறு. சோழர், பாண்டியர், ஹொய்சாளர், விஜயநகர அரசர்கள் என எல்லோரும் இதற்குத் திருப்பணி செய்தார்கள். கோயிலில் சுமார் முந்நூற்று ஐம்பது கல்வெட்டுகள் உள்ளன.",
+      "en": "The sixth wonder: the Lord who hid. This temple has a history of over a thousand years. Chola, Pandya, Hoysala and Vijayanagara kings all made offerings to it. The temple has about three hundred and fifty inscriptions.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext8.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l44",
+      "text": "ஆயிரத்து ஐந்நூற்றுப் பதினேழில், கிருஷ்ணதேவராயர் இந்தக் கோயிலுக்குத் தேர் வழங்கியதாக நம்பப்படுகிறது. இத்தனை அரசர்களின் அன்பு, ஆயிரம் ஆண்டுகளாக இந்தப் பெருமாளைச் சூழ்ந்திருக்கிறது.",
+      "en": "In 1517 Krishnadevaraya is believed to have given the temple a chariot. So much royal love has surrounded this Perumal for a thousand years.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext9.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l45",
+      "text": "ஆனால் இதே காலத்தில் படையெடுப்புகளும் வந்தன. ஆயிரத்து அறுநூற்று எண்பத்தெட்டில், படையெடுப்பு அச்சத்தால், கோயிலின் தெய்வங்கள் உதயர்பாளையத்துக்குக் கொண்டு செல்லப்பட்டன. இருபத்திரண்டு ஆண்டுகள் கழித்து, ஆயிரத்து எழுநூற்றுப் பத்தில், அட்டன் ஜீயரின் முயற்சியால் திரும்பி வந்தன.",
+      "en": "But invasions came in the same age too. In 1688, out of fear of invasion, the temple's deities were taken to Udayarpalayam. Twenty-two years later, in 1710, they returned through Attan Jeer's effort.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_town2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l46",
+      "text": "ஆனால், அதற்கு முன்பே இன்னொரு பெருமாள் ஒளிந்துவிட்டார்! அவர் ஒளிந்த இடம், மண்ணுக்குள் அல்ல. தண்ணீருக்குள்! மூன்றாவது துப்பு: தண்ணீரில் மறைந்த பெருமாள்!",
+      "en": "But before that, another Perumal had already hidden! Not in the earth. In the water! The third clue: the Perumal who hid in water!",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "துப்பு 3 – தண்ணீரில் மறைந்த பெருமாள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_tank1.jpg",
+        "motion": "still",
+        "scale": 1.5
+      }
+    },
+    {
+      "id": "l47",
+      "text": "நீங்கள் இந்தக் கோயிலுக்குச் சென்றால், நூறுகால் மண்டபத்தையும், புனிதக் குளத்தையும், கூரையில் உள்ள பல்லிகளையும் தவறாமல் பாருங்கள். காலையிலும் மாலையிலும் மட்டுமே நடை திறந்திருக்கும். செல்வதற்கு முன் நேரத்தைச் சரிபார்த்துக் கொள்ளுங்கள்.",
+      "en": "If you visit this temple, do not miss the hundred-pillar hall, the sacred tank and the lizards on the ceiling. The temple is open only in the morning and the evening. Check the timings before you go.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_hall2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l48",
+      "text": "இப்போது துப்புகளை நினைவுபடுத்துங்கள். ஒன்று, அத்தி மரம். இரண்டு, அனந்த சரஸ் குளம். மூன்று, தண்ணீரில் மறைந்த பெருமாள்.",
+      "en": "Now recall the clues. One, the athi tree. Two, the Anantha Saras tank. Three, the Perumal hidden in water.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "அத்தி மரம் – குளம் – நீரில் மறைவு"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_tank2.jpg",
+        "motion": "still",
+        "scale": 1.5
+      }
+    },
+    {
+      "id": "l49",
+      "text": "நாற்பது ஆண்டுகள்... உங்கள் விடை என்ன? ஒரு நிமிடம் யோசியுங்கள். ஒரு பெருமாள், ஒரு குளம், ஒரு அத்தி மரம்... இவை மூன்றும் இணையும் இடத்தில்தான் அந்த ரகசியம் இருக்கிறது. இதோ, விடை!",
+      "en": "Forty years... What is your answer? Think for a minute. A Perumal, a tank, an athi tree... the secret lies where these three meet. Here is the answer!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_tank3.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l50",
+      "text": "ஏழாவது அதிசயம், அத்திவரதர்! கோயிலின் மூலவராக முதலில் வணங்கப்பட்டவர், அத்தி மரத்தால் செய்யப்பட்ட பெருமாள். பிரம்மா பிரதிஷ்டை செய்தவர் என்பது நம்பிக்கை. சுமார் ஒன்பது, பத்து அடி உயரம்.",
+      "en": "The seventh wonder: Athi Varadar! The first Perumal worshipped as the main deity of the temple was a Perumal made of athi wood. It is believed that Brahma consecrated him. About nine or ten feet tall.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_athi0.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l51",
+      "text": "இன்று கருவறையில் நாம் காணும் வரதராஜர், கல்லால் ஆன திருமேனி. அசல் மூலவரான அத்திவரதர், அனந்த சரஸ் குளத்தின் அடியில், வெள்ளிப் பேழையில் துயில்கிறார்! ஆம், நீங்கள் கேட்டது சரிதான். கருவறையில் அல்ல, குளத்தின் ஆழத்தில் இருக்கிறார் முதல் பெருமாள்!",
+      "en": "The Varadaraja we see in the sanctum today is a stone image. The original main deity, Athi Varadar, sleeps beneath the Anantha Saras tank, in a silver casket! Yes, you heard right. Not in the sanctum, but in the depths of the tank lies the first Perumal!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_athi1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l52",
+      "text": "ஏன்? படையெடுப்பிலிருந்து காக்க என்றும், மரத்தாலான திருமேனி தினசரி வழிபாட்டைத் தாங்காது என்பதால் என்றும் இரண்டு காரணங்கள் சொல்லப்படுகின்றன. ஆயிரத்து எழுநூற்று ஒன்பதில், குளத்தை வற்றச் செய்தபோது அவரைக் கண்டுபிடித்தார்கள் என்கிறது வரலாறு.",
+      "en": "Why? Two reasons are given: to protect him from invaders, and because a wooden image cannot bear daily worship. History says he was found in 1709, when the tank was drained.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_tank4.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l53",
+      "text": "இன்று, நாற்பது ஆண்டுகளுக்கு ஒருமுறை, நாற்பத்தெட்டு நாட்கள் மட்டும், அவர் வெளியே வருகிறார்! அந்த நாட்களில், படுத்த கோலத்திலும், பிறகு நின்ற கோலத்திலும் அவர் தரிசனம் தருகிறார்.",
+      "en": "Today, once in forty years, for only forty-eight days, he comes out! In those days he gives darshan lying down, and then standing.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_athi2.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l54",
+      "text": "ஆயிரத்துத் தொள்ளாயிரத்து முப்பத்தொன்பது. எழுபத்தொன்பது. கடைசியாக, இரண்டாயிரத்துப் பத்தொன்பது ஜூலை முதல் ஆகஸ்ட் வரை. ஒரு கோடிக்கும் மேற்பட்ட பக்தர்கள் வந்தார்கள் என்று செய்திகள் சொல்கின்றன. பிறகு, அவர் மீண்டும் குளத்துக்குள் செல்கிறார். அடுத்த தரிசனம், இரண்டாயிரத்து ஐம்பத்தொன்பதில்.",
+      "en": "1939. 1979. The last time was from July to August 2019. News reports say more than a crore of devotees came. Then he goes back into the tank. The next darshan will be in 2059.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "clip",
+        "src": "output/perumal-02/hf/hf_dates.mp4",
+        "darken": 0.0,
+        "photo": "output/perumal-02/flow/k_athi3.jpg"
+      }
+    },
+    {
+      "id": "l55",
+      "text": "அதைக் காணப்போகிறவர்கள் யார்? அன்று நீங்கள் எங்கே இருப்பீர்கள்? ஒரு தலைமுறை, ஒரே ஒரு முறைதான் அவரைக் காண முடியும். அதனால்தான், இது இவ்வளவு பெரிய ரகசியம்!",
+      "en": "Who will see it? Where will you be that day? One generation can see him only once. That is why this is such a great secret!",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_athi4.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l56",
+      "text": "இப்போது சொல்லுங்கள், உங்கள் யூகம் சரியா? கமெண்டில் எழுதுங்கள். இரண்டாயிரத்து ஐம்பத்தொன்பதில் அத்திவரதரைத் தரிசிக்கும் நாளில், நீங்கள் எங்கே இருப்பீர்கள்?",
+      "en": "Now tell me, was your guess right? Write it in the comments. On the day you see Athi Varadar in 2059, where will you be?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext10.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l57",
+      "text": "பெருமாள் கோயில்களின் ரகசியங்களை ஒவ்வொரு வாரமும் அறிய, Ascension சேனலை சப்ஸ்கிரைப் செய்யுங்கள். இந்த வீடியோ பிடித்திருந்தால், லைக் செய்து, உங்கள் நண்பர்களுக்குப் பகிருங்கள். அடுத்த வீடியோவில் சந்திப்போம். நன்றி!",
+      "en": "To learn the secrets of Perumal temples every week, subscribe to the Ascension channel. If you liked this video, like it and share it with your friends. See you in the next video. Thank you!",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_ext11.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      }
+    }
+  ]
+}

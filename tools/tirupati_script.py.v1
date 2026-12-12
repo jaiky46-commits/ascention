@@ -1,0 +1,370 @@
+r"""திருமலை திருப்பதி வேங்கடேஸ்வரர் (Tirumala Tirupati Venkateswara) — Ascension long video, ~24 min.
+Voice: Pallavi (ta-IN-PallaviNeural), ~75-76 words/min -> ~1,800 spoken words.
+Riddle hook (three questions, all answered): the god in debt / why Varaha first / why no weapons for Ramanuja.
+First ~4:00 of narration = puranic origin; the channel intro/bumper goes at the INTRO marker cue (no bumper at the start).
+Skipped on purpose (user): the Mahant / 1843 / 1933 administration segment and the Buddhist-shrine theory.
+
+Cue tuple: (visual_key, tamil_line [optional trailing "[label]"], english_subtitle).
+Header tuple: (H, chapter title). Marker tuple: (INTRO, note) = place channel intro here (not narrated, not counted).
+Labels: [புராணம்] Purana, [மரபு] temple/community tradition, [வரலாறு] literary or inscriptional record,
+[நம்பிக்கை] devotees' belief, [விளக்கம்] interpretation.
+
+    .venv\Scripts\python tools\tirupati_script.py   -> output/Ascention/tirupati/tp_tamil_script.md + tp_english_subtitles.md + word count
+"""
+import os
+import re
+
+H = "##"
+INTRO = "@@INTRO"
+TAG = {"புராணம்": "புராணம்", "மரபு": "மரபு", "வரலாறு": "வரலாறு", "நம்பிக்கை": "பக்தர்களின் நம்பிக்கை", "விளக்கம்": "விளக்கம்"}
+
+# H chapter map: chapter number -> (Tamil title, English title)
+CHAPTERS = {
+    1: ("கடனில் இருக்கும் கடவுள்", "The god in debt"),
+    2: ("கடலுக்குள் மூழ்கிய பூமி", "The Earth beneath the waters"),
+    3: ("முனிவரின் சோதனை", "The sage's test"),
+    4: ("அவளைத் தேடி", "In search of her"),
+    5: ("புற்றும் திருமணமும்", "The anthill and the wedding"),
+    6: ("கருவறையில் என்ன இருக்கிறது?", "What is in the sanctum?"),
+    7: ("நெடியோன் குன்றம்", "The hill of the Tall One"),
+    8: ("ஆயுதம் இல்லாத இறைவன்", "The god without weapons"),
+    9: ("பொன்னும் பாடலும் வெற்றுத் தேரும்", "Gold, songs and an empty chariot"),
+    10: ("தாயமும் யானையும்", "The dice and the elephant"),
+    11: ("கடன் யாருடையது?", "Whose debt is it?"),
+    12: ("சுமையோடு வருபவர்கள்", "Those who come with a burden"),
+}
+
+SCRIPT = [
+    # ---------------- 1: hook (about 1:20) ----------------
+    (H, "கடனில் இருக்கும் கடவுள்"),
+    ("tp01_hill_dawn", "உலகிலேயே மிகுந்த செல்வம் உள்ள கோயில்களில் ஒன்று என்று பரவலாகச் சொல்லப்படுவது, திருமலை. ஆனால் அதன் இறைவன், கடனில் இருக்கிறார் என்கிறது ஒரு மரபு. [மரபு]",
+     "Tirumala is widely called one of the richest temples in the world. Yet a tradition says its god is in debt."),
+    ("tp01_hill_dawn", "கடவுளுக்கே கடனா? யாரிடம் வாங்கினார்? எதற்காக? இது முதல் கேள்வி.",
+     "A debt, for a god? Whom did he borrow from? Why? That is the first question."),
+    ("tp02_pushkarini", "இரண்டாவது கேள்வி இன்னும் விசித்திரம். அவரைத் தரிசிக்க வருகிறீர்கள். ஆனால் அதற்கு முன், வேறொருவரை வணங்க வேண்டும் என்கிறது மரபு. அவர் யார்?",
+     "The second question is stranger. You come to see him. But tradition says you must first bow to someone else. Who is that?"),
+    ("tp03_ramanuja_night", "மூன்றாவது கேள்வி, ஆசார்யர் ராமானுஜர் காலத்துக் கதை. அப்போது கருவறையில் நின்ற இறைவனின் கைகளில் ஆயுதம் இல்லை என்கிறார்கள். ஏன்? அன்றிரவு என்ன நடந்தது?",
+     "The third question belongs to the age of the teacher Ramanuja. They say the god in the sanctum then stood with no weapons in his hands. Why? What happened that night?"),
+    ("tp01_hill_dawn", "மூன்று கேள்விகளுக்கும், ஒன்றும் விடாமல் பதில் சொல்கிறேன்.",
+     "I will answer all three, leaving nothing out."),
+    ("tp04_pilgrims_climb", "இந்த மலையை ஏறுபவர்கள் ஒவ்வொருவரும் ஒரு சுமையோடு வருகிறார்கள். வேலை. திருமணம். பிள்ளைகள். நோய். ஏன், கடனும்தான்.",
+     "Everyone who climbs this hill carries a burden. Work. Marriage. Children. Illness. Yes, even debt."),
+    ("tp04_pilgrims_climb", "தன் கடனைச் சொல்ல, கடனில் இருக்கும் கடவுளிடமே வருகிறார்கள். இந்த முரண் எப்படி வந்தது? அதற்கு, இந்த மலை தோன்றுவதற்கு முன்பே போக வேண்டும்.",
+     "They bring their debts to a god who is himself in debt. How did this contradiction arise? To find out, we must go back before the hill itself."),
+
+    # ---------------- 2: Varaha and the hill (about 1:00) ----------------
+    (H, "கடலுக்குள் மூழ்கிய பூமி"),
+    ("tp05_cosmic_ocean", "முதலில், பூமி கடலுக்குள் மூழ்கியிருந்த காலம். பூமிதேவி ஆழத்தில் சிக்கிக்கொண்டாள் என்கிறது புராணம். [புராணம்]",
+     "First, a time when the Earth lay sunk beneath the waters. The Purana says Bhudevi was trapped in the deep."),
+    ("tp06_varaha", "அப்போது திருமால், வெண்ணிற வராக வடிவில் வந்து, பூமியைத் தன் தந்தங்களில் தூக்கி மீட்டார். [புராணம்]",
+     "Then Vishnu came as a white boar, Varaha, and lifted the Earth on his tusks. So says the Purana."),
+    ("tp06_varaha", "மீட்ட பிறகு, அவர் தங்குவதற்குத் தேர்ந்தெடுத்த இடம் இந்த மலை என்கிறது, வேங்கடாசல மகாத்மியம். [புராணம்]",
+     "After the rescue, the place he chose to stay was this hill, says the Venkatachala Mahatmya."),
+    ("tp07_seven_peaks", "இந்த மலையே ஆதிசேஷன் என்கிறது மரபு. ஏழு சிகரங்கள், அவனுடைய ஏழு தலைகள். [மரபு]",
+     "Tradition says the hill is Adisesha himself. The seven peaks are his seven heads."),
+    ("tp07_seven_peaks", "சேஷாத்ரி, நீலாத்ரி, கருடாத்ரி, அஞ்சனாத்ரி, விருஷபாத்ரி, நாராயணாத்ரி, வேங்கடாத்ரி. இவை அந்த ஏழு சிகரங்களின் பெயர்கள். இறைவன் வீற்றிருப்பது, ஏழாவது சிகரமான வேங்கடாத்ரியில்.",
+     "Seshadri, Neeladri, Garudadri, Anjanadri, Vrushabhadri, Narayanadri, Venkatadri. These are the names of the seven peaks. The god sits on the seventh, Venkatadri."),
+    ("tp07_seven_peaks", "மலைப்பாதையில் ஏறும்போது, ஒரு நாகத்தின் முதுகில் நடக்கிறோம் என்று பக்தர்கள் எண்ணுகிறார்கள். [நம்பிக்கை]",
+     "Climbing the path, devotees feel they are walking on the back of a great serpent."),
+
+    # ---------------- 3: Bhrigu's test (about 1:30) ----------------
+    (H, "முனிவரின் சோதனை"),
+    ("tp08_yagna", "இப்போது ஒரு பெரிய யாகத்துக்கு வாருங்கள். முனிவர்கள் ஒரு கேள்வியில் சிக்கிக்கொண்டனர். பிரம்மா, சிவன், விஷ்ணு, இந்த மூவரில், யாகத்தின் பலனை யாருக்குத் தருவது? [புராணம்]",
+     "Now come to a great sacrifice. The sages were stuck on one question. Of Brahma, Shiva and Vishnu, who should receive the fruit of the yajna?"),
+    ("tp08_yagna", "அவர்களால் முடிவெடுக்க முடியவில்லை. அதனால், பிருகு முனிவரை அனுப்பினார்கள். மூவரையும் சோதித்து வா என்று.",
+     "They could not decide. So they sent the sage Bhrigu to test all three."),
+    ("tp09_vaikuntha", "கவனியுங்கள். சோதிக்கப்படுவது கடவுள்கள். சோதிக்கச் செல்வது ஒரு முனிவர். தீர்ப்புச் சொல்ல வருபவரே, பொறுமையை இழக்கப் போகிறார். அது எப்படி?",
+     "Notice this. The ones being tested are gods. The one sent to test is a sage. The judge himself is about to lose his patience. How?"),
+    ("tp09_vaikuntha", "பிருகு வைகுண்டம் சென்றார். திருமால் தன்னைக் கவனிக்கவில்லை என்று முனிவர் கருதினார். கோபத்தில், அவர் மார்பில் காலால் உதைத்தார். [புராணம்]",
+     "Bhrigu reached Vaikuntha. He felt Vishnu had ignored him. In anger, he kicked him on the chest."),
+    ("tp09_vaikuntha", "அந்த மார்புதான், லட்சுமி தேவி தங்கும் இடம்.",
+     "That chest is the very place where Goddess Lakshmi dwells."),
+    ("tp10_foot", "இங்கே ஒன்றை நினைவில் வையுங்கள். திருமால் கோபம் கொள்ளவில்லை. முனிவரின் பாதத்தைப் பிடித்து வருடினார் என்கிறது கதை. [மரபு]",
+     "Remember one thing here. Vishnu did not grow angry. The story says he held and soothed the sage's foot."),
+    ("tp10_foot", "ஒரு வடிவம், பாதத்தில் இருந்த ஆணவத்தின் கண்ணை அவர் அழுத்தினார் என்கிறது. முனிவர் தன் தவறை உணர்ந்தார். [மரபு]",
+     "One version says he pressed an eye of pride on the sage's sole. The sage then understood his mistake."),
+    ("tp11_lakshmi_leaves", "ஆனால் லட்சுமிக்கு, தன் இடமே அவமதிக்கப்பட்டதாகத் தோன்றியது. அவள் வைகுண்டத்தை விட்டுப் புறப்பட்டாள். எங்கே சென்றாள் என்பதில், கதைகள் வேறுபடுகின்றன. [மரபு]",
+     "But Lakshmi felt her own place had been insulted. She left Vaikuntha. Where she went, the stories differ."),
+
+    # ---------------- 4: in search of her (about 0:30) ----------------
+    (H, "அவளைத் தேடி"),
+    ("tp12_descent", "திருமாலோ? அவளைத் தேடி, பூமிக்கு இறங்கினார். சீனிவாசனாக, இந்த மலைக்கு வந்தார். [புராணம்]",
+     "And Vishnu? He came down to Earth to look for her. As Srinivasa, he came to this hill."),
+    ("tp12_descent", "வைகுண்டச் செல்வத்தையும் மறந்து வந்தவர், இங்கே எங்கே தங்கினார்? யார் அவரைக் காத்தார்? அடுத்து வருவது அதுதான்.",
+     "He left behind the wealth of Vaikuntha. Where did he stay here? Who looked after him? That is what comes next."),
+    (INTRO, "CHANNEL INTRO / BUMPER HERE (~4:00 of narration)"),
+
+    # ---------------- 5: anthill and wedding (about 3:15) ----------------
+    (H, "புற்றும் திருமணமும்"),
+    ("tp13_anthill", "மரபு சொல்கிறது: சீனிவாசன் இந்த மலையில் ஒரு புற்றுக்குள் தங்கினார். தனியாக. [மரபு]",
+     "Tradition says Srinivasa made his home in an anthill on this hill. Alone."),
+    ("tp14_vakula", "அவரைத் தன் பிள்ளையாகப் பார்த்துக்கொண்டவள், வகுளா தேவி என்கிறார்கள். வளர்ப்புத் தாய். [மரபு]",
+     "The one who cared for him like a son was Vakula Devi, they say. His foster mother."),
+    ("tp15_padmavati", "அந்தப் பகுதியின் அரசன், ஆகாசராஜன். அவன் மகள் பத்மாவதி. லட்சுமியின் அம்சம் என்கிறது மரபு. சீனிவாசன் அவளையே மணக்க விரும்பினார். [மரபு]",
+     "The ruler of that land was Akasha Raja. His daughter was Padmavati, said to be a form of Lakshmi. Srinivasa wished to marry her."),
+    ("tp15_padmavati", "பெண் கேட்கச் சென்றவள், வகுளா தேவி. அரசன் சம்மதித்தான். தமிழில் இந்தத் தாயாரை, அலர்மேல் மங்கை என்றும் அழைப்பார்கள். தாமரையில் வாழும் மங்கை என்று பொருள்.",
+     "It was Vakula Devi who went to ask for her hand. The king agreed. In Tamil this Thayar is also called Alarmel Mangai, the lady who dwells on the lotus."),
+    ("tp16_empty_hands", "இங்கே ஒரு கேள்வி எழுகிறது. வைகுண்டத்தின் செல்வம் முழுவதும் அவருடையதுதானே? பிறகு ஏன் கடன்? மரபு இப்படிப் புரிந்துகொள்கிறது: அவர் மனிதராக வந்தார்; மனிதரின் திருமணத்துக்கு, மனிதரின் செலவு. [விளக்கம்]",
+     "A question arises here. Was not all of Vaikuntha's wealth his? Why a loan then? Tradition reads it this way: he came as a human, and a human wedding has a human cost."),
+    ("tp16_empty_hands", "ஆனால் ஒரு சிக்கல். ஒரு அரசகுமாரியின் திருமணம். செலவு பெரியது. சீனிவாசனிடம் எதுவும் இல்லை. யாரிடம் கேட்பது?",
+     "But there was a problem. A princess's wedding costs a great deal. Srinivasa had nothing. Whom could he ask?"),
+    ("tp17_kubera", "செல்வத்தின் அதிபதி, குபேரன். அவரிடம் கடன் வாங்கினார் என்கிறது மரபு. கலியுகம் முடியும் வரை வட்டி செலுத்துவதாக உறுதி கொடுத்தார் என்றும் சொல்லப்படுகிறது. [மரபு]",
+     "The lord of wealth, Kubera. Tradition says Srinivasa borrowed from him. It also says he promised to pay interest until the end of the Kali age."),
+    ("tp17_kubera", "இது முதல் கேள்வியின் தொடக்கம். அதன் முழுப் பதிலை, கடைசியில் சொல்கிறேன். ஒரு எச்சரிக்கையுடன்.",
+     "That is the start of the first question. I will give its full answer at the end, with a caution."),
+    ("tp18_tiruchanur", "தேவர்களும் இந்தத் திருமணத்துக்கு வந்தனர் என்று சில வடிவங்கள் சொல்கின்றன. கதையின் விவரங்கள் மூலத்துக்கு மூலம் மாறுகின்றன. நான் சொல்வது பொதுவான சட்டகம் மட்டுமே. [மரபு]",
+     "Some versions say the gods too came to this wedding. The details of the tale change from source to source. I give only the common outline."),
+    ("tp18_tiruchanur", "திருமணம் நடந்தது. பத்மாவதி தாயாரின் கோயில், திருப்பதி அருகே திருச்சானூரில் உள்ளது. அங்கும் சென்று வணங்கினால்தான் யாத்திரை நிறைவு என்று பக்தர்கள் கருதுகிறார்கள். [நம்பிக்கை]",
+     "The wedding took place. Padmavati Thayar's temple stands at Tiruchanur near Tirupati. Devotees feel the pilgrimage is complete only when you worship there too."),
+
+    # ---------------- 6: sanctum and Varaha first (about 3:30) ----------------
+    (H, "கருவறையில் என்ன இருக்கிறது?"),
+    ("tp19_queue", "இதுவரை புராணம். இனி, நீங்கள் உண்மையில் காணப்போவதைப் பற்றிப் பேசுகிறேன்.",
+     "So far, the Purana. Now let me speak of what you will actually see."),
+    ("tp19_queue", "ஆனந்த நிலையம் என்றால் ஆனந்தத்தின் இருப்பிடம். பொன் வேய்ந்த அந்த விமானம், மலை ஏறும் போதே தூரத்தில் மின்னுவதைப் பார்ப்பவர்கள் உண்டு.",
+     "Ananda Nilayam means the abode of bliss. Some climbers catch the gleam of that gilded vimana from afar."),
+    ("tp19_queue", "ஏழு மலை ஏறி, வரிசையில் நகர்ந்து, கருவறையை நெருங்குகிறீர்கள். ஆனந்த நிலையம் என்ற பொன் விமானத்தின் கீழ், வேங்கடேசர் நின்ற கோலத்தில், கிழக்கு நோக்கி.",
+     "You climb the seven hills, move in the queue and near the sanctum. Beneath the golden vimana called Ananda Nilayam, Venkateswara stands facing east."),
+    ("tp20_sanctum_glow", "முதலிலேயே ஒன்றைச் சொல்லிவிடுகிறேன். தரிசனம் சில நொடிகள்தான். வரிசை நகர்ந்துகொண்டே இருக்கும். நெற்றியில் பெரிய நாமம். நீங்கள் எதிர்பார்க்கும் அளவு நெருக்கமான காட்சி கிடைக்காமல் போகலாம்.",
+     "Let me say one thing first. Darshan lasts only moments. The queue keeps moving. A large nama covers the forehead. You may not get as close a view as you expect."),
+    ("tp20_sanctum_glow", "வரிசையில் நகர்ந்துகொண்டே இருங்கள் என்று, தெலுங்கில் ஜருகண்டி என்று குரல் கொடுப்பார்கள். இது நிர்வாகத்தின் எளிய தேவை. கோடிக்கணக்கானோருக்கு ஒரே கருவறை. நீங்கள் குறை சொல்லக் கூடாது என்பதற்காக இதைச் சொல்கிறேன்.",
+     "In Telugu they call out jarugandi, keep moving. It is a simple need of crowd management. Millions share one sanctum. I say this so you are not disappointed."),
+    ("tp20_sanctum_glow", "மார்பில் லட்சுமி தேவியும் எழுந்தருளியிருக்கிறாள் என்று பக்தர்கள் வணங்குகிறார்கள். பிருகு உதைத்த இடத்திலேயே அவள் தங்கினாள் என்பது ஒரு நம்பிக்கை. [நம்பிக்கை]",
+     "Devotees worship Goddess Lakshmi as present on his chest. That she dwells at the very place Bhrigu struck is one belief."),
+    ("tp20_sanctum_glow", "கருவறையில் கடலின் ஒலி கேட்பதாகவும் சிலர் சொல்வார்கள். அதை யாரும் உறுதிப்படுத்தவில்லை. அது நம்பிக்கை மட்டுமே. [நம்பிக்கை]",
+     "Some also say the sound of the sea is heard in the sanctum. Nobody has confirmed it. It is belief only."),
+    ("tp20_sanctum_glow", "இங்கே ஒவ்வொரு விடியலும் ஒரு பாடலோடு தொடங்குகிறது. வேங்கடேச சுப்ரபாதம். இறைவனைத் துயில் எழுப்பும் பாடல். அதை இயற்றியவர், பிரதிவாதி பயங்கரம் அண்ணங்கராசாரியார் என்கிறார்கள். காலம் பதினைந்தாம் நூற்றாண்டு என்பது மரபு. [மரபு]",
+     "Every dawn here begins with a song, the Venkatesa Suprabhatam, which wakes the god. Its composer is said to be Prativadi Bhayankaram Annangaracharya. The fifteenth-century dating is traditional."),
+    ("tp02_pushkarini", "இப்போது இரண்டாவது கேள்வி. இறைவனைப் பார்ப்பதற்கு முன், யாரை வணங்க வேண்டும்?",
+     "Now the second question. Whom must you bow to before seeing the god?"),
+    ("tp02_pushkarini", "கோயிலின் குளமான சுவாமி புஷ்கரிணியின் வடக்குக் கரையில், ஆதி வராக சுவாமி கோயில் இருக்கிறது. [வரலாறு]",
+     "On the northern bank of the temple tank, Swami Pushkarini, stands the temple of Adi Varaha Swami."),
+    ("tp06_varaha", "இந்த வராகர் கோயில், வேங்கடேசர் கோயிலைவிடப் பழமையானது என்றே பக்தர்கள் நம்புகிறார்கள். அப்படியானால், வந்தவர் பின்னால் வந்தவர். [நம்பிக்கை]",
+     "Devotees believe this Varaha shrine is older than the Venkateswara temple. If so, the god came after Varaha."),
+    ("tp06_varaha", "மரபு சொல்கிறது: கலியுகத்தின் தொடக்கத்தில், சீனிவாசன் வராகரிடம் இடம் கேட்டார். வராகர் தன் இடத்தை அளித்தார். [மரபு]",
+     "Tradition says that at the start of the Kali age, Srinivasa asked Varaha for a place. Varaha gave his own."),
+    ("tp06_varaha", "நன்றியாக, முதல் மணி, முதல் பூஜை, முதல் நைவேத்தியம், வராகருக்கே என்று சீனிவாசன் வாக்களித்தார் என்கிறார்கள். அதனால்தான், முதலில் வராகர் தரிசனம். [மரபு]",
+     "In gratitude, they say, Srinivasa promised the first bell, first puja and first offering to Varaha. That is why Varaha comes first."),
+    ("tp06_varaha", "இன்றைய நடைமுறையின் விவரங்களுக்கு, கோயிலின் அதிகாரப்பூர்வ அறிவிப்பைப் பாருங்கள்.",
+     "For the details of present practice, please see the temple's official notices."),
+    ("tp06_varaha", "இதில் நினைவில் வைக்க ஒன்று உண்டு. ஏழு மலைக்கு அதிபதி, இங்கே இடம் கேட்டு வந்தவர். இடம் கொடுத்தவர் வராகர். முதல் மரியாதை, இடம் கொடுத்தவருக்கே.",
+     "One thing to remember here. The lord of the seven hills came asking for a place. The one who gave it was Varaha. The first honour goes to the giver."),
+
+    # ---------------- 7: the Tamil connection and the evidence ladder (about 3:00) ----------------
+    (H, "நெடியோன் குன்றம்"),
+    ("tp22_tamil_lands", "மலைக்கு வேங்கடம் என்ற பெயர் ஏன்? பாவங்களை எரிப்பது என்று பொருள் சொல்வது ஒரு பரவலான விளக்கம். அந்தப் பொருள் வடமொழி விளக்கம். இந்தப் பெயர் தமிழிலும் வழங்கியது என்பதே நாம் அறியக்கூடியது. [மரபு]",
+     "Why the name Venkatam? A popular explanation says it means that which burns away sins. That is a Sanskrit-based explanation. What we can know is that the name was also current in Tamil."),
+    ("tp21_inscription_wall", "புராணத்திலிருந்து வரலாற்றுக்கு வருவோம். இங்கே ஆதாரங்கள் பேசுகின்றன. எவ்வளவு தூரம் பேசுகின்றன என்பதையும் சொல்கிறேன்.",
+     "Let us move from the Purana to history. Here, evidence speaks. And I will also say how far it speaks."),
+    ("tp22_tamil_lands", "தமிழ் இலக்கியம் இந்த மலையை நன்றாக அறிந்திருக்கிறது. தமிழ் வழங்கும் நிலத்தின் வடக்கு எல்லை, வேங்கடம். வடவேங்கடம் தென்குமரி என்ற புகழ்பெற்ற வரி, தொல்காப்பியப் பாயிரத்தில் வருகிறது. [வரலாறு]",
+     "Tamil literature knows this hill well. The northern edge of the Tamil land was Venkatam. The famous line Vada Venkadam, Then Kumari appears in the preface to the Tolkappiyam."),
+    ("tp22_tamil_lands", "சிலப்பதிகாரமும் வேங்கட மலையைக் குறிப்பிடுகிறது. திருமாலின் குன்றமான நெடியோன் குன்றம் இதுவே என்று பலர் கருதுகிறார்கள்; சிலர் மாறுபடுகிறார்கள். [வரலாறு]",
+     "The Silappadikaram also names the Venkata hill. Many think the hill of the Tall One, Nediyon Kunram, is this very hill. Some disagree."),
+    ("tp22_tamil_lands", "ஆனால் இதை வைத்து, கோயிலின் வயதை நிரூபிக்க முடியாது. இது மலைக்குப் பெயர் இருந்ததைக் காட்டுகிறது. அவ்வளவுதான்.",
+     "But this cannot prove the age of the temple. It shows the hill already had a name. That is all."),
+    ("tp22_tamil_lands", "பின்னர், ஆழ்வார்கள் திருவேங்கடத்தைப் பாடினார்கள். திவ்ய பிரபந்தத்தில் இது முக்கியமான திருத்தலம். [வரலாறு]",
+     "Later, the Alvars sang of Thiruvengadam. In the Divya Prabandham, it is a major sacred place."),
+    ("tp22_tamil_lands", "வைணவ மரபு, ரிக் வேதத்தின் ஒரு பாடலையும் இந்த மலையோடு இணைத்துப் படிக்கிறது. அது மரபின் வாசிப்பு. அறிஞர்கள் அனைவரும் ஏற்றுக்கொண்ட முடிவு அல்ல. [மரபு]",
+     "The Vaishnava tradition also reads a Rig Veda hymn as pointing to this hill. That is the tradition's reading, not a conclusion all scholars accept."),
+    ("tp22_tamil_lands", "நம்மாழ்வார் திருவாய்மொழியில் ஒரு பதிகம் முழுவதும், திருவேங்கடத்தானிடம் என்றும் அடிமை செய்யும் பேறு கேட்கிறார். ஒழிவில் காலமெல்லாம் என்று தொடங்கும் பாடல் அது. [வரலாறு]",
+     "In the Thiruvaimozhi, Nammalvar devotes an entire decad to asking for the grace of serving the Lord of Thiruvengadam always. It begins with the words Ozhivil Kaalamellaam."),
+    ("tp21_inscription_wall", "கோயிலின் சுவர்களில் நூற்றுக்கணக்கான கல்வெட்டுகள் உள்ளன. அவற்றில் பல தமிழில் என்று நூல்கள் குறிப்பிடுகின்றன. [வரலாறு]",
+     "Hundreds of inscriptions cover the temple walls. Books note that many of them are in Tamil."),
+    ("tp21_inscription_wall", "அவற்றில் ஒன்று, பல்லவ அரசி சாமவை, கி.பி. தொள்ளாயிரத்து அறுபத்தாறில் அளித்த கொடையைப் பதிவு செய்கிறது என்று பொதுவாகச் சொல்லப்படுகிறது. நகைகள், நிலம், திருவிழாக்களுக்காக. [வரலாறு]",
+     "One is commonly said to record a gift by the Pallava queen Samavai, in 966 CE. Jewels and land, for the festivals."),
+    ("tp21_inscription_wall", "இதிலிருந்து தெரிவது: அப்போதே கோயில் இருந்தது; திருவிழாக்கள் நடந்தன. ஆனால், கோயில் அந்த ஆண்டில் தொடங்கியது என்று இது சொல்லவில்லை. கல்வெட்டு, ஒரு கொடையை மட்டுமே பதிவு செய்கிறது. ஆண்டு பற்றி அறிஞர்களிடையே விவாதமும் உண்டு.",
+     "What it shows: the temple already existed, and festivals were held. What it does not say: that the temple began that year. An inscription records only a gift. Scholars also debate the date."),
+    ("tp23_tondaiman", "கோயிலைக் கட்டியவன் தொண்டைமான் மன்னன், ஒரு கனவைத் தொடர்ந்து என்பது மரபு. தேதி எதுவும் இல்லை. [மரபு]",
+     "Tradition says King Tondaiman built the temple after a dream. No date is given."),
+    ("tp23_tondaiman", "இதுவரை நாம் கடந்த அடுக்குகளைப் பாருங்கள். புராணம் ஒன்று. மரபு இரண்டு. இலக்கியம் மூன்று. கல்வெட்டு நான்கு. ஒவ்வொன்றும் வேறு வலிமை உடையது. நான் அவற்றைக் கலக்காமல் சொல்கிறேன்.",
+     "Look at the layers we have passed. Purana is one. Tradition is two. Literature is three. Inscription is four. Each has a different strength. I tell them without mixing them."),
+    ("tp23_tondaiman", "இந்த தொண்டைமானின் பெயரை நினைவில் வையுங்கள். மூன்றாவது கேள்வியில் அவர் மீண்டும் வருவார்.",
+     "Remember the name Tondaiman. He returns in the third question."),
+
+    # ---------------- 8: Ramanuja and the weapons (about 3:20) ----------------
+    (H, "ஆயுதம் இல்லாத இறைவன்"),
+    ("tp03_ramanuja_night", "இப்போது மூன்றாவது கேள்வி. ஸ்ரீபெரும்புதூரில் பிறந்த ராமானுஜர், திருமலையுடன் நெருங்கிய தொடர்பு உடையவர். தன் தாய்மாமன், திருமலை நம்பியிடம், இங்கே ராமாயணப் பொருளைக் கற்றார் என்பது மரபு. [மரபு]",
+     "Now the third question. Ramanuja, born at Sriperumbudur, is closely tied to Tirumala. Tradition says he learned the meaning of the Ramayana here from his maternal uncle, Thirumalai Nambi."),
+    ("tp03_ramanuja_night", "மரபு சொல்கிறது: ஒரு காலத்தில் ஒரு சர்ச்சை எழுந்தது. கருவறையில் நிற்பவர், சிவனா? திருமாலா? அவரது கைகளில் ஆயுதம் இல்லை. உடலில் நாக அணிகலன்கள் என்றனர் சிலர். [மரபு]",
+     "Tradition says a dispute once arose. Who stands in the sanctum, Shiva or Vishnu? No weapons in his hands. Some pointed to the serpent ornaments."),
+    ("tp24_two_hands", "இந்தக் கதை ஏன் இன்னும் சொல்லப்படுகிறது? ஏனென்றால், கோயிலின் அடையாளமே கேள்விக்குள்ளான ஒரு தருணத்தை அது சொல்கிறது. அதனால் அதன் வடிவங்களும் பல.",
+     "Why is this story still told? Because it speaks of a moment when the temple's very identity was questioned. That is why it has many versions."),
+    ("tp24_two_hands", "இரு பக்கத்தினரும் ராமானுஜரிடம் தீர்ப்புக் கேட்டனர். அவர் ஓர் ஏற்பாடு செய்தார் என்கிறது கதை. [மரபு]",
+     "Both sides asked Ramanuja to judge. The story says he made an arrangement."),
+    ("tp24_two_hands", "திருமாலின் அடையாளங்களான சங்கு, சக்கரம். சில வடிவங்களில் சிவனின் ஆயுதங்களும். எல்லாவற்றையும் கருவறையில் வைத்து, கதவை மூடினார்கள். இரவு முழுவதும்.",
+     "The conch and discus, signs of Vishnu. In some versions, Shiva's weapons too. All were placed in the sanctum and the door was shut. For the whole night."),
+    ("tp24_two_hands", "காலையில் கதவு திறந்தபோது, சங்கும் சக்கரமும் இறைவனின் கைகளில் இருந்தன என்கிறது அந்த மரபு. அவர் திருமால் என்பது அப்படித் தீர்ந்தது. [மரபு]",
+     "When the door opened at dawn, that tradition says the conch and discus were in the god's hands. So it was settled that he is Vishnu."),
+    ("tp25_tondaiman_war", "அப்படியென்றால், அதற்கு முன் அவர் ஆயுதம் இல்லாமல் ஏன் நின்றார்? இன்னொரு மரபு இதற்கு விடை சொல்கிறது.",
+     "Then why did he stand without weapons before that? Another tradition answers this."),
+    ("tp25_tondaiman_war", "தொண்டைமான் சக்கரவர்த்தி ஒரு போரில் சிக்கியபோது, இறைவன் தன் சங்கையும் சக்கரத்தையும் அவருக்கே கொடுத்துவிட்டார். அதனால் வெறுங்கையுடன் நின்றார் என்கிறது அந்த மரபு. [மரபு]",
+     "When King Tondaiman was in a war, the god gave his own conch and discus to him. So he stood empty-handed, says that tradition."),
+    ("tp25_tondaiman_war", "இங்கே நினைவில் வைக்க வேண்டியது இதுதான். ஒரு பக்தனுக்காக, தன் ஆயுதங்களையே கொடுத்த கடவுள். அதுவே கதையின் செய்தி.",
+     "This is what to remember. A god who gave away his very weapons for a devotee. That is the message of the tale."),
+    ("tp03_ramanuja_night", "இதை நம்புவதா, வேண்டாமா? அதை நான் உங்களுக்காக முடிவு செய்யவில்லை. சான்று ஓர் அடுக்கு. நம்பிக்கை வேறொரு அடுக்கு. இரண்டையும் தனித்தனியாகப் பார்க்கச் சொல்கிறேன்.",
+     "Believe it or not? I do not decide that for you. Evidence is one layer. Faith is another. I ask you to see them separately."),
+    ("tp03_ramanuja_night", "ஒரு நேர்மையான குறிப்பு. இந்த இரவு நிகழ்வுக்கு, சுயாதீனமான வரலாற்றுப் பதிவு எதையும் நான் காணவில்லை. இது பக்தர்களின் மரபு. [வரலாறு]",
+     "An honest note. I found no independent historical record of this night. It is the devotees' tradition."),
+    ("tp03_ramanuja_night", "சில அறிஞர்கள், அன்றைய சைவ, வைணவக் கோயில் நிர்வாகங்களுக்கு இடையிலான பதற்றத்தின் எதிரொலியாக இதைப் பார்க்கிறார்கள். [வரலாறு]",
+     "Some scholars read it as an echo of tension between Shaiva and Vaishnava temple authorities of the time."),
+    ("tp03_ramanuja_night", "ஆக, மூன்றாவது கேள்விக்கு விடை: ஆயுதம் இல்லாமல் நின்றது, ஒரு பக்தனுக்குக் கொடுத்ததால். அவை மீண்டும் கைகளில் வந்தது, ராமானுஜரின் இரவில். இரண்டுமே மரபு. வரலாற்றுச் சான்று இல்லை.",
+     "So, the answer to the third question: he stood without weapons because he had lent them to a devotee. They returned to his hands on Ramanuja's night. Both are tradition. Neither has historical proof."),
+
+    # ---------------- 9: gold, songs, empty chariot (about 3:00) ----------------
+    (H, "பொன்னும் பாடலும் வெற்றுத் தேரும்"),
+    ("tp26_golden_vimana", "இப்போது பொன்னுக்கு வருவோம். ஆனந்த நிலைய விமானம் ஏன் பொன்னாக மின்னுகிறது?",
+     "Now to the gold. Why does the Ananda Nilayam vimana gleam gold?"),
+    ("tp26_golden_vimana", "கி.பி. ஆயிரத்து ஐந்நூற்றுப் பதினேழில், விஜயநகரப் பேரரசர் கிருஷ்ணதேவராயர் அளித்த தங்கத்தாலும் நகைகளாலும் விமானக் கூரை பொன் வேயப்பட்டது என்று வரலாற்று நூல்கள் குறிப்பிடுகின்றன. [வரலாறு]",
+     "Histories note that in 1517 CE, with gold and jewels given by the Vijayanagara emperor Krishnadevaraya, the vimana roof was gilded."),
+    ("tp26_golden_vimana", "ஆனால் இது ஒரே அரசரின் பணி அல்ல. பாண்டிய மன்னர் உட்பட பலர் பொன் வேய்ந்தனர் என்றும், பல நூற்றாண்டுகள் இப்பணி தொடர்ந்தது என்றும் ஒரு தகவல் உண்டு. [வரலாறு]",
+     "But it was not one king's work. One account says several rulers, a Pandya king among them, gilded it, and the work continued over centuries."),
+    ("tp26_golden_vimana", "ஆக, இந்தப் பொன், ஒரு தலைமுறையின் கொடை அல்ல. தலைமுறைகளின் கொடை.",
+     "So this gold is not one generation's gift. It is the gift of generations."),
+    ("tp26_golden_vimana", "கொடைகள் பொன்னோடு நிற்கவில்லை. கி.பி. ஆயிரத்து நானூற்றுப் பதினேழில், சந்திரகிரியின் மாதவதாசர் திருமாமணி மண்டபத்தைக் கட்டினார் என்றும், ஆயிரத்து ஐந்நூற்று முப்பத்தைந்தில் பெத்த திருமலாசாரியார் குளத்தையும் ஆதி வராகர் சந்நிதியையும் புதுப்பித்தார் என்றும் பதிவுகள் சொல்கின்றன. [வரலாறு]",
+     "Gifts did not stop at gold. Records say that in 1417 Madhavadasa of Chandragiri built the Tirumamani Mandapam, and in 1535 Pedda Tirumalacharya renovated the tank and the Adi Varaha shrine."),
+    ("tp33_laddu", "நைவேத்தியத்தில் எல்லோருக்கும் தெரிந்தது லட்டு. கோயில் அதிகாரிகள், ஆயிரத்து எழுநூற்றுப் பதினைந்தாம் ஆண்டு ஆகஸ்ட் இரண்டாம் நாள் இந்த லட்டு தொடங்கியது என்கிறார்கள். அதற்கு முன் வேறு இனிப்பு இருந்தது என்றும் சொல்லப்படுகிறது. [மரபு]",
+     "Of all the offerings, everyone knows the laddu. Temple officials say it began on the second of August, 1715. It is also said another sweet came before it."),
+    ("tp27_copper_plates", "பொன்னைவிட நிலைத்து நிற்பது இங்கே ஒன்று உண்டு. பாடல்.",
+     "Something here has outlasted gold. A song."),
+    ("tp27_copper_plates", "பதினைந்தாம் நூற்றாண்டில், தாள்ளபாக்கத்தைச் சேர்ந்த அன்னமாசார்யர், இந்த இறைவனைப் பாடினார். சுமார் முப்பத்திரண்டாயிரம் பாடல்கள் இயற்றினார் என்று சொல்லப்படுகிறது. [மரபு]",
+     "In the fifteenth century, Annamacharya of Tallapaka sang to this god. He is said to have composed around thirty-two thousand songs."),
+    ("tp27_copper_plates", "அவை செப்புத் தகடுகளில் பதிக்கப்பட்டன. இன்று ஏறத்தாழ பன்னிரண்டாயிரம் மட்டுமே கிடைத்துள்ளன என்கிறார்கள். எண்ணிக்கை நூல்களுக்கு நூல் மாறுபடுகிறது. [வரலாறு]",
+     "They were engraved on copper plates. Today only about twelve thousand survive, they say. The count varies from book to book."),
+    ("tp27_copper_plates", "அன்னமாசார்யர் அரசர்களைப் புகழ்ந்து பாட மறுத்து, இந்த இறைவனை மட்டுமே பாடினார் என்று ஒரு மரபு சொல்கிறது. [மரபு]",
+     "A tradition says Annamacharya refused to sing in praise of kings and sang only of this god."),
+    ("tp27_copper_plates", "அந்தத் தகடுகள் ஆயிரத்துத் தொள்ளாயிரத்து இருபத்திரண்டில் கோயிலுக்குள் ஓர் அறையில் கண்டெடுக்கப்பட்டன என்று சொல்லப்படுகிறது. [வரலாறு]",
+     "Those plates are said to have been found in 1922, in a room inside the temple."),
+    ("tp28_brahma_chariot", "இப்போது ஒரு விசித்திரம். ஆண்டுதோறும், ஒன்பது நாள் பிரம்மோற்சவம். ஊர்வலத்தின் முன்னால் ஒரு சிறிய தேர் செல்கிறது. அதில் யாருமே இல்லை. ஏன்?",
+     "Now an oddity. Every year there is the nine-day Brahmotsavam. A small chariot goes at the front of the procession. Nobody is in it. Why?"),
+    ("tp28_brahma_chariot", "பிரம்மோற்சவம் என்றால் பிரம்மா நடத்தும் உற்சவம். முதல் உற்சவத்தை அவரே நடத்தினார் என்கிறது மரபு. அந்த வெற்றுத் தேர், அவர் இடத்தைக் குறிக்கிறது. [மரபு]",
+     "Brahmotsavam means the festival conducted by Brahma. Tradition says he conducted the first one himself. The empty chariot marks his place."),
+    ("tp28_brahma_chariot", "ஒன்பது நாட்களிலும் இறைவன் வெவ்வேறு வாகனங்களில் வீதி உலா வருகிறார். இடையில் வரும் கருட சேவை நாளில்தான், அதிகக் கூட்டம் கூடுகிறது என்கிறார்கள். சரியான நாள் வரிசையை, ஆண்டுதோறும் கோயில் அறிவிக்கும்.",
+     "Through the nine days the god goes out on different vahanas. They say the biggest crowds gather on Garuda Seva day. The temple announces the exact order of days each year."),
+    ("tp28_brahma_chariot", "சாமவையின் கல்வெட்டும் பிரம்மோற்சவத்தைக் குறிப்பிடுகிறது என்று ஒரு செய்தி உண்டு. அப்படியானால், இந்த உற்சவம் ஆயிரம் ஆண்டுகளுக்கும் மேல் பழமையானது. [வரலாறு]",
+     "One report says Samavai's inscription also mentions the Brahmotsavam. If so, the festival is over a thousand years old."),
+
+    # ---------------- 10: Hathiram Bhavaji (about 1:30) ----------------
+    (H, "தாயமும் யானையும்"),
+    ("tp29_dice", "இனி, மலையின் மிக மனிதத் தன்மையான கதை. ஹாத்திராம் பாவாஜி என்ற துறவி. அவர் இறைவனுடனேயே தாயம் ஆடினார் என்கிறது மரபு. [மரபு]",
+     "Now the most human story of the hill. A saint named Hathiram Bhavaji. Tradition says he played dice with the god himself."),
+    ("tp29_dice", "ஒருநாள் ஆட்டம் நீண்டது. பூஜை நேரம் வந்ததும், இறைவன் அவசரமாகப் புறப்பட்டார். தன் ஆபரணம் ஒன்றை அங்கேயே விட்டுச் சென்றார் என்கிறது கதை.",
+     "One day the game ran long. When the hour of worship came, the god hurried off. The story says he left one ornament behind."),
+    ("tp30_sugarcane", "கோயிலில் ஆபரணம் காணவில்லை. துறவியின் இடத்தில் அது கிடைத்தது. திருடன் என்று சிறையிலிட்டனர்.",
+     "The ornament was missing at the temple. It was found at the saint's place. They took him for a thief and jailed him."),
+    ("tp30_sugarcane", "அரசன் ஒரு சோதனை வைத்தான். சிறையில் குவித்த கரும்பை, ஒரே இரவில் தின்ன வேண்டும். இரவில் ஒரு யானை வந்து அனைத்தையும் தின்றது என்கிறது கதை. [மரபு]",
+     "The king set a test: eat the sugarcane piled in the cell in a single night. In the night, the story says, an elephant came and ate it all."),
+    ("tp30_sugarcane", "யானைக்கு இந்தியில் ஹாத்தி. அந்தப் பெயர் இப்படி வந்தது என்கிறார்கள். கதையின் விவரங்கள், மூலத்துக்கு மூலம் வேறுபடுகின்றன. இது மரபு மட்டுமே.",
+     "An elephant is hathi in Hindi. They say the name came from this. The details differ from source to source. It is tradition only."),
+    ("tp30_sugarcane", "இந்தக் கதையில் ஒன்றைக் கவனியுங்கள். துறவி தன்னைக் காப்பாற்றும்படி யாரையும் கெஞ்சவில்லை. கதை அதைச் சொல்லவில்லை. அவன் தன் விளையாட்டில் மகிழ்ந்திருந்தான். காப்பது இறைவனின் பொறுப்பு.",
+     "Notice one thing in this tale. The saint begs no one to save him. The story does not say he did. He stayed happy in his game. Protecting him was the god's concern."),
+    ("tp30_sugarcane", "இவை அனைத்தும் கதை வடிவில் வருகின்றன. இந்தத் துறவியைப் பற்றிய உறுதியான வரலாற்று ஆவணங்களை நான் இங்கே காட்ட முடியவில்லை. நான் சொல்வது மரபு மட்டுமே.",
+     "All of this comes in story form. I cannot show firm historical documents about this saint here. What I tell is tradition only."),
+    ("tp30_sugarcane", "பக்தனுக்காக விளையாடுகிறார். பக்தனுக்காக யானையாக வருகிறார். இது ஏழு மலை மரபின் இன்னொரு முகம்: எளிதில் அணுகக்கூடிய கடவுள்.",
+     "He plays for a devotee. He comes as an elephant for a devotee. This is another face of the hill's tradition: a god easy to approach."),
+
+    ("tp30_sugarcane", "கடவுளுடன் தாயம் ஆடும் ஒருவரை, மலை இன்றும் நினைவில் வைத்திருக்கிறது. இந்த மரபு, அந்த நெருக்கத்தையே காட்டுகிறது.",
+     "The hill still remembers one who played dice with the god. This tradition shows that closeness, and nothing more."),
+    ("tp30_sugarcane", "அடுத்து, நாம் தொடங்கிய கேள்விக்கே திரும்புகிறோம்.",
+     "Next, we return to the very question we began with."),
+
+    # ---------------- 11: the loan answered (about 1:30) ----------------
+    (H, "கடன் யாருடையது?"),
+    ("tp17_kubera", "இப்போது முதல் கேள்விக்குத் திரும்புவோம். கடனில் இருக்கும் கடவுள். குபேரனிடம் வாங்கிய கடன். கலியுகம் முடியும் வரை வட்டி. அதன்பின் அசல். [மரபு]",
+     "Now back to the first question. The god in debt. A loan from Kubera. Interest until the end of the Kali age. Then the principal."),
+    ("tp31_hundi", "அப்படியானால், உண்டியலில் விழும் காணிக்கைக்கும் இதற்கும் என்ன தொடர்பு? பலர் சொல்கிறார்கள்: பக்தர்களின் காணிக்கை, அந்தக் கடனை அடைக்கிறது. இது மிகப் பரவலான நம்பிக்கை. [நம்பிக்கை]",
+     "Then what links this to the offerings dropped in the hundi? Many say: the devotees' offerings repay that debt. This is a very widespread belief."),
+    ("tp31_hundi", "ஆனால் தெளிவாகச் சொல்கிறேன். இது கோயிலின் அதிகாரப்பூர்வ போதனை அல்ல. அப்படி ஒரு போதனையை நான் எங்கும் காணவில்லை. இது மக்களின் புரிதல்.",
+     "But let me be clear. This is not the temple's official teaching. I have found no such teaching anywhere. It is the people's understanding."),
+    ("tp31_hundi", "அப்படியென்றால், நாம் கொடுப்பது கடன் அடைப்பா? கொடுக்காவிட்டால் இறைவன் சிரமப்படுவாரா? அப்படி யாரும் சொல்லவில்லை. அந்த எண்ணத்தை நான் ஏற்கவும் இல்லை.",
+     "Then is what we give a loan repayment? Would the god suffer if we gave nothing? No one says that. I do not accept that idea either."),
+    ("tp31_hundi", "கோயிலின் செல்வம் எவ்வளவு என்று கணக்குகள் பல உலவுகின்றன. அவை மாறக்கூடியவை. நான் அவற்றைச் சரிபார்க்கவில்லை. அதனால் எண்களைச் சொல்லவில்லை.",
+     "Many figures circulate about the temple's wealth. They change, and I have not verified them. So I give no numbers."),
+    ("tp31_hundi", "காணிக்கை தந்தால் வேண்டியது கிடைக்கும் என்று யாரும் உறுதி தர முடியாது. இந்தக் கதையும் அப்படி உறுதி தரவில்லை.",
+     "No one can promise that giving an offering will bring what you ask. This story makes no such promise either."),
+    ("tp17_kubera", "கதையின் மையம் கடன் தொகை அல்ல. வாக்குறுதி. கொடுத்த வாக்கைக் காப்பாற்றும் இறைவன் என்பதே மரபின் மையம். [விளக்கம்]",
+     "The core of the tale is not the sum. It is a promise. A god who keeps his word is the heart of the tradition."),
+    ("tp17_kubera", "இந்தக் கதையை இப்படியும் புரிந்துகொள்கிறார்கள்: இறைவன் தன் பக்தர்களுக்காக, தன்னையே தாழ்த்தி நிற்கிறார். தன் சுமையைச் சொல்ல ஒரு நெருக்கமான இடம் கிடைத்ததாக, பலர் உணர்கிறார்கள். [விளக்கம்]",
+     "Some also read the tale this way: the god lowers himself for his devotees. Many feel they have found an intimate place to speak of their burdens."),
+
+    # ---------------- 12: close (about 1:30) ----------------
+    (H, "சுமையோடு வருபவர்கள்"),
+    ("tp04_pilgrims_climb", "முதலில் சொன்னேன். இந்த மலையை ஏறும் ஒவ்வொருவரும் ஒரு சுமையோடு வருகிறார்கள் என்று. இப்போது அதற்கு ஒரு பொருள் தெரிகிறது.",
+     "I began by saying everyone who climbs this hill carries a burden. Now that gains a meaning."),
+    ("tp04_pilgrims_climb", "மூன்று கேள்விகள். கடன்: குபேரனிடம், திருமணத்துக்காக, மரபின்படி. வராகர் ஏன் முதலில்: இடம் கொடுத்தவர் என்பதால். ஆயுதம் இல்லாமல் ஏன்: ஒரு பக்தனுக்குக் கொடுத்ததால், என்று ஒரு மரபு.",
+     "Three questions. The debt: from Kubera, for the wedding, says tradition. Why Varaha first: because he gave the place. Why no weapons: because he gave them to a devotee, says one tradition."),
+    ("tp04_pilgrims_climb", "இன்று நாம் கடந்து வந்த வழியைப் பாருங்கள். கடலுக்குள் மூழ்கிய பூமி. ஒரு முனிவரின் உதை. ஒரு புற்று. ஒரு திருமணம். ஒரு கடன். ஒரு இரவு. ஒரு தாயம். எல்லாவற்றிலும் ஒரே இழை: இறைவன், மனிதர்களிடம் இறங்கி வருகிறார்.",
+     "Look at the road we travelled today. An Earth under the sea. A sage's kick. An anthill. A wedding. A loan. A night. A game of dice. One thread runs through all: the god comes down to people."),
+    ("tp32_dusk_queue", "இங்கே வருவதற்கு, உங்களுக்கு ஒரு பிரச்சினை இருக்க வேண்டியதில்லை. நன்றி சொல்லவும் வரலாம். பார்க்க மட்டும் வரலாம்.",
+     "You need no problem to come here. You may come to give thanks. You may come only to see."),
+    ("tp32_dusk_queue", "கடனில் இருக்கும் கடவுளின் முன், உங்கள் சுமையைச் சற்று இறக்கி வைக்க முடிகிறது என்று பலர் சொல்கிறார்கள். அந்த அமைதிக்காகவே பலர் மீண்டும் மீண்டும் வருகிறார்கள். [நம்பிக்கை]",
+     "Many say that before the god in debt, they can set their burden down for a while. For that quiet, many return again and again."),
+    ("tp32_dusk_queue", "பயணம் செய்தால், தரிசனப் பதிவு, உடை, நேரம், எல்லாவற்றையும் திருமலை திருப்பதி தேவஸ்தானத்தின் அதிகாரப்பூர்வ இணையதளத்தில் உறுதி செய்யுங்கள். இடைத்தரகர்களை நம்ப வேண்டாம்.",
+     "If you travel, confirm darshan booking, dress and timings only on the official Tirumala Tirupati Devasthanams website. Do not trust middlemen."),
+    ("tp32_dusk_queue", "நோய், கடன் போன்ற சிக்கல்களுக்கு, மருத்துவமும் சட்டமும் நிதி ஆலோசனையும் தேவை. பிரார்த்தனை அவற்றுக்கு மாற்றல்ல.",
+     "For illness or debt, you need medical, legal and financial advice. Prayer is not a substitute for them."),
+    ("tp01_hill_dawn", "இந்தக் காணொளியில் ஒவ்வொரு பகுதியையும் புராணம், மரபு, வரலாறு, நம்பிக்கை என்று பிரித்தே சொன்னேன். எங்கேனும் பிழை இருந்தால், கீழே சுட்டிக்காட்டுங்கள். திருத்திக்கொள்கிறோம்.",
+     "In this video I kept each part labelled: Purana, tradition, history, belief. If you spot an error anywhere, point it out below. We will correct it."),
+    ("tp01_hill_dawn", "திருமலைக்குச் சென்ற உங்கள் நினைவு எது? அல்லது, செல்ல வேண்டும் என்று உங்களை எண்ண வைத்தது எது? கீழே எழுதுங்கள்.",
+     "What is your memory of Tirumala? Or what made you want to go? Write it below."),
+]
+
+
+def lines():
+    return [i for i in SCRIPT if i[0] not in (H, INTRO)]
+
+
+def words(t):
+    return len(re.sub(r"\[[^\]]*\]", "", t).split())
+
+
+def cues():
+    """Cue dicts for the builder: id, text, en, visual key, tag, chapter; INTRO cue flagged with intro=True."""
+    out, ch, k = [], 0, 0
+    for item in SCRIPT:
+        if item[0] == H:
+            ch += 1
+            continue
+        if item[0] == INTRO:
+            out.append({"id": "intro", "intro": True, "note": item[1], "chapter": ch})
+            continue
+        key, ta, en = item
+        m = re.search(r"\s*\[([^\]]+)\]\s*$", ta)
+        c = {"id": f"tp{k:02d}", "text": ta[:m.start()].strip() if m else ta, "en": en, "visual": key, "chapter": ch}
+        if m:
+            c["tag"] = TAG.get(m.group(1), m.group(1))
+        out.append(c)
+        k += 1
+    return out
+
+
+def report():
+    per, ch = {}, 0
+    for item in SCRIPT:
+        if item[0] == H:
+            ch += 1
+        elif item[0] != INTRO:
+            per[ch] = per.get(ch, 0) + words(item[1])
+    total = sum(per.values())
+    return per, total
+
+
+if __name__ == "__main__":
+    per, total = report()
+    d = "output/Ascention/tirupati/"
+    os.makedirs(d, exist_ok=True)
+    ta, en = ["# திருமலை திருப்பதி — narration (Pallavi)", ""], ["# Tirumala Tirupati — English subtitles (line-for-line)", ""]
+    for item in SCRIPT:
+        if item[0] == H:
+            ta += ["", f"## {item[1]}"]
+            en += ["", f"## {item[1]}"]
+        elif item[0] == INTRO:
+            ta.append(f"--- {item[1]} ---")
+            en.append(f"--- {item[1]} ---")
+        else:
+            ta.append(f"[{item[0]}] {item[1]}")
+            en.append(f"[{item[0]}] {item[2]}")
+    open(d + "tp_tamil_script.md", "w", encoding="utf-8").write("\n".join(ta) + "\n")
+    open(d + "tp_english_subtitles.md", "w", encoding="utf-8").write("\n".join(en) + "\n")
+    for n, w in per.items():
+        print(n, w)
+    print("TOTAL", total, "words ->", round(total / 75.5, 1), "min")

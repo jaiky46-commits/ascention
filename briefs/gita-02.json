@@ -1,0 +1,798 @@
+{
+  "slug": "gita-02",
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "title": "ஆத்மா அழியாது! கீதையின் இதயம் 😮 பகவத் கீதை அத்தியாயம் 2 | சாங்கிய யோகம் | Bhagavad Gita in Tamil",
+  "description": "",
+  "music": "music/gita-02_bed.wav",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Bhagavad Gita, Chapter 2 (Sankhya Yoga), within the Mahabharata (Bhishma Parva). Verse meanings in Tamil paraphrase; interpretations attributed to commentators.",
+  "tags": [
+    "பகவத் கீதை",
+    "சாங்கிய யோகம்",
+    "Bhagavad Gita",
+    "Krishna",
+    "Arjuna"
+  ],
+  "photo_credits": [
+    "AI-generated illustrations (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+    "text": "ஆத்மா அழியாது!"
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "போர்க்களத்தின் நடுவில், வில்லைக் கீழே வைத்து அமர்ந்திருக்கிறான் அர்ஜுனன். கண்களில் கண்ணீர். அருகில் கிருஷ்ணர்.",
+      "en": "In the middle of the battlefield, Arjuna sits with his bow laid down, tears in his eyes. Beside him, Krishna.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "இப்போது கிருஷ்ணர் பேசத் தொடங்குகிறார். ஆனால் அதற்கு முன், கீதை ஒரு சின்ன விவரத்தைச் சொல்கிறது. அவர் புன்னகைத்தார்.",
+      "en": "Now Krishna begins to speak. But first the Gita records one small detail: he smiled.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "நண்பன் துயரத்தில் உடைந்து அழுகிறான். அப்போது ஏன் புன்னகை? இந்தக் கேள்விக்கான பதில்தான், இந்த அத்தியாயம் முழுவதும்.",
+      "en": "His friend is broken and weeping. Why smile then? The answer to that question is this whole chapter.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l03",
+      "text": "இந்த இரண்டாம் அத்தியாயத்தை, கீதையின் இதயம் என்று பலர் அழைக்கிறார்கள். கீதை முழுவதன் சுருக்கமே இதில் இருக்கிறது என்பது பல உரையாசிரியர்களின் கருத்து.",
+      "en": "Many call this second chapter the heart of the Gita. Many commentators hold that the whole Gita is summed up in it.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "கீதையின் இதயம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 2.2
+      },
+      "tag": "உரையாசிரியர் விளக்கம்"
+    },
+    {
+      "id": "l04",
+      "text": "மனிதனின் மிகப் பெரிய பயம் எது? மரணம். அந்தப் பயத்துக்கு, கிருஷ்ணர் தரும் பதில் இங்கே இருக்கிறது. கடைசி வரை கூடவே இருங்கள்.",
+      "en": "What is our greatest fear? Death. Krishna's answer to that fear is here. Stay with me to the end.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l05",
+      "text": "கிருஷ்ணரின் முதல் வார்த்தைகள் மென்மையானவை அல்ல. \"அர்ஜுனா, இந்த நேரத்தில் இந்த மனத்தளர்ச்சி உனக்கு எங்கிருந்து வந்தது? இது உனக்குப் பொருந்தாது. எழுந்து நில்!\"",
+      "en": "Krishna's first words are not gentle. \"Arjuna, where has this weakness come from at such a moment? It does not suit you. Stand up!\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "ஒரு நல்ல ஆசிரியர் முதலில் மாணவனை அதிர வைப்பார். தூங்கிக் கொண்டிருப்பவனை எழுப்ப, ஒரு குரல் போதும்.",
+      "en": "A good teacher first shakes the student awake. To wake a sleeper, one voice is enough.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "ஆனால் அர்ஜுனன் இன்னும் தயங்குகிறான். \"பீஷ்மரையும் துரோணரையும் எப்படி அம்புகளால் எதிர்ப்பேன்? அவர்கள் வணங்கத் தகுந்தவர்கள்.\"",
+      "en": "But Arjuna still hesitates. \"How can I fight Bhishma and Drona with arrows? They are worthy of worship.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l08",
+      "text": "\"இவர்களைக் கொன்று பெறும் அரசை விட, பிச்சை எடுத்து வாழ்வதே மேல்.\"",
+      "en": "\"Better to live by begging than to win a kingdom by killing them.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l09",
+      "text": "பிறகு அவன் ஒரு முக்கியமான வார்த்தையைச் சொல்கிறான். \"எனக்கு எது நல்லது என்று தெரியவில்லை. நான் உங்கள் சீடன். உங்களைச் சரணடைகிறேன். எனக்கு வழிகாட்டுங்கள்.\"",
+      "en": "Then he says something crucial: \"I do not know what is good for me. I am your disciple. I surrender to you. Guide me.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "இதுதான் திருப்புமுனை. இதுவரை கிருஷ்ணர் அவனுக்கு நண்பர், தேரோட்டி. இந்த நொடியிலிருந்து, குரு.",
+      "en": "This is the turning point. Until now Krishna was his friend and charioteer. From this moment, he is his guru.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "உரையாசிரியர் விளக்கம்"
+    },
+    {
+      "id": "l11",
+      "text": "கேட்காதவனுக்குச் சொல்லும் அறிவுரை வீணாகும். அர்ஜுனன் கேட்கத் தயாரான அந்த நொடியில்தான், கிருஷ்ணர் உபதேசம் தொடங்குகிறார்.",
+      "en": "Advice given to one who has not asked is wasted. Only when Arjuna is ready to ask does Krishna begin to teach.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l12",
+      "text": "\"நான் போரிட மாட்டேன்\" என்று சொல்லி அர்ஜுனன் அமைதியாகிறான். இரு படைகளுக்கும் நடுவில், புன்னகைப்பது போல், கிருஷ்ணர் பேசத் தொடங்குகிறார்.",
+      "en": "\"I will not fight,\" says Arjuna, and falls silent. Between the two armies, as if smiling, Krishna begins to speak.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l13",
+      "text": "\"வருந்தத் தேவையில்லாதவர்களுக்காக நீ வருந்துகிறாய். ஆனால் அறிவாளியைப் போலப் பேசுகிறாய். அறிஞர்கள், இறந்தவர்களுக்காகவும் வருந்துவதில்லை, இருப்பவர்களுக்காகவும் வருந்துவதில்லை.\"",
+      "en": "\"You grieve for those who should not be grieved for, yet you speak words of wisdom. The wise grieve neither for the dead nor for the living.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l14",
+      "text": "ஆதி சங்கரரின் புகழ்பெற்ற கீதை உரை, உண்மையில் இந்த இடத்திலிருந்துதான் தொடங்குகிறது என்று சொல்வார்கள். அதுவரை கதை. இனி தத்துவம்.",
+      "en": "It is said that Adi Sankara's famous commentary on the Gita effectively begins here. Until now, story; from here, philosophy.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "உரையாசிரியர் விளக்கம்"
+    },
+    {
+      "id": "l15",
+      "text": "\"நான் இல்லாத காலம் ஒருபோதும் இருந்ததில்லை. நீயும் இல்லாத காலம் இல்லை. இந்த மன்னர்களும் இல்லாத காலம் இல்லை. இனியும், நாம் இல்லாமல் போகப் போவதில்லை.\"",
+      "en": "\"Never was there a time when I did not exist, nor you, nor these kings. Nor will there ever be a time when we cease to be.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l16",
+      "text": "\"இந்த உடலில், குழந்தைப் பருவம், இளமை, முதுமை என்று மாற்றங்கள் வருவது போல, இன்னொரு உடலை அடைவதும் ஒரு மாற்றமே. தீரன் அதில் மயங்குவதில்லை.\"",
+      "en": "\"Just as in this body there is childhood, youth and old age, so too comes the passing to another body. The steady one is not deluded by it.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l17",
+      "text": "யோசித்துப் பாருங்கள். ஐந்து வயதில் இருந்த உடல் இன்று இல்லை. ஆனால் \"நான்\" என்பது மாறவில்லை. உடல் மாறுகிறது. உள்ளே இருப்பவர் மாறுவதில்லை.",
+      "en": "Think about it. The body you had at five is gone today, yet the \"I\" has not changed. The body changes; the one within does not.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l18",
+      "text": "\"குளிரும் வெப்பமும், இன்பமும் துன்பமும், புலன்கள் பொருட்களைத் தொடுவதால் வருகின்றன. அவை வந்து போகின்றன. நிலையானவை அல்ல. அவற்றைப் பொறுத்துக்கொள்.\"",
+      "en": "\"Cold and heat, pleasure and pain come from the senses touching their objects. They come and go; they are not lasting. Endure them.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l19",
+      "text": "இதற்குச் சமஸ்கிருதத்தில் திதிக்ஷா என்று பெயர். பொறுமை. மழைக் காலம் வந்தால் வருத்தப்படுகிறோமா? அது போகும் என்று தெரியும். துன்பமும் அப்படியே.",
+      "en": "In Sanskrit this is called titiksha: forbearance. Do we despair when the rainy season comes? We know it will pass. So too with sorrow.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "\"இவற்றால் கலங்காமல், இன்பத்திலும் துன்பத்திலும் சமமாக இருப்பவனே, நிலையான அமைதிக்குத் தகுதியானவன்.\"",
+      "en": "\"The one who is not shaken by these, who stays the same in pleasure and pain, is fit for lasting peace.\"",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "\"இல்லாதது இருப்பதில்லை. இருப்பது இல்லாமல் போவதில்லை.\" கீதையின் மிக ஆழமான வரிகளில் ஒன்று.",
+      "en": "\"The unreal has no being; the real never ceases to be.\" One of the deepest lines in the Gita.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l22",
+      "text": "\"இந்த உடல் முழுவதும் பரவியிருக்கும் அது அழிவற்றது. அழிவற்ற அதை, யாராலும் அழிக்க முடியாது.\"",
+      "en": "\"That which pervades this whole body is indestructible. No one can destroy the imperishable.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l23",
+      "text": "\"அது பிறப்பதுமில்லை. இறப்பதுமில்லை. ஒருமுறை இருந்து பிறகு இல்லாமல் போவதுமில்லை. பிறப்பற்றது, நிலையானது, என்றும் இருப்பது, பழமையானது. உடல் கொல்லப்படும்போதும், அது கொல்லப்படுவதில்லை.\"",
+      "en": "\"It is never born and never dies. It did not come into being, nor will it cease to be. Unborn, eternal, everlasting, ancient, it is not slain when the body is slain.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "இப்போது கீதையின் மிகப் புகழ்பெற்ற உவமை. \"பழைய ஆடைகளைக் களைந்து, ஒரு மனிதன் புதிய ஆடைகளை அணிவது போல, ஆத்மாவும் பழைய உடல்களைக் களைந்து, புதிய உடல்களை அடைகிறது.\"",
+      "en": "Now the Gita's most famous image: \"As a person casts off worn-out clothes and puts on new ones, so the soul casts off worn-out bodies and enters new ones.\"",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "பழைய ஆடை… புதிய ஆடை"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 1.8
+      }
+    },
+    {
+      "id": "l25",
+      "text": "சட்டை கிழிந்தால், அணிந்திருப்பவர் அழிந்துவிடுவதில்லை. அந்த ஒரு உவமையில், மரணத்தைப் பார்க்கும் பார்வையே மாறுகிறது.",
+      "en": "When a shirt tears, the one wearing it is not destroyed. In that one image, the whole way of seeing death changes.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l26",
+      "text": "\"ஆயுதங்கள் அதை வெட்டுவதில்லை. நெருப்பு அதை எரிப்பதில்லை. நீர் அதை நனைப்பதில்லை. காற்று அதை உலர்த்துவதில்லை.\"",
+      "en": "\"Weapons do not cut it. Fire does not burn it. Water does not wet it. Wind does not dry it.\"",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "ஆயுதம் வெட்டாது, நெருப்பு எரிக்காது"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 1.3
+      }
+    },
+    {
+      "id": "l27",
+      "text": "\"நைனம் சிந்தந்தி சஸ்த்ராணி.\" இந்த வரியை, தமிழ்நாட்டின் பல வீடுகளில், ஒருவர் இறந்தபோது படிப்பது வழக்கம். துயரத்துக்கு ஒரு ஆறுதல்.",
+      "en": "\"Nainam chindanti shastrani.\" In many homes it is the custom to read this line when someone dies: a comfort in grief.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l28",
+      "text": "\"பிறந்தவனுக்கு மரணம் உறுதி. இறந்தவனுக்குப் பிறப்பு உறுதி. தவிர்க்க முடியாததைப் பற்றி, நீ வருந்தக் கூடாது.\"",
+      "en": "\"For the born, death is certain; for the dead, birth is certain. You should not grieve over what cannot be avoided.\"",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "பிறகு கிருஷ்ணர் இன்னொரு கோணத்திலிருந்து பேசுகிறார். \"உன் கடமையைப் பார். தர்மத்துக்கான போரை விட, ஒரு வீரனுக்கு வேறு சிறந்த வாய்ப்பு இல்லை.\"",
+      "en": "Then Krishna speaks from another angle: \"Look at your own duty. For a warrior there is no better chance than a war for dharma.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "\"நீ போரிடாவிட்டால், உன் கடமையையும் புகழையும் இழப்பாய். உலகம் உன் அவமானத்தைப் பேசும். மதிப்புள்ளவனுக்கு அவமானம், மரணத்தை விடக் கொடியது.\"",
+      "en": "\"If you do not fight, you lose your duty and your honour. The world will speak of your disgrace. For one held in honour, disgrace is worse than death.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l31",
+      "text": "கவனியுங்கள். கிருஷ்ணர் முதலில் ஆன்மாவின் உண்மையைச் சொன்னார். இப்போது சமூகக் கடமையைச் சொல்கிறார். ஒவ்வொருவரும் புரிந்துகொள்ளும் மொழியில், ஒரே உண்மை.",
+      "en": "Notice: first Krishna spoke of the truth of the soul; now he speaks of social duty. One truth, in every language a person can understand.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "உரையாசிரியர் விளக்கம்"
+    },
+    {
+      "id": "l32",
+      "text": "\"இன்பத்தையும் துன்பத்தையும், லாபத்தையும் நஷ்டத்தையும், வெற்றியையும் தோல்வியையும் சமமாகக் கருதிப் போரிடு. அப்போது பாவம் உன்னைச் சேராது.\"",
+      "en": "\"Treat pleasure and pain, gain and loss, victory and defeat alike, and then fight. Then no sin will touch you.\"",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l33",
+      "text": "இப்போது கிருஷ்ணர் சொல்கிறார்: \"இதுவரை சொன்னது சாங்கியம், அதாவது அறிவு. இனி யோகம், அதாவது செயலின் வழியைக் கேள்.\"",
+      "en": "Now Krishna says: \"What I have told you so far is Sankhya, knowledge. Now hear about Yoga, the way of action.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l34",
+      "text": "\"இந்த வழியில், செய்த முயற்சி ஒருபோதும் வீணாவதில்லை. எதிர்விளைவும் இல்லை. இந்தத் தர்மத்தின் சிறிதளவு கூட, பெரும் பயத்திலிருந்து காக்கும்.\"",
+      "en": "\"On this path no effort is ever lost and there is no adverse result. Even a little of this dharma protects from great fear.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l35",
+      "text": "இது ஒரு பெரிய ஆறுதல். பாதியில் நின்றுவிட்டாலும், நடந்த தூரம் வீணாவதில்லை.",
+      "en": "This is a great comfort. Even if you stop halfway, the distance walked is never wasted.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l36",
+      "text": "இப்போது, கீதையின் மிகப் புகழ்பெற்ற ஸ்லோகம். \"கர்மண்யேவாதிகாரஸ்தே, மா பலேஷு கதாசன.\"",
+      "en": "Now the most famous verse of the Gita: \"Karmanye vadhikaraste, ma phaleshu kadachana.\"",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "கர்மண்யேவாதிகாரஸ்தே மா பலேஷு கதாசன"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 1.1
+      }
+    },
+    {
+      "id": "l37",
+      "text": "\"செயலில் மட்டுமே உனக்கு உரிமை உண்டு. அதன் பலனில் ஒருபோதும் இல்லை. பலனுக்காகச் செயலைச் செய்யாதே. செயலைச் செய்யாமல் இருப்பதிலும் பற்று வைக்காதே.\"",
+      "en": "\"You have a right to your action alone, never to its fruits. Do not act for the fruit, and do not be attached to not acting either.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l38",
+      "text": "பலர் இதை \"பலனை எதிர்பார்க்காதே\" என்று மட்டும் புரிந்துகொள்கிறார்கள். ஆனால் அதன் ஆழம் வேறு. உன் கவனம் முழுவதும் செயலில் இருக்கட்டும். பலனைப் பற்றிய பதற்றம், செயலைக் கெடுக்கும்.",
+      "en": "Many take this only as \"expect nothing\". But its depth is different: let your whole attention be on the action. Anxiety about the result spoils the action itself.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "உரையாசிரியர் விளக்கம்"
+    },
+    {
+      "id": "l39",
+      "text": "ஒரு தேர்வு எழுதும் மாணவன், மதிப்பெண்ணையே நினைத்துக் கொண்டிருந்தால், கேள்வியைச் சரியாகப் படிக்க முடியாது. கேள்வியில் முழுக் கவனம். அதுதான் கர்மயோகம்.",
+      "en": "A student writing an exam who keeps thinking about the marks cannot read the question properly. Full attention on the question: that is karma yoga.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l40",
+      "text": "\"யோகத்தில் நிலைத்து நின்று செயல்படு. வெற்றியிலும் தோல்வியிலும் சமமாக இரு. அந்தச் சமநிலைக்குத்தான் யோகம் என்று பெயர்.\" சமத்வம் யோக உச்யதே.",
+      "en": "\"Act, established in yoga. Be even in success and failure. That evenness is called yoga.\" Samatvam yoga uchyate.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "சமத்வம் யோக உச்யதே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 1.6
+      }
+    },
+    {
+      "id": "l41",
+      "text": "இன்னொரு வரி. \"யோக: கர்மசு கௌசலம்.\" செயலில் திறமையே யோகம். இந்த வரியைத்தான், இந்திய அரசின் ஒரு பெரிய நிறுவனம் தன் குறிக்கோள் வாசகமாக வைத்திருக்கிறது.",
+      "en": "Another line: \"Yogah karmasu kaushalam\": yoga is skill in action. A major Indian government institution carries this line as its motto.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l42",
+      "text": "அர்ஜுனன் இப்போது ஒரு நேரடிக் கேள்வி கேட்கிறான். \"கேசவா, நிலையான அறிவு உடையவனின் அடையாளம் என்ன? அவன் எப்படிப் பேசுவான், எப்படி அமர்வான், எப்படி நடப்பான்?\"",
+      "en": "Now Arjuna asks a direct question: \"Keshava, what are the marks of one whose wisdom is steady? How does he speak, how does he sit, how does he walk?\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l43",
+      "text": "இதற்கு ஸ்திதப்ரஞ்ஞன் என்று பெயர். நிலைத்த அறிவு உடையவன். கிருஷ்ணரின் பதில், இந்த அத்தியாயத்தின் கடைசி பதினெட்டு ஸ்லோகங்கள்.",
+      "en": "Such a person is called sthitaprajna, one of steady wisdom. Krishna's answer is the last eighteen verses of this chapter.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l44",
+      "text": "\"மனதில் எழும் எல்லா ஆசைகளையும் விட்டு, தனக்குள்ளேயே திருப்தியாக இருப்பவனே, நிலைத்த அறிவு உடையவன்.\"",
+      "en": "\"One who gives up all desires that arise in the mind, content in the self by the self, is called one of steady wisdom.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l45",
+      "text": "\"துன்பத்தில் கலங்காதவன். இன்பத்தில் ஆசைப்படாதவன். பற்று, பயம், கோபம் நீங்கியவன். அவனே நிலைத்த அறிவு உடைய முனிவன்.\"",
+      "en": "\"Unshaken in sorrow, without craving in pleasure, free from attachment, fear and anger: that is the sage of steady wisdom.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l46",
+      "text": "பிறகு ஒரு அழகான உவமை. \"ஆமை தன் உறுப்புகளை எல்லாப் பக்கத்திலிருந்தும் உள்ளே இழுத்துக்கொள்வது போல, புலன்களைப் பொருட்களிடமிருந்து உள்ளே இழுத்துக்கொள்பவனின் அறிவு நிலையானது.\"",
+      "en": "Then a beautiful image: \"As a tortoise draws in its limbs from every side, the one who draws the senses in from their objects has steady wisdom.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l47",
+      "text": "ஆமைக்கு ஆபத்து வரும்போது மட்டும் அது உள்ளே இழுத்துக்கொள்கிறது. மற்ற நேரங்களில் சுதந்திரமாக நடக்கிறது. புலன்களை அடக்குவது என்றால், அவற்றைக் கொல்வது அல்ல. தேவையானபோது திருப்பிக் கொள்ளும் திறன்.",
+      "en": "The tortoise draws in only when there is danger; otherwise it walks freely. Mastering the senses doesn't mean killing them, but being able to draw them in when needed.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l48",
+      "text": "இப்போது, கீதை சொல்லும் மிகவும் நடைமுறையான பாடம். ஒரு மனிதன் எப்படி வீழ்கிறான் என்பதற்கான ஒரு சங்கிலி.",
+      "en": "Now the most practical lesson the Gita gives: a chain showing how a person falls.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l49",
+      "text": "\"பொருட்களையே நினைத்துக் கொண்டிருப்பவனுக்கு, அவற்றின் மேல் பற்று பிறக்கிறது. பற்றிலிருந்து ஆசை பிறக்கிறது. ஆசை நிறைவேறாதபோது, கோபம் பிறக்கிறது.\"",
+      "en": "\"Dwelling on objects, a person develops attachment to them. From attachment, desire is born; from thwarted desire, anger.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l50",
+      "text": "\"கோபத்திலிருந்து மயக்கம். மயக்கத்திலிருந்து நினைவு தடுமாற்றம். நினைவு தடுமாறினால், அறிவு அழிகிறது. அறிவு அழிந்தால், மனிதன் அழிகிறான்.\"",
+      "en": "\"From anger comes delusion; from delusion, confusion of memory; from confused memory, the ruin of reason; and with reason ruined, a person is lost.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l51",
+      "text": "நினைப்பு, பற்று, ஆசை, கோபம், மயக்கம், மறதி, அழிவு. இன்று நம் கைபேசித் திரையைப் பார்த்துக்கொண்டிருக்கும்போது, இந்தச் சங்கிலி எத்தனை முறை நமக்குள் ஓடுகிறது? யோசித்துப் பாருங்கள்.",
+      "en": "Thought, attachment, desire, anger, delusion, forgetting, ruin. How many times does this chain run inside us while we stare at our phone screens today? Think about it.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "நினைப்பு - பற்று - ஆசை - கோபம் - மயக்கம் - மறதி - அழிவு"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.95
+      }
+    },
+    {
+      "id": "l52",
+      "text": "\"விருப்பு வெறுப்பிலிருந்து விடுபட்டு, கட்டுப்பாட்டில் உள்ள புலன்களுடன் உலகில் நடப்பவன், மன அமைதியை அடைகிறான். அமைதி உள்ளவனுக்கே, மகிழ்ச்சி.\"",
+      "en": "\"Moving among things with senses under control, free of liking and loathing, one attains clarity of mind. Only to the peaceful comes happiness.\"",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l53",
+      "text": "இந்த அத்தியாயத்தின் உச்சம், கடலின் உவமை.",
+      "en": "The climax of this chapter is the image of the ocean.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "கடல் நிரம்பி வழிவதில்லை"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 1.6
+      }
+    },
+    {
+      "id": "l54",
+      "text": "\"எத்தனை நதிகள் வந்து சேர்ந்தாலும், கடல் நிரம்பி வழிவதில்லை. அசைவற்று, நிலையாக இருக்கிறது. அது போல, எல்லா ஆசைகளும் வந்து சேர்ந்தும் கலங்காதவனே அமைதி அடைகிறான். ஆசைகளைத் துரத்துபவன் அல்ல.\"",
+      "en": "\"As the ocean, though rivers keep pouring in, stays full and unmoving, so the one into whom all desires enter and who stays unshaken attains peace, not the one who chases desires.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l55",
+      "text": "ஆசைகள் வராமல் இருப்பது அல்ல அமைதி. வந்தாலும் கலங்காமல் இருப்பதே அமைதி.",
+      "en": "Peace is not the absence of desires. Peace is staying unshaken even when they come.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l56",
+      "text": "இந்தக் கடைசி பதினெட்டு ஸ்லோகங்களை, மகாத்மா காந்தியின் ஆசிரமத்தில், மாலைப் பிரார்த்தனையில் தினமும் பாடுவது வழக்கம் என்று பதிவுகள் சொல்கின்றன.",
+      "en": "Records say that at Mahatma Gandhi's ashram it was the custom to recite these last eighteen verses every day at the evening prayer.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l57",
+      "text": "ஒரு போர்க்களத்தில் சொல்லப்பட்ட வரிகள், அகிம்சையின் தலைவருக்கு அன்றாட வழிகாட்டியாக இருந்தன. அதுதான் கீதையின் ஆழம்.",
+      "en": "Lines spoken on a battlefield became the daily guide of the leader of non-violence. That is the Gita's depth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l58",
+      "text": "\"இதுதான் பிரம்ம நிலை. இதை அடைந்தவன் மயங்குவதில்லை. இறுதிக் காலத்திலும் இதில் நிலைத்தால், அவன் பேரமைதியை அடைகிறான்.\" இரண்டாம் அத்தியாயம் இப்படி முடிகிறது.",
+      "en": "\"This is the state of Brahman. Having reached it one is not deluded; abiding in it even at the end, one attains supreme peace.\" So ends the second chapter.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l59",
+      "text": "இப்போது தொடக்கக் கேள்விக்கு வருவோம். நண்பன் அழும்போது, கிருஷ்ணர் ஏன் புன்னகைத்தார்?",
+      "en": "Now back to the opening question: why did Krishna smile while his friend wept?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l60",
+      "text": "உரையாசிரியர்கள் சொல்வது: அது ஏளனப் புன்னகை அல்ல. ஒரு மருத்துவர், நோயாளி சரியான கேள்வியைக் கேட்டதும் வரும் நம்பிக்கைப் புன்னகை. நோய் தீரும் என்று தெரிந்தவரின் புன்னகை.",
+      "en": "Commentators say it was not a mocking smile, but the hopeful smile of a doctor when the patient finally asks the right question: the smile of one who knows the illness will be cured.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      },
+      "tag": "உரையாசிரியர் விளக்கம்"
+    },
+    {
+      "id": "l61",
+      "text": "நாம் உடைந்துபோகும் நொடியில், இறைவன் புன்னகைக்கிறார் என்றால், அது நம்மைக் கேலி செய்ய அல்ல. நாம் இப்போதுதான் கற்கத் தயாராகிவிட்டோம் என்பதால்.",
+      "en": "If God smiles at the moment we break, it is not to mock us, but because we are finally ready to learn.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l62",
+      "text": "ஆனால் அர்ஜுனனுக்கு ஒரு குழப்பம் வருகிறது. அறிவே உயர்ந்தது என்றால், ஏன் என்னைப் போர் என்ற கொடிய செயலில் தள்ளுகிறீர்கள்?",
+      "en": "But Arjuna is now confused: if knowledge is the highest, why push me into the terrible act of war?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l63",
+      "text": "அதற்கான பதில், அடுத்த வீடியோவில். கர்ம யோகம். வேலை செய்யாமல் யாராலும் ஒரு நொடி கூட இருக்க முடியுமா?",
+      "en": "The answer is in the next video: Karma Yoga. Can anyone stay even a moment without acting?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l64",
+      "text": "கமெண்டில் சொல்லுங்கள். ஆமை, கடல், ஆடை. இந்த மூன்று உவமைகளில், உங்களை அதிகம் தொட்டது எது?",
+      "en": "Tell us in the comments: the tortoise, the ocean, the clothes. Which of these three images touched you most?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l65",
+      "text": "ஸ்ரீ கிருஷ்ணார்ப்பணம். இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "Sri Krishnarpanam. For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "pause_after": 2.5,
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      }
+    }
+  ]
+}

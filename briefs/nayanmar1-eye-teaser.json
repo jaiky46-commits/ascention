@@ -1,0 +1,119 @@
+{
+  "slug": "nayanmar1-eye-teaser",
+  "title": "இறைச்சி படைத்த பக்தன்?! 😱 சிவன் ஏற்றாரா? | 63 Nayanmars Story #Shorts",
+  "description": "ஒரு வேடன். மந்திரம் தெரியாது, பூஜை முறை தெரியாது. அவன் சிவனுக்குப் படைத்தது இறைச்சி. இதை இறைவன் ஏற்பாரா? லிங்கத்தின் கண்ணில் ரத்தம் வழிந்தபோது அவன் என்ன செய்தான்? விடை, இணைக்கப்பட்டுள்ள வீடியோவில்.\nA hunter who knew no mantra and no ritual offered meat to Shiva. Would God accept it? What did he do when the lingam's eye began to bleed? The answer is in the linked video.",
+  "format": "short",
+  "music": "music/nayanmar1-eye-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sekkizhar's Periya Puranam (Kannappa Nayanar), told in the linked long video.",
+  "tags": [
+    "63 நாயன்மார்கள்",
+    "நாயன்மார்கள் கதை",
+    "கண்ணப்ப நாயனார்",
+    "பெரிய புராணம்",
+    "சிவன்",
+    "63 nayanmars",
+    "nayanmars story tamil",
+    "kannappa nayanar",
+    "periya puranam",
+    "lord shiva stories tamil",
+    "srikalahasti",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/nayanmar-01/flow/n09_offerings_path.jpg",
+    "text": "இறைச்சி படைத்த பக்தன்?!",
+    "kicker": "63 நாயன்மார்கள் 1",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு வேடன். மந்திரம் தெரியாது. பூஜை முறையும் தெரியாது.",
+      "en": "A hunter. He knew no mantra. He knew no ritual.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nayanmar-01/flow/n09_offerings_path.jpg",
+        "motion": "still",
+        "scale": 1.2
+      },
+      "quote": {
+        "text": "இறைச்சி படைத்த பக்தன்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "வாயில் தண்ணீர். கையில் இறைச்சி. இதுதான் அவன் பூஜை. இதை, இறைவன் ஏற்பாரா?",
+      "en": "Water in his mouth. Meat in his hand. That was his worship. Would God accept it?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nayanmar-01/flow/n06_hunter_village.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "ஒருநாள், லிங்கத்தின் கண்ணிலிருந்து ரத்தம் வழிந்தது. அந்த வேடன், என்ன செய்தான்?",
+      "en": "One day, blood flowed from the lingam's eye. What did the hunter do?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nayanmar-01/flow/n11_priest_hides.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "ஆறே நாள் பக்தி. அப்படியென்றால், அவன் பெயர் ஏன் அறுபத்து மூவரில் ஒன்றானது?",
+      "en": "Just six days of devotion. Then why is his name among the sixty-three?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nayanmar-01/flow/n01_hunter_kneel.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "விடை தெரிய வேண்டுமா? கீழே உள்ள லிங்கைத் தொட்டு, முழு வீடியோவைப் பாருங்கள்.",
+      "en": "Want the answer? Tap the link below and watch the full video.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nayanmar-01/flow/n27_kalahasti.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nayanmar-01/flow/n04_bronze_saints.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

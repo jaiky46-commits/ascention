@@ -1,0 +1,179 @@
+{
+  "slug": "pinnani-tesla-world-teaser-1",
+  "title": "டெஸ்லாவை உண்மையில் உருவாக்கியது யார்?! 🚗 | Tesla #Shorts",
+  "description": "இன்று உலகமே பேசும் டெஸ்லா. அதன் பின்னால் இருக்கும் எலான் மஸ்க்கின் பயணம் இணையத்தில் தொடங்கியது: ஜிப்டூ, பேபால், பிறகு ஸ்பேஸ்எக்ஸ். அதே காலத்தில் டெஸ்லா என்ற கார் நிறுவனமும் உருவானது. ஆனால் அதை உருவாக்கியது உண்மையில் யார்? விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nEveryone talks about Tesla today. Elon Musk's path began on the internet (Zip2, PayPal), then SpaceX, and in the same years a car company called Tesla appeared. But who really created it? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-KaniNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "+0Hz",
+  "voice_fx": "highpass=f=70,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "tesla",
+    "tesla tamil",
+    "tesla story tamil",
+    "who founded tesla",
+    "elon musk story tamil",
+    "elon musk tamil",
+    "zip2 elon musk",
+    "elon musk paypal",
+    "tesla case study tamil",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "டெஸ்லா",
+    "எலான் மஸ்க்",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep05-tesla/flow/C03.png",
+    "text": "யார்?!",
+    "bias_x": 0.47,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "இன்று உலகமே பேசும் டெஸ்லா. அதை உருவாக்கியது யார்?",
+      "en": "The whole world talks about Tesla today. Who created it?",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep05-tesla/flow/C03.png",
+        "motion": "still",
+        "scale": 1.0,
+        "bias_x": 0.47
+      },
+      "quote": {
+        "text": "டெஸ்லாவை உருவாக்கியது யார்?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "ஆயிரத்து தொள்ளாயிரத்து எழுபத்தொன்றில், தென்னாப்பிரிக்காவில் எலான் மஸ்க் பிறந்தார். கணினிகள் மேல் ஆர்வம்.",
+      "en": "In 1971, Elon Musk was born in South Africa, curious about computers.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C05.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "அவரது முதல் பெரிய முயற்சி கார் இல்லை. இணையம்.",
+      "en": "His first big venture was not a car. It was the internet.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C07.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "அந்த நிறுவனம் விற்கப்பட்டது. பிறகு பேபால். ஈபே அதை வாங்கியது.",
+      "en": "That company was sold. Then PayPal. eBay bought it.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C14.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "அடுத்து அவர் தேர்ந்தெடுத்தது? விண்வெளி. இரண்டாயிரத்து இரண்டில், ஸ்பேஸ்எக்ஸ்.",
+      "en": "What did he pick next? Space. In 2002, SpaceX.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C11.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "அதே காலத்தில், உலகின் கார் தொழிலையே மாற்ற முயன்ற இன்னொரு நிறுவனம். பெயர் டெஸ்லா.",
+      "en": "In the same years, another company was trying to change the world's car industry. Its name: Tesla.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C15.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "இரண்டாயிரத்து மூன்றில், டெஸ்லா தொடங்கியது.",
+      "en": "Tesla began in 2003.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C16.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "டெஸ்லாவை தொடங்கியது எலான் மஸ்க்தானா? அல்லது வேறு யாராவதா?",
+      "en": "Did Elon Musk start Tesla? Or was it someone else?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C04.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep05-tesla/flow/C24.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s09",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep05-tesla/flow/C24.png",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

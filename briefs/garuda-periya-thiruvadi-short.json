@@ -1,0 +1,148 @@
+{
+  "slug": "garuda-periya-thiruvadi-short",
+  "title": "அமுதம் கையில் இருந்தும் ஒரு துளியும் சுவைக்காத கருடன்! 🙏 பெரிய திருவடி | புரட்டாசி #Shorts",
+  "description": "சாகா வரம் தரும் அமுதம் கையில் இருந்தும், ஒரு துளியும் சுவைக்காதவன் யார்? 🙏",
+  "format": "short",
+  "source": "Nachiyar Koil (Thirunaraiyur Nambi Temple) near Kumbakonam; legends and devotees' beliefs presented as tradition (labelled on screen). Same sources as the 15-min Kal Garudan video.",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாச்சியார் கோயில்",
+    "கல் கருடன்",
+    "புரட்டாசி",
+    "புரட்டாசி மாதம்",
+    "பெருமாள்",
+    "கருடன்",
+    "Nachiyar Koil",
+    "Kal Garudan",
+    "Puratasi",
+    "Purattasi Saturday",
+    "Perumal temple",
+    "Kumbakonam temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Temple photos: taken at Nachiyar Koil, supplied by the channel. Other photos via Wikimedia Commons; non-temple images are labelled on screen.",
+    "Unknown artistUnknown artist -- Public domain -- https://commons.wikimedia.org/wiki/File:Delhi-National_Museum-Garuda-20131006.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Nachiyar_Kovil_(13).jpg",
+    "Ssriram mt -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Nachiyarkovil-4.jpg",
+    "Artly2001 -- CC BY 3.0 -- https://commons.wikimedia.org/wiki/File:Garuda_Sculpture_Patteeshwarar_temple_4CE-6CE.jpg",
+    "CXPathi -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Sculpture_of_Vishnu_on_Garuda_at_Alagarkoil_temple,_Madurai.jpg",
+    "Itsn4kul10 -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Garuda_Vahanam.jpg",
+    "Nomu420 -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File:Lakshmi-Narayan_on_Garuda,_Hoysala_dynasty,_National_Museum,_New_Delhi.jpg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/nk_g_vahanam.jpg",
+    "text": "ஒரு துளியும் சுவைக்கவில்லை!",
+    "kicker": "கருடன் – பெரிய திருவடி",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "d01",
+      "text": "சாகா வரம் தரும் அமுதம் கையில் இருந்தும், ஒரு துளியும் சுவைக்காதவன் யார் தெரியுமா?",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_g_vahanam.jpg",
+        "motion": "still",
+        "scale": 1.1
+      },
+      "quote": {
+        "text": "அமுதம் கையில்… ஒரு துளியும் இல்லை!"
+      }
+    },
+    {
+      "id": "d02",
+      "text": "அவன்தான் கருடன். காசியப முனிவருக்கும் வினதைக்கும் பிறந்த மகன்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_patteeswaram.jpg",
+        "darken": 0.05,
+        "bias_y": 0.3
+      },
+      "tag": "PURANIC STORY"
+    },
+    {
+      "id": "d03",
+      "text": "தன் தாய் வினதையை அடிமைத்தனத்திலிருந்து மீட்க, தேவலோகத்திலிருந்து அமுதத்தையே கொண்டு வந்தான்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_garuda_delhi.jpg",
+        "darken": 0.05,
+        "bias_y": 0.25
+      },
+      "tag": "PURANIC STORY"
+    },
+    {
+      "id": "d04",
+      "text": "தேவர்கள் தடுத்தும் பின்வாங்கவில்லை. ஆனால் தனக்காக ஒரு துளியும் எடுக்கவில்லை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_alagar_vishnu.jpg",
+        "darken": 0.05,
+        "bias_y": 0.6
+      },
+      "tag": "PURANIC STORY"
+    },
+    {
+      "id": "d05",
+      "text": "அந்தத் தன்னலமற்ற மனதைக் கண்ட மகாவிஷ்ணு, எனக்கு வாகனமாக இரு என்று அருளினார்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_lakshmi_narayan.jpg",
+        "darken": 0.05,
+        "bias_y": 0.3
+      },
+      "tag": "PURANIC STORY"
+    },
+    {
+      "id": "d06",
+      "text": "அதனால்தான் கருடனை, பெரிய திருவடி என்று அழைக்கிறார்கள்.",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_g_patteeswaram.jpg",
+        "motion": "still",
+        "scale": 2.0,
+        "label": "PERIYA THIRUVADI"
+      },
+      "quote": {
+        "text": "பெரிய திருவடி"
+      }
+    },
+    {
+      "id": "d07",
+      "text": "இந்தப் புரட்டாசி மாதத்தில், பெருமாளைத் தரிசிக்கும்போது, கருடனையும் வணங்க மறக்காதீர்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_g_vahanam.jpg",
+        "darken": 0.05,
+        "bias_y": 0.3
+      },
+      "tag": "ILLUSTRATIVE · A GARUDA VAHANAM"
+    },
+    {
+      "id": "d08",
+      "text": "உங்கள் ஊர் கருட சேவை பற்றி கமெண்ட்டில் சொல்லுங்கள். ஸ்ரீ கருடாய நமஹ!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/nk_nk4.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "ஸ்ரீ கருடாய நமஹ"
+      }
+    },
+    {
+      "id": "d09",
+      "text": "நாச்சியார் கோயில் கல் கருடனின் முழுக் கதை – லிங்க் இங்கேயே!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/nk_nk13.jpg",
+        "darken": 0.05,
+        "bias_y": 0.15,
+        "motion": "zoom_out"
+      }
+    }
+  ]
+}

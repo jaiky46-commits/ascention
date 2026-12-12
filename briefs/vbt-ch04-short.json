@@ -1,0 +1,34 @@
+{
+  "slug": "vbt-ch04-short",
+  "title": "ஒலி மறைந்த பின் என்ன? | விக்யான பைரவ தந்திரம் Shorts",
+  "description": "ஒரு மணி ஓசை மெல்ல மறையும் வரை கவனிக்கும் நாத தியான வழிமுறை -- 60 வினாடிகளில். முழு வீடியோ: பாகம் 4.",
+  "source": "Osho's 'Vigyan Bhairav Tantra / The Book of the Secrets' discourse -- condensed from this channel's own vbt-ch04 narration (itself a paraphrase/adaptation, not a translation).",
+  "format": "short",
+  "tags": ["ஓஷோ", "விக்யான பைரவ தந்திரம்", "Shorts", "நாத தியானம்", "sound meditation", "மன விழிப்பு"],
+  "music": "music/spiritual_pad.mp3",
+  "music_credit": "Original ambient pad, generated for this channel -- no external source.",
+  "photo_credits": [
+    "Rajneesh and disciples at Poona in 1977 -- Redheylin, via Wikimedia Commons, CC0 1.0",
+    "All non-Osho background/atmosphere scenes -- AI-generated (FLUX.1-dev, run locally), no real identifiable people depicted"
+  ],
+  "thumbnail": {
+    "image": "assets/images/osho_ashram_poona_1977.jpg",
+    "text": "ஒலி மறைந்த பின் என்ன?",
+    "kicker": "மன விழிப்புணர்வு",
+    "bias_x": 0.85
+  },
+  "cues": [
+    {"id": "c00", "text": "ஒலி மறைந்த பிறகு எஞ்சியிருப்பது எது? அதுவே கேள்வி.",
+     "visual": {"kind": "chapter", "bg": "assets/images/gen_temple_bell.png"}},
+    {"id": "c01", "text": "ஒரு மணியை அடி. அதன் ஓசை பிறக்கிறது, பலமாக, பின் மெல்ல மெல்ல மறைகிறது.",
+     "visual": {"kind": "portrait", "src": "assets/images/osho_ashram_poona_1977.jpg", "bias_x": 0.85}},
+    {"id": "c02", "text": "ஒலி ஒரு வாசல். அதன் வழியே அமைதிக்குள் நுழை.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_lotus_pond_dawn.png"}},
+    {"id": "c03", "text": "இதை எந்த ஒலியிலும் பயிற்சி செய்யலாம், ஒரு மணி, ஒரு பாடல், ஒரு நீரோடையின் சத்தம்.",
+     "visual": {"kind": "bg", "src": "assets/images/gen_meditation_circle.png"}},
+    {"id": "c04", "text": "நீ ஒலியை உருவாக்கவில்லை, அதை நிறுத்தவும் இல்லை. நீ வெறும் கேட்பவன்.",
+     "visual": {"kind": "bg", "src": "assets/images/gen_bodhi_buddha.png"}},
+    {"id": "c05", "text": "முழு வீடியோ கீழே -- இப்போது பாருங்கள்.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_temple_bell.png"}}
+  ]
+}

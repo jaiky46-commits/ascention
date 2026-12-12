@@ -1,0 +1,137 @@
+{
+  "slug": "puratasi-short-4-illustrated",
+  "title": "பெருமாள் அருள் பெற புரட்டாசியில் இதைச் சொல்லுங்கள் 🙏 #Shorts",
+  "description": "பெருமாள் அருள் பெற புரட்டாசியில் இதைச் சொல்லுங்கள் 🙏 #Shorts",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "User's Puratasi script (2026-10-01). Beliefs and legends (Venkatesa's Puratasi Thiruvonam avatar, Kanni/Budha, Saturday & Shani, Mahalaya Paksha, Thondaiman and the potter Bhima, Kubera's loan) are worded as belief.",
+  "tags": [
+    "புரட்டாசி",
+    "புரட்டாசி சனிக்கிழமை",
+    "பெருமாள்",
+    "வெங்கடேசர்",
+    "திருப்பதி",
+    "கோவிந்தா",
+    "மாவிளக்கு",
+    "தளிகை",
+    "புரட்டாசி விரதம்",
+    "Purattasi",
+    "Puratasi",
+    "Purattasi Saturday",
+    "Perumal",
+    "Venkateswara",
+    "Tirupati"
+  ],
+  "photo_credits": [
+    "All illustrations drawn for this channel (original artwork, no external images)."
+  ],
+  "thumbnail": {
+    "image": "output/Puratasi illustrations/drawn/maavilakku_v.png",
+    "text": "இதைச் சொல்லுங்கள்!",
+    "kicker": "புரட்டாசி மந்திரங்கள்",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "இந்தப் புரட்டாசியில் நீண்ட ஸ்லோகங்கள் வேண்டாம். இந்த மந்திரங்கள் போதும்.",
+      "quote": {
+        "text": "சேர்ந்து சொல்லுங்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/japa_mala_v.png",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s01",
+      "text": "கோவிந்தா, கோவிந்தா. ஏடுகொண்டலவாடா வெங்கடரமணா கோவிந்தா கோவிந்தா!",
+      "quote": {
+        "text": "கோவிந்தா, கோவிந்தா"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/namam_v.png",
+        "motion": "still",
+        "label": "YEDUKONDALAVADA VENKATARAMANA GOVINDA",
+        "scale": 1.1
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s02",
+      "text": "ஓம் நமோ வேங்கடேசாய. புரட்டாசி சனிக்கிழமைகளில் நூற்றெட்டு முறை சொல்லுங்கள்.",
+      "quote": {
+        "text": "ஓம் நமோ வேங்கடேசாய"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/hills_night_v.png",
+        "motion": "still",
+        "label": "OM NAMO VENKATESAYA · 108 TIMES",
+        "scale": 1.1
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s03",
+      "text": "ஓம் நமோ நாராயணாய, புனிதமான எட்டெழுத்து மந்திரம்.",
+      "quote": {
+        "text": "ஓம் நமோ நாராயணாய"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/aarti_v.png",
+        "motion": "still",
+        "label": "OM NAMO NARAYANAYA",
+        "scale": 1.1
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s04",
+      "text": "ஸ்ரீனிவாசா கோவிந்தா, ஸ்ரீ வெங்கடேசா கோவிந்தா.",
+      "quote": {
+        "text": "ஸ்ரீனிவாசா கோவிந்தா"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/diyas_v.png",
+        "motion": "still",
+        "label": "SRINIVASA GOVINDA · SRI VENKATESA GOVINDA",
+        "scale": 1.1
+      },
+      "pause_after": 0.2
+    },
+    {
+      "id": "s05",
+      "text": "இதை சேவ் செய்து ஒவ்வொரு சனிக்கிழமையும் சொல்லுங்கள். முழு வீடியோ கீழே.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Puratasi illustrations/drawn/japa_mala_v.png",
+        "darken": 0.0
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Puratasi illustrations/drawn/hills_sunrise_v.png",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

@@ -1,0 +1,1398 @@
+{
+  "slug": "skanda-sashti",
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "title": "கந்த சஷ்டி | சூரசம்ஹாரம் | Skanda Sashti Story in Tamil",
+  "description": "",
+  "music": "music/skanda-sashti_bed.wav",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Kanda Puranam (Kachiyappa Sivachariyar); Tolkappiyam (Seyon, Kurinji); Thirumurugatrupadai (Nakkeerar); Thiruppugazh (Arunagirinathar); temple traditions of Thiruchendur, Sikkal, Thiruparankundram and the six abodes. Traditions and devotees' beliefs are labelled on screen.",
+  "tags": [
+    "கந்த சஷ்டி",
+    "சூரசம்ஹாரம்",
+    "திருச்செந்தூர்",
+    "Skanda Sashti",
+    "Murugan"
+  ],
+  "photo_credits": [
+    "AI-generated illustrations (Google Flow)."
+  ],
+  "timeline": [],
+  "timeline_shots": [],
+  "thumbnail": {
+    "image": "output/skanda-sashti/flow/ss_f17_peacock_rooster.jpg",
+    "text": "கந்த சஷ்டி"
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "ஒவ்வொரு ஆண்டும் ஐப்பசி மாதம், ஒரு குறிப்பிட்ட மாலை நேரத்தில், திருச்செந்தூர் கடற்கரையில் லட்சக்கணக்கான பக்தர்கள் கூடுகிறார்கள்.",
+      "en": "Every year in the month of Aippasi, on one particular evening, hundreds of thousands of devotees gather on the shore at Thiruchendur.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f01_shore_crowd.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l01",
+      "text": "அவர்கள் கண் முன்னே ஒரு போர் நடக்கிறது. ஆனால் அது ஆயுதங்களின் போர் அல்ல. தலைமுறை தலைமுறையாகச் சொல்லப்படும் ஒரு கதையின் மறு நிகழ்வு.",
+      "en": "Before their eyes a battle takes place. Not a battle of weapons, but the retelling of a story handed down for generations.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f01_shore_crowd.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "அந்தப் போரின் முடிவில், முருகப்பெருமான் அந்த அசுரனை முற்றிலும் அழிக்கவில்லை. மாறாக, அவனை எப்போதும் தன் அருகிலேயே வைத்துக்கொண்டார்.",
+      "en": "At the end of that battle, Lord Murugan did not wipe the asura out. Instead, he kept him by his side forever.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f15_murugan_peacock.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l03",
+      "text": "எப்படி? இன்றும் ஒவ்வொரு முருகன் கோயிலிலும் அந்த ரகசியம் நம் கண் முன்னே இருக்கிறது. ஆனால் பலர் அதைக் கவனிப்பதில்லை.",
+      "en": "How? That secret is right before our eyes in every Murugan temple even today. But most of us never notice it.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f15_murugan_peacock.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l04",
+      "text": "இன்னொரு கேள்வி. கந்த சஷ்டி விரதம் ஏன் சரியாக ஆறு நாட்கள்? ஆறு முகங்கள். ஆறு படைவீடுகள். ஆறு நாட்கள். இந்த ஆறு என்ற எண்ணுக்குப் பின்னால் ஒரு கதை இருக்கிறது.",
+      "en": "One more question: why is the Skanda Sashti fast exactly six days? Six faces. Six abodes. Six days. There is a story behind this number six.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "ஏன் சரியாக 6 நாள்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f02_six_lamps.jpg",
+        "motion": "still",
+        "scale": 2.0
+      }
+    },
+    {
+      "id": "l05",
+      "text": "இன்று, கந்த சஷ்டியின் முழுக் கதையைப் பார்க்கப் போகிறோம். அந்த ரகசியத்துக்கான பதில், போர் முடிந்ததும் வருகிறது. கடைசி வரை கூடவே வாருங்கள்.",
+      "en": "Today we'll see the whole story of Skanda Sashti. The answer to that secret comes when the battle ends. Stay with me till the end.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f02_six_lamps.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "கதைக்குள் போவதற்கு முன், ஒரு கேள்வி. முருகனை ஏன் தமிழ்க் கடவுள் என்று அழைக்கிறோம்?",
+      "en": "Before the story, a question: why do we call Murugan the Tamil god?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f34_kurinji_hills.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l07",
+      "text": "தமிழின் மிகப் பழமையான இலக்கண நூலான தொல்காப்பியம், மலையும் மலை சார்ந்த இடமுமான குறிஞ்சி நிலத்தின் தெய்வமாக, சேயோனைக் குறிப்பிடுகிறது. சேயோன் என்றால் சிவந்தவன். அது முருகனே என்று அறிஞர்கள் கருதுகிறார்கள்.",
+      "en": "Tolkappiyam, the oldest Tamil grammar, names Seyon as the god of Kurinji, the land of hills. Seyon means the red one, and scholars identify him with Murugan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f34_kurinji_hills.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l08",
+      "text": "அதனால்தான் முருகன் கோயில்கள் பெரும்பாலும் மலைகள் மேல். \"குன்று தோறாடும் குமரன்\" என்று பக்தர்கள் போற்றுகிறார்கள்.",
+      "en": "That is why Murugan's temples are mostly on hills. Devotees praise him as Kumaran who dances on every hill.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f34_kurinji_hills.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l09",
+      "text": "முருகு என்ற சொல்லுக்கே அழகு, இளமை, மணம் என்று பொருள். என்றும் இளமையாக, அழகாக இருப்பவர், முருகன்.",
+      "en": "The very word murugu means beauty, youth and fragrance. Murugan is the one forever young and beautiful.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f34_kurinji_hills.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "அகத்திய முனிவருக்குத் தமிழ் இலக்கணத்தைக் கற்றுக்கொடுத்தவரே முருகப்பெருமான்தான் என்றும் ஒரு மரபு உண்டு. அதனால் அவர் தமிழின் தலைவனாகவும் போற்றப்படுகிறார்.",
+      "en": "There is also a tradition that it was Lord Murugan who taught Tamil grammar to the sage Agastya, so he is honoured as the lord of Tamil too.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f34_kurinji_hills.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l11",
+      "text": "சங்க காலப் புலவர் நக்கீரர், திருமுருகாற்றுப்படை என்ற நூலில், முருகனின் படைவீடுகளுக்கு வழிகாட்டிப் பாடினார். பத்துப்பாட்டு நூல்களில் முதலாவது அதுதான்.",
+      "en": "The Sangam poet Nakkeerar sang the Thirumurugatrupadai as a guide to Murugan's abodes. It is the first of the Pathuppattu, the Ten Idylls.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f35_nakkeerar.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l12",
+      "text": "பல நூற்றாண்டுகள் கழித்து, அருணகிரிநாதர் தன் திருப்புகழில், ஆயிரக்கணக்கான பாடல்களால் முருகனைப் பாடினார். தமிழும் முருகனும், பிரிக்க முடியாதவர்கள்.",
+      "en": "Centuries later, Arunagirinathar sang of Murugan in thousands of songs in his Thiruppugazh. Tamil and Murugan cannot be separated.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f35_nakkeerar.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l13",
+      "text": "திருப்புகழ் மட்டுமல்ல. கந்தர் அநுபூதி, கந்தர் அலங்காரம் என்று, அருணகிரிநாதரின் ஒவ்வொரு நூலும் முருகனையே பாடுகிறது.",
+      "en": "Not only the Thiruppugazh: Kandar Anubhuti, Kandar Alangaram, every work of Arunagirinathar sings of Murugan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f35_nakkeerar.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l14",
+      "text": "ஆறுபடைவீடு என்ற பெயரே, ஆற்றுப்படை என்ற சொல்லிலிருந்து வந்திருக்கலாம் என்று சில அறிஞர்கள் கருதுகிறார்கள். அதாவது, பக்தர்களை இறைவனிடம் வழிநடத்தும் இடங்கள்.",
+      "en": "Some scholars think the name Arupadai Veedu itself may come from aatruppadai, guiding: places that guide devotees to God.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f35_nakkeerar.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l15",
+      "text": "வடநாட்டில் அவர் ஸ்கந்தன், கார்த்திகேயன். காளிதாசரின் குமாரசம்பவம் என்ற காவியமே, குமாரனின் பிறப்பைப் பற்றியதுதான்.",
+      "en": "In the north he is Skanda and Kartikeya. Kalidasa's epic Kumarasambhavam is itself about the birth of Kumara.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f35_nakkeerar.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l16",
+      "text": "இந்தக் கதை, கச்சியப்ப சிவாச்சாரியார் தமிழில் பாடிய கந்த புராணத்தில் விரிவாகச் சொல்லப்படுகிறது.",
+      "en": "This story is told in detail in the Kanda Puranam, sung in Tamil by Kachiyappa Sivachariyar.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f03_asura_throne.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l17",
+      "text": "காஞ்சிபுரம் குமரகோட்டத்தில் இந்தப் புராணத்தை அவர் இயற்றியபோது, முதல் வரியான \"திகடச் சக்கர\" என்பதை, முருகப்பெருமானே எடுத்துக் கொடுத்தார் என்று ஒரு மரபு உண்டு.",
+      "en": "There is a tradition that when he composed this Purana at Kumarakottam in Kanchipuram, Lord Murugan himself gave him the first words, \"Thigadach chakkara\".",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f35_nakkeerar.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l18",
+      "text": "காசிப முனிவருக்கும் மாயைக்கும் பிறந்தவர்கள் சூரபத்மனும் அவன் சகோதரர்களும் என்கிறது கந்த புராணம். அசுர குரு சுக்ராச்சாரியார் அவர்களுக்கு வழிகாட்டினார்.",
+      "en": "The Kanda Puranam says Surapadman and his brothers were born to the sage Kashyapa and Maya, and were guided by Shukracharya, the guru of the asuras.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f03_asura_throne.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l19",
+      "text": "சூரபத்மன் என்ற அசுரன். அவனுடைய சகோதரர்கள், சிங்கமுகாசுரனும் தாரகாசுரனும். கடுந்தவம் செய்து, பெரும் வரங்களைப் பெற்றான் சூரபத்மன் என்கிறது புராணம்.",
+      "en": "An asura named Surapadman, with his brothers Simhamukhasura and Tharakasura. The Puranam says Surapadman won great boons through fierce penance.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f03_asura_throne.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "ஆயிரத்தெட்டு அண்டங்களை, நூற்றெட்டு யுகங்கள் ஆளும் வரம். சிவனின் சக்தியைத் தவிர, வேறு எதனாலும் அழிவில்லை என்ற வரம். அப்படிச் சொல்கிறது புராணம்.",
+      "en": "A boon to rule 1,008 worlds for 108 ages, and to be destroyed by nothing but Shiva's own power: so says the Puranam.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "1008 அண்டங்கள், 108 யுகங்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f03_asura_throne.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l21",
+      "text": "கடலின் நடுவே, வீரமகேந்திரபுரம் என்ற பெரும் நகரத்தை அமைத்து, ஆயிரக்கணக்கான உலகங்களை ஆண்டான் என்று கதை சொல்கிறது.",
+      "en": "The story says he built a great city, Veeramahendrapuram, in the middle of the sea, and ruled over thousands of worlds.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f03_asura_throne.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l22",
+      "text": "வரம் கிடைத்ததும், ஆணவம் வளர்ந்தது. தேவர்களைத் துன்புறுத்தினான். இந்திரனின் மகன் ஜெயந்தனையே சிறையில் அடைத்தான்.",
+      "en": "With the boons came arrogance. He tormented the devas, and imprisoned even Indra's son, Jayanthan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f04_devas_flee.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l23",
+      "text": "மூவுலகும் அவன் பெயரைக் கேட்டாலே நடுங்கியது. தேவர்கள் அனைவரும் சிவபெருமானிடம் சரணடைந்தார்கள். அவனை வெல்ல, சிவனின் சக்தியிலிருந்தே ஒருவர் தோன்ற வேண்டும்.",
+      "en": "The three worlds trembled at his name. The devas surrendered to Lord Shiva. To defeat him, one had to come forth from Shiva's own power.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f04_devas_flee.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l24",
+      "text": "ஆனால் அப்போது சிவபெருமான் ஆழ்ந்த யோகத்தில் இருந்தார். அந்த யோகத்தைக் கலைக்க, தேவர்கள் காமதேவனான மன்மதனை அனுப்பினார்கள்.",
+      "en": "But Lord Shiva was then in deep yoga. To break it, the devas sent Manmatha, the god of desire.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f26_kamadahanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l25",
+      "text": "மன்மதன் மலர்க்கணை எய்தான். யோகம் கலைந்த சிவபெருமான் நெற்றிக்கண்ணைத் திறக்க, மன்மதன் எரிந்து சாம்பலானான். இதுதான் காமதகனம்.",
+      "en": "Manmatha shot his flower arrow. Shiva, roused from yoga, opened his third eye, and Manmatha was burnt to ash. This is the Kamadahanam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f26_kamadahanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l26",
+      "text": "மயிலாடுதுறை அருகே உள்ள திருக்குறுக்கை வீரட்டேஸ்வரர் கோயில், அந்த நிகழ்வு நடந்த இடமாக மரபில் போற்றப்படுகிறது.",
+      "en": "The Veerattaneswarar temple at Thirukkurukkai near Mayiladuthurai is honoured in tradition as the place where this happened.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f26_kamadahanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l27",
+      "text": "சிவபெருமான் தன் நெற்றிக்கண்ணைத் திறந்தார். அதிலிருந்து ஆறு தீப்பொறிகள் வெளிப்பட்டன என்கிறது புராணம்.",
+      "en": "Lord Shiva opened his third eye, and the Puranam says six sparks of fire came forth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f05_six_sparks.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l28",
+      "text": "அந்தத் தீப்பொறிகளின் வெப்பத்தை யாராலும் தாங்க முடியவில்லை. வாயுவும் அக்னியும் அவற்றைச் சுமந்து சென்று, கங்கையில் சேர்த்தார்கள். கங்கை அவற்றைச் சரவணப் பொய்கையில் சேர்த்தாள்.",
+      "en": "No one could bear their heat. Vayu and Agni carried them to the Ganga, and the Ganga brought them to the Saravana pond.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f05_six_sparks.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l29",
+      "text": "அந்தத் தாமரைக் குளத்தில், ஆறு தாமரை மலர்களில், ஆறு அழகிய குழந்தைகள் தோன்றின. அவர்களை ஆறு கார்த்திகைப் பெண்கள் பாலூட்டி வளர்த்தார்கள்.",
+      "en": "In that lotus pond, six beautiful children appeared on six lotus flowers, and six Karthigai maidens nursed and raised them.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f06_saravana_lotus.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "அந்த ஆறு கார்த்திகைப் பெண்களே, வானில் கார்த்திகை நட்சத்திரக் கூட்டமாக ஒளிர்கிறார்கள் என்பது மரபு. அதனால்தான், கார்த்திகை நட்சத்திரம் முருகனுக்கு உகந்த நாள்.",
+      "en": "Tradition says those six Karthigai maidens shine in the sky as the Karthigai star cluster, the Pleiades. That is why the Karthigai star day is dear to Murugan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f27_pleiades.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l31",
+      "text": "அதனால்தான் முருகனுக்கு, கார்த்திகேயன் என்று பெயர். சரவணப் பொய்கையில் தோன்றியதால், சரவணன்.",
+      "en": "That is why Murugan is called Karthikeyan, and, because he appeared in the Saravana pond, Saravanan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f06_saravana_lotus.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l32",
+      "text": "பார்வதி தேவி அந்த ஆறு குழந்தைகளையும் ஒன்றாக அணைத்தபோது, ஆறும் ஒன்றாகி, ஆறு முகங்களும் பன்னிரண்டு கரங்களும் கொண்ட ஒரே திருவுருவமாக மாறியது. ஆறுமுகன்.",
+      "en": "When Goddess Parvati embraced all six together, the six became one: a single form with six faces and twelve arms. Arumugan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f07_parvati_embrace.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l33",
+      "text": "ஏன் ஆறு முகங்கள்? நான்கு திசைகள், மேலே, கீழே என்று, ஆறு திசைகளையும் ஒரே நேரத்தில் காக்கும் இறைவன் என்று பெரியோர்கள் விளக்குகிறார்கள். எங்கிருந்து அழைத்தாலும், அவர் பார்வையில் இருக்கிறோம்.",
+      "en": "Why six faces? Elders explain: a Lord who watches all six directions at once, the four quarters, above and below. Wherever we call from, we are in his sight.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f07_parvati_embrace.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l34",
+      "text": "அதே நேரத்தில், பார்வதி தேவியின் சிலம்பிலிருந்து சிதறிய நவரத்தினங்களிலிருந்து, ஒன்பது வீரர்கள் தோன்றினார்கள் என்கிறது கந்த புராணம். நவவீரர்கள். அவர்களில் முதன்மையானவர், வீரபாகு.",
+      "en": "At the same time, the Kanda Puranam says, nine heroes arose from the nine gems scattered from Parvati's anklet: the Navaveerar, chief among them Veerabahu.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f38_navaveerar.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l35",
+      "text": "நினைவிருக்கிறதா அந்தக் கேள்வி? ஆறு முகங்கள், ஆறு நாள் விரதம், ஆறு படைவீடுகள். ஆறு என்ற எண் முருகனோடு இணைந்ததன் தொடக்கம், இங்கேதான்.",
+      "en": "Remember that question? Six faces, a six-day fast, six abodes. This is where the number six became bound to Murugan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f02_six_lamps.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l36",
+      "text": "இன்னும் ஒன்று. முருகனின் மந்திரமான சரவணபவ. ச, ர, வ, ண, ப, வ. அதிலும் ஆறு எழுத்துகள். அதனால்தான் அதற்கு ஷடாக்ஷர மந்திரம் என்று பெயர்.",
+      "en": "One more: Murugan's mantra, Saravanabhava. Sa, ra, va, na, bha, va. Six syllables again. That is why it is called the Shadakshara, the six-syllable mantra.",
+      "pause_after": 1.0,
+      "quote": {
+        "text": "ச ர வ ண ப வ"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f02_six_lamps.jpg",
+        "motion": "still",
+        "scale": 2.2
+      }
+    },
+    {
+      "id": "l37",
+      "text": "போருக்குச் செல்லும் மகனுக்கு, அன்னை பார்வதி தேவி தன் சக்தியையே ஒரு வேலாக வழங்கினார். அதுதான் சக்திவேல்.",
+      "en": "To her son going to war, Mother Parvati gave her own power as a spear: the Sakthi Vel.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f08_vel_sakti.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l38",
+      "text": "தேவர்களின் படைக்குத் தலைமை ஏற்றதால், முருகப்பெருமானுக்குத் தேவசேனாபதி என்றும் பெயர். தேவர்களின் சேனைக்கு அதிபதி.",
+      "en": "Because he led the army of the devas, Lord Murugan is also called Devasenapati, commander of the celestial army.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f08_vel_sakti.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l39",
+      "text": "நாகப்பட்டினம் அருகே உள்ள சிக்கல் சிங்காரவேலர் கோயிலில்தான், முருகப்பெருமான் அன்னையிடமிருந்து வேல் வாங்கினார் என்று கோயில் மரபு சொல்கிறது.",
+      "en": "Temple tradition says it was at the Sikkal Singaravelar temple near Nagapattinam that Lord Murugan received the Vel from his mother.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f09_sikkal_vel.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l40",
+      "text": "ஒவ்வொரு கந்த சஷ்டியின்போதும், வேல் வாங்கும் நிகழ்வில், அங்குள்ள முருகனின் திருமேனியில் வியர்வை துளிர்ப்பதாகப் பக்தர்கள் நம்புகிறார்கள்.",
+      "en": "Devotees believe that every Skanda Sashti, during the receiving of the Vel, drops of sweat appear on Murugan's sacred image there.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f09_sikkal_vel.jpg",
+        "darken": 0.0
+      },
+      "tag": "பக்தர்களின் நம்பிக்கை"
+    },
+    {
+      "id": "l41",
+      "text": "வேல் என்பது வெறும் ஆயுதம் அல்ல. அறியாமையை அறுக்கும் ஞானத்தின் அடையாளம் என்று பெரியோர்கள் விளக்குகிறார்கள். அதனால்தான், வேலுக்கே வழிபாடு நடக்கிறது.",
+      "en": "The Vel is not merely a weapon. Elders explain it as the symbol of wisdom that cuts through ignorance. That is why the Vel itself is worshipped.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f08_vel_sakti.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l42",
+      "text": "முதல் படைவீடான திருப்பரங்குன்றத்தில், அபிஷேகம் வேலுக்கே நடக்கிறது. பாறையில் செதுக்கப்பட்ட முருகப்பெருமானுக்கோ, மணம் கமழும் புனுகு சாத்தப்படுகிறது.",
+      "en": "At Thiruparankundram, the first abode, the abhishekam is done to the Vel, while the Murugan carved into the rock is anointed with fragrant punugu.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f10_punugu_rock.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l43",
+      "text": "போருக்கு முன், முருகப்பெருமான் தன் படைத்தலைவர் வீரபாகுவைத் தூதனுப்பினார். தேவர்களை விடுவித்தால், போர் வேண்டாம்.",
+      "en": "Before the war, Lord Murugan sent his commander Veerabahu as an envoy: free the devas, and there will be no war.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f11_veerabahu.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l44",
+      "text": "ஆனால் சூரபத்மன் மறுத்தான். அமைதிக்கான கதவு மூடப்பட்டது.",
+      "en": "But Surapadman refused. The door to peace was shut.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f11_veerabahu.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l45",
+      "text": "கடலைக் கடந்து, வீரமகேந்திரபுரத்துக்குள் தனியாக நுழைந்து, சூரனின் சபையில் நின்று பேசினார் வீரபாகு என்கிறது கதை. ஆனால் ஆணவம், அறிவுரையைக் கேட்கவில்லை.",
+      "en": "The story says Veerabahu crossed the sea, entered Veeramahendrapuram alone and spoke in Sura's court. But arrogance would not hear advice.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f11_veerabahu.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l46",
+      "text": "முருகப்பெருமான் தன் படையுடன் தெற்கே வந்து, கடற்கரையில் பாசறை அமைத்தார். அந்த இடம்தான் இன்றைய திருச்செந்தூர் என்று மரபு சொல்கிறது.",
+      "en": "Lord Murugan came south with his army and made camp on the seashore. Tradition says that place is today's Thiruchendur.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f12_army_shore.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l47",
+      "text": "ஆறுபடைவீடுகளில், கடற்கரையில் அமைந்த ஒரே படைவீடு இதுதான். நக்கீரரின் திருமுருகாற்றுப்படையில், திருச்சீரலைவாய் என்று பாடப்பட்ட இடம் இது.",
+      "en": "Of the six abodes, it is the only one on the seashore. It is the place sung as Thiruchiralaivai in Nakkeerar's Thirumurugatrupadai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f12_army_shore.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l48",
+      "text": "இன்றைய தூத்துக்குடி மாவட்டத்தில், மன்னார் வளைகுடாக் கரையில் இருக்கிறது திருச்செந்தூர். வெற்றி பெற்ற இடம் என்பதால், ஜெயந்திபுரம் என்றும் அழைக்கப்பட்டதாக மரபு சொல்கிறது.",
+      "en": "Thiruchendur lies in today's Thoothukudi district on the shore of the Gulf of Mannar. Tradition says it was also called Jayanthipuram, the city of victory.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f12_army_shore.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l49",
+      "text": "இங்கே முருகப்பெருமானை, செந்திலாண்டவர் என்று அன்போடு அழைக்கிறார்கள்.",
+      "en": "Here devotees lovingly call Lord Murugan Senthilandavar.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f12_army_shore.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l50",
+      "text": "திருச்செந்தூரின் இன்னொரு சிறப்பு, பன்னீர் இலையில் வழங்கப்படும் விபூதிப் பிரசாதம். அந்த இலையில் உள்ள பன்னிரண்டு நரம்புகள், முருகனின் பன்னிரண்டு கரங்கள் என்று பக்தர்கள் சொல்வார்கள்.",
+      "en": "Another Thiruchendur speciality is the vibhuti prasadam given in a panneer leaf. Devotees say the leaf's twelve veins are Murugan's twelve hands.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f36_panneer_leaf.jpg",
+        "darken": 0.0
+      },
+      "tag": "பக்தர்களின் நம்பிக்கை"
+    },
+    {
+      "id": "l51",
+      "text": "ஆதிசங்கரர் திருச்செந்தூர் வந்து, சுப்பிரமணிய புஜங்கம் என்ற துதியைப் பாடியதாகவும், இங்கே அவருடைய உடல்நோய் நீங்கியதாகவும் மரபு சொல்கிறது.",
+      "en": "Tradition says Adi Sankara came to Thiruchendur, sang the Subrahmanya Bhujangam, and was healed of his illness here.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f36_panneer_leaf.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l52",
+      "text": "படை வீரர்களின் தாகம் தீர்க்க, முருகப்பெருமான் தன் வேலால் நிலத்தில் ஒரு நீரூற்றை உண்டாக்கினார் என்று கதை சொல்கிறது. அதுதான் நாழிக்கிணறு.",
+      "en": "The story says that to quench his soldiers' thirst, Lord Murugan opened a spring in the ground with his Vel: the Nazhi Kinaru well.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f13_nazhi_well.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l53",
+      "text": "கடலுக்கு மிக அருகிலேயே இருந்தும், அந்தக் கிணற்றில் நன்னீர் கிடைப்பதாகப் பக்தர்கள் சொல்கிறார்கள். கடலில் நீராடிய பின், இங்கே நீராடுவது வழக்கம்.",
+      "en": "Though it lies right beside the sea, devotees say its water is fresh. After bathing in the sea, it is the custom to bathe here.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f13_nazhi_well.jpg",
+        "darken": 0.0
+      },
+      "tag": "பக்தர்களின் நம்பிக்கை"
+    },
+    {
+      "id": "l54",
+      "text": "திருச்செந்தூருக்கு இன்னொரு கதையும் உண்டு. அது புராணம் அல்ல. பதினேழாம் நூற்றாண்டு வரலாறு.",
+      "en": "Thiruchendur has another story, not from the Puranas but from seventeenth-century history.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f40_dutch_ship.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l55",
+      "text": "பதினேழாம் நூற்றாண்டில், கடல் வழியாக வந்த டச்சுக்காரர்கள், சில காலம் இந்தக் கோயிலைக் கைப்பற்றியிருந்ததாக வரலாறு சொல்கிறது.",
+      "en": "History says that in the seventeenth century the Dutch, who came by sea, held this temple for a time.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f40_dutch_ship.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l56",
+      "text": "அவர்கள் இங்கிருந்த சண்முகர் திருமேனியைக் கப்பலில் எடுத்துச் சென்றபோது, கடலில் பெரும் புயல் எழுந்ததாகவும், பயந்துபோன அவர்கள் அதைக் கடலிலேயே போட்டுவிட்டதாகவும் மரபு சொல்கிறது.",
+      "en": "Tradition says that as they carried the Shanmugar image away by ship, a great storm rose, and in fear they dropped it into the sea.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f40_dutch_ship.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l57",
+      "text": "பின்னர், வடமலையப்ப பிள்ளை என்பவர், கனவில் கண்ட அடையாளத்தின்படி, கடலில் தேடி அந்தத் திருமேனியை மீட்டெடுத்தார் என்கிறது கோயில் வரலாறு.",
+      "en": "Later, the temple history says, one Vadamalaiyappa Pillai searched the sea following a sign seen in a dream and recovered the image.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f41_idol_recovered.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l58",
+      "text": "கடலில் தொலைந்து, மீண்டும் கரை சேர்ந்த இறைவன். அதனால்தான், இந்தக் கடற்கரை பக்தர்களுக்கு இன்னும் சிறப்பானது.",
+      "en": "A Lord lost to the sea who came back to the shore. That is why this beach is all the more special to devotees.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f41_idol_recovered.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l59",
+      "text": "ஆறு நாட்கள் போர் நடந்தது என்கிறது மரபு. முதலில், கிரௌஞ்ச மலையில் ஒளிந்திருந்த தாரகாசுரன், மலையோடு சேர்த்து வேலால் வீழ்ந்தான்.",
+      "en": "Tradition says the war lasted six days. First Tharakasura, who hid inside the Krauncha mountain, fell to the Vel, mountain and all.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f14_battle.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l60",
+      "text": "பிறகு, ஆயிரம் தலைகள் கொண்டவன் என்று சொல்லப்படும் சிங்கமுகாசுரன் வீழ்ந்தான்.",
+      "en": "Then fell Simhamukhasura, who is said to have had a thousand heads.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f14_battle.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l61",
+      "text": "சூரனின் மகன் பானுகோபன் உட்பட, பல அசுர வீரர்கள் ஒவ்வொருவராக வீழ்ந்தார்கள். போர்க்களத்தில் சூரன் தனித்து நின்றான்.",
+      "en": "Many asura warriors fell one by one, Sura's son Banugopan among them. Sura stood alone on the battlefield.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f14_battle.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l62",
+      "text": "இறுதியாக, சூரபத்மன் தானே போர்க்களத்துக்கு வந்தான். பல வடிவங்கள் எடுத்தான். ஒவ்வொரு வடிவத்தையும் முருகப்பெருமானின் வேல் வென்றது.",
+      "en": "At last Surapadman himself came to the battlefield. He took many forms, and the Vel of Lord Murugan overcame every one.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f14b_battle.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l63",
+      "text": "அப்போது ஒரு நொடி, முருகப்பெருமான் சூரனுக்குத் தன் விஸ்வரூபத்தைக் காட்டினார் என்கிறது கந்த புராணம். அந்தப் பேரொளியில், சூரனுக்கே உண்மை புரிந்தது.",
+      "en": "The Kanda Puranam says that for one moment Lord Murugan showed Sura his cosmic form, and in that great light even Sura understood the truth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f31_viswaroopam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l64",
+      "text": "ஆனால் அடுத்த நொடியே, ஆணவம் மீண்டும் அவன் கண்களை மூடியது. இதுதான் ஆணவத்தின் இயல்பு. உண்மையைப் பார்த்தாலும், ஏற்க மறுக்கும்.",
+      "en": "But the very next moment, pride closed his eyes again. That is the nature of pride: it sees the truth, and still refuses it.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f31_viswaroopam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l65",
+      "text": "கடைசியில், சூரபத்மன் கடலின் நடுவே, ஒரு பெரிய மாமரமாக மாறி நின்றான்.",
+      "en": "Finally, Surapadman stood in the middle of the sea, transformed into a great mango tree.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f14b_battle.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l66",
+      "text": "முருகப்பெருமான் தன் வேலை எறிந்தார். அந்த மாமரம், இரண்டாகப் பிளந்தது.",
+      "en": "Lord Murugan hurled his Vel, and the mango tree split in two.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f14b_battle.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l67",
+      "text": "இப்போது, கதையின் தொடக்கத்தில் சொன்ன அந்த ரகசியம்.",
+      "en": "And now, the secret from the beginning of the story.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "அந்த ரகசியம்…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f17_peacock_rooster.jpg",
+        "motion": "still",
+        "scale": 2.2
+      }
+    },
+    {
+      "id": "l68",
+      "text": "பிளந்த மரத்தின் ஒரு பாதி, மயிலாக மாறியது. மறு பாதி, சேவலாக மாறியது.",
+      "en": "One half of the split tree became a peacock. The other half became a rooster.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f17_peacock_rooster.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l69",
+      "text": "முருகப்பெருமான் மயிலைத் தன் வாகனமாக ஏற்றுக்கொண்டார். சேவலைத் தன் கொடியாக்கினார். அதனால்தான் அவருக்குச் சேவற்கொடியோன் என்றும் பெயர்.",
+      "en": "Lord Murugan took the peacock as his mount and made the rooster his banner. That is why he is also called Sevarkodiyon, he of the rooster banner.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f15_murugan_peacock.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l70",
+      "text": "அதுவரை மூவுலகையும் நடுங்கவைத்த அசுரன், இப்போது இறைவனின் வாகனமாக, எப்போதும் அவர் அருகிலேயே. அடுத்த முறை கோயிலில் மயிலைப் பார்க்கும்போது, இந்தக் கதையை நினைத்துப் பாருங்கள்.",
+      "en": "The asura who once terrified the three worlds now carries the Lord, forever at his side. Next time you see the peacock in a temple, remember this story.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f15_murugan_peacock.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l71",
+      "text": "முருகப்பெருமான் அழித்தது, சூரனை அல்ல. அவனுடைய ஆணவத்தை என்று பெரியோர்கள் விளக்குகிறார்கள். ஆணவம் அழிந்ததும், மிஞ்சியது சேவை.",
+      "en": "Elders explain that what Lord Murugan destroyed was not Sura himself, but his arrogance. When the arrogance was gone, what remained was service.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f18_inner_light.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l72",
+      "text": "நம் ஒவ்வொருவருக்குள்ளும் ஒரு சூரன் இருக்கிறான். கோபமாக. பொறாமையாக. ஆணவமாக. கந்த சஷ்டி கொண்டாடுவது, அந்த உள் சூரனை வெல்லத்தான்.",
+      "en": "There is a Sura inside each of us: as anger, as envy, as pride. Skanda Sashti is celebrated to conquer that inner Sura.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f18_inner_light.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l73",
+      "text": "ஆறு நாள் விரதத்துக்கும் பெரியோர்கள் ஒரு அழகான விளக்கம் தருகிறார்கள். நமக்குள் இருக்கும் ஆறு பகைவர்கள். காமம். குரோதம். லோபம். மோகம். மதம். மாச்சரியம்.",
+      "en": "Elders also give the six-day fast a beautiful meaning: the six enemies within us. Desire. Anger. Greed. Delusion. Pride. Envy.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f18_inner_light.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l74",
+      "text": "ஆசை, கோபம், பேராசை, மயக்கம், கர்வம், பொறாமை. ஒவ்வொரு நாளும், ஒரு பகைவனை வெல்வது. ஆறாம் நாள் சூரசம்ஹாரம் என்பது, நமக்குள் நடக்கும் வெற்றி.",
+      "en": "Desire, anger, greed, delusion, pride, envy: each day, one enemy conquered. The sixth day's Soorasamharam is a victory inside us.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f18_inner_light.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l75",
+      "text": "அதனால்தான், கந்த சஷ்டி விரதம் வயிற்றுக்கான விரதம் மட்டுமல்ல. மனதுக்கான விரதம்.",
+      "en": "That is why the Skanda Sashti fast is not only a fast for the stomach. It is a fast for the mind.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f18_inner_light.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l76",
+      "text": "உங்களுக்குள் நீங்கள் வெல்ல விரும்பும் சூரன் எது? கமெண்டில் ஒரே வார்த்தையில் சொல்லுங்கள்.",
+      "en": "What is the Sura inside you that you want to conquer? Tell us in one word in the comments.",
+      "pause_after": 1.0,
+      "quote": {
+        "text": "உங்களுக்குள் இருக்கும் சூரன் எது?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f18_inner_light.jpg",
+        "motion": "still",
+        "scale": 1.3
+      }
+    },
+    {
+      "id": "l77",
+      "text": "இன்று, அதே கதை, ஒவ்வொரு ஆண்டும் கந்த சஷ்டியின் ஆறாம் நாள் மாலை, திருச்செந்தூர் கடற்கரையில் மீண்டும் நிகழ்கிறது. அதுதான் சூரசம்ஹாரம்.",
+      "en": "Today the same story unfolds again every year on the evening of the sixth day of Skanda Sashti, on the shore at Thiruchendur. That is the Soorasamharam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f19_soorasamharam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l78",
+      "text": "முருகப்பெருமானின் உற்சவத் திருமேனி கடற்கரைக்கு எழுந்தருள்கிறார். சூரனின் வெவ்வேறு வடிவங்கள், ஒவ்வொன்றாக வீழ்கின்றன.",
+      "en": "The festival image of Lord Murugan is carried to the shore, and Sura's different forms fall one after another.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f19_soorasamharam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l79",
+      "text": "முதலில் யானை முகத்துடன், பிறகு சிங்க முகத்துடன், இறுதியாகச் சூரபத்மனின் சொந்த முகத்துடன். ஒவ்வொரு முறையும் வேல் வெல்கிறது. கடைசியில், மாமரமும், சேவலும்.",
+      "en": "First with an elephant's head, then a lion's, and finally Surapadman's own face. Each time the Vel prevails. At the end, the mango tree, and the rooster.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f19_soorasamharam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l80",
+      "text": "லட்சக்கணக்கான பக்தர்களின் \"வெற்றிவேல் முருகனுக்கு அரோகரா!\" என்ற முழக்கம், கடலின் அலை ஓசையையும் மிஞ்சுகிறது.",
+      "en": "The roar of hundreds of thousands, \"Vetrivel Muruganukku Arohara!\", rises above the sound of the waves.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f01_shore_crowd.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l81",
+      "text": "அரோகரா என்ற சொல்லே, ஹரோ ஹரா என்பதிலிருந்து வந்தது என்று சொல்லப்படுகிறது. துன்பங்களை நீக்கும் இறைவனே என்ற அழைப்பு.",
+      "en": "The word Arohara itself is said to come from Haro Hara: a call to the Lord who takes away our sorrows.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f01_shore_crowd.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l82",
+      "text": "மறுநாள், பல முருகன் கோயில்களில், முருகப்பெருமானுக்கும் தெய்வானைக்கும் திருக்கல்யாணம் நடக்கிறது. போருக்குப் பின், மங்கலம்.",
+      "en": "The next day, in many Murugan temples, the divine wedding of Lord Murugan and Deivanai takes place. After war, blessing.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f20_thirukalyanam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l83",
+      "text": "தேவர்களை மீட்ட நன்றிக்கடனாக, இந்திரன் தன் மகள் தெய்வானையை முருகப்பெருமானுக்கு மணமுடித்துக் கொடுத்தான் என்கிறது கந்த புராணம்.",
+      "en": "The Kanda Puranam says that, in gratitude for freeing the devas, Indra gave his daughter Deivanai to Lord Murugan in marriage.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f20_thirukalyanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l84",
+      "text": "இந்திரனின் யானையான ஐராவதம் வளர்த்ததால், அவருக்குத் தெய்வயானை என்று பெயர் என்று சொல்லப்படுகிறது.",
+      "en": "It is said she is called Deivayanai because she was raised by Airavatam, Indra's elephant.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f20_thirukalyanam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l85",
+      "text": "இன்னொரு மனைவி வள்ளி, ஒரு வேடுவர் குலப் பெண். தேவலோகப் பெண்ணும், மண்ணின் மகளும். இருவரும் முருகனின் இருபுறமும்.",
+      "en": "His other consort, Valli, was a daughter of a hunter clan. A maiden of heaven and a daughter of the earth, one on each side of Murugan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f32_thiruthani.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l86",
+      "text": "வள்ளிக் கொடிகளுக்கு இடையே கண்டெடுக்கப்பட்டதால், அவருக்கு வள்ளி என்று பெயர் என்கிறது மரபு.",
+      "en": "Tradition says she was named Valli because she was found among valli creepers.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f32_thiruthani.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l87",
+      "text": "வள்ளியை மணக்க, முருகப்பெருமான் ஒரு முதியவர் வேடத்தில் வந்தார் என்றும், அண்ணன் விநாயகர் யானை வடிவில் வந்து உதவினார் என்றும், வள்ளி திருமணக் கதை சொல்கிறது.",
+      "en": "The story of Valli's wedding says Lord Murugan came disguised as an old man to win her, and his brother Vinayaka came as an elephant to help.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f32_thiruthani.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l88",
+      "text": "இந்த விழா திருச்செந்தூரில் மட்டுமல்ல. ஆறுபடைவீடுகள் உட்பட, உலகம் முழுவதும் உள்ள முருகன் கோயில்களில் கொண்டாடப்படுகிறது.",
+      "en": "This festival is not only at Thiruchendur. It is celebrated in Murugan temples around the world, including all six abodes.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f20_thirukalyanam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l89",
+      "text": "மலேசியாவின் பத்து மலைக் குகைக் கோயிலில், நாற்பத்திரண்டு மீட்டர் உயரமுள்ள தங்க நிற முருகன் சிலை நிற்கிறது. உலகின் மிக உயரமான முருகன் சிலைகளில் ஒன்று.",
+      "en": "At the Batu Caves temple in Malaysia stands a golden statue of Murugan about forty-two metres tall, one of the tallest Murugan statues in the world.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f37_batu_caves.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l90",
+      "text": "அங்கே தைப்பூசத்தன்று லட்சக்கணக்கான பக்தர்கள் கூடுகிறார்கள். இலங்கையின் கதிர்காமம் முதல் உலகின் பல நாடுகள் வரை, தமிழர்கள் சென்ற இடமெல்லாம் முருகனும் சென்றிருக்கிறார்.",
+      "en": "On Thaipusam hundreds of thousands gather there. From Kataragama in Sri Lanka to many countries of the world, wherever Tamils went, Murugan went too.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f37_batu_caves.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l91",
+      "text": "கந்த சஷ்டி, ஐப்பசி மாதம், வளர்பிறையின் முதல் நாள் தொடங்கி, ஆறாம் நாளான சஷ்டி வரை, ஆறு நாட்கள் கொண்டாடப்படுகிறது.",
+      "en": "Skanda Sashti is celebrated for six days in the month of Aippasi, from the first day of the waxing moon to the sixth day, Sashti.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f21_fasting_home.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l92",
+      "text": "ஐப்பசி கந்த சஷ்டி மட்டுமல்ல. ஒவ்வொரு மாதமும் வரும் வளர்பிறை சஷ்டியும், முருகனுக்கு உகந்த நாளாகக் கருதப்படுகிறது.",
+      "en": "Not only the Aippasi Skanda Sashti: the Sashti of the waxing moon every month is also held dear to Murugan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f21_fasting_home.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l93",
+      "text": "பல பக்தர்கள் இந்த ஆறு நாட்களும் விரதம் இருக்கிறார்கள். சிலர் ஒரு வேளை மட்டும் உண்கிறார்கள். சிலர் பால், பழம் மட்டும். உங்கள் உடல்நிலைக்கு ஏற்பவும், உங்கள் குடும்ப மரபுப்படியும் விரதம் இருங்கள்.",
+      "en": "Many devotees fast for all six days: some eat one meal a day, some only milk and fruit. Fast according to your health and your family's tradition.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f21_fasting_home.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l94",
+      "text": "சூரசம்ஹாரத்துக்குப் பிறகு, மறுநாள் காலை விரதத்தை நிறைவு செய்வது பல குடும்பங்களின் வழக்கம். அதற்குப் பாரணை என்று பெயர்.",
+      "en": "In many families, the fast is completed the morning after the Soorasamharam. This is called paaranai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f21_fasting_home.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l95",
+      "text": "இந்த நாட்களில் பல வீடுகளில் ஒலிப்பது, கந்த சஷ்டி கவசம். பாலன் தேவராய சுவாமிகள் இயற்றிய இந்தக் கவசம், முருக பக்தர்களின் அன்றாடப் பாராயணம்.",
+      "en": "In these days, the Kanda Sashti Kavasam is heard in many homes. Composed by Balan Devaraya Swamigal, it is the daily prayer of Murugan devotees.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f22_kavasam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l96",
+      "text": "\"சஷ்டியை நோக்கச் சரவண பவனார், சிஷ்டருக்கு உதவும் செங்கதிர் வேலோன்.\" இந்த முதல் வரியைக் கேட்டதுமே, பலருக்குத் தங்கள் வீட்டுப் பூஜை அறை நினைவுக்கு வரும்.",
+      "en": "\"Sashtiyai nokka Saravana Bhavanar…\" Hearing just this first line, many remember the prayer room of their own home.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f22_kavasam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l97",
+      "text": "இந்தக் கவசம் முதன்முதலில், ஈரோடு அருகே உள்ள சென்னிமலை முருகன் கோயிலில் அரங்கேற்றப்பட்டதாகச் சொல்லப்படுகிறது.",
+      "en": "This Kavasam is said to have been first presented at the Chennimalai Murugan temple near Erode.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f22_kavasam.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l98",
+      "text": "ஒரு பழமொழியும் உண்டு. \"சஷ்டியில் இருந்தால், அகப்பையில் வரும்.\" சஷ்டி விரதம் இருந்தால் குழந்தை வரம் கிடைக்கும் என்று, பலர் இந்த விரதம் இருக்கிறார்கள். இது பக்தர்களின் நம்பிக்கை.",
+      "en": "There is a saying: \"Keep the Sashti fast, and it comes to the womb.\" Many keep this fast praying for a child. This is the devotees' belief.",
+      "pause_after": 1.0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f23_mother_child.jpg",
+        "darken": 0.0
+      },
+      "tag": "பக்தர்களின் நம்பிக்கை"
+    },
+    {
+      "id": "l99",
+      "text": "ஆறு முகங்கள். ஆறு நாட்கள். ஆறு படைவீடுகள். திருப்பரங்குன்றம், திருச்செந்தூர், பழனி, சுவாமிமலை, திருத்தணி, பழமுதிர்ச்சோலை.",
+      "en": "Six faces. Six days. Six abodes: Thiruparankundram, Thiruchendur, Palani, Swamimalai, Thiruthani, Pazhamudircholai.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "6 முகங்கள், 6 நாட்கள், 6 படைவீடுகள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f24_six_abodes.jpg",
+        "motion": "still",
+        "scale": 1.2
+      }
+    },
+    {
+      "id": "l100",
+      "text": "ஒவ்வொரு படைவீட்டுக்கும் ஒரு கதை. திருப்பரங்குன்றத்தில், போர் வெற்றிக்குப் பின், தெய்வானையுடன் திருமணம்.",
+      "en": "Each abode has its own story. At Thiruparankundram, after the victory, the wedding with Deivanai.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f28_parankundram.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l101",
+      "text": "திருச்செந்தூரில், சூரனை வென்ற வெற்றி. நாம் இன்று பார்த்த கதை.",
+      "en": "At Thiruchendur, the victory over Sura: the story we saw today.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f12_army_shore.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l102",
+      "text": "பழனியில், நாரதர் கொண்டுவந்த ஞானப்பழம். உலகைச் சுற்றி வந்தவருக்கே பழம் என்ற போட்டி. பழம் கிடைக்காத கோபத்தில், அனைத்தையும் துறந்து மலைமேல் நின்றார் முருகப்பெருமான்.",
+      "en": "At Palani, the fruit of wisdom brought by Narada, a contest to circle the world for it, and Murugan who, denied the fruit, renounced everything and stood on the hill.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f29_palani_fruit.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l103",
+      "text": "மயில் மீது உலகைச் சுற்றக் கிளம்பினார் முருகன். ஆனால் விநாயகரோ, அம்மையப்பனே என் உலகம் என்று, பெற்றோரைச் சுற்றி வந்து பழத்தைப் பெற்றார் என்கிறது கதை.",
+      "en": "Murugan set off round the world on his peacock. But Vinayaka, the story says, circled his parents, saying they were his world, and won the fruit.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f29_palani_fruit.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l104",
+      "text": "\"பழம் நீ\" என்று அன்னையும் தந்தையும் அவரைச் சமாதானப்படுத்தினார்கள். அதனால்தான் அந்த இடத்துக்குப் பழனி என்று பெயர் வந்தது என்று சொல்லப்படுகிறது.",
+      "en": "\"You are the fruit\", his mother and father told him, and that, it is said, is how Palani got its name.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f29_palani_fruit.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l105",
+      "text": "பழனிக்கு இன்னொரு கதையும் உண்டு. அகத்தியருக்காக இரண்டு மலைகளைத் தோளில் சுமந்து சென்ற இடும்பன் என்ற அசுரனை, முருகன் பழனியில் தடுத்தார் என்கிறது மரபு.",
+      "en": "Palani has another story: tradition says Murugan stopped there the asura Idumban, who was carrying two hills on his shoulders for the sage Agastya.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f39_kavadi.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l106",
+      "text": "தோளில் இரண்டு பக்கமும் சுமை கொண்ட அந்தக் காட்சியிலிருந்தே, இன்று பக்தர்கள் சுமக்கும் காவடி மரபு தொடங்கியது என்று சொல்லப்படுகிறது.",
+      "en": "That image of a load balanced on both shoulders, it is said, is where the kavadi that devotees carry today began.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f39_kavadi.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l107",
+      "text": "சுவாமிமலையில், பிரணவ மந்திரமான ஓம் என்பதன் பொருளை, தந்தை சிவபெருமானுக்கே உபதேசித்தார். அதனால் அவர், சுவாமிநாதன். தந்தைக்கே குருவானவர்.",
+      "en": "At Swamimalai he taught the meaning of the Pranava, Om, to his own father Lord Shiva. So he is Swaminathan: the guru of his own father.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f30_swamimalai.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l108",
+      "text": "அதற்கு முன், படைப்புக் கடவுள் பிரம்மாவிடமே ஓம் என்பதன் பொருளைக் கேட்டார் சிறுவன் முருகன். பதில் சொல்ல முடியாத பிரம்மாவைச் சிறையிலிட்டார் என்றும் கதை சொல்கிறது.",
+      "en": "Before that, the story goes, the boy Murugan asked Brahma himself, the creator, the meaning of Om, and imprisoned him when he could not answer.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f30_swamimalai.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l109",
+      "text": "திருத்தணியில், போருக்குப் பின் கோபம் தணிந்து அமர்ந்தார். தணிகை என்ற பெயரே, அதைச் சொல்கிறது. வள்ளியை மணந்ததும் இங்கேதான் என்கிறது மரபு.",
+      "en": "At Thiruthani he sat with his anger calmed after the war; the very name Thanigai says so. Tradition says he married Valli here.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f32_thiruthani.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l110",
+      "text": "பழமுதிர்ச்சோலையில், நாவல் மரத்தின் மேல் சிறுவனாக அமர்ந்து, ஔவையாரிடம் கேட்டார்: \"சுட்ட பழம் வேண்டுமா? சுடாத பழம் வேண்டுமா?\" பெரும் புலவரையே சிந்திக்க வைத்த கேள்வி.",
+      "en": "At Pazhamudircholai, sitting as a boy in a jamun tree, he asked Avvaiyar: \"Do you want hot fruit, or cold fruit?\" A question that made even the great poet think.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f33_avvaiyar.jpg",
+        "darken": 0.0
+      },
+      "tag": "மரபு"
+    },
+    {
+      "id": "l111",
+      "text": "முதல் படைவீடான திருப்பரங்குன்றத்தின் முழுக் கதை, நம் சேனலில் ஏற்கனவே இருக்கிறது. மற்ற படைவீடுகளின் கதைகளும் வர இருக்கின்றன.",
+      "en": "The full story of Thiruparankundram, the first abode, is already on our channel. The stories of the other abodes are coming.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f24_six_abodes.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l112",
+      "text": "இந்தக் கந்த சஷ்டியில், உங்களுக்குள் இருக்கும் சூரனை வெல்ல, முருகப்பெருமான் துணை நிற்கட்டும்.",
+      "en": "This Skanda Sashti, may Lord Murugan stand with you to conquer the Sura within.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f19_soorasamharam.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l113",
+      "text": "வேலும் மயிலும் துணை. இந்த மூன்று சொற்களில், கந்த சஷ்டியின் முழுக் கதையும் இருக்கிறது. ஞானத்தின் வேல். ஆணவம் அடங்கிய மயில். அவை நம் துணை.",
+      "en": "Velum mayilum thunai. In these three words lies the whole story of Skanda Sashti: the Vel of wisdom, the peacock whose pride was tamed. They are our companions.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f15_murugan_peacock.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l114",
+      "text": "நீங்கள் எந்தப் படைவீட்டுக்குச் சென்றிருக்கிறீர்கள்? சூரசம்ஹாரத்தை நேரில் பார்த்திருக்கிறீர்களா? கமெண்டில் சொல்லுங்கள். வெற்றிவேல் முருகனுக்கு அரோகரா!",
+      "en": "Which abode have you visited? Have you seen the Soorasamharam in person? Tell us in the comments. Vetrivel Muruganukku Arohara!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/skanda-sashti/flow/ss_f01_shore_crowd.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l115",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "pause_after": 2.5,
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/skanda-sashti/flow/ss_f25_temple_sunset.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      }
+    }
+  ]
+}

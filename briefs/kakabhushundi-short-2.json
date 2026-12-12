@@ -1,0 +1,226 @@
+{
+  "slug": "kakabhushundi-short-2",
+  "title": "குழந்தை ராமனின் வாய்க்குள் என்ன இருந்தது?! காகம் கண்ட காட்சி | Kakabhushundi #Shorts",
+  "description": "குழந்தை ராமனைத் துரத்திய காகம், அவன் வாய்க்குள் என்ன கண்டது? ராமசரிதமானஸ் கதை. விடை, இணைக்கப்பட்ட முழு வீடியோவில்.\nWhat did the crow see in baby Rama's mouth? The answer is in the linked full video.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Ramcharitmanas, Yoga Vasishtha, Tamil Siddhar tradition (Wikipedia Kakabhushundi, Kaagapujandar); told as legend; the answer is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "kakabhushundi",
+    "kakabhusundi",
+    "kagapujandar",
+    "kagabujandar siddhar",
+    "18 siddhars",
+    "siddhar tamil",
+    "ramcharitmanas",
+    "yoga vasistha",
+    "lord rama",
+    "garuda",
+    "tamil spiritual",
+    "temple stories tamil",
+    "tamil legends",
+    "tamil shorts",
+    "காகபுசுண்டி",
+    "காகபுஜண்டர்",
+    "baby rama",
+    "ramcharitmanas story",
+    "crow and rama",
+    "shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Ascention/kakabhushundi-crow-sage/flow/kb_14.jpg",
+    "text": "வாய்க்குள் என்ன?!",
+    "kicker": "",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு காகம், ஒரு குழந்தையைத் துரத்திப் பறந்தது.",
+      "en": "A crow flew chasing a child.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_12.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "அந்தக் குழந்தை, அயோத்தியின் குட்டி ராமன்!",
+      "en": "That child was little Rama of Ayodhya!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_12.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "காகத்துக்கு ஒரு சந்தேகம். இவன் குழந்தை. இவன் எப்படி இறைவனாக இருக்க முடியும்?",
+      "en": "The crow doubted: he is a child, how can he be God?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_12.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "இவன் இறைவனா?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "குழந்தை ராமன் சிரித்தபடி, காகத்தைப் பிடிக்க வந்தான்.",
+      "en": "Little Rama came laughing to catch the crow.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_13.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "காகம் பறந்தது. வானத்தில், மேகங்களைத் தாண்டி, உலகத்தின் எல்லை வரை!",
+      "en": "The crow flew through the sky, past the clouds, to the edge of the world!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_13.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "எங்கே பறந்தாலும், அந்த ஒரு கை, அருகிலேயே இருந்தது!",
+      "en": "Wherever it flew, that one hand was right beside it!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_13.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "பயந்து போன காகம், திரும்பி வந்தது.",
+      "en": "The frightened crow came back.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_15.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "அப்போது, குழந்தை ராமன், மெதுவாக வாயைத் திறந்தான்.",
+      "en": "Then little Rama slowly opened his mouth.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_14.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "அந்த வாய்க்குள் காகம் கண்டது... அது என்ன?",
+      "en": "Inside that mouth the crow saw... what?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_14.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "வாய்க்குள் என்ன?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "அதைப் பார்த்த காகம், மோட்சத்தையே வேண்டாம் என்றது!",
+      "en": "Seeing it, the crow refused even liberation!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/kakabhushundi-crow-sage/flow/kb_15.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Artistic imagination - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "ஏன்? விடை, இணைக்கப்பட்ட முழு வீடியோவில்!",
+      "en": "Why? The answer is in the linked full video!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_14.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "ஏன்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s11",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_14.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s12",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/kakabhushundi-crow-sage/flow/kb_25.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

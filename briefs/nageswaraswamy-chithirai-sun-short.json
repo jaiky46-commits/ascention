@@ -1,0 +1,124 @@
+{
+  "slug": "nageswaraswamy-chithirai-sun-short",
+  "title": "சித்திரையில் சூரிய ஒளி கருவறைக்குள் நுழைகிறதா? ☀️ நாகேஸ்வரசுவாமி கோயில் – உண்மை என்ன? #Shorts",
+  "description": "சித்திரைச் சூரிய ஒளி – எது உறுதி, எது மரபு? நாகேஸ்வரசுவாமி கோயில், கும்பகோணம்.",
+  "source": "Sri Nageswaraswamy Temple (Kudanthai Keezhkottam), Kumbakonam. Documented: built in the 9th century under Aditya Chola I (c. 886 CE commonly cited); inscriptions record Chola, Thanjavur Nayak and Maratha contributions and provisions for teachers and students (Purva Mimamsa); J.C. Harle counts it among the four early extant Chola temples; Nayak-period gopurams; Paadal Petra Sthalam; one of 12 Mahamaham-linked Shiva temples; administered by Tamil Nadu HR&CE. Legends (Adisesha at Kuvivanam, Takshaka/Karkotaka, King Nala) and the sunlight-on-the-deity belief (sources differ: Chithirai vs Panguni) are presented as tradition. Refs: Wikipedia 'Nageswaraswamy Temple' and its sources (Harle 1958; Rajarajan 2008; HR&CE lists).",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாகேஸ்வரசுவாமி கோயில்",
+    "கும்பகோணம்",
+    "சோழர் கோயில்",
+    "Nageswaraswamy Temple",
+    "Kumbakonam",
+    "Chola temples",
+    "Shorts",
+    "சித்திரை",
+    "சூரிய ஒளி",
+    "Chithirai sun"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo.",
+    "Richard Mortel from Riyadh, Saudi Arabia -- CC BY 2.0 -- https://commons.wikimedia.org/wiki/File:9th_century_Nageswaraswami_Temple,_Shiva,_Chola_heritage,_Kumbakonam_Tamil_Nadu_India_(6).jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03126.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03090.jpg",
+    "Jarram4 -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:TEMPLES_OF_KUMBAKONAM.jpg",
+    "Some photos were supplied by the channel (sources to be confirmed).",
+    "Sky / water scenes are AI-generated illustrative art, not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/ng_gopuram_east.jpg",
+    "text": "சூரிய ஒளி உண்மையா?",
+    "kicker": "சித்திரை",
+    "bias_x": 0.5,
+    "bias_y": 0.2
+  },
+  "cues": [
+    {
+      "id": "s4a",
+      "text": "சித்திரை மாதத்தில், சூரிய ஒளி ஒரு கோயிலின் கருவறைக்குள் நுழைகிறதா?",
+      "en": "Does sunlight really enter this temple's sanctum in the month of Chithirai?",
+      "quote": {
+        "text": "சூரிய ஒளி கருவறைக்குள் நுழைகிறதா?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png"
+      }
+    },
+    {
+      "id": "s4b",
+      "text": "கும்பகோணம், நாகேஸ்வரசுவாமி கோயில். சித்திரையின் முதல் சில நாட்களில், காலைச் சூரிய ஒளி இறைவன் மீது விழுவதாகச் சொல்லப்படுகிறது.",
+      "en": "Nageswaraswamy Temple, Kumbakonam. It is said that in the first days of Chithirai, the morning sun falls on the deity.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gopuram_east.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s4c",
+      "text": "பல கோயில்கள், கிழக்கு நோக்கி, வாசல் முதல் கருவறை வரை ஒரே நேர்கோட்டில் அமைக்கப்படுகின்றன. அதனால், இது இயல்பாகவே சாத்தியம்.",
+      "en": "Many temples are laid out facing east, gateway to sanctum in one line, so it is naturally possible.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_gate_view.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s4d",
+      "text": "ஆனால், ஆதாரங்கள் வேறுபடுகின்றன. சில சித்திரை என்கின்றன. இன்னொன்று பங்குனி என்கிறது. அளந்த ஆய்வு எதுவும் எங்களுக்குக் கிடைக்கவில்லை.",
+      "en": "But sources differ: some say Chithirai, another says Panguni, and we found no measured study.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_mandapam_b.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s4e",
+      "text": "எனவே, இது பக்தர்கள் பல தலைமுறைகளாகக் கொண்டாடும் ஒரு அழகான மரபு.",
+      "en": "So it is a beautiful tradition, celebrated by devotees for generations.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_sanctum_deity_lamps.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s4f",
+      "text": "நீங்கள் அந்த ஒளியைப் பார்த்திருக்கிறீர்களா? கமெண்டில் சொல்லுங்கள்!",
+      "en": "Have you seen that light yourself? Tell us in the comments!",
+      "quote": {
+        "text": "நீங்கள் பார்த்திருக்கிறீர்களா?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/gen_open_sky_dawn.png"
+      }
+    },
+    {
+      "id": "s4g",
+      "text": "முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. இதுபோன்ற பயணங்களுக்கு, அசென்ஷன் சேனலைப் பின்தொடருங்கள்.",
+      "en": "The full story is in the fifteen-minute video, link below. Follow Ascension for more journeys like this.",
+      "quote": {
+        "text": "முழு வீடியோ: லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_gopuram_night.jpg"
+      }
+    }
+  ],
+  "format": "short"
+}

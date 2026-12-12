@@ -1,0 +1,170 @@
+{
+  "slug": "chola5-rajaraja-short",
+  "title": "தஞ்சை பெரிய கோயிலைக் கட்டியவர் எங்கே உறங்குகிறார்? 😮 உடையாளூர் | Raja Raja Cholan #Shorts",
+  "description": "தஞ்சை பெரிய கோயிலைக் கட்டிய ராஜராஜ சோழர் எங்கே உறங்குகிறார்? உடையாளூர் லிங்கமும், அந்த ஊரின் பழைய பெயரில் ஒளிந்திருக்கும் குறிப்பும்.\nWhere does Raja Raja Cholan rest? The Udayalur lingam and the clue hidden in the village's old name.\nFull story: the five forgotten Chola temples video.",
+  "format": "short",
+  "music": "music/chola5-rajaraja-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Udayalur: local belief; Sivapadasekhara (Rajaraja's title) in the village's old name; no direct evidence of the burial so far.",
+  "tags": [
+    "ராஜராஜ சோழன்",
+    "உடையாளூர்",
+    "பள்ளிப்படை",
+    "தஞ்சை பெரிய கோயில்",
+    "raja raja cholan",
+    "udayalur",
+    "chola dynasty",
+    "lord shiva",
+    "tamil history",
+    "thanjavur big temple",
+    "tamil temple",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/chola-5-temples/flow/c5_f02_field_lingam.jpg",
+    "text": "ராஜராஜ சோழர் எங்கே?",
+    "kicker": "உடையாளூர்",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "தஞ்சை பெரிய கோயிலைக் கட்டியவர்",
+      "center": "எங்கே உறங்குகிறார்?",
+      "bottom": "உடையாளூர் லிங்கத்தின் மர்மம்"
+    }
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "தஞ்சை பெரிய கோயிலைக் கட்டிய ராஜராஜ சோழர்… இறுதியாக எங்கே உறங்குகிறார்?",
+      "en": "Rajaraja Chola, who built the Thanjavur Big Temple… where does he finally rest?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f01_thanjavur.jpg",
+        "motion": "still",
+        "scale": 1.1
+      },
+      "quote": {
+        "text": "ராஜராஜ சோழர் எங்கே உறங்குகிறார்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "இன்றுவரை, யாருக்கும் உறுதியாகத் தெரியாது.",
+      "en": "To this day, no one knows for sure.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f01_thanjavur.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "கும்பகோணம் அருகே, உடையாளூர் என்ற கிராமத்தில், ஒரு தோட்டத்தின் நடுவே, மண்ணில் புதைந்த ஒரு சிவலிங்கம் இருக்கிறது.",
+      "en": "In Udayalur, a village near Kumbakonam, a Shiva lingam lies buried in the middle of a field.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f02_field_lingam.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "அதுதான் ராஜராஜ சோழரின் நினைவிடம் என்று ஊர் மக்கள் நம்புகிறார்கள்.",
+      "en": "The villagers believe it is Rajaraja's memorial.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f24_lingam_closeup.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "ஊர் மக்கள் நம்பிக்கை",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "பழைய சான்றுகளில், இந்த ஊர் சிவபாதசேகர மங்கலம் என்ற பெயருடன் தொடர்புபடுத்தப்படுகிறது. சிவபாதசேகரன் என்பது, ராஜராஜ சோழரின் பட்டம்!",
+      "en": "Old records link this village with the name Sivapadasekhara Mangalam. Sivapadasekhara was Rajaraja's title!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f23_inscription_wall.jpg",
+        "motion": "still",
+        "scale": 1.0
+      },
+      "quote": {
+        "text": "சிவபாதசேகரன்"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "அந்தப் பட்டத்தின் பெயரே, இந்த ஊரின் பழைய பெயரில் ஒளிந்திருக்கிறது. இது தற்செயலா?",
+      "en": "That very title is hidden in this village's old name. A coincidence?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f24_lingam_closeup.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "தற்செயலா?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "ஆனால் இதுவரை, அவர் இங்குதான் அடக்கம் செய்யப்பட்டார் என்பதற்கு நேரடிச் சான்று எதுவும் கிடைக்கவில்லை.",
+      "en": "But so far, no direct evidence has been found that he was laid to rest here.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f24_lingam_closeup.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "அப்படியென்றால், ராஜராஜ சோழர் எங்கே? முழுக் கதையும், இன்னும் நான்கு மறக்கப்பட்ட சிவன் கோயில்களும், நம் சேனலின் முழு வீடியோவில்.",
+      "en": "Then where is Rajaraja Chola? The full story, and four more forgotten Shiva temples, are in the full video on our channel.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f02_field_lingam.jpg",
+        "motion": "still",
+        "scale": 0.9
+      },
+      "quote": {
+        "text": "அப்படியென்றால் அவர் எங்கே?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f26_delta_sunset.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

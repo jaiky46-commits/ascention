@@ -1,0 +1,123 @@
+{
+  "slug": "nageswaraswamy-legend-short",
+  "title": "உலகைத் தாங்கும் நாகம் சோர்ந்தபோது… 🐍 நாகேஸ்வரர் பெயருக்குப் பின்னால் உள்ள மரபுக் கதை #Shorts",
+  "description": "ஆதிசேஷன் வலிமை பெற்ற தலம் – கும்பகோணம் நாகேஸ்வரசுவாமி கோயிலின் மரபுக் கதை.",
+  "source": "Sri Nageswaraswamy Temple (Kudanthai Keezhkottam), Kumbakonam. Documented: built in the 9th century under Aditya Chola I (c. 886 CE commonly cited); inscriptions record Chola, Thanjavur Nayak and Maratha contributions and provisions for teachers and students (Purva Mimamsa); J.C. Harle counts it among the four early extant Chola temples; Nayak-period gopurams; Paadal Petra Sthalam; one of 12 Mahamaham-linked Shiva temples; administered by Tamil Nadu HR&CE. Legends (Adisesha at Kuvivanam, Takshaka/Karkotaka, King Nala) and the sunlight-on-the-deity belief (sources differ: Chithirai vs Panguni) are presented as tradition. Refs: Wikipedia 'Nageswaraswamy Temple' and its sources (Harle 1958; Rajarajan 2008; HR&CE lists).",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "நாகேஸ்வரசுவாமி கோயில்",
+    "கும்பகோணம்",
+    "சோழர் கோயில்",
+    "Nageswaraswamy Temple",
+    "Kumbakonam",
+    "Chola temples",
+    "Shorts",
+    "ஆதிசேஷன்",
+    "நாகேஸ்வரர்",
+    "நாக தோஷம்"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo.",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03121.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03094.jpg",
+    "Rainer Halama -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbakonam-Nageswaraswamy_Temple-WUS03092.jpg",
+    "Jarram4 -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:TEMPLES_OF_KUMBAKONAM.jpg",
+    "Some photos were supplied by the channel (sources to be confirmed).",
+    "Sky / water scenes are AI-generated illustrative art, not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/ng_naga_hood.jpg",
+    "text": "நாகேஸ்வரர் கதை",
+    "kicker": "மரபுக் கதை",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "s3a",
+      "text": "உலகையே தலையில் தாங்கும் பெரும் நாகம், ஒரு நாள் சோர்ந்துபோனால்?",
+      "en": "What if the great serpent who carries the world grew tired one day?",
+      "quote": {
+        "text": "உலகைத் தாங்கும் நாகம் சோர்ந்தால்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_naga_hood.jpg"
+      }
+    },
+    {
+      "id": "s3b",
+      "text": "இது ஒரு மரபுக் கதை. ஆதிசேஷன், உலகின் பாரத்தால் சோர்ந்தான்.",
+      "en": "This is a legend. Adisesha grew weary under the weight of the world.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_wave_pause.png",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s3c",
+      "text": "அவன், கும்பகோணத்தில், அன்று குவிவனம் என்று அழைக்கப்பட்ட இடத்தில் தவம் செய்தான்.",
+      "en": "He did penance in Kumbakonam, at a place then called Kuvivanam.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s3d",
+      "text": "பார்வதி தேவி காட்சி தந்து, அவனுக்கு மீண்டும் வலிமை அருளினாள் என்கிறது மரபு.",
+      "en": "Tradition says Goddess Parvati appeared and restored his strength.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_open_sky_dawn.png",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s3e",
+      "text": "தக்ஷன், கார்க்கோடகன் போன்ற நாகங்களும் இங்கே வழிபட்டதாகச் சொல்லப்படுகிறது. அதனால், இறைவன் நாகேஸ்வரர்.",
+      "en": "Serpents like Takshaka and Karkotaka are also said to have worshipped here. So the Lord is Nageswarar.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_vimana_wall.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "s3f",
+      "text": "இன்றும், ஒரே நாளில் நான்கு நாகத் தலங்களை வழிபடும் ஒரு பக்தி மரபு, இந்தக் கோயிலில் தொடங்குகிறது.",
+      "en": "Even today, a one-day pilgrimage to four serpent shrines begins at this temple.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/ng_u_gopuram_front.jpg",
+        "darken": 0.1,
+        "bias_x": 0.5
+      }
+    },
+    {
+      "id": "s3g",
+      "text": "முழுக் கதை, பதினைந்து நிமிட வீடியோவில். லிங்க் கீழே. இதுபோன்ற பயணங்களுக்கு, அசென்ஷன் சேனலைப் பின்தொடருங்கள்.",
+      "en": "The full story is in the fifteen-minute video, link below. Follow Ascension for more journeys like this.",
+      "quote": {
+        "text": "முழு வீடியோ: லிங்க் கீழே"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/ng_gopuram_night.jpg"
+      }
+    }
+  ],
+  "format": "short"
+}

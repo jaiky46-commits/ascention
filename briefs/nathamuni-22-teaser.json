@@ -1,0 +1,215 @@
+{
+  "slug": "nathamuni-22-teaser",
+  "title": "தொலைந்த 4000 பாசுரங்கள்… ஒரு சுவடி கூட இல்லை?! 😱 நாதமுனிகள் செய்தது என்ன? | Nathamuni #Shorts",
+  "description": "ஆயிரத்தில் இது பத்து! கும்பகோணம் சாரங்கபாணி கோயிலில் கேட்ட ஒரு பாடல், தொலைந்த 4000 பாசுரங்களைத் தேடும் பயணத்தைத் தொடங்கியது. நாதமுனிகள் அந்தப் பாசுரங்களை எப்படி மீட்டார் என்பதன் விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nOne song in Kumbakonam's Sarangapani temple, and a search for 4000 lost pasurams. How did Nathamuni bring them back? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "music": "music/nathamuni-22-teaser_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sri Vaishnava tradition (Guruparampara): Nathamuni hears the Aravamudhe decad at Sarangapani, Kumbakonam; searches; Alwarthirunagari; Parankusa Dasar. The answer is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "nathamuni",
+    "naalayira divya prabandham",
+    "4000 pasurams",
+    "divya prabandham",
+    "sarangapani temple",
+    "kumbakonam temples",
+    "alwarthirunagari",
+    "uranga puli",
+    "kumbakonam",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "108 divya desam",
+    "lord vishnu temple tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "temple documentary tamil",
+    "vaishnava tradition",
+    "nathamunigal",
+    "நாதமுனிகள்",
+    "நாலாயிர திவ்யப் பிரபந்தம்",
+    "ஆழ்வார்திருநகரி",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/nathamuni/flow/nm_empty_shelf.jpg",
+    "text": "4000 பாடல்கள் இல்லை?!",
+    "kicker": "நாதமுனிகள்",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "தொலைந்த 4000 பாடல்கள்… ஒரு சுவடி கூட இல்லை?!",
+      "en": "4000 lost hymns… and not a single manuscript?!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_empty_shelf.jpg",
+        "motion": "still",
+        "scale": 3.0
+      },
+      "quote": {
+        "text": "4000?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "கும்பகோணத்தில், நாதமுனிகள் ஒரு பாடலைக் கேட்டார்.",
+      "en": "In Kumbakonam, Nathamuni heard a song.",
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_nathamuni_listening_anim.mp4",
+        "bias_x": 0.62
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அதன் கடைசி வரி: ஆயிரத்தில் இது பத்து!",
+      "en": "Its last line: these ten, out of a thousand!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_few_lines.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "ஆயிரத்தில் பத்து"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "அப்படியென்றால், மீதி ஆயிரம் எங்கே?",
+      "en": "Then where is the rest of the thousand?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_crumbling_leaves.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "வரைபடம் இல்லை. நூலகம் இல்லை.",
+      "en": "No map. No library.",
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_nathamuni_departs_anim.mp4",
+        "bias_x": 0.55
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "ஆழ்வார்திருநகரியில் கிடைத்த பதில்… அதிர்ச்சி!",
+      "en": "At Alwarthirunagari, the answer he got… a shock!",
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_alwarthirunagari_anim.mp4",
+        "bias_x": 0.4
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "அந்தப் பாடல்கள்… இப்போது எங்களிடமும் இல்லை!",
+      "en": "Those songs… we do not have them either now!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_parankusa_meeting.jpg",
+        "motion": "still",
+        "scale": 1.3
+      },
+      "quote": {
+        "text": "எங்களிடமும் இல்லை!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "ஆனால் அங்கே, ஒரு வழி சொல்லப்பட்டது!",
+      "en": "But there, a way was told!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_parankusa_light.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "இரவிலும் உறங்காத ஒரு மரத்தடியில்…",
+      "en": "Under a tree that never sleeps at night…",
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_uranga_puli.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "அது என்ன வழி? கமெண்டில் சொல்லுங்கள்!",
+      "en": "What was that way? Tell us in the comments!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_tamarind_night.jpg",
+        "motion": "still",
+        "scale": 1.8
+      },
+      "quote": {
+        "text": "அது என்ன வழி?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_palm_leaves_dark.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s11",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_empty_shelf.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

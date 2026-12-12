@@ -1,0 +1,40 @@
+{
+  "slug": "buddha-two-pots-short",
+  "title": "இரண்டு மண் பானைகள் | புத்தர் கதை Shorts",
+  "description": "புத்தரின் 'இரண்டு மண் பானைகள்' கதை -- கர்மாவும் சொந்த செயல்களும், 60 வினாடிகளில்.",
+  "source": "Vipassana Research Institute (vridhamma.org), 'Incidents from the Life of the Buddha' -- 'Two Earthen Pots' (from the Pathama Mahanama Sutta, Buddha's discourse to Mahanama the Sakyan) -- condensed/paraphrased into Tamil for this channel, not a literal translation.",
+  "format": "short",
+  "tags": ["புத்தர்", "இரண்டு மண் பானைகள்", "கர்மா", "Shorts", "தமிழ் ஆன்மீகம்", "புத்த மத கதைகள்", "மன விழிப்பு"],
+  "music": "music/spiritual_pad.mp3",
+  "music_credit": "Original ambient pad, generated for this channel -- no external source.",
+  "photo_credits": [
+    "All Buddha/scene imagery in this Short is AI-generated devotional-style painterly art (FLUX.1-dev, local ComfyUI, no real photograph, no real identifiable person depicted) -- the Buddha predates photography by ~2500 years, so every depiction (ancient statuary through this one) is an artist's interpretation, not a substitute for a real photograph.",
+    "The pond/two-pots scene includes one AI-animated clip (MiniMax H3, local open-weight video model, ambient motion only -- mist and water, no invented actions) generated from the FLUX still as its first frame."
+  ],
+  "thumbnail": {
+    "image": "assets/images/gen_buddha_teaching_scene.png",
+    "text": "வெண்ணெயா? கல்லா?",
+    "kicker": "மன விழிப்புணர்வு",
+    "bias_y": 0.12
+  },
+  "cues": [
+    {"id": "c00", "text": "இறந்தவர் சொர்க்கம் போவாரா? புத்தர் கூறிய ஒரு உண்மைக் கதை.",
+     "visual": {"kind": "chapter", "bg": "assets/images/gen_buddha_teaching_scene.png"}},
+    {"id": "c01", "text": "ஒரு இளைஞனின் தந்தை இறந்தார். சொர்க்கத்திற்கு அனுப்ப சடங்கு செய்யுங்கள் என்று புத்தரிடம் கேட்டான்.",
+     "visual": {"kind": "portrait", "src": "assets/images/gen_grieving_son_scene.png", "bias_y": 0.25, "darken": 0.15}},
+    {"id": "c02", "text": "புத்தர் பதில் சொல்லவில்லை. இரண்டு மண் பானைகள் கொண்டுவரச் சொன்னார்.",
+     "visual": {"kind": "portrait", "src": "assets/images/gen_grieving_son_scene.png", "bias_y": 0.1, "darken": 0.2, "motion": "zoom_out"}},
+    {"id": "c03", "text": "ஒரு பானையில் வெண்ணெய், மற்றொன்றில் கற்கள். இரண்டையும் குளத்தில் மூழ்கடித்தார்.",
+     "visual": {"kind": "clip", "src": "assets/video/buddha_pots_clip.mp4", "darken": 0.1}},
+    {"id": "c04", "text": "பானைகளை உடைத்தார். வெண்ணெய் மேலே மிதந்தது, கற்கள் அடியில் மூழ்கியது.",
+     "visual": {"kind": "portrait", "src": "assets/images/gen_two_pots_pond.png", "bias_y": 0.4, "darken": 0.15, "motion": "zoom_out"}},
+    {"id": "c05", "text": "எவ்வளவு பிரார்த்தனை செய்தாலும், கல் மேலே வராது.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_two_pots_pond.png"}},
+    {"id": "c06", "text": "உன் தந்தை வெண்ணெய் போல வாழ்ந்தால் மேலே போவார். கல் போல வாழ்ந்தால் கீழே போவார்.",
+     "visual": {"kind": "portrait", "src": "assets/images/gen_buddha_teaching_scene.png", "bias_y": 0.15, "darken": 0.15}},
+    {"id": "c07", "text": "சடங்குகள் அல்ல, உன் சொந்த செயல்களே உன் வழியைத் தீர்மானிக்கும்.",
+     "visual": {"kind": "quote", "bg": "assets/images/gen_buddha_teaching_scene.png"}},
+    {"id": "c08", "text": "இதுவே புத்தரின் கர்ம பாடம். இன்று முதல் லேசாக வாழுங்கள். மேலும் பாடங்களுக்கு சேனலை பின்தொடருங்கள்.",
+     "visual": {"kind": "chapter", "bg": "assets/images/gen_buddha_teaching_scene.png"}}
+  ]
+}

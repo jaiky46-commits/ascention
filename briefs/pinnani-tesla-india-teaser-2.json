@@ -1,0 +1,164 @@
+{
+  "slug": "pinnani-tesla-india-teaser-2",
+  "title": "இந்தியாவில் கார் வாங்கும்போது முதலில் பார்ப்பது என்ன?! 💰 | Tesla India #Shorts",
+  "description": "இந்தியாவில் கார் வாங்கும்போது பலர் முதலில் கவனிப்பது ஒன்று. அதற்குப் பிறகு மைலேஜ், பராமரிப்பு, உதிரிப்பாகங்கள், சார்ஜிங். டெஸ்லாவின் ஆரம்ப வளர்ச்சியோ விலை அதிகமான சொகுசு மின்சாரக் கார்களைச் சுற்றியே இருந்தது. இந்தியாவுக்கு வர இவ்வளவு ஆண்டுகள் ஆனதற்கு யார் காரணம்? விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nWhat do most Indians check first when buying a car? Then mileage, upkeep, spare parts, charging. Tesla's early growth centred on expensive luxury EVs. Who is behind the long wait for India? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "voice": "ta-MY-KaniNeural",
+  "style": null,
+  "rate": "+4%",
+  "pitch": "+0Hz",
+  "voice_fx": "highpass=f=70,treble=g=1:f=5000,aecho=0.8:0.4:25:0.05",
+  "music": "D:\\Claude Project\\Pinnani\\music\\pinnani_bed.wav",
+  "music_duck": true,
+  "music_credit": "Original Pinnani music bed.",
+  "source": "Sources listed in the linked long video.",
+  "tags": [
+    "tesla india",
+    "tesla india tamil",
+    "tesla india price",
+    "tesla india why late",
+    "tesla model y india",
+    "tesla case study tamil",
+    "ev india tamil",
+    "tata motors ev",
+    "business case study tamil",
+    "case study tamil",
+    "pinnani",
+    "டெஸ்லா",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C07.png",
+    "text": "என்ன?!",
+    "bias_x": 0.55,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "இந்தியாவில் கார் வாங்கும்போது, முதலில் எதைப் பார்ப்பீர்கள்?",
+      "en": "When you buy a car in India, what do you check first?",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C07.png",
+        "motion": "still",
+        "scale": 1.0,
+        "bias_x": 0.55
+      },
+      "quote": {
+        "text": "முதலில் பார்ப்பது என்ன?!"
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s01",
+      "text": "இந்தியாவில் பலர் முதலில் கவனிப்பது ஒன்று. அதற்குப் பிறகுதான் மற்றவை.",
+      "en": "Many people in India check one thing first. Everything else comes after.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C07.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.55
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s02",
+      "text": "மைலேஜ். பராமரிப்புச் செலவு. உதிரிப்பாகங்களின் விலை. சார்ஜிங் வசதி.",
+      "en": "Mileage. Upkeep cost. Price of spare parts. Charging facilities.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C08.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.55
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s03",
+      "text": "டெஸ்லாவின் ஆரம்ப வளர்ச்சி, விலை அதிகமான சொகுசு மின்சாரக் கார்களைச் சுற்றியே இருந்தது.",
+      "en": "Tesla's early growth centred on expensive luxury electric cars.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C06.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s04",
+      "text": "எலான் மஸ்க் இந்தியா பற்றி அவ்வப்போது பேசினார். பேச்சுவார்த்தைகளும் கருத்து வேறுபாடுகளும் ஆண்டுக்கணக்கில் நீடித்தன.",
+      "en": "Elon Musk spoke about India from time to time. Talks and disagreements dragged on for years.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C11.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s05",
+      "text": "இதற்கிடையில், டாடா மோட்டார்ஸ் போன்ற நிறுவனங்கள், இந்திய விலை வரம்பில் மின்சாரக் கார்களை அறிமுகப்படுத்தின.",
+      "en": "Meanwhile, companies like Tata Motors launched electric cars at Indian price points.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C28.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s06",
+      "text": "இந்த தாமதம் யாருடையது? இந்திய அரசின் கொள்கைகளா? டெஸ்லாவின் வணிகக் கணக்கா?",
+      "en": "Whose delay was this? India's policies? Or Tesla's business sums?",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C17.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s07",
+      "text": "விடை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிற முழு வீடியோவில். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The answer is in the full video linked just below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C25.png",
+        "darken": 0.04,
+        "fill": true,
+        "bias_x": 0.5
+      },
+      "pause_after": 0.15
+    },
+    {
+      "id": "s08",
+      "text": "இது போல, ஒவ்வொரு வெற்றிக்கும் வீழ்ச்சிக்கும் பின்னால இருக்கிற கதையை தெரிஞ்சுக்க, பின்னணி சேனலை Subscribe பண்ணுங்க.",
+      "en": "To know the story behind every rise and every fall like this, subscribe to Pinnani.",
+      "visual": {
+        "kind": "quote",
+        "bg": "D:/Claude Project/Pinnani/ep06-tesla-india/flow/C28.png",
+        "motion": "still",
+        "scale": 0.9,
+        "bias_x": 0.5
+      },
+      "quote": {
+        "text": "ஒவ்வொரு வீழ்ச்சிக்கும் ஒரு பின்னணி உண்டு. சப்ஸ்கிரைப் பண்ணுங்க!"
+      },
+      "pause_after": 1.2
+    }
+  ]
+}

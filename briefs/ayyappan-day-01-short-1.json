@@ -1,0 +1,136 @@
+{
+  "slug": "ayyappan-day-01-short-1",
+  "format": "short",
+  "title": "ஒரு மாலை, 41 நாள்?! | Ayyappan Day 1 #Shorts",
+  "description": "",
+  "music": "music/ayyappan-01_bed.wav",
+  "music_duck": true,
+  "tags": [
+    "ஐயப்பன்",
+    "சாமியே சரணம் — மாலை அணியும் முதல் நாள்",
+    "Sabarimala",
+    "Lord Ayyappa",
+    "Swamiye Saranam Ayyappa"
+  ],
+  "photo_credits": [
+    "AI-generated Thanjavur-style paintings (Google Flow)."
+  ],
+  "source": "Ayyappa traditions of Kerala and Tamil Nadu; versions differ and are labelled on screen.",
+  "thumbnail": {
+    "image": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Guru_placing_mala_on_devotee_d3017cc8.jpg",
+    "text": "ஒரு மாலை, 41 நாள்?!",
+    "kicker": "ஐயப்பன் 1"
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "ஒரு மாலை...",
+      "en": "One mala...",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_receiving_mala_from_guru_d8076e3d.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s01",
+      "text": "அதை அணிந்தால், நீங்கள் \"சாமி\".",
+      "en": "Wear it, and you are \"Swami\".",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Devotee_opening_eyes_in_painting_bc21aec7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s02",
+      "text": "முன்பின் தெரியாதவர்களும் ஒருவரை ஒருவர் \"சாமி\" என்று அழைக்கிறார்கள்.",
+      "en": "Even strangers call one another \"Swami\".",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Two_strangers_greeting_on_street_2fafd8a7.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s03",
+      "text": "செருப்பு இல்லை. கல்லிலும் முள்ளிலும் வெறும் கால்.",
+      "en": "No footwear. Bare feet on stone and thorn.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Bare_feet_on_stones_23c3bfd1.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s04",
+      "text": "சைவ உணவு மட்டும்.",
+      "en": "Only vegetarian food.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Traditional_meal_on_banana_leaf_1881afce.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s05",
+      "text": "கோபம் வேண்டாம். கடுஞ்சொல் வேண்டாம்.",
+      "en": "No anger. No harsh words.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Angry_man_lowering_raised_fist_d7379708.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s06",
+      "text": "ஏன் இவ்வளவு கடினம்?",
+      "en": "Why so hard?",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Pilgrim_sitting_contemplating_st…_16da30f6.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s07",
+      "text": "கோயிலின் வாசலில் ஒரு வாசகம் காத்திருக்கிறது.",
+      "en": "At the temple doorway, a phrase is waiting.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Traditional_Tanjore_painting_of_…_deba168d.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s08",
+      "text": "அந்த ஒரு வாசகம், மாலையின் முழு அர்த்தத்தையும் மாற்றுகிறது.",
+      "en": "That one phrase changes the whole meaning of the mala.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Sabarimala_temple_under_calendar…_89af47ee.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "s09",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this Short. Tap the link and watch it now.",
+      "pause_after": 0.2,
+      "visual": {
+        "kind": "bg",
+        "src": "D:/Claude Project/Ayyappan/ayyappan-01/Flow/Ayyappa_glowing_with_devotees_a365b37c.jpg",
+        "darken": 0.0
+      }
+    }
+  ]
+}

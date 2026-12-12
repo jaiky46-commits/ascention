@@ -1,0 +1,198 @@
+{
+  "slug": "kumbeswarar-gopuram-short",
+  "title": "கிரேன் இல்லை, இயந்திரம் இல்லை! 😱 128 அடி கோபுரம் | கும்பேஸ்வரர் கோயில் #Shorts",
+  "description": "கிரேன் இல்லாத காலத்தில் 11 நிலை, 128 அடி ராஜகோபுரம் – கும்பகோணம் ஆதி கும்பேஸ்வரர் கோயிலின் கல் அதிசயம்.",
+  "source": "Adi Kumbeswarar Temple, Kumbakonam -- four gopurams, the tallest the eastern rajagopuram with 11 tiers, about 128 ft; pillared mandapams with painted ceilings; expanded in the Thanjavur Nayak period (Wikipedia 'Adi Kumbeswarar Temple'). '11-storey building' is a height comparison, not a claim about the builders' methods.",
+  "format": "short",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "கும்பேஸ்வரர் கோயில்",
+    "கும்பகோணம்",
+    "ராஜகோபுரம்",
+    "கோபுரம்",
+    "தமிழர் கட்டடக்கலை",
+    "கோயில் அதிசயம்",
+    "Kumbeswarar temple",
+    "Kumbakonam temple",
+    "temple gopuram",
+    "Tamil temple architecture",
+    "ancient Indian architecture",
+    "South Indian temples",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). Licences as listed per photo.",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(149).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_09.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_01.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(151).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(116).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(144).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(163).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Adi_Kumbeswarar_Temple,_Kumbakonam_ttkcvrvb122k23iph_(81).jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_03.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_05.jpg"
+  ],
+  "thumbnail": {
+    "image": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+    "text": "கிரேன் இல்லாமல் 128 அடி!",
+    "kicker": "11 நிலைக் கோபுரம்",
+    "bias_x": 0.5,
+    "bias_y": 0.3
+  },
+  "cues": [
+    {
+      "id": "k01",
+      "text": "கிரேன் இல்லை. இயந்திரம் இல்லை. ஆனால், இந்தக் கோபுரம் நூற்று இருபத்தெட்டு அடி உயரம்!",
+      "quote": {
+        "text": "கிரேன் இல்லை. இயந்திரம் இல்லை!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "motion": "still"
+      }
+    },
+    {
+      "id": "k02",
+      "text": "கும்பகோணம், ஆதி கும்பேஸ்வரர் கோயிலின் கிழக்கு ராஜகோபுரம். பதினொரு நிலைகள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "bias_y": 0.3,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "k03",
+      "text": "கிட்டத்தட்ட, ஒரு பதினொரு மாடிக் கட்டடத்தின் உயரம்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg",
+        "bias_y": 0.2,
+        "darken": 0.05,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "k04",
+      "text": "இப்போது, மூன்று விநாடி, இந்தக் கோபுரத்தை உற்றுப் பாருங்கள். எத்தனை உருவங்கள் தெரிகின்றன?",
+      "quote": {
+        "text": "3 விநாடி உற்றுப் பாருங்கள்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg",
+        "motion": "still"
+      }
+    },
+    {
+      "id": "k05",
+      "text": "மூன்று... இரண்டு... ஒன்று...",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_corridor.jpg",
+        "bias_y": 0.25,
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "k06",
+      "text": "தெய்வங்கள், முனிவர்கள், புராணக் காட்சிகள்... ஒவ்வொரு நிலையிலும், நூற்றுக்கணக்கான சிற்பங்கள்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_gopuram_mandapam.jpg",
+        "bias_x": 0.3,
+        "bias_y": 0.4,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "k07",
+      "text": "ஒரு முழுப் புத்தகத்தை, கல்லில் எழுதி, வானத்தை நோக்கி நிறுத்தியிருக்கிறார்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_gopuram_courtyard.jpg",
+        "bias_x": 0.45,
+        "bias_y": 0.4,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "k08",
+      "text": "உள்ளே நுழைந்தால், இன்னொரு அதிசயம். நீண்ட தூண் மண்டபம். மேலே, வண்ண ஓவியக் கூரை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_pillared_hall.jpg",
+        "bias_y": 0.4,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "k09",
+      "text": "ஒவ்வொரு தூணிலும், யாளிகள், நடன மங்கையர், தெய்வ உருவங்கள்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_pillar_row.jpg",
+        "bias_y": 0.4,
+        "darken": 0.05
+      }
+    },
+    {
+      "id": "k10",
+      "text": "ஒரே ஒரு தூணைச் செதுக்கவே, எத்தனை மாதங்கள் ஆகியிருக்கும்?",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_carved_pillar.jpg",
+        "bias_y": 0.35,
+        "darken": 0.05,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "k11",
+      "text": "இதைச் செய்த சிற்பிகளின் பெயர்கள், நமக்குத் தெரியாது. ஆனால், அவர்களின் பக்தி, இன்றும் இங்கே நிற்கிறது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_corridor_ceiling.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "k12",
+      "text": "அந்தப் பெயர் தெரியாத கலைஞர்களுக்கு மரியாதையாக, ஒரு லைக் போடுங்கள்!",
+      "quote": {
+        "text": "பெயர் தெரியாத சிற்பிகளுக்கு ஒரு லைக்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_carved_pillars.jpg",
+        "motion": "still"
+      }
+    },
+    {
+      "id": "k13",
+      "text": "இந்தக் கோயிலின் முழுக் கதை, அமுதக் குடம் முதல் மகாமகம் வரை, பதினைந்து நிமிட வீடியோவில் இருக்கிறது. லிங்க், இங்கேயே இருக்கிறது!",
+      "quote": {
+        "text": "முழுக் கதை: 15 நிமிட வீடியோ"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_kumbeswarar_tank_view.jpg",
+        "motion": "still"
+      }
+    },
+    {
+      "id": "k14",
+      "text": "நீங்கள் இந்தக் கோபுரத்தை நேரில் பார்த்திருக்கிறீர்களா? கமெண்ட்டில் சொல்லுங்கள். இதுபோன்ற கோயில் அதிசயங்களுக்கு, சப்ஸ்கிரைப் செய்யுங்கள்!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_gopuram_tank.jpg",
+        "bias_y": 0.3,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "slug": "chola5-paluvettaraiyar-short",
+  "title": "பொன்னியின் செல்வனின் பழுவேட்டரையர் குடும்பம் உண்மையா? 🤯 கீழையூர் | Ponniyin Selvan History #Shorts",
+  "description": "பொன்னியின் செல்வனின் பழுவேட்டரையர் குடும்பம் உண்மையானது! கீழையூர் இரட்டைக் கோயில்களும், ராஜராஜ சோழனுடனான உறவும்.\nPonniyin Selvan's Paluvettaraiyar family was real: the Keezhaiyur twin temples and their link to Raja Raja Cholan.\nFull story: the five forgotten Chola temples video.",
+  "format": "short",
+  "music": "music/chola5-paluvettaraiyar-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Keezhaiyur twin temples (Paluvettaraiyar Kumaran Kandan, Kumaran Maravan); Anbil plates of Sundara Chola (Parantaka I's marriage).",
+  "tags": [
+    "பொன்னியின் செல்வன்",
+    "பழுவேட்டரையர்",
+    "கீழையூர்",
+    "ராஜராஜ சோழன்",
+    "ponniyin selvan",
+    "paluvettaraiyar",
+    "keezhaiyur twin temple",
+    "raja raja cholan",
+    "chola dynasty",
+    "tamil history",
+    "tamil temple",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/chola-5-temples/flow/c5_f11_twin.jpg",
+    "text": "உண்மையா?",
+    "kicker": "பழுவேட்டரையர்",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "பொன்னியின் செல்வனின்",
+      "center": "பழுவேட்டரையர் உண்மையா?",
+      "bottom": "ராஜராஜ சோழரின் ரத்த உறவு!"
+    }
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "பொன்னியின் செல்வனில் வரும் பழுவேட்டரையர்கள்… உண்மையில் இருந்தார்களா?",
+      "en": "The Paluvettaraiyars of Ponniyin Selvan… did they really exist?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f12_shiva_niche.jpg",
+        "motion": "still",
+        "scale": 1.0
+      },
+      "quote": {
+        "text": "பழுவேட்டரையர் உண்மையா?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "பெரிய பழுவேட்டரையர் கதாபாத்திரம், கல்கியின் கற்பனை. ஆனால் பழுவேட்டரையர் குடும்பம், உண்மையானது!",
+      "en": "The elder Paluvettaraiyar is Kalki's creation. But the Paluvettaraiyar family was real!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f12_shiva_niche.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "அரியலூர் அருகே கீழையூரில், அவர்கள் கட்டிய இரட்டைக் கோயில்கள், இன்றும் நிற்கின்றன.",
+      "en": "At Keezhaiyur near Ariyalur, the twin temples they built still stand.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f11_twin.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "வரலாறு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "சோழ மன்னர் முதலாம் பராந்தக சோழர், அவர்கள் குடும்பப் பெண்ணை மணந்தார் என்கின்றன செப்பேடுகள். அவருடைய மகன், அரிஞ்சய சோழர்.",
+      "en": "Copper plates say the Chola king Parantaka I married a woman of their family. Her son was Arinjaya.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f08_king.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "வரலாறு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "அரிஞ்சய சோழரின் மகன் சுந்தர சோழர். சுந்தர சோழரின் மகன்… ராஜராஜ சோழர்!",
+      "en": "Arinjaya's son was Sundara Chola. And Sundara Chola's son… was Rajaraja Chola!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f11b_twin.jpg",
+        "motion": "still",
+        "scale": 0.9
+      },
+      "quote": {
+        "text": "பராந்தக சோழர் – அரிஞ்சய சோழர் – சுந்தர சோழர் – ராஜராஜ சோழர்"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "தஞ்சை பெரிய கோயிலைக் கட்டியவரின் உடலில் ஓடியது, பழுவேட்டரையர் இரத்தமும்தான்!",
+      "en": "Paluvettaraiyar blood ran in the man who built the Thanjavur Big Temple!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f01_thanjavur.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "முழுக் கதையும், இன்னும் நான்கு மறக்கப்பட்ட சிவன் கோயில்களும், நம் சேனலின் முழு வீடியோவில்.",
+      "en": "The full story, and four more forgotten Shiva temples, are in the full video on our channel.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/chola-5-temples/flow/c5_f11b_twin.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/chola-5-temples/flow/c5_f26_delta_sunset.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

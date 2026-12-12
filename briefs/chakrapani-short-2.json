@@ -1,0 +1,202 @@
+{
+  "slug": "chakrapani-short-2",
+  "title": "விஷ்ணுவுக்கு மூன்றாவது கண்?! எட்டு கரங்கள் கொண்ட பெருமாள் | Chakrapani Temple Kumbakonam #Shorts",
+  "description": "நான்கு கரங்கள் அல்ல, எட்டு! நெற்றியில் மூன்றாவது கண்! கும்பகோணம் சக்கரபாணிக் கோயிலின் அபூர்வத் திருக்கோலம் ஏன்? விடை, இணைக்கப்பட்ட முழு வீடியோவில்.\nEight arms and a third eye on Vishnu? The answer is in the linked full video.",
+  "format": "short",
+  "music": "none",
+  "music_credit": "No music bed (voice only).",
+  "source": "Wikipedia 'Chakrapani Temple'; TN Temples Project. Temple legend told as tradition; the answer is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "chakrapani temple",
+    "chakrapani temple kumbakonam",
+    "chakrapani perumal",
+    "sudarshana chakra",
+    "kumbakonam",
+    "kumbakonam temples",
+    "lord vishnu",
+    "lord vishnu temple tamil",
+    "perumal temple",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "temple stories tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "tamil shorts",
+    "சக்கரபாணி",
+    "கும்பகோணம்",
+    "eight armed vishnu",
+    "third eye vishnu",
+    "vishnu with three eyes",
+    "shorts"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "thumbnail": {
+    "image": "output/Ascention/chakrapani-kumbakonam/shorts/s2_brow.jpg",
+    "text": "மூன்றாவது கண்?!",
+    "kicker": "",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "மகாவிஷ்ணு என்றால், நான்கு கரங்கள்.",
+      "en": "Lord Vishnu means four arms.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_06.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Legend illustration - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "சங்கு, சக்கரம், கதை, தாமரை.",
+      "en": "Conch, discus, mace, lotus.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_06.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Legend illustration - not a photograph",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "ஆனால் கும்பகோணத்தில் ஒரு கோயில் இருக்கிறது.",
+      "en": "But there is a temple in Kumbakonam.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_07.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Painted depiction, not the temple's actual idol",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "இங்கே பெருமாளுக்கு, எட்டு கரங்கள் என்று வர்ணிக்கிறார்கள்.",
+      "en": "Here the Lord is described with eight arms.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/flow/ck_07.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "நான்கு அல்ல, எட்டு!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "ஒவ்வொரு கரத்திலும், தெய்வீக ஆயுதங்கள்!",
+      "en": "Divine weapons in every hand!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/shorts/s2_arms.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Painted depiction, not the temple's actual idol",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "நெற்றியில், மூன்றாவது கண்ணும் உண்டு!",
+      "en": "And a third eye on the forehead!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/shorts/s2_brow.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Painted depiction, not the temple's actual idol",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "மூன்றாவது கண் என்றால், சிவபெருமான் என்றுதானே நினைப்போம்?",
+      "en": "A third eye makes us think of Shiva, doesn't it?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/shorts/s2_brow.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "மூன்றாவது கண்?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "அப்படியென்றால், ஏன் இந்தத் திருக்கோலம்?",
+      "en": "Then why this form?",
+      "visual": {
+        "kind": "bg",
+        "src": "output/Ascention/chakrapani-kumbakonam/flow/ck_07.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "Painted depiction, not the temple's actual idol",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "இதற்குப் பின்னால் இருக்கும் கதை என்ன?",
+      "en": "What is the story behind it?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/shorts/s2_arms.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "ஏன் இந்தத் திருக்கோலம்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/flow/ck_07.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s10",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Ascention/chakrapani-kumbakonam/flow/ck_07.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ]
+}

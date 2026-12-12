@@ -1,0 +1,41 @@
+{
+  "slug": "ramana-who-am-i-short",
+  "title": "நான் யார்? | ரமண மகரிஷி Shorts",
+  "description": "ரமண மகரிஷியின் 'நான் யார்?' (Who am I?) குறு நூலில் இருந்து -- ஆத்ம விசாரம் என்ற தன்-விசாரணை முறை, 60 வினாடிகளில்.",
+  "source": "Sri Ramanasramam, 'Who am I? (Nan Yar) -- The Teachings of Bhagavan Sri Ramana Maharshi', 8th ed. 2010 -- condensed/paraphrased into Tamil for this channel, not a literal translation.",
+  "format": "short",
+  "tags": ["ரமண மகரிஷி", "நான் யார்", "ஆத்ம விசாரம்", "Shorts", "தமிழ் ஆன்மீகம்", "தியானம்", "மன விழிப்பு"],
+  "music": "music/spiritual_pad.mp3",
+  "music_credit": "Original ambient pad, generated for this channel -- no external source.",
+  "photo_credits": [
+    "Ramana Maharshi (young, tiger skin, age ~21) -- classic early-1900s ashram photograph, reproduced in Sri Ramanasramam's own 'Who am I?' edition (public domain, pre-1928)",
+    "Ramana Maharshi (face close-up, elder) & (seated, elder) -- widely-published Sri Ramanasramam archive photographs, public domain in India (author died 1950, copyright expired 2010)",
+    "NOTE: a fourth, colourised portrait found alongside these was deliberately NOT used -- low resolution and unclear who made/holds rights to the colourisation itself; re-review before using it elsewhere"
+  ],
+  "thumbnail": {
+    "image": "assets/images/ramana_face_closeup.png",
+    "text": "நான் யார்?",
+    "kicker": "மன விழிப்புணர்வு",
+    "bias_y": 0.25
+  },
+  "cues": [
+    {"id": "c00", "text": "நான் யார்? இந்த ஒரே ஒரு கேள்வி போதும்.",
+     "visual": {"kind": "chapter", "bg": "assets/images/ramana_seated_elder.png"}},
+    {"id": "c01", "text": "இது ரமண மகரிஷி, தமிழ்நாட்டின் திருவண்ணாமலையில் வாழ்ந்த ஞானி.",
+     "visual": {"kind": "portrait", "src": "assets/images/ramana_young_tiger_skin.png", "bias_y": 0.2, "darken": 0.15}},
+    {"id": "c02", "text": "பதில்கள் தேடி அலையாதீர்கள். தேடுபவன் யார் என்று திரும்பிப் பாருங்கள்.",
+     "visual": {"kind": "portrait", "src": "assets/images/ramana_face_closeup.png", "bias_y": 0.25, "darken": 0.15}},
+    {"id": "c03", "text": "மனதில் முதலில் எழும் எண்ணம் -- 'நான்' என்பது. அதையே பற்றிக் கொள்ளுங்கள்.",
+     "visual": {"kind": "portrait", "src": "assets/images/ramana_seated_elder.png", "bias_y": 0.2, "darken": 0.15}},
+    {"id": "c04", "text": "'நான் யார்?' என்று விடாமல் கேளுங்கள். வேறு எண்ணம் வந்தால், அதை விடுங்கள் -- 'இது யாருக்கு எழுகிறது?' என்று திரும்பக் கேளுங்கள்.",
+     "visual": {"kind": "portrait", "src": "assets/images/ramana_face_closeup.png", "bias_y": 0.3, "darken": 0.2, "motion": "zoom_out"}},
+    {"id": "c05", "text": "எண்ணங்கள் ஓய்கின்றன. 'நான்' என்ற எண்ணமும் கரைகிறது. மிச்சம் இருப்பது அமைதி மட்டுமே.",
+     "visual": {"kind": "quote", "bg": "assets/images/ramana_seated_elder.png"}},
+    {"id": "c06", "text": "இதுவே ரமண மகரிஷி காட்டிய வழி. நீங்களும் இப்போதே கேளுங்கள் -- நான் யார்?",
+     "visual": {"kind": "portrait", "src": "assets/images/ramana_young_tiger_skin.png", "bias_y": 0.15, "darken": 0.2}},
+    {"id": "c07", "text": "இந்த வழிமுறை 'நான் யார்?' என்ற புத்தகத்தில் எழுதப்பட்டது.",
+     "visual": {"kind": "quote", "bg": "assets/images/ramana_face_closeup.png"}},
+    {"id": "c08", "text": "மேலும் ஞான பாடங்களுக்கு, இந்த சேனலை பின்தொடருங்கள்.",
+     "visual": {"kind": "chapter", "bg": "assets/images/ramana_seated_elder.png"}}
+  ]
+}

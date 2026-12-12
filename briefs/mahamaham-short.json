@@ -1,0 +1,148 @@
+{
+  "slug": "mahamaham-short",
+  "title": "கங்கையே வந்து நீராடும் குளம்! 😱 மகாமகம் 2028 | கும்பகோணம் #Shorts",
+  "description": "பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை, ஒன்பது புனித நதிகள் நீராட வரும் குளம் – கும்பகோணம் மகாமகக் குளம். 1909-ஆம் ஆண்டின் அரிய மகாமகப் படங்களுடன். அடுத்த மகாமகம்: 2028.",
+  "source": "Mahamaham festival and tank, Kumbakonam -- festival details as commonly documented (e.g. Wikipedia 'Mahamaham'); the nine-rivers belief and the amrita-pot sthala purana (Adi Kumbeswarar Temple) narrated as belief/legend. Next Mahamaham expected in 2028 (12-year cycle after 2016).",
+  "format": "short",
+  "voice": "ta-IN-ValluvarNeural",
+  "rate": "-10%",
+  "pitch": "-14Hz",
+  "voice_fx": "bass=g=3:f=120,aecho=0.8:0.75:45|85|140:0.28|0.18|0.10",
+  "music_credit": "Original tanpura-style drone (D / Sa-Pa), synthesized for this channel with ffmpeg -- no external source.",
+  "tags": [
+    "மகாமகம்",
+    "மகாமகம் 2028",
+    "கும்பகோணம்",
+    "மகாமகக் குளம்",
+    "கும்பமேளா",
+    "ஆதி கும்பேஸ்வரர்",
+    "கங்கை",
+    "Mahamaham",
+    "Mahamaham 2028",
+    "Kumbakonam",
+    "Kumbh Mela of the South",
+    "Tamil Shorts",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Photos via Wikimedia Commons (cropped, resized, slow zoom). CC BY-SA licences: https://creativecommons.org/licenses/by-sa/4.0/ , https://creativecommons.org/licenses/by-sa/3.0/",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:9_Indian_rivers_sangam,_Mahamaham_tank,_Kumbh_tirtha_site_Kumbhakonam_Tamil_Nadu_2.jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Mahamaham_tank,_Kumbakonam_ttkcvrvb122k23iph_(27).jpg",
+    "Vinayaraj -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Mahamaham_tank,_Kumbakonam_ttkcvrvb122k23iph_(56).jpg",
+    "Wiele & Klein -- Public domain -- https://commons.wikimedia.org/wiki/File:01Mahamakam_Festival_1909.jpg",
+    "Wiele & Klein -- Public domain -- https://commons.wikimedia.org/wiki/File:Mahamaham_Festival_in_Kumbakonam.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_11.jpg",
+    "Ms Sarah Welch -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:9_Indian_rivers_sangam,_Mahamaham_tank,_Kumbh_tirtha_site_Kumbhakonam_Tamil_Nadu_3.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File:Kumbeswarar_temple_09.jpg",
+    "Legend scenes (water ripple, the pot) are AI-generated illustrative art (FLUX.1-dev), not photographs."
+  ],
+  "thumbnail": {
+    "image": "assets/images/wm_mm_tank_steps.jpg",
+    "text": "கங்கையே நீராடும் குளம்!",
+    "kicker": "மகாமகம் 2028",
+    "bias_x": 0.78,
+    "bias_y": 0.2
+  },
+  "cues": [
+    {
+      "id": "h00",
+      "text": "இந்தக் குளத்தில், கங்கையே வந்து நீராடுகிறாள்!",
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_tank_rivers.jpg"
+      }
+    },
+    {
+      "id": "h01",
+      "text": "இது கும்பகோணம் மகாமகக் குளம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_tank_wide.jpg",
+        "bias_x": 0.55,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "h02",
+      "text": "பன்னிரண்டு ஆண்டுகளுக்கு ஒருமுறை, கங்கை, யமுனை உட்பட ஒன்பது புனித நதிகள், இங்கே வந்து நீராடுவதாக நம்பிக்கை.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_tank_shrine.jpg",
+        "bias_x": 0.55,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "h03",
+      "text": "ஏன் தெரியுமா? மக்கள் தங்களிடம் விட்டுச் சென்ற பாவங்களை, இங்கே கழுவிக்கொள்ள!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_water_ripple.png",
+        "bias_x": 0.5,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "h04",
+      "text": "புராணப்படி, பிரம்மாவின் அமுதக் கும்பம் உடைந்து, அந்த அமுதம் தேங்கிய இடம் இது.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/gen_two_pots_pond.png",
+        "bias_x": 0.3,
+        "darken": 0.1,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "h05",
+      "text": "இப்போது இதைப் பாருங்கள். இது, ஆயிரத்துத் தொள்ளாயிரத்து ஒன்பதாம் ஆண்டின் மகாமகம்.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_1909_a_right.jpg",
+        "bias_x": 0.5,
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "h06",
+      "text": "கண் எட்டும் தூரம் வரை, மனிதத் தலைகள் மட்டுமே!",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_mm_1909_b.jpg",
+        "bias_x": 0.5,
+        "darken": 0.0,
+        "motion": "zoom_out"
+      }
+    },
+    {
+      "id": "h07",
+      "text": "இன்றும், லட்சக்கணக்கான பக்தர்கள் இங்கே கூடுகிறார்கள். இதுவே, தென்னிந்தியாவின் கும்பமேளா.",
+      "visual": {
+        "kind": "bg",
+        "src": "assets/images/wm_kumbeswarar_chariots.jpg",
+        "bias_x": 0.5,
+        "darken": 0.1
+      }
+    },
+    {
+      "id": "h08",
+      "text": "அடுத்த மகாமகம், இரண்டாயிரத்து இருபத்தெட்டில். இன்னும் இரண்டு ஆண்டுகளுக்குள்!",
+      "quote": {
+        "text": "அடுத்த மகாமகம்: 2028"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "assets/images/wm_mm_tank_steps.jpg"
+      }
+    },
+    {
+      "id": "h09",
+      "text": "நீங்கள் போவீர்களா? கமெண்டில், ஓம் நமசிவாய என்று எழுதுங்கள்.",
+      "visual": {
+        "kind": "chapter",
+        "bg": "assets/images/wm_kumbeswarar_gopuram_tank.jpg"
+      }
+    }
+  ]
+}

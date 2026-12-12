@@ -1,0 +1,201 @@
+{
+  "slug": "kanchi-riddle-short",
+  "title": "நீங்கள் வணங்கும் பெருமாள் அசல் இல்லையா?! 😱 காஞ்சி வரதராஜர் ரகசியம் | Kanchipuram #Shorts",
+  "description": "காஞ்சிபுரம் வரதராஜப் பெருமாள் கோயிலில் நீங்கள் தினமும் வணங்கும் பெருமாள்… முதலில் வணங்கப்பட்ட பெருமாள் அல்ல! அப்படியானால், அசல் பெருமாள் எங்கே? இந்தக் கோயிலின் மிகப்பெரிய ரகசியத்தின் விடை, இணைக்கப்பட்டுள்ள முழு வீடியோவில்.\nThe Perumal you worship every day at the Kanchipuram Varadaraja temple is not the Perumal who was worshipped first. Where is the original? The answer is in the linked full video (tap the link above the title).",
+  "format": "short",
+  "music": "music/kanchi-riddle-short_bed.wav",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Kanchipuram Varadaraja Perumal temple (Divya Desam): 100-pillar hall, stone chain, lizards as commonly documented. The answer to the riddle is deliberately not told.",
+  "tags": [
+    "tamil temple",
+    "temples",
+    "ascension the sacred journey",
+    "ascension tamil",
+    "Kanchipuram Varadaraja Perumal",
+    "Varadharaja Perumal temple",
+    "Kanchipuram temples",
+    "Kanchi temple",
+    "108 divya desam",
+    "Divya Desam",
+    "lord vishnu temple tamil",
+    "tamilnadu temples",
+    "famous temples in tamilnadu",
+    "temple documentary tamil",
+    "kovil varalaru",
+    "tamil spiritual",
+    "Perumal temple",
+    "காஞ்சிபுரம் வரதராஜ பெருமாள்",
+    "திவ்ய தேசம்",
+    "Athi Varadar",
+    "kanchipuram temple secret",
+    "temple mystery tamil",
+    "kanchi",
+    "perumal secret",
+    "Shorts"
+  ],
+  "photo_credits": [
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%282%29.jpg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%2833%29.jpg",
+    "tshrinivasan -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple%2C_stone_chain%2C_kanchipuram.jpeg",
+    "Ravindraboopathi -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3AHallway_in_Varadharaja_Perumal_Temple%2C_Kanchipuram%2C_Tamil_Nadu%2C_India_%282008%29.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-23-Varadaraja-Perumal-Vahana-Mandapam-3-3D.jpg",
+    "VasuVR -- CC BY 4.0 -- https://commons.wikimedia.org/wiki/File%3ATNK25-E-36-Varadaraja-Perumal-100-Pillar-Mandapam-16BL-3D.jpg",
+    "Lodo from Moscow, Russia -- CC BY-SA 2.0 -- https://commons.wikimedia.org/wiki/File%3AVaradharaja_Perumal_Temple%2C_Kanchipuram_%2850065842567%29.jpg",
+    "Ravindraboopathi -- CC BY-SA 3.0 -- https://commons.wikimedia.org/wiki/File%3ATemple_Side_walls_of_Sanctum_in_Varadaraja_perumal_temple_kanchipuram.jpeg",
+    "Ssriram mt -- CC BY-SA 4.0 -- https://commons.wikimedia.org/wiki/File%3AVaradaraja_Perumal_Temple_Kanchipuram_%283%29.jpg"
+  ],
+  "thumbnail": {
+    "image": "output/perumal-02/flow/k_pillar15.jpg",
+    "text": "அசல் பெருமாள் எங்கே?!",
+    "kicker": "காஞ்சி வரதராஜர்",
+    "bias_x": 0.5,
+    "bias_y": 0.35
+  },
+  "cues": [
+    {
+      "id": "s00",
+      "text": "நீங்கள் தினமும் வணங்கும் பெருமாள்… முதலில் வணங்கப்பட்ட பெருமாள் அல்ல?!",
+      "en": "The Perumal you worship every day… is not the Perumal who was worshipped first?!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_ext0.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "அசல் பெருமாள் எங்கே?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s01",
+      "text": "காஞ்சிபுரம், வரதராஜப் பெருமாள் கோயில்.",
+      "en": "Kanchipuram, the Varadaraja Perumal temple.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_ext1.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s02",
+      "text": "இங்கே ஒரு சங்கிலி தொங்குகிறது… ஒரே கல்லில், இணைப்பே இல்லாமல் செதுக்கியது!",
+      "en": "A chain hangs here… carved from a single stone, with no joint!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_chain0.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s03",
+      "text": "கூரையில், ஒரு தங்கப் பல்லி… ஒரு வெள்ளிப் பல்லி!",
+      "en": "On the ceiling, a golden lizard… and a silver lizard!",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_lizard0.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "tag": "கோயில் மரபு",
+      "pause_after": 0.1
+    },
+    {
+      "id": "s04",
+      "text": "நூறு தூண்கள். ஒவ்வொன்றிலும் ஒரு கதை.",
+      "en": "A hundred pillars. A story on every one.",
+      "visual": {
+        "kind": "bg",
+        "src": "output/perumal-02/flow/k_pillar15.jpg",
+        "darken": 0.04,
+        "fill": true
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s05",
+      "text": "ஆனால், இவை எதுவும் இந்தக் கோயிலின் மிகப்பெரிய ரகசியம் இல்லை.",
+      "en": "But none of these is this temple's biggest secret.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_hall3.jpg",
+        "motion": "still",
+        "scale": 1.6
+      },
+      "quote": {
+        "text": "இதுவல்ல ரகசியம்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s06",
+      "text": "அசல் பெருமாள் எங்கே? அவர் ஏன் நாற்பது ஆண்டுகள் மறைந்திருக்கிறார்?",
+      "en": "Where is the original Perumal? Why does he stay hidden for forty years?",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_ext5.jpg",
+        "motion": "still",
+        "scale": 1.4
+      },
+      "quote": {
+        "text": "நாற்பது ஆண்டுகள் மறைவு?!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s07",
+      "text": "நீங்கள் என்ன நினைக்கிறீர்கள்? கமெண்ட்டில் சொல்லுங்கள்!",
+      "en": "What do you think? Tell us in the comments!",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_sanct0.jpg",
+        "motion": "still",
+        "scale": 1.8
+      },
+      "quote": {
+        "text": "உங்கள் யூகம்?"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s08",
+      "text": "முழு வீடியோவை, இந்த வீடியோவுக்குக் கீழே லிங்க் செய்திருக்கிறோம். அந்த லிங்கைத் தொட்டு, இப்போதே பாருங்கள்.",
+      "en": "The full video is linked below this one. Tap that link and watch it now.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_ext2.jpg",
+        "motion": "still",
+        "scale": 1.5
+      },
+      "quote": {
+        "text": "முழு வீடியோ… கீழே லிங்கில்!"
+      },
+      "pause_after": 0.1
+    },
+    {
+      "id": "s09",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "visual": {
+        "kind": "quote",
+        "bg": "output/perumal-02/flow/k_ext0.jpg",
+        "motion": "still",
+        "scale": 0.9,
+        "label": "SUBSCRIBE"
+      },
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "pause_after": 1.5
+    }
+  ],
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08"
+}

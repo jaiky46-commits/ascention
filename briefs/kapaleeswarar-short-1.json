@@ -1,0 +1,270 @@
+{
+ "slug": "kapaleeswarar-short-1",
+ "config": "config_shorts.json",
+ "format": "short",
+ "title": "ஒரு பாடல்... கலயம் வெடித்தது?! | The Pot of Ashes at Kapaleeswarar Temple, Mylapore #shorts",
+ "description": "",
+ "source": "Tamil Shaiva tradition: Sambandar's Poompavai Pathigam and Mylapore temple legends (labelled 'tradition' in the narration).",
+ "tags": [
+  "Kapaleeswarar",
+  "Mylapore",
+  "Poompavai",
+  "Nayanmars"
+ ],
+ "photo_credits": [
+  "AI-generated Thanjavur-style paintings (Google Flow)."
+ ],
+ "voice_fx": "anull",
+ "music": "music/kap_short_bed.wav",
+ "music_duck": true,
+ "thumbnail": {
+  "image": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Clay_pot_glowing_with_light_a593ff0d_2K.png",
+  "text": "கலயத்தில் என்ன?!",
+  "kicker": "KAPALEESWARAR TEMPLE"
+ },
+ "cues": [
+  {
+   "id": "s01",
+   "text": "இந்தக் கதை தொடங்குவது… ஒரு சாம்பல் கலயத்தில்.",
+   "en": "This story begins. In a pot of ashes.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-1\\c01.wav",
+   "sentences": [
+    {
+     "text": "இந்தக் கதை தொடங்குவது…",
+     "offset_s": 0.275,
+     "duration_s": 1.25
+    },
+    {
+     "text": "ஒரு சாம்பல் கலயத்தில்.",
+     "offset_s": 2.165,
+     "duration_s": 1.37
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Clay_pot_glowing_with_light_a593ff0d_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "s02",
+   "text": "சபதம் செய்த மனிதன், மரணத்துக்காகக் கூட அதை விட்டுக்கொடுக்க முடியாது. அவர் மகளின் உடலை எரித்தார். எலும்புகளையும் சாம்பலையும் ஒரு மண் கலயத்தில் சேகரித்தார். அதை மூடினார். தன் வீட்டின் ஓர் அறையில் வைத்தார். ஒவ்வொரு நாளும் காத்திருந்தார்.",
+   "en": "A man who has made a vow cannot give it up, not even for death. He cremated his daughter's body. He gathered the bones and ashes into a clay pot. He sealed it. He kept it in a room of his house. Every day, he waited.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-1\\c02.wav",
+   "sentences": [
+    {
+     "text": "சபதம் செய்த மனிதன், மரணத்துக்காகக் கூட அதை விட்டுக்கொடுக்க முடியாது.",
+     "offset_s": 0.255,
+     "duration_s": 4.42
+    },
+    {
+     "text": "அவர் மகளின் உடலை எரித்தார்.",
+     "offset_s": 5.235,
+     "duration_s": 1.74
+    },
+    {
+     "text": "எலும்புகளையும் சாம்பலையும் ஒரு மண் கலயத்தில் சேகரித்தார்.",
+     "offset_s": 7.445,
+     "duration_s": 3.33
+    },
+    {
+     "text": "அதை மூடினார்.",
+     "offset_s": 11.265,
+     "duration_s": 0.79
+    },
+    {
+     "text": "தன் வீட்டின் ஓர் அறையில் வைத்தார்.",
+     "offset_s": 12.705,
+     "duration_s": 1.84
+    },
+    {
+     "text": "ஒவ்வொரு நாளும் காத்திருந்தார்.",
+     "offset_s": 15.065,
+     "duration_s": 1.72
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Sivanesar_placing_ashes_into_pot_d3016f6a_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "s03",
+   "text": "ஆண்டுகள் கடந்தன. அந்தக் கலயம் இருட்டில் அமர்ந்திருந்தது.",
+   "en": "Years went by. The pot sat in the dark.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-1\\c03.wav",
+   "sentences": [
+    {
+     "text": "ஆண்டுகள் கடந்தன.",
+     "offset_s": 0.235,
+     "duration_s": 0.98
+    },
+    {
+     "text": "அந்தக் கலயம் இருட்டில் அமர்ந்திருந்தது.",
+     "offset_s": 1.635,
+     "duration_s": 2.14
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Clay_pot_in_dark_room_64df275f_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "s04",
+   "text": "பின்னர் ஒருநாள், மயிலை நகரமெங்கும் ஒரு செய்தி காட்டுத்தீ போலப் பரவியது. ஞானசம்பந்தர் வருகிறார்.",
+   "en": "Then one day, news spread through Mylapore like wildfire. Sambandar is coming.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-1\\c04.wav",
+   "sentences": [
+    {
+     "text": "பின்னர் ஒருநாள், மயிலை நகரமெங்கும் ஒரு செய்தி காட்டுத்தீ போலப் பரவியது.",
+     "offset_s": 0.28,
+     "duration_s": 4.51
+    },
+    {
+     "text": "ஞானசம்பந்தர் வருகிறார்.",
+     "offset_s": 5.15,
+     "duration_s": 1.47
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Child-saint_carried_in_decorated…_629d1bdd_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "s05",
+   "text": "கலயத்தை இறைவன் சன்னதிக்கு முன் வைத்தார்கள். சம்பந்தர் அதன் முன் நின்றார். இறந்த பெண்ணின் சாம்பலுக்கு முன்… கபாலீஸ்வரருக்கு முன்…",
+   "en": "They placed the pot before the sanctum. Sambandar stood before it. Before the ashes of a dead girl... before Kapaleeswarar...",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-1\\c05.wav",
+   "sentences": [
+    {
+     "text": "கலயத்தை இறைவன் சன்னதிக்கு முன் வைத்தார்கள்.",
+     "offset_s": 0.245,
+     "duration_s": 2.71
+    },
+    {
+     "text": "சம்பந்தர் அதன் முன் நின்றார்.",
+     "offset_s": 3.545,
+     "duration_s": 1.57
+    },
+    {
+     "text": "இறந்த பெண்ணின் சாம்பலுக்கு முன்…",
+     "offset_s": 5.575,
+     "duration_s": 1.81
+    },
+    {
+     "text": "கபாலீஸ்வரருக்கு முன்…",
+     "offset_s": 8.205,
+     "duration_s": 1.36
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Saint_blessing_Poompavai_in_pain…_8858e323_2K.png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "s06",
+   "text": "எட்டுப் பாடல்கள். ஒன்பது. கூட்டம் மூச்சு விடவில்லை.",
+   "en": "Eight verses. Nine. The crowd did not breathe.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-1\\c06.wav",
+   "sentences": [
+    {
+     "text": "எட்டுப் பாடல்கள்.",
+     "offset_s": 0.315,
+     "duration_s": 0.99
+    },
+    {
+     "text": "ஒன்பது.",
+     "offset_s": 1.825,
+     "duration_s": 0.43
+    },
+    {
+     "text": "கூட்டம் மூச்சு விடவில்லை.",
+     "offset_s": 2.825,
+     "duration_s": 1.44
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Devotees_watching_young_saint_e7520dee_2K (1).png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_out"
+   }
+  },
+  {
+   "id": "s07",
+   "text": "பின்னர்… பத்தாவது பாடல். அப்போது…",
+   "en": "Then... the tenth verse. Then...",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-1\\c07.wav",
+   "sentences": [
+    {
+     "text": "பின்னர்…",
+     "offset_s": 0.295,
+     "duration_s": 0.34
+    },
+    {
+     "text": "பத்தாவது பாடல்.",
+     "offset_s": 1.255,
+     "duration_s": 0.88
+    },
+    {
+     "text": "அப்போது…",
+     "offset_s": 2.94,
+     "duration_s": 0.53
+    }
+   ],
+   "visual": {
+    "kind": "bg",
+    "src": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Saint_singing_with_gold_relief_de17f3df_2K (1).png",
+    "darken": 0.0,
+    "bias_x": 0.5,
+    "bias_y": 0.5,
+    "motion": "zoom_in"
+   }
+  },
+  {
+   "id": "s99",
+   "text": "முழுக் கதை — இணைக்கப்பட்ட வீடியோவில்",
+   "en": "The full story is in the linked video.",
+   "audio_file": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\audio\\kapaleeswarar-short-1\\cta.wav",
+   "sentences": [
+    {
+     "text": "முழுக் கதை — இணைக்கப்பட்ட வீடியோவில்",
+     "offset_s": 0.0,
+     "duration_s": 3.2
+    }
+   ],
+   "visual": {
+    "kind": "quote",
+    "bg": "D:\\Claude Project\\63 Nayanmars\\kapaleeswarar\\Flow\\clean\\Clay_pot_glowing_with_light_a593ff0d_2K.png",
+    "label": ""
+   },
+   "quote": {
+    "text": "முழுக் கதை — இணைக்கப்பட்ட வீடியோவில்"
+   }
+  }
+ ]
+}

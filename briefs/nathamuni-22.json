@@ -1,0 +1,1771 @@
+{
+  "slug": "nathamuni-22",
+  "voice": "ta-IN-PallaviNeural",
+  "rate": "-6%",
+  "pitch": "+0Hz",
+  "title": "நாதமுனிகள் எப்படி தொலைந்த 4000 பாசுரங்களை மீட்டார்?",
+  "description": "",
+  "music": "music/nathamuni-22_bed.wav",
+  "music_duck": true,
+  "voice_fx": "bass=g=1.5:f=160,aecho=0.8:0.5:35:0.08",
+  "music_credit": "Original music: tanpura drone and a Mohanam melody, made for this channel.",
+  "source": "Sri Vaishnava tradition (Guruparampara): Nathamuni hears the Aravamudhe decad (Thiruvaimozhi 5.8) at Sarangapani, Kumbakonam; Alwarthirunagari (Thirukkurugur); Parankusa Dasar; Madhurakavi Alvar's Kanninun Siruthambu (11 verses) recited 12,000 times; the Naalayira Divya Prabandham. The vision and recovery are presented as tradition.",
+  "tags": [
+    "நாதமுனிகள்",
+    "நாலாயிர திவ்யப் பிரபந்தம்",
+    "Nathamuni",
+    "Divya Prabandham",
+    "Sarangapani"
+  ],
+  "photo_credits": [
+    "AI-generated images (Google Flow)."
+  ],
+  "timeline": [
+    "ஆழ்வார் காலம்",
+    "நாதமுனிகள்",
+    "பாசுர மீட்பு",
+    "கோயில் பாராயணம்",
+    "இன்று"
+  ],
+  "timeline_shots": [
+    "l15",
+    "l55",
+    "l86",
+    "l104",
+    "l131"
+  ],
+  "thumbnail": {
+    "image": "output/nathamuni/flow/nm_golden_revelation.jpg",
+    "text": "நாதமுனிகள்",
+    "bias_x": 0.5,
+    "bias_y": 0.35,
+    "zones": {
+      "top": "தொலைந்த 4000 பாசுரங்கள் மீண்டது எப்படி?",
+      "center": "நாதமுனிகள்",
+      "bottom": "11 பாடல்கள்… 12,000 முறை… பிறகு?"
+    }
+  },
+  "cues": [
+    {
+      "id": "l00",
+      "text": "ஒரு நிமிடம் யோசித்துப் பாருங்கள்…",
+      "en": "Just think about it for a minute…",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_palm_leaves_dark_anim.mp4"
+      }
+    },
+    {
+      "id": "l01",
+      "text": "இன்று ஆயிரக்கணக்கான கோயில்களில் ஒலிக்கும் 4000 தமிழ்ப் பாசுரங்கள்… ஒருகாலத்தில் முழுவதுமாக மறைந்து போயிருந்தால்?",
+      "en": "The 4000 Tamil hymns that ring out in thousands of temples today… what if, once, they had vanished completely?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l02",
+      "text": "ஒரு பாடலும் இல்லை. ஒரு ஓலைச்சுவடியும் இல்லை. அந்தப் பாடல்களை அறிந்த ஒருவர் கூட இல்லை.",
+      "en": "Not one song. Not one palm-leaf manuscript. Not a single person who knew them.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_empty_leaves.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l03",
+      "text": "அப்படியென்றால்… இன்று நாம் கேட்கும் அந்த 4000 பாசுரங்கள், மீண்டும் நம்மிடம் எப்படி வந்தன?",
+      "en": "Then… how did the 4000 hymns we hear today come back to us?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_devotees_singing.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l04",
+      "text": "யார் அந்த மனிதர்? தொலைந்து போன ஒரு மிகப்பெரிய தமிழ்ப் பொக்கிஷத்தைத் தேடி, ஊர் ஊராக அலைந்தவர்?",
+      "en": "Who was the man who wandered from town to town, searching for a huge lost Tamil treasure?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_old_map.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l05",
+      "text": "அவரிடம் எந்தப் புத்தகமும் இல்லை. எந்த நூலகமும் இல்லை. முழுமையான ஒரு சுவடி கூட இல்லை.",
+      "en": "He had no book. No library. Not even one complete manuscript.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_empty_leaves.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l06",
+      "text": "இருந்தது… சில வரிகள் மட்டுமே.",
+      "en": "All he had… was a few lines.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "சில வரிகள் மட்டுமே!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_few_lines.jpg",
+        "motion": "still",
+        "scale": 1.6
+      }
+    },
+    {
+      "id": "l07",
+      "text": "அந்தச் சில வரிகளிலிருந்து, 4000 பாசுரங்கள் வரை சென்ற அந்தப் பயணம் எப்படி நடந்தது? இன்று அதைத்தான் பார்க்கப் போகிறோம்.",
+      "en": "How did the journey go from those few lines all the way to 4000 hymns? That's what we'll see today.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_few_lines.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l08",
+      "text": "இந்தப் பயணத்தில், இரவிலும் உறங்காத ஒரு மரம் இருக்கிறது. பதினாறு ஆண்டுகள் பேசாத ஒருவர் சொன்ன ஒரு புதிருக்கான பதில் இருக்கிறது.",
+      "en": "On this journey there is a tree that does not sleep even at night, and the answer to a riddle from someone who had not spoken for sixteen years.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_uranga_puli.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l09",
+      "text": "பல நூற்றாண்டுகள் கழித்து மீண்டும் வந்ததாகச் சொல்லப்படும் ஒரு நூலும் இருக்கிறது. அதனால் கடைசி வரை பாருங்கள். இந்தக் கதையின் மிகப்பெரிய திருப்பம் முடிவில்தான் இருக்கிறது.",
+      "en": "And a book said to have come back after many centuries. So watch till the end: the biggest twist in this story comes at the very end.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_yoga_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l10",
+      "text": "நம்முடைய முந்தைய வீடியோவில், கும்பகோணம் சாரங்கபாணி கோயிலில் இருக்கும் ஏழு அதிசயங்களைப் பார்த்தோம்.",
+      "en": "In our last video, we saw seven wonders of the Sarangapani temple in Kumbakonam.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/chariot_sanctum.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l11",
+      "text": "தேர் வடிவக் கருவறை, ஆறு மாதங்களுக்கு ஒருமுறை மாறும் வாசல்… மேலும் இந்தக் கோயிலுடன் தொடர்புடைய ஒரு பெரிய ரகசியம். 4000 பாசுரங்களின் கதை.",
+      "en": "The chariot-shaped sanctum, the gate that changes every six months… and a big secret connected to this temple. The story of the 4000 hymns.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/two_gates.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l12",
+      "text": "அந்த வீடியோவைப் பார்த்த பலருக்கும் ஒரு கேள்வி வந்திருக்கும்: \"சரி… அந்த 4000 பாடல்கள் எப்படிக் கிடைத்தன?\"",
+      "en": "Many of you who watched it must have wondered: \"So… how were those 4000 songs found?\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_devotees_singing.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l13",
+      "text": "அதற்கு முன் உங்களிடம் ஒரு கேள்வி. சாரங்கபாணி கோயிலுக்கு நீங்கள் எத்தனை முறை சென்றிருக்கிறீர்கள்? இன்னும் செல்லவில்லை என்றால், எந்த ஊரிலிருந்து பார்க்கிறீர்கள் என்று கமெண்டில் சொல்லுங்கள்.",
+      "en": "Before that, a question for you. How many times have you been to the Sarangapani temple? If you haven't been yet, tell us in the comments which town you're watching from.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l14",
+      "text": "ஏனென்றால் இந்தக் கதை அந்தக் கோயிலில் தொடங்கி, தமிழ்நாட்டின் தென்கோடி வரை செல்கிறது.",
+      "en": "Because this story starts in that temple, and goes all the way to the southern tip of Tamil Nadu.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_map_south.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l15",
+      "text": "கதை நம்மை மீண்டும் கும்பகோணத்திற்கே அழைத்துச் செல்கிறது.",
+      "en": "The story takes us back to Kumbakonam.",
+      "pause_after": 0.25,
+      "tl": 1,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_old_kumbakonam_anim.mp4"
+      }
+    },
+    {
+      "id": "l16",
+      "text": "அந்தக் காலத்தில், சாரங்கபாணி பெருமாள் சன்னதியில், மேற்கிலிருந்து வந்த சில பக்தர்கள் ஒரு இனிமையான தமிழ்ப் பாடலைப் பாடிக்கொண்டிருந்தார்கள்.",
+      "en": "In those days, in the shrine of Lord Sarangapani, some devotees who had come from the west were singing a sweet Tamil song.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/aravamudhan.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l17",
+      "text": "அந்தப் பாடல்… \"ஆராவமுதே…\"",
+      "en": "That song… \"Aravamudhe…\"",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "ஆராவமுதே…"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_devotees_singing.jpg",
+        "motion": "still",
+        "scale": 2.0
+      }
+    },
+    {
+      "id": "l18",
+      "text": "அதைக் கேட்டுக்கொண்டு நின்ற ஒருவருக்கு, அந்தப் பாடலுக்குப் பின்னால் இருக்கும் உலகத்தை அறியாமல் இருக்கவே முடியவில்லை.",
+      "en": "One man standing there listening just couldn't stop wondering about the world behind that song.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_nathamuni_listening_anim.mp4"
+      }
+    },
+    {
+      "id": "l19",
+      "text": "காட்டுமன்னார்கோயிலில் பிறந்த ஒரு பெரிய பக்தர்… அவர்தான் நாதமுனிகள்.",
+      "en": "A great devotee born in Kattumannarkoil… that was Nathamuni.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_kattumannarkoil.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l20",
+      "text": "காட்டுமன்னார்கோயிலின் பழைய பெயர் வீரநாராயணபுரம். அங்கே கோயில் கொண்டிருப்பவர் வீரநாராயணப் பெருமாள். மக்கள் அன்போடு அவரை மன்னனார் என்று அழைக்கிறார்கள்.",
+      "en": "Kattumannarkoil's old name is Veeranarayanapuram. Its Lord is Veeranarayana Perumal, whom people lovingly call Mannanar.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_kattumannarkoil.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l21",
+      "text": "இன்றும் அந்த வீரநாராயணப் பெருமாள் கோயிலுக்குள், நாதமுனிகளுக்கும், அவருடைய பேரன் ஆளவந்தாருக்கும் தனித்தனிச் சன்னதிகள் இருக்கின்றன.",
+      "en": "Even today, inside that Veeranarayana Perumal temple, there are separate shrines for Nathamuni and for his grandson, Alavandar.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_kattumannarkoil.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l22",
+      "text": "ஒரு தாத்தா மீட்டெடுத்த மரபை, அவருடைய பேரன் எப்படித் தொடர்ந்து எடுத்துச் சென்றார்? அதைக் கதையின் இறுதியில் பார்ப்போம்.",
+      "en": "How did a grandson carry forward the tradition his grandfather recovered? We'll see that at the end of the story.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_young_nathamuni.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l23",
+      "text": "நாதமுனிகள் ஏறக்குறைய ஒன்பது அல்லது பத்தாம் நூற்றாண்டில் வாழ்ந்தவர் என்று அறிஞர்கள் கருதுகிறார்கள். சரியான ஆண்டுகள் குறித்துப் பல கருத்துகள் இருக்கின்றன.",
+      "en": "Scholars believe Nathamuni lived around the ninth or tenth century. There are many views on the exact years.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_young_nathamuni.jpg",
+        "darken": 0.0
+      },
+      "tag": "வரலாறு"
+    },
+    {
+      "id": "l24",
+      "text": "குருபரம்பரை மரபுகளில், நாதமுனிகள் அரங்கநாதன் அல்லது ரங்கநாதன் என்ற பெயராலும் குறிப்பிடப்படுகிறார்.",
+      "en": "In the Guruparampara traditions, Nathamuni is also referred to by the name Aranganathan, or Ranganathan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_young_nathamuni.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l25",
+      "text": "சிறு வயதிலிருந்தே வேதம், இசை, யோகம் மூன்றிலும் ஆழ்ந்த பயிற்சி பெற்றவர். அதனால்தான் அவரை முனி என்று போற்றினார்கள்.",
+      "en": "From a young age he trained deeply in the Vedas, in music and in yoga. That is why he was honoured as a 'Muni', a sage.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_young_nathamuni.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l26",
+      "text": "தன் ஊர்ப் பெருமாளுக்கு அன்றாடம் தொண்டு செய்து வந்தார். அவருடைய மனதில் ஒரே ஆசை: இறைவனுக்கு இன்னும் அழகான முறையில் சேவை செய்ய வேண்டும்.",
+      "en": "Every day he served the Lord of his own town. One wish filled his heart: to serve God in an even more beautiful way.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_temple_service.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l27",
+      "text": "பாடல் முடிந்தது. ஆனால் அந்தக் கடைசி வரி, நாதமுனிகளின் மனதில் ஒரு கேள்வியை விதைத்தது.",
+      "en": "The song ended. But its last line planted a question in Nathamuni's mind.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_nathamuni_listening.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l28",
+      "text": "அந்தக் கடைசி வரியில் என்ன இருந்தது தெரியுமா? \"ஓராயிரத்துள் இப்பத்தும்\" என்று வருகிறது. அதாவது, \"ஆயிரம் பாடல்களில் இது பத்து\" என்று அர்த்தம்.",
+      "en": "Do you know what that last line said? \"Oraayiratthul ippatthum\". Which means, \"these ten, out of a thousand songs\".",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "ஓராயிரத்துள் இப்பத்தும்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_few_lines.jpg",
+        "motion": "still",
+        "scale": 1.5
+      }
+    },
+    {
+      "id": "l29",
+      "text": "நாதமுனிகளுக்கு உடனே புரிந்தது: இவை வெறும் சில பாடல்கள் அல்ல! இவற்றுக்குப் பின்னால் ஆயிரம் பாடல்கள் இருக்கின்றன!",
+      "en": "Nathamuni understood at once: these aren't just a few songs! There are a thousand songs behind them!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_nathamuni_listening.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l30",
+      "text": "இதில் இன்னொரு நுட்பம் இருக்கிறது. நம்மாழ்வாரின் திருவாய்மொழியில், ஒவ்வொரு பதிகமும் பத்துப் பாடல்கள். அதோடு, அந்தப் பதிகத்தைப் பாடுவதன் பலனைச் சொல்லும் பதினொன்றாவது பாடல் ஒன்று.",
+      "en": "There's another subtlety here. In Nammalvar's Thiruvaimozhi, every decad has ten songs, plus an eleventh that tells the fruit of singing it.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_few_lines.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l31",
+      "text": "அதனால்தான் அந்தப் பக்தர்கள் பாடியது பதினொரு பாடல்கள். அந்தப் பதினொன்றாவது பாடலில்தான், இந்தக் குறிப்பு ஒளிந்திருந்தது.",
+      "en": "That's why the devotees sang eleven songs. And it was in that eleventh song that this clue was hidden.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_few_lines.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l32",
+      "text": "இந்தப் பதிகம் திருக்குடந்தைப் பெருமாளைப் பற்றியது. அதாவது, இதே சாரங்கபாணிப் பெருமாளைப் பற்றி நம்மாழ்வார் பாடியது. திருவாய்மொழி, ஐந்தாம் பத்து, எட்டாம் திருவாய்மொழி.",
+      "en": "This decad is about the Lord of Thirukkudanthai: Nammalvar sang it about this very Sarangapani Perumal. Thiruvaimozhi, the fifth hundred, the eighth decad.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/aravamudhan.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l33",
+      "text": "இன்னொரு சுவாரஸ்யமான விஷயம் சொல்லட்டுமா? இந்தக் கோயில் பெருமாளுக்கு இன்னொரு பெயர் உண்டு. ஆராவமுதன். அதே பாடலின் முதல் வார்த்தை. ஒரு பாடல் பெருமாளுக்கே பெயரான இடம் இது என்று சொல்வார்கள்.",
+      "en": "Shall I tell you another interesting thing? The Lord of this temple has another name. Aravamudhan. The very first word of that song. People say this is the place where a song became the Lord's own name.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/aravamudhan.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l34",
+      "text": "சரி… அப்படியென்றால் அந்த ஆயிரம் பாடல்கள் எங்கே?",
+      "en": "So… where were those thousand songs?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_empty_shelf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l35",
+      "text": "அவர் அந்தப் பாடகர்களிடம் கேட்டார்: \"இந்தப் பாடல் உங்களுக்கு எங்கிருந்து கிடைத்தது? இன்னும் பாடல்கள் தெரியுமா? இதை எழுதியவர் யார்?\"",
+      "en": "He asked the singers: \"Where did you get this song? Do you know any more? Who wrote it?\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_nathamuni_asks.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l36",
+      "text": "ஆனால் கிடைத்த பதில் இன்னும் பெரிய அதிர்ச்சியாக இருந்தது. அவர்களுக்குத் தெரிந்தது அந்தப் பதினொரு பாடல்கள் மட்டுமே.",
+      "en": "But the answer was an even bigger shock. All they knew were those eleven songs.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_nathamuni_asks.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l37",
+      "text": "ஒரு மிகப்பெரிய தமிழ்ப் பொக்கிஷம்… காலத்தின் இருளுக்குள் மறைந்து போயிருந்தது.",
+      "en": "A huge Tamil treasure… had disappeared into the darkness of time.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_empty_shelf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l38",
+      "text": "ஆனால் இவ்வளவு பெரிய பொக்கிஷம் எப்படித் தொலைந்து போனது?",
+      "en": "But how could such a great treasure be lost?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_palm_leaves_dark.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l39",
+      "text": "அந்தக் காலத்தில் பாடல்கள் பெரும்பாலும் வாய்மொழியாகவே பரவின. எழுதி வைத்தாலும், அது ஓலைச்சுவடியில்தான்.",
+      "en": "In those days, songs spread mostly by word of mouth. Even when they were written down, it was on palm leaves.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_crumbling_leaves.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l40",
+      "text": "ஓலைச்சுவடிகளுக்கு ஆயுள் குறைவு. ஈரம், பூச்சி, கரையான்… சில தலைமுறைகளில் அவை உதிர்ந்துவிடும். மீண்டும் மீண்டும் படியெடுக்காவிட்டால், பாடலும் அழிந்துவிடும்.",
+      "en": "Palm leaves don't last long. Damp, insects, termites… within a few generations they crumble. Unless they are copied again and again, the song dies with them.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_crumbling_leaves.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l41",
+      "text": "சரியான காரணம் இன்றும் உறுதியாகத் தெரியவில்லை. ஆனால் ஒன்று மட்டும் தெளிவு: அந்தப் பாடல்கள் மறையும் நிலையில் இருந்தன.",
+      "en": "The exact reason is still not known for certain. But one thing is clear: those songs were on the verge of vanishing.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_history_faith.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l42",
+      "text": "நம்மில் பெரும்பாலானவர்கள் இங்கேயே நின்றிருப்போம். \"கிடைத்தது இவ்வளவுதான்\" என்று விட்டுவிட்டுப் போயிருப்போம்.",
+      "en": "Most of us would have stopped right there. We'd have said, \"That's all there is,\" and walked away.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_nathamuni_departs_anim.mp4"
+      }
+    },
+    {
+      "id": "l43",
+      "text": "ஆனால் நாதமுனிகள் அப்படிச் செய்யவில்லை. அவர் முடிவு செய்தார்: \"இந்தப் பாடல்கள் இருந்திருக்கின்றன என்றால், அவற்றின் தடயமும் எங்காவது இருக்க வேண்டும்!\"",
+      "en": "But Nathamuni didn't. He decided: \"If these songs once existed, there has to be a trace of them somewhere!\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_nathamuni_departs_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l44",
+      "text": "அங்கிருந்துதான் ஒரு தேடல் தொடங்குகிறது.",
+      "en": "And that's where the search begins.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_old_map.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l45",
+      "text": "ஆனால் அந்தத் தேடல் எங்கே போய் முடியும் என்று, அன்று நாதமுனிகளுக்கே தெரிந்திருக்கவில்லை.",
+      "en": "But where that search would end, even Nathamuni did not know that day.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_old_map.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l46",
+      "text": "இன்றைய கூகுள் மேப்ஸ் இல்லை. தொலைபேசி இல்லை. இணையம் இல்லை. புத்தகங்கள் நிறைந்த நூலகமும் இல்லை.",
+      "en": "No Google Maps like today. No phone. No internet. No libraries full of books.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_old_map.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l47",
+      "text": "இருந்தது… இரண்டு கால்கள். கொஞ்சம் நினைவுகள். வாய்மொழியாகப் பரவிய சில வரிகள்.",
+      "en": "All there was… two feet. A little memory. A few lines passed on by word of mouth.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_village_search.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l48",
+      "text": "அவற்றை மட்டும் நம்பி, நாதமுனிகள் ஊர் ஊராகத் தேடத் தொடங்கினார்.",
+      "en": "Trusting only those, Nathamuni began searching from town to town.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_village_search.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l49",
+      "text": "ஒருவரிடம் கேட்டார். இன்னொருவரிடம் கேட்டார். \"பழைய பாடல்கள் தெரியுமா? பழைய சுவடிகள் ஏதாவது இருக்கின்றனவா?\"",
+      "en": "He asked one person. He asked another. \"Do you know the old songs? Do you have any old manuscripts?\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_temple_search.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l50",
+      "text": "ஆனால்… பதிலே இல்லை.",
+      "en": "But… no answer at all.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_empty_leaves.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l51",
+      "text": "அந்த ஆயிரம் பாடல்களை எழுதியவர் யார் என்று அவருக்கு எப்படித் தெரிந்தது தெரியுமா? அந்தப் பாடலிலேயே \"குருகூர்ச் சடகோபன்\" என்று பெயர் வருகிறது. அதுதான் அவருக்குக் கிடைத்த அடுத்த தடயம்.",
+      "en": "Do you know how he found out who wrote those thousand songs? The name \"Kurugoor Sadagopan\" appears in the song itself. That was his next clue.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_few_lines.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l52",
+      "text": "தேடல் அவரை இன்னும் தெற்கே அழைத்துச் சென்றது.",
+      "en": "The search took him further south.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_map_south.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l53",
+      "text": "நம்மாழ்வார் அவதரித்ததாக நம்பப்படும் திருக்குருகூர். இன்று நாம் அழைக்கும் ஆழ்வார்திருநகரி.",
+      "en": "Thirukkurugur, believed to be the birthplace of Nammalvar. What we call Alwarthirunagari today.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_alwarthirunagari_anim.mp4"
+      }
+    },
+    {
+      "id": "l54",
+      "text": "இங்கே அவர் ஒருவரைச் சந்திக்கிறார். அந்தச் சந்திப்புதான் இந்தப் பயணத்தின் மிகப்பெரிய திருப்பம்.",
+      "en": "Here, he meets someone. That meeting is the biggest turning point of this journey.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_alwarthirunagari_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l55",
+      "text": "ஆனால் அந்தச் சந்திப்பைப் பார்ப்பதற்கு முன், இந்த ஊரின் கதையைக் கொஞ்சம் தெரிந்துகொள்வோம். நாதமுனிகளுக்குப் பல நூற்றாண்டுகளுக்கு முன்பு…",
+      "en": "But before we see that meeting, let's learn a little of this town's story. Centuries before Nathamuni…",
+      "pause_after": 0.25,
+      "tl": 0,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_alwarthirunagari_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l56",
+      "text": "திருக்குருகூரில் காரி, உடையநங்கை என்ற தம்பதிக்கு ஒரு குழந்தை பிறந்தது. அந்தக் குழந்தை அழவில்லை. பால் குடிக்கவில்லை. கண்களைக் கூடத் திறக்கவில்லை என்கிறது மரபு.",
+      "en": "In Thirukkurugur, a child was born to Kaari and Udaiyanangai. Tradition says the child did not cry, did not feed, did not even open its eyes.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_baby_tamarind.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l57",
+      "text": "கவலைப்பட்ட பெற்றோர் அந்தக் குழந்தையைக் கோயிலுக்குக் கொண்டு சென்றார்கள். குழந்தை தானாகவே அங்கிருந்த புளியமரத்தின் பொந்துக்குள் சென்று அமர்ந்ததாம்.",
+      "en": "The worried parents took the child to the temple. The child, it is said, went by itself into the hollow of the tamarind tree there and sat down.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_baby_tamarind.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l58",
+      "text": "பதினாறு ஆண்டுகள் அங்கேயே, பேசாமல், தியானத்தில் இருந்ததாக மரபு சொல்கிறது.",
+      "en": "Tradition says he stayed there for sixteen years, silent, in meditation.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_uranga_puli.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l59",
+      "text": "பிறக்கும் உயிர்களை மயக்கும் 'சடம்' என்ற காற்றை அவர் விரட்டியதால், அவருக்குச் சடகோபன் என்று பெயர் வந்ததாகச் சொல்வார்கள். நினைவிருக்கிறதா? அந்தப் பாடலில் வந்த அதே பெயர்!",
+      "en": "It is said he drove away 'Sadam', the air that clouds every newborn, and so he was named Sadagopan. Remember? The very name in that song!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_uranga_puli.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l60",
+      "text": "அதே காலத்தில், வடக்கே யாத்திரை சென்றிருந்த மதுரகவி என்ற அந்தணர், ஒரு இரவு தெற்கு வானில் ஒரு ஒளியைக் கண்டாராம்.",
+      "en": "At the same time, a Brahmin named Madhurakavi, on pilgrimage in the north, saw a light in the southern sky one night, it is said.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_northern_light_anim.mp4"
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l61",
+      "text": "அந்த ஒளியைப் பின்தொடர்ந்து, பல நாட்கள் நடந்து, அவர் வந்து சேர்ந்த இடம்… இதே புளியமரம்.",
+      "en": "He followed that light, walking for many days, and the place he finally reached… was this very tamarind tree.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_northern_light_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l62",
+      "text": "மரத்தடியில் கண்மூடி அமர்ந்திருந்த அந்த இளைஞரிடம், மதுரகவி ஒரு புதிர் கேட்டார்: \"செத்ததின் வயிற்றில் சிறியது பிறந்தால், எத்தைத் தின்று எங்கே கிடக்கும்?\"",
+      "en": "Madhurakavi asked the young man sitting with closed eyes a riddle: \"If the small is born in the belly of the dead, what will it eat, and where will it lie?\"",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "செத்ததின் வயிற்றில் சிறியது பிறந்தால், எத்தைத் தின்று எங்கே கிடக்கும்?"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_madhurakavi_riddle.jpg",
+        "motion": "still",
+        "scale": 1.1
+      }
+    },
+    {
+      "id": "l63",
+      "text": "பதினாறு ஆண்டுகள் பேசாதவர், முதல் முறையாகப் பதில் சொன்னார்: \"அத்தைத் தின்று அங்கே கிடக்கும்!\"",
+      "en": "The one who had not spoken for sixteen years answered for the first time: \"It will eat that, and lie there!\"",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "அத்தைத் தின்று அங்கே கிடக்கும்!"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_madhurakavi_riddle.jpg",
+        "motion": "still",
+        "scale": 1.5
+      }
+    },
+    {
+      "id": "l64",
+      "text": "உணர்வற்ற உடலுக்குள் ஒரு ஆன்மா பிறந்தால், அது எதை அனுபவித்து எங்கே இருக்கும் என்பது கேள்வி. அந்த உடலின் அனுபவங்களையே உண்டு, அங்கேயே இருக்கும் என்பது பதில் என்று பெரியோர்கள் விளக்குகிறார்கள்.",
+      "en": "Elders explain it like this: when a soul is born into an unconscious body, what does it live on, and where does it stay? It lives on that body's experiences, and stays right there.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_madhurakavi_riddle_anim.mp4"
+      }
+    },
+    {
+      "id": "l65",
+      "text": "அந்தக் கணமே மதுரகவி அவர் காலில் விழுந்தார். அன்றிலிருந்து அவருடைய சீடரானார். அந்த இளைஞர்தான் நம்மாழ்வார்.",
+      "en": "In that moment Madhurakavi fell at his feet, and from that day he was his disciple. That young man was Nammalvar.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_madhurakavi_bow_anim.mp4"
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l66",
+      "text": "நம்மாழ்வார் பாடியவற்றுள் திருவாய்மொழி மட்டுமே ஆயிரத்து நூற்றிரண்டு பாசுரங்கள். அந்தக் குறிப்பு சொன்ன ஆயிரம் பாடல்கள் இவைதான்.",
+      "en": "Of Nammalvar's hymns, Thiruvaimozhi alone has 1,102. These are the thousand songs the clue spoke of.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "1,102 பாசுரங்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_nammalvar_singing.jpg",
+        "motion": "still",
+        "scale": 2.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l67",
+      "text": "இப்போது மீண்டும் நாதமுனிகளிடம் வருவோம். அவர் வந்து நிற்கும் இடம், இந்த அதிசயங்கள் நடந்ததாகச் சொல்லப்படும் அதே ஊர்.",
+      "en": "Now, back to Nathamuni. He stands in the very town where these wonders are said to have happened.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_alwarthirunagari.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l68",
+      "text": "இதுவரை நாம் பார்த்தது பாதிக் கதை மட்டுமே. ஏனென்றால் அங்கே நாதமுனிகளுக்குக் காத்திருந்த பதில், அவர் எதிர்பார்த்ததற்கு நேர் எதிரானது.",
+      "en": "What we've seen so far is only half the story. Because the answer waiting for Nathamuni there was the exact opposite of what he expected.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_parankusa_meeting.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l69",
+      "text": "மதுரகவி ஆழ்வாரின் சீடர் மரபில் வந்தவர் என்று சொல்லப்படும் பராங்குச தாசரிடம், நாதமுனிகள் தன் தேடலைச் சொல்கிறார்.",
+      "en": "Nathamuni tells his quest to Parankusa Dasar, said to come from the line of Madhurakavi Alvar's disciples.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_parankusa_meeting.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l70",
+      "text": "\"நம்மாழ்வாரின் பாடல்கள் எங்கே? மற்ற ஆழ்வார்களின் பாடல்கள் எங்கே?\"",
+      "en": "\"Where are Nammalvar's songs? Where are the other Alvars' songs?\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_parankusa_meeting.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l71",
+      "text": "அப்போது கிடைத்த பதில் நம்பவே முடியாத அளவுக்கு அதிர்ச்சியாக இருந்தது: \"அந்தப் பாடல்கள் எல்லாம்… இப்போது எங்களிடமும் இல்லை.\"",
+      "en": "The answer was unbelievably shocking: \"Those songs… we don't have them either.\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_parankusa_meeting.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l72",
+      "text": "ஆனால் கதை அங்கே முடியவில்லை. பராங்குச தாசர் ஒரு வழியைச் சொல்கிறார்.",
+      "en": "But the story didn't end there. Parankusa Dasar tells him a way.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_parankusa_light.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l73",
+      "text": "அந்த வழி என்ன தெரியுமா? மதுரகவி ஆழ்வார் தன் குரு நம்மாழ்வார் மீது பாடிய \"கண்ணிநுண் சிறுத்தாம்பு\". அந்தப் பதினொரு பாசுரங்களை, நம்மாழ்வாரின் புனித இடத்தில், முழு மனதோடு திரும்பத் திரும்ப ஓத வேண்டும்.",
+      "en": "Do you know what that way was? \"Kanninun Siruthambu\", sung by Madhurakavi Alvar about his guru Nammalvar. Those eleven hymns had to be recited again and again, wholeheartedly, at Nammalvar's sacred place.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_kanninun_leaf.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l74",
+      "text": "ஆனால் ஏன்? அந்தப் பதினொரு பாசுரங்கள் எப்படி 4000 பாசுரங்களுக்கான சாவியாக மாறும்?",
+      "en": "But why? How could those eleven hymns become the key to 4000 hymns?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_kanninun_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l75",
+      "text": "அதற்கு ஒரு அழகான காரணம் சொல்லப்படுகிறது. பன்னிரு ஆழ்வார்களில், பெருமாளைப் பாடாமல், தன் குருவை மட்டுமே பாடியவர் மதுரகவி ஆழ்வார் ஒருவர்தான்.",
+      "en": "A beautiful reason is given. Of the twelve Alvars, Madhurakavi alone sang not of Perumal, but only of his guru.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_madhurakavi_bow.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l76",
+      "text": "\"தேவு மற்று அறியேன்\" என்று பாடுகிறார் அவர். என் குருவைத் தவிர வேறு தெய்வத்தை நான் அறியேன் என்பது அதன் பொருள்.",
+      "en": "\"Devu matru ariyen,\" he sings: I know no other god but my guru.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "தேவு மற்று அறியேன்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_kanninun_leaf.jpg",
+        "motion": "still",
+        "scale": 1.8
+      }
+    },
+    {
+      "id": "l77",
+      "text": "குருவின் மீது இவ்வளவு அன்பு கொண்ட பாடலை ஓதினால், அந்தக் குருவின் அருள் கிடைக்கும். குருவின் அருள் கிடைத்தால், குருவின் பாடல்களும் கிடைக்கும். இதுதான் அந்த வழியின் ரகசியம் என்கிறது மரபு.",
+      "en": "Recite a song of such love for the guru, and the guru's grace will come. With the guru's grace, the guru's songs will come too. That, says tradition, is the secret of the path.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_parankusa_light.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l78",
+      "text": "கவனித்தீர்களா? கும்பகோணத்தில் கேட்டது பதினொரு பாடல்கள். இங்கே கிடைத்த சாவியும் பதினொரு பாடல்கள்.",
+      "en": "Did you notice? In Kumbakonam he heard eleven songs. And the key he found here was eleven songs too.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "11… 11"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_kanninun_leaf.jpg",
+        "motion": "still",
+        "scale": 3.0
+      }
+    },
+    {
+      "id": "l79",
+      "text": "நாதமுனிகளுக்கு இப்போது இரண்டு வழிகள் இருந்தன. \"இது நடக்காது\" என்று திரும்பிப் போய்விடலாம். அல்லது, அந்த வழியை முழுமையாக நம்பி முயற்சி செய்யலாம்.",
+      "en": "Nathamuni now had two paths. Say \"this won't work\" and go back. Or trust that way completely and try.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_tamarind_night_anim.mp4"
+      }
+    },
+    {
+      "id": "l80",
+      "text": "நீங்கள் நாதமுனிகளின் இடத்தில் இருந்திருந்தால், திரும்பிப் போயிருப்பீர்களா, அல்லது தொடர்ந்திருப்பீர்களா? கமெண்டில் சொல்லுங்கள்.",
+      "en": "If you were in Nathamuni's place, would you have turned back, or carried on? Tell us in the comments.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_tamarind_night_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l81",
+      "text": "அவர் இரண்டாவது வழியைத் தேர்ந்தெடுத்தார்.",
+      "en": "He chose the second path.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_tamarind_night_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l82",
+      "text": "அவர் அமர்ந்த அந்த மரம் சாதாரண மரம் அல்ல. ஆழ்வார்திருநகரியில் இருக்கும் அந்தப் புளியமரத்திற்கு \"உறங்காப்புளி\" என்று பெயர்.",
+      "en": "The tree he sat under was no ordinary tree. That tamarind tree at Alwarthirunagari is called \"Uranga Puli\", the tamarind that never sleeps.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_uranga_puli.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l83",
+      "text": "இரவிலும் இலைகளை மூடாமல் விழித்திருக்கும் மரம் என்று சொல்வார்கள். நம்மாழ்வார் அதன் பொந்துக்குள் தியானத்தில் இருந்தார் என்பது மரபு. இன்றும் அந்த மரத்தை அங்கே பார்க்கலாம்.",
+      "en": "They say it's the tree that stays awake, never closing its leaves even at night. Tradition says Nammalvar sat in meditation inside its hollow. You can still see that tree there today.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_uranga_puli.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l84",
+      "text": "அவர் அமர்ந்தார். கண்களை மூடினார். மனதை ஒருமுகப்படுத்தினார்.",
+      "en": "He sat down. He closed his eyes. He focused his mind.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_meditation_closeup_anim.mp4"
+      }
+    },
+    {
+      "id": "l85",
+      "text": "மீண்டும்… மீண்டும்… மீண்டும்…",
+      "en": "Again… and again… and again…",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_meditation_closeup_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l86",
+      "text": "ஒருமுறை… பத்து முறை… நூறு முறை…",
+      "en": "Once… ten times… a hundred times…",
+      "pause_after": 0.25,
+      "tl": 2,
+      "quote": {
+        "text": "1… 10… 100"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_meditation_closeup.jpg",
+        "motion": "still",
+        "scale": 2.4
+      }
+    },
+    {
+      "id": "l87",
+      "text": "எண்ணிக்கை ஏறிக்கொண்டே போனது. ஆயிரங்கள் கடந்தன.",
+      "en": "The count kept climbing. It crossed into the thousands.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_days_passing_anim.mp4"
+      }
+    },
+    {
+      "id": "l88",
+      "text": "பசி வந்திருக்கும். தாகம் எடுத்திருக்கும். உடல் சோர்ந்திருக்கும். நீங்களும் நானும் நூறு முறை சொல்வதற்குள் களைத்துப் போய்விடுவோம்.",
+      "en": "Hunger must have come. Thirst must have come. His body must have grown tired. You and I would be exhausted before reaching a hundred.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_days_passing_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l89",
+      "text": "ஆனால்… அவருடைய தேடல் மட்டும் நிற்கவில்லை.",
+      "en": "But… his search alone did not stop.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_days_passing_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l90",
+      "text": "பிறகு வந்தது அந்தக் கடைசி எண்ணிக்கை.",
+      "en": "And then came that final count.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "11,999"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_meditation_closeup.jpg",
+        "motion": "still",
+        "scale": 3.0
+      }
+    },
+    {
+      "id": "l91",
+      "text": "பன்னிரண்டாயிரம்.",
+      "en": "Twelve thousand.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "12,000"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_meditation_closeup.jpg",
+        "motion": "still",
+        "scale": 3.0
+      }
+    },
+    {
+      "id": "l92",
+      "text": "அந்தக் கடைசி எண்ணிக்கையின்போது என்ன நடந்தது? வைணவ மரபு சொல்வது, யாரும் எதிர்பாராத ஒன்று.",
+      "en": "What happened at that final count? What Sri Vaishnava tradition says is something no one expected.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_meditation_closeup.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l93",
+      "text": "வைணவ மரபு சொல்லும் கதைப்படி, அந்தத் தவத்தின் உச்சத்தில் நாதமுனிகளுக்கு நம்மாழ்வாரின் அருள் கிடைத்தது.",
+      "en": "According to the story told in Vaishnava tradition, at the peak of that penance, Nathamuni received Nammalvar's grace.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_golden_revelation_anim.mp4"
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l94",
+      "text": "அவர் தேடியது ஆயிரம் பாடல்கள் மட்டுமே. ஆனால் ஆழ்வார்களின் மொத்த பாசுரக் கடலும், அவருடைய மனதில் மீண்டும் வெளிப்பட்டதாக மரபு சொல்கிறது.",
+      "en": "All he had searched for was a thousand songs. But tradition says the entire ocean of the Alvars' hymns came forth again in his heart.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_inner_ocean.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l95",
+      "text": "மரபுப்படி, நம்மாழ்வார் அவருக்குப் பாசுரங்களை மட்டுமல்ல, அவற்றின் பொருளையும், யோக ரகசியங்களையும் சேர்த்தே அருளினார்.",
+      "en": "According to tradition, Nammalvar granted him not only the hymns, but their meaning and the secrets of yoga as well.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_golden_revelation.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l96",
+      "text": "ஒரு மனிதர் தேடிச் சென்றது ஒரு பாடலை. ஆனால் திரும்பக் கொண்டு வந்தது… ஒரு முழு ஆன்மீக இலக்கிய மரபை.",
+      "en": "One man went looking for one song. But what he brought back… was a whole spiritual literary tradition.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_inner_ocean.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l97",
+      "text": "அந்த மரபில்தான், இன்று நாம் அறியும் நாலாயிர திவ்யப் பிரபந்தம் என்ற மிகப்பெரிய தொகுப்பு உருவானது என்று வைணவ மரபு சொல்கிறது.",
+      "en": "Vaishnava tradition says that this is how the great collection we know today, the Naalayira Divya Prabandham, took shape.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_leaves_multiply_anim.mp4"
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l98",
+      "text": "பன்னிரு ஆழ்வார்களின் பக்திப் பாடல்கள், தலைமுறைகளைத் தாண்டி, மீண்டும் மக்களிடம் சென்றடையத் தொடங்கின.",
+      "en": "The devotional songs of the twelve Alvars began reaching the people again, across the generations.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_twelve_alwars.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l99",
+      "text": "இந்தத் தொகுப்புக்கு இன்னொரு பெயர் இருக்கிறது தெரியுமா? \"திராவிட வேதம்\". தமிழ் வேதம். சமஸ்கிருத வேதத்திற்கு இணையாக, தமிழ்ப் பாடல்களை வைத்துக் கொண்டாடும் மரபு.",
+      "en": "Do you know this collection has another name? \"Dravida Veda\". The Tamil Veda. A tradition that celebrates Tamil songs as equal to the Sanskrit Vedas.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "திராவிட வேதம்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_leaves_multiply.jpg",
+        "motion": "still",
+        "scale": 2.0
+      }
+    },
+    {
+      "id": "l100",
+      "text": "நாதமுனிகள் இந்தப் பாசுரங்களை நான்கு பகுதிகளாகத் தொகுத்து ஒழுங்குபடுத்தினார் என்று சொல்லப்படுகிறது. ஒவ்வொன்றிலும் ஏறக்குறைய ஆயிரம் பாடல்கள்.",
+      "en": "Nathamuni is said to have compiled these hymns into four parts, each with about a thousand songs.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_four_bundles.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l101",
+      "text": "முதலாயிரம், பெரிய திருமொழி, இயற்பா, திருவாய்மொழி. இந்த நான்கு ஆயிரங்களும் சேர்ந்ததுதான் நாலாயிரம்.",
+      "en": "Mudhalayiram, Periya Thirumozhi, Iyarpa and Thiruvaimozhi. Together, these four thousands are the Naalayiram.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_four_bundles.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l102",
+      "text": "பன்னிரண்டு ஆழ்வார்கள். நூற்றெட்டு திவ்ய தேசங்கள். அந்தக் கோயில்கள் திவ்ய தேசங்கள் ஆனதற்குக் காரணமே, இந்தப் பாசுரங்களில் அவை பாடப்பட்டதுதான்.",
+      "en": "Twelve Alvars. 108 Divya Desams. Those temples are Divya Desams precisely because they are sung in these hymns.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "12 ஆழ்வார்கள்… 108 திவ்ய தேசங்கள்"
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_twelve_alwars.jpg",
+        "motion": "still",
+        "scale": 1.3
+      }
+    },
+    {
+      "id": "l103",
+      "text": "ஆனால் இன்னும் ஒரு கேள்வி இருக்கிறது. மீட்டெடுத்தால் மட்டும் போதுமா? இவை அடுத்த தலைமுறைக்கு எப்படிச் செல்லும்?",
+      "en": "But there's still one question. Is recovering them enough? How will they reach the next generation?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_teaching_disciples.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l104",
+      "text": "நாதமுனிகளின் பணி, பாடல்களை மீட்டெடுத்ததோடு முடியவில்லை. அவற்றை மனப்பாடமாக, இசையோடு, கோயில் வழிபாட்டோடு சேர்த்து, அடுத்த தலைமுறைக்குக் கொண்டு செல்லும் பணியும் தொடர்ந்தது.",
+      "en": "Nathamuni's work didn't end with recovering the songs. The work of carrying them to the next generation, by memory, with music and through temple worship, went on.",
+      "pause_after": 0.25,
+      "tl": 3,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_teaching_disciples.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l105",
+      "text": "நாதமுனிகள் ஒரு பெரிய இசை மேதையும் கூட. தன்னுடைய மருமகன்கள் இருவருக்கும், இந்தப் பாசுரங்களை இசையோடு சொல்லிக் கொடுத்தார் என்று மரபு சொல்கிறது.",
+      "en": "Nathamuni was also a great master of music. Tradition says he taught these hymns, set to music, to his two nephews.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_nephews_music.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l106",
+      "text": "அதிலிருந்து வளர்ந்ததுதான் அரையர் சேவை. பாசுரங்களைப் பாடி, அபிநயத்தோடு நடித்துக் காட்டும் மரபு.",
+      "en": "And from that grew Arayar Sevai. A tradition of singing the hymns and acting them out with gestures.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_arayar_sevai_anim.mp4"
+      }
+    },
+    {
+      "id": "l107",
+      "text": "இன்றும் சில திவ்ய தேசங்களில் இதை நேரில் பார்க்கலாம். ஆயிரம் ஆண்டுகளுக்கு மேல் தொடர்ந்து வரும் ஒரு தமிழ்க் கலை. நினைத்துப் பாருங்கள்!",
+      "en": "You can still see it live in some Divya Desams today. A Tamil art that has been running for more than a thousand years. Just imagine!",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_arayar_sevai_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l108",
+      "text": "அந்த இரண்டு மருமகன்களையும், மேலையகத்தாழ்வான், கீழையகத்தாழ்வான் என்று மரபு நினைவுகூர்கிறது.",
+      "en": "Tradition remembers the two nephews as Melaiyagathu Azhvan and Keezhaiyagathu Azhvan.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_nephews_music.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l109",
+      "text": "இன்று அரையர் சேவை முக்கியமாக ஸ்ரீரங்கம், ஸ்ரீவில்லிபுத்தூர், ஆழ்வார்திருநகரி ஆகிய மூன்று தலங்களில் நடைபெறுகிறது.",
+      "en": "Today, Arayar Sevai is performed mainly at three holy places: Srirangam, Srivilliputhur and Alwarthirunagari.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_arayar_sevai.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l110",
+      "text": "ஒரு மனிதர் மீட்டெடுத்ததாக மரபு கூறும் அந்தப் பாடல்கள், இன்று அந்த மூன்று தலங்களிலும் அரையர் சேவையாக உயிரோடு தொடர்கின்றன.",
+      "en": "The hymns that tradition says one man recovered live on today as Arayar Sevai in those three holy places.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_arayar_sevai.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l111",
+      "text": "ஸ்ரீரங்கத்தில் ஒவ்வொரு மார்கழியிலும் நடக்கும் அத்யயன உற்சவத்தில், நாலாயிரம் பாசுரங்களும் பெருமாள் முன் ஓதப்படுகின்றன.",
+      "en": "At Srirangam, in the Adhyayana Utsavam every Margazhi, all four thousand hymns are recited before Perumal.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_srirangam_festival_anim.mp4"
+      }
+    },
+    {
+      "id": "l112",
+      "text": "ஸ்ரீரங்கத்தில் மறைந்து போயிருந்த பிரபந்தப் பாராயண மரபை, நாதமுனிகள் மீண்டும் உயிர்ப்பித்ததாக வைணவ மரபு கூறுகிறது.",
+      "en": "Sri Vaishnava tradition says Nathamuni revived the recitation of the Prabandham at Srirangam, which had faded away.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_srirangam_festival_anim_last.png",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l113",
+      "text": "பின்னர், குறிப்பாக ராமானுஜர் காலத்தில், அந்த மரபு வளர்ந்து, இன்று நாம் காணும் இருபத்தொரு நாள் அத்யயன உற்சவ வடிவத்தைப் பெற்றது என்று சொல்லப்படுகிறது.",
+      "en": "Later, especially in Ramanuja's time, that tradition is said to have grown into the twenty-one-day Adhyayana Utsavam we see today.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_srirangam_festival_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l114",
+      "text": "அவருடைய சீடர் உய்யக்கொண்டார். அவருடைய சீடர் மணக்கால் நம்பி. அவருடைய சீடர்… நாதமுனிகளின் பேரன், ஆளவந்தார் என்று போற்றப்படும் யாமுனாச்சார்யர்.",
+      "en": "His disciple was Uyyakkondar. Uyyakkondar's disciple was Manakkal Nambi. And his disciple… Nathamuni's own grandson, Yamunacharya, revered as Alavandar.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_acharya_chain.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l115",
+      "text": "ஆளவந்தாரின் சீடரான பெரிய நம்பிகளிடம்தான், ராமானுஜர் உபதேசம் பெற்றார்.",
+      "en": "And it was from Periya Nambi, Alavandar's disciple, that Ramanuja received initiation.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_acharya_chain.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l116",
+      "text": "அதனால்தான் ஸ்ரீவைஷ்ணவ ஆச்சார்யர் வரிசையில், நாதமுனிகளை முதல் ஆச்சார்யராகப் போற்றுகிறார்கள். கும்பகோணத்தில் கேட்ட ஒரு பாடல், ராமானுஜர் வரை நீளும் ஒரு பாதையைத் திறந்தது.",
+      "en": "That is why, in the line of Sri Vaishnava acharyas, Nathamuni is honoured as the first acharya. One song heard in Kumbakonam opened a path that reached all the way to Ramanuja.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_nathamuni_portrait.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l117",
+      "text": "நாதமுனிகள் யோகத்திலும் வல்லவர். யோக ரகசியம் என்ற நூல் அவருடையதாகக் கருதப்படுகிறது. அந்த நூல் பல நூற்றாண்டுகளுக்கு முன் தொலைந்து போனதாகச் சொல்லப்படுகிறது.",
+      "en": "Nathamuni was also a master of yoga. A work called the Yoga Rahasya is attributed to him. That book is said to have been lost centuries ago.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_yoga_leaf.jpg",
+        "darken": 0.0
+      },
+      "tag": "கோயில் மரபு"
+    },
+    {
+      "id": "l118",
+      "text": "ஆனால் இந்தக் கதை இங்கேயும் முடிவதில்லை.",
+      "en": "But the story doesn't end even here.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_yoga_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l119",
+      "text": "பல நூற்றாண்டுகளுக்குப் பிறகு, இருபதாம் நூற்றாண்டில் வாழ்ந்த ஒரு புகழ்பெற்ற யோக ஆசிரியர், அதே ஆழ்வார்திருநகரியை நோக்கி வருகிறார். அவர், திருமலை கிருஷ்ணமாச்சார்யர்.",
+      "en": "Centuries later, a famous yoga teacher of the twentieth century comes to the same Alwarthirunagari. He is Tirumalai Krishnamacharya.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_alwarthirunagari.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l120",
+      "text": "அவருடைய சொந்தக் கணக்குப்படி, ஆழ்வார்திருநகரியில் நாதமுனிகளுடன் தொடர்புடைய ஒரு யோக அனுபவத்தின் மூலம், யோக ரகசியம் தமக்குக் கிடைத்ததாக அவர் கூறினார்.",
+      "en": "By his own account, he said the Yoga Rahasya came to him through a yogic experience connected with Nathamuni, at Alwarthirunagari.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_yoga_leaf.jpg",
+        "darken": 0.0
+      },
+      "tag": "அவருடைய சொந்தக் கணக்கு"
+    },
+    {
+      "id": "l121",
+      "text": "இது வரலாற்று ரீதியாக நிரூபிக்கப்பட்ட நிகழ்வு என்று நாம் சொல்ல முடியாது. இது கிருஷ்ணமாச்சார்யரின் சொந்த ஆன்மீக அனுபவக் கணக்கு.",
+      "en": "We cannot say this is a historically proven event. It is Krishnamacharya's own account of a spiritual experience.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_yoga_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l122",
+      "text": "அவருடைய மரபில் வந்தவர்களே, இன்று நமக்குக் கிடைக்கும் அந்த நூலில், அவருடைய சொந்த விளக்கங்களும் கலந்திருக்கலாம் என்று குறிப்பிடுகிறார்கள்.",
+      "en": "Those in his own lineage note that the text we have today may also include his own explanations.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_yoga_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l123",
+      "text": "ஆனால் கேள்வி இன்னும் இருக்கிறது. பல நூற்றாண்டுகளுக்கு முன் தொலைந்ததாகக் கருதப்பட்ட ஒரு யோக நூல், இருபதாம் நூற்றாண்டில் மீண்டும் எப்படி நம் கைகளுக்கு வந்தது?",
+      "en": "But the question remains: how did a yoga text thought lost centuries ago come back into our hands in the twentieth century?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_yoga_leaf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l124",
+      "text": "இங்கேதான் இந்தக் கதையின் உண்மையான ஆச்சரியம் இருக்கிறது.",
+      "en": "This is where the real wonder of this story lies.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_manuscript_to_modern.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l125",
+      "text": "ஆனால் ஆயிரக்கணக்கான பாடல்கள், தலைமுறைகளின் நினைவிலிருந்தே மறைந்து போனால்? அவற்றை மீண்டும் கொண்டு வருவது ஒரு மனிதரால் முடியுமா?",
+      "en": "But if thousands of songs vanish from the memory of generations? Can one man bring them back?",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_palm_leaves_dark.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l126",
+      "text": "வைணவ மரபின் பதில்… நாதமுனிகள்.",
+      "en": "Vaishnava tradition's answer… Nathamuni.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_nathamuni_portrait.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l127",
+      "text": "இந்தக் கதையைப் பார்க்கும்போது, ஒரு முக்கியமான விஷயத்தை நினைவில் வைத்துக்கொள்ள வேண்டும்.",
+      "en": "As we watch this story, there's one important thing to remember.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_history_faith.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l128",
+      "text": "நாதமுனிகள் 4000 பாசுரங்களை எப்படிப் பெற்றார் என்பது, வைணவ மரபில் மிகவும் புனிதமான ஒரு சம்பிரதாயக் கதை.",
+      "en": "How Nathamuni received the 4000 hymns is a very sacred traditional story in the Vaishnava tradition.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_history_faith.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l129",
+      "text": "அதில் வரும் அருள், யோக அனுபவம், நம்மாழ்வார் தரிசனம்… இவை அனைத்தும் ஆன்மீக மரபின் நம்பிக்கைகளாகவே புரிந்துகொள்ளப்பட வேண்டும்.",
+      "en": "The grace, the yogic experience, the vision of Nammalvar… all these should be understood as beliefs of a spiritual tradition.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_golden_revelation.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l130",
+      "text": "ஆனால் அந்தப் பாசுரங்கள் இன்று வரை உயிரோடு இருக்கின்றனவே? அது நம் கண் முன்னே இருக்கும் ஒரு வாழும் மரபு.",
+      "en": "But those hymns are still alive today, aren't they? That is a living tradition, right before our eyes.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_modern_chanting.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l131",
+      "text": "சரி, மீண்டும் கும்பகோணத்திற்கு வருவோம்.",
+      "en": "So, let's come back to Kumbakonam.",
+      "pause_after": 0.25,
+      "tl": 4,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l132",
+      "text": "ஒருகாலத்தில் சில வரிகள் மட்டுமே நாதமுனிகளின் காதில் விழுந்த அந்த இடம், இன்று ஆயிரக்கணக்கான பக்தர்களின் குரலில் ஒலிக்கிறது.",
+      "en": "The place where, once, only a few lines reached Nathamuni's ears now rings out in the voices of thousands of devotees.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/aravamudhan.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l133",
+      "text": "அன்று \"மீதிப் பாடல்கள் எங்கே?\" என்று ஒரு கேள்வி இருந்தது.",
+      "en": "Back then there was a question: \"Where are the rest of the songs?\"",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_empty_shelf.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l134",
+      "text": "இன்று அதே பாடல்கள், கோயில் கோயிலாக ஒலித்துக்கொண்டிருக்கின்றன.",
+      "en": "Today, those very songs ring out from temple to temple.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_modern_chanting.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l135",
+      "text": "இந்தக் கதையை நேரில் உணர வேண்டுமென்றால், இந்த மூன்று இடங்களுக்கும் சென்று வாருங்கள்.",
+      "en": "If you want to feel this story in person, visit these three places.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_route_map.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l136",
+      "text": "முதலில் கும்பகோணம் சாரங்கபாணி கோயில். தேடல் தொடங்கிய இடம். பெருமாளின் முன் நின்று, \"ஆராவமுதே\" என்று ஒருமுறை சொல்லிப் பாருங்கள்.",
+      "en": "First, the Sarangapani temple in Kumbakonam. Where the search began. Stand before the Lord and say \"Aravamudhe\" once.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l137",
+      "text": "பிறகு காட்டுமன்னார்கோயில். நாதமுனிகள் பிறந்த ஊர்.",
+      "en": "Then Kattumannarkoil. The town where Nathamuni was born.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_kattumannarkoil.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l138",
+      "text": "கும்பகோணத்திலிருந்து காட்டுமன்னார்கோயில் சுமார் ஐம்பது கிலோமீட்டர். ஆழ்வார்திருநகரி, திருநெல்வேலிக்கும் திருச்செந்தூருக்கும் இடையே, தாமிரபரணிக் கரையில் இருக்கிறது.",
+      "en": "From Kumbakonam, Kattumannarkoil is about fifty kilometres. Alwarthirunagari lies between Tirunelveli and Tiruchendur, on the banks of the Tamirabarani.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_route_map.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l139",
+      "text": "கடைசியாக ஆழ்வார்திருநகரி. தேடல் முடிந்த இடம். அங்கே அந்த உறங்காப்புளி மரத்தை மறக்காமல் பாருங்கள்.",
+      "en": "And finally Alwarthirunagari. Where the search ended. Don't miss the Uranga Puli tree there.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_uranga_puli.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l140",
+      "text": "ஆழ்வார்திருநகரிக்கு அருகிலேயே திருக்கோளூர். மதுரகவி ஆழ்வார் பிறந்த ஊர். இரண்டுமே நவதிருப்பதிகளில் சேர்ந்தவை.",
+      "en": "Close to Alwarthirunagari is Thirukkolur, where Madhurakavi Alvar was born. Both are among the Nava Tirupathi.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_alwarthirunagari.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l141",
+      "text": "செல்வதற்கு முன் ஒன்று: கோயில்களுக்குள் புகைப்படம், வீடியோ எடுப்பதற்கு ஒவ்வொரு கோயிலுக்கும் தனி விதிமுறைகள் இருக்கும். அங்கே இருக்கும் அறிவிப்பைப் பார்த்து நடந்துகொள்ளுங்கள்.",
+      "en": "One thing before you go: every temple has its own rules about taking photos and videos inside. Read the notice there and follow it.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/locked_gate.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l142",
+      "text": "ஒரு சிறிய பாடல் ஒரு பெரிய கேள்வியை உருவாக்கியது. அந்தக் கேள்வி ஒரு தேடலை உருவாக்கியது.",
+      "en": "A small song created a big question. That question created a search.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "anim",
+        "src": "output/nathamuni/anim/nm_sunset_lamp_anim.mp4"
+      }
+    },
+    {
+      "id": "l143",
+      "text": "அந்தத் தேடல் ஒரு மரபையே மீண்டும் உயிர்ப்பித்ததாக வைணவ மரபு சொல்கிறது.",
+      "en": "And that search brought a whole tradition back to life, says Vaishnava tradition.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/anim/nm_sunset_lamp_anim_last.png",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l144",
+      "text": "அதனால்தான், சில நேரங்களில் வரலாற்றை மாற்றுவது ஒரு பெரிய படை அல்ல. ஒரு பெரிய அரண்மனையும் அல்ல. ஒரு மனிதனின் விடாமுயற்சியாகக் கூட இருக்கலாம்.",
+      "en": "That's why, sometimes, what changes history isn't a great army. Not a great palace either. It can be just one person's perseverance.",
+      "pause_after": 0.25,
+      "quote": {
+        "text": "ஒரு பாடலில் தொடங்கிய தேடல்… 4000 பாசுரங்களில் முடிந்தது."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/nathamuni/flow/nm_leaves_multiply.jpg",
+        "motion": "still",
+        "scale": 1.1
+      }
+    },
+    {
+      "id": "l145",
+      "text": "இப்போது உங்களிடம் ஒரு கேள்வி. நாதமுனிகளின் இந்தப் பயணம் உங்களுக்கு வரலாறாகத் தோன்றுகிறதா, அல்லது ஒரு ஆன்மீக அற்புதமாகத் தோன்றுகிறதா? கமெண்டில் சொல்லுங்கள்.",
+      "en": "Now, a question for you. Does Nathamuni's journey feel like history to you, or like a spiritual miracle? Tell us in the comments.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_devotees_singing.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l146",
+      "text": "உங்களுக்குப் பிடித்த ஒரு பாசுர வரியையும் எழுதுங்கள்.",
+      "en": "And write down a line from a pasuram you love.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/nathamuni/flow/nm_devotees_singing.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l147",
+      "text": "சாரங்கபாணி கோயிலின் தேர் வடிவக் கருவறை, ஆறு மாத வாசல் பற்றிய நம் முந்தைய வீடியோவை இன்னும் பார்க்கவில்லை என்றால், இந்த வீடியோ முடிந்ததும் பாருங்கள். லிங்க் மேலே இருக்கிறது.",
+      "en": "If you haven't watched our last video on the Sarangapani temple's chariot-shaped sanctum and six-month gates, watch it after this one. The link is above.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/chariot_sanctum.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l148",
+      "text": "வீடியோ பிடித்திருந்தால் லைக் செய்யுங்கள், உங்கள் வீட்டுப் பெரியவர்களுக்கும் ஷேர் செய்யுங்கள்.",
+      "en": "If you liked the video, hit like, and share it with the elders in your family.",
+      "pause_after": 0.25,
+      "visual": {
+        "kind": "bg",
+        "src": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "darken": 0.0
+      }
+    },
+    {
+      "id": "l149",
+      "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை Subscribe செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை.",
+      "en": "For more temple histories, fascinating facts and truths… subscribe to our channel! Every temple has a story.",
+      "pause_after": 2.5,
+      "quote": {
+        "text": "இப்படிப்பட்ட கோயில் வரலாறுகள், சுவாரஸ்யமான தகவல்கள் மற்றும் உண்மைகளை அறிய… எங்கள் சேனலை சப்ஸ்கிரைப் செய்யுங்கள்! ஒவ்வொரு கோயிலும் ஒரு கதை."
+      },
+      "visual": {
+        "kind": "quote",
+        "bg": "output/Completed/sarangapani-gates/flow/sunset_gopuram.jpg",
+        "motion": "still",
+        "scale": 0.95,
+        "label": "SUBSCRIBE"
+      }
+    }
+  ]
+}
